@@ -1,0 +1,25 @@
+{
+  "cutout": "cutout.png",
+  "size": [
+    788,
+    1852
+  ],
+  "aspect": 0.425,
+  "model_cutout": "birefnet-general",
+  "objeto": "árbol",
+  "material": "terciopelo",
+  "color": "oliva",
+  "campana": "navidad",
+  "vista": "frontal",
+  "luz": "arriba-izquierda, suave",
+  "generado": "gemini-3-pro-image 2026-11-23",
+  "uso": "prueba (piloto F5)",
+  "slug": "navidad/arbol-terciopelo-oliva",
+  "tema": "navidad",
+  "descripcion": "A tall cone-shaped Christmas tree sculpted from heavy draped deep olive-green velvet fabric, soft sculptural folds spiraling around it, no o",
+  "tags": [
+    "arbol",
+    "terciopelo"
+  ],
+  "origen": "gemini-3-pro-image (IA)"
+}

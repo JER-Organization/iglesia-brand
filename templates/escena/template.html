@@ -1,0 +1,68 @@
+<!doctype html>
+<!-- Escena: composición por capas con objetos de la librería (assets/…/cutout.png).
+     Capas (de atrás a adelante): textura de fondo → objetos «atras» → texto (.safe) → objetos «frente» → grano.
+     El título gigante vive ENTRE objetos: un objeto «frente» que tapa parte de una letra da la profundidad
+     de las referencias (árbol de terciopelo delante del 2026, etc.).
+     Datos: etiqueta, titulo (línea chica), titulo2 (línea gigante), script, subtitulo, script2/subtitulo2 (abajo), fecha, lugar,
+            fondo (textura), objetos[…] (ver lib/runtime.js), css {--title-size, --title2-size, --justify}. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../lib/tokens.css">
+<link rel="stylesheet" href="../../lib/base.css">
+<style>
+  .canvas { background: var(--c-claro); color: var(--c-sobre-claro); }
+  .bg { position: absolute; inset: 0; background-size: cover; background-position: center; }
+  .safe { display: flex; flex-direction: column; justify-content: var(--justify, space-between); }
+
+  .chip { align-self: flex-start; background: var(--c-fondo); color: var(--c-sobre-fondo);
+          font-stretch: 125%; font-weight: 800; font-style: italic; font-size: calc(var(--u) * 2.2);
+          letter-spacing: .08em; text-transform: uppercase; padding: calc(var(--u) * .9) calc(var(--u) * 2.2);
+          transform: skewX(calc(var(--t-angulo) * -1)); }
+  .chip > * { display: inline-block; transform: skewX(var(--t-angulo)); }
+
+  .head { position: relative; margin-top: var(--head-top, auto); }
+  .t1 { font-size: var(--title-size, calc(var(--u) * 9)); text-transform: uppercase; color: var(--c-fondo); }
+  .t2 { font-size: var(--title2-size, calc(var(--u) * 15.5)); text-transform: uppercase; color: var(--c-fondo);
+        letter-spacing: -.03em; line-height: .82; margin-left: -.04em; }
+  .script { font-size: var(--script-size, calc(var(--u) * 11)); color: var(--c-fondo-alt);
+            margin: calc(var(--u) * -2.5) 0 0 var(--script-x, 38%); line-height: .9; }
+
+  .low { margin-top: auto; display: flex; flex-direction: column; gap: calc(var(--u) * 2.2); }
+  .low .s2 { margin: 0; }
+  .head .sub { margin-top: calc(var(--u) * 3); }
+  .sub { font-size: calc(var(--u) * 2.8); max-width: 26ch; line-height: 1.3; font-weight: 500; }
+  .foot { display: flex; flex-direction: var(--foot-dir, row); align-items: var(--foot-align, flex-end); justify-content: space-between; gap: calc(var(--u) * 4);
+          font-stretch: 125%; font-weight: 800; font-style: italic; font-size: calc(var(--u) * 2.3);
+          text-transform: uppercase; letter-spacing: .02em; line-height: 1.3; color: var(--c-fondo); }
+  .foot .jer { width: calc(var(--u) * 15); color: var(--c-fondo); flex-shrink: 0; }
+  /* Tono oscuro (fondo de terciopelo, noche…): mismos roles, invertidos. */
+  body[data-tono="oscuro"] .canvas { background: var(--c-fondo); color: var(--c-sobre-fondo); }
+  body[data-tono="oscuro"] .t1, body[data-tono="oscuro"] .t2, body[data-tono="oscuro"] .foot,
+  body[data-tono="oscuro"] .foot .jer { color: var(--c-claro); }
+  body[data-tono="oscuro"] .script { color: var(--c-acento); }
+  body[data-tono="oscuro"] .chip { background: var(--c-claro); color: var(--c-sobre-claro); }
+  body[data-tono="oscuro"] .obj.sombra { filter: drop-shadow(calc(var(--u) * 1) calc(var(--u) * 1.6) calc(var(--u) * 2) rgb(0 0 0 / .55)); }
+</style>
+</head>
+<body>
+<div class="canvas grano">
+  <div class="bg" data-slot-bg="fondo"></div>
+  <div class="safe">
+    <div class="chip"><span data-slot="etiqueta"></span></div>
+    <div class="head">
+      <div class="t1 display" data-slot="titulo"></div>
+      <div class="t2 display" data-slot="titulo2"></div>
+      <div class="script" data-slot="script"></div>
+      <p class="sub" data-slot="subtitulo"></p>
+    </div>
+    <div class="low">
+      <div class="script s2" data-slot="script2"></div>
+      <p class="sub" data-slot="subtitulo2"></p>
+      <div class="foot"><span><span data-slot="fecha"></span><br><span data-slot="lugar"></span></span><div class="jer"></div></div>
+    </div>
+  </div>
+</div>
+<script src="../../lib/runtime.js"></script>
+</body>
+</html>

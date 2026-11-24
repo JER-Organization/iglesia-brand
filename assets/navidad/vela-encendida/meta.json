@@ -1,0 +1,19 @@
+{
+  "slug": "navidad/vela-encendida",
+  "tema": "navidad",
+  "descripcion": "A thick cream pillar candle, lit, with a calm warm flame and a soft glow, a sprig of olive-green pine at its base.",
+  "vista": "frontal",
+  "aspect_gen": "3:4",
+  "tags": [
+    "vela",
+    "luz"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "cutout": "cutout.png",
+  "size": [
+    780,
+    1271
+  ],
+  "aspect": 0.614,
+  "model_cutout": "birefnet-general"
+}

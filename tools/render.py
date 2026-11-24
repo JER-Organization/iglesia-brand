@@ -85,17 +85,18 @@ def build_tokens_css(tokens: Path, out: Path) -> None:
     out.write_text(css)
 
 
-def resolve_assets(data: dict, base: Path) -> dict:
-    """Rutas relativas del data.json → URL absolutas del servidor local."""
-    out = {}
-    for k, v in data.items():
-        if isinstance(v, str) and v.startswith(("./", "../", "assets/")):
-            p = (base / v).resolve()
-            if not p.exists():
-                sys.exit(f"[render] no existe el asset de «{k}»: {p}")
-            v = "/" + str(p.relative_to(ROOT))
-        out[k] = v
-    return out
+def resolve_assets(data, base: Path):
+    """Rutas relativas del data.json → URL absolutas del servidor local (también dentro de listas/objetos)."""
+    if isinstance(data, dict):
+        return {k: resolve_assets(v, base) for k, v in data.items()}
+    if isinstance(data, list):
+        return [resolve_assets(v, base) for v in data]
+    if isinstance(data, str) and data.startswith(("./", "../", "assets/")):
+        p = (base / data).resolve()
+        if not p.exists():
+            sys.exit(f"[render] no existe el asset: {p}")
+        return "/" + str(p.relative_to(ROOT))
+    return data
 
 
 def serve() -> tuple[http.server.ThreadingHTTPServer, int]:

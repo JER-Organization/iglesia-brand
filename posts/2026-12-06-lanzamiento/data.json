@@ -1,0 +1,44 @@
+{
+  "etiqueta": "Navidad en JER",
+  "titulo": "Una",
+  "titulo2": "Navidad",
+  "script": "más",
+  "subtitulo": "Para quienes este año tienen algo que no tenían.",
+  "fecha": "6 — 27 dic",
+  "lugar": "Domingos · 10:00",
+  "fondo": "../../assets/texturas/papel-crema/original.jpg",
+  "objetos": [
+    {
+      "src": "../../assets/navidad/esfera-terciopelo-bordo/cutout.png",
+      "x": 86,
+      "y": 10,
+      "w": 19,
+      "rot": 5,
+      "capa": "atras"
+    },
+    {
+      "src": "../../assets/navidad/arbol-terciopelo-oliva/cutout.png",
+      "x": 70,
+      "y": 73,
+      "w": 44,
+      "capa": "frente"
+    },
+    {
+      "src": "../../assets/navidad/estrella-tejida-dorada/cutout.png",
+      "x": 70.5,
+      "y": 37,
+      "w": 16,
+      "rot": -9,
+      "capa": "frente"
+    }
+  ],
+  "css": {
+    "--justify": "flex-start",
+    "--head-top": "calc(var(--u) * 20)",
+    "--script-size": "calc(var(--u) * 16)",
+    "--script-x": "3%",
+    "--foot-dir": "column",
+    "--foot-align": "flex-start",
+    "--title2-size": "calc(var(--u) * 14.6)"
+  }
+}

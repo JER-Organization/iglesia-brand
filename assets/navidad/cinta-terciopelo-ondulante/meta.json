@@ -1,0 +1,20 @@
+{
+  "slug": "navidad/cinta-terciopelo-ondulante",
+  "tema": "navidad",
+  "descripcion": "A single long deep burgundy velvet ribbon floating and curling in a graceful S-shaped wave across the frame, both ends cut in a V.",
+  "vista": "frontal",
+  "aspect_gen": "16:9",
+  "tags": [
+    "cinta",
+    "terciopelo",
+    "linea"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "cutout": "cutout.png",
+  "size": [
+    2300,
+    904
+  ],
+  "aspect": 2.544,
+  "model_cutout": "birefnet-general"
+}

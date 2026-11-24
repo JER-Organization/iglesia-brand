@@ -1,0 +1,20 @@
+{
+  "slug": "navidad/rama-pino-pinas",
+  "tema": "navidad",
+  "descripcion": "A fresh pine branch sprig with two natural brown pine cones and a few small dark olive leaves.",
+  "vista": "cenital",
+  "aspect_gen": "1:1",
+  "tags": [
+    "pino",
+    "rama",
+    "natural"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "cutout": "cutout.png",
+  "size": [
+    1157,
+    1386
+  ],
+  "aspect": 0.835,
+  "model_cutout": "birefnet-general"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "navidad/arbol-lana-bordo-oliva",
+  "tema": "navidad",
+  "descripcion": "A cone-shaped Christmas tree made of three tiers of chunky hand-knitted wool, like stacked knitted skirts, alternating deep burgundy and dark olive green tiers, no ornaments, no star.",
+  "vista": "frontal",
+  "aspect_gen": "3:4",
+  "tags": [
+    "arbol",
+    "lana"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "cutout": "cutout.png",
+  "size": [
+    1135,
+    1752
+  ],
+  "aspect": 0.648,
+  "model_cutout": "birefnet-general"
+}

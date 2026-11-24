@@ -1,0 +1,21 @@
+{
+  "slug": "navidad/canasta-mimbre",
+  "tema": "navidad",
+  "descripcion": "A round wicker basket full of food for a family Christmas: crusty bread loaves, red apples, oranges, a panettone wrapped in plain cream paper, a sprig of pine. No labels, no packaging with printing.",
+  "vista": "frontal",
+  "aspect_gen": "4:3",
+  "tags": [
+    "canasta",
+    "comida",
+    "meta",
+    "mimbre"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "cutout": "cutout.png",
+  "size": [
+    1607,
+    1417
+  ],
+  "aspect": 1.134,
+  "model_cutout": "birefnet-general"
+}

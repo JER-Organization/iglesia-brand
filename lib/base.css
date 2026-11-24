@@ -69,3 +69,12 @@ body[data-pieza="lanzamiento"] [data-show]:not([data-show~="lanzamiento"]),
 body[data-pieza="reel"] [data-show]:not([data-show~="reel"]),
 body[data-pieza="pantalla"] [data-show]:not([data-show~="pantalla"]),
 body[data-pieza="meta"] [data-show]:not([data-show~="meta"]) { display: none !important; }
+
+/* Objetos de la librería. Sombra única para toda la escena: luz arriba-izquierda → cae abajo-derecha. */
+.obj { position: absolute; display: block; height: auto; pointer-events: none; }
+.obj.sombra { filter: drop-shadow(calc(var(--u) * .9) calc(var(--u) * 1.4) calc(var(--u) * 1.6) rgb(40 20 15 / .30))
+                      drop-shadow(calc(var(--u) * .2) calc(var(--u) * .3) calc(var(--u) * .3) rgb(40 20 15 / .25)); }
+.safe { z-index: 2; }
+/* Grano común encima de todo: une foto, objetos y tipografía en una misma «película». */
+.grano::after { content: ""; position: absolute; inset: 0; z-index: 9; pointer-events: none; opacity: .16; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }

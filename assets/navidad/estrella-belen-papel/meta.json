@@ -1,0 +1,21 @@
+{
+  "slug": "navidad/estrella-belen-papel",
+  "tema": "navidad",
+  "descripcion": "A large eight-pointed Star of Bethlehem folded from textured antique-gold paper, crisp origami facets, hanging from a thin cream thread that goes up out of frame.",
+  "vista": "frontal",
+  "aspect_gen": "3:4",
+  "tags": [
+    "estrella",
+    "papel",
+    "belen",
+    "colgante"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "cutout": "cutout.png",
+  "size": [
+    1255,
+    2019
+  ],
+  "aspect": 0.622,
+  "model_cutout": "birefnet-general"
+}

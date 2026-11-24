@@ -1,0 +1,43 @@
+{
+  "tono": "oscuro",
+  "etiqueta": "Jueves 24 de diciembre",
+  "titulo": "Culto de",
+  "titulo2": "Nochebuena",
+  "script": "Ven con tu familia",
+  "fecha": "19:00",
+  "lugar": "Auditorio principal",
+  "fondo": "../../assets/texturas/terciopelo-bordo/original.jpg",
+  "css": {
+    "--head-top": "auto",
+    "--title2-size": "calc(var(--u) * 13)",
+    "--script-x": "0%",
+    "--script-size": "calc(var(--u) * 9)",
+    "--foot-dir": "column",
+    "--foot-align": "flex-start"
+  },
+  "objetos": [
+    {
+      "src": "../../assets/navidad/estrella-belen-papel/cutout.png",
+      "x": 77,
+      "y": 22,
+      "w": 22,
+      "rot": 0,
+      "capa": "atras"
+    },
+    {
+      "src": "../../assets/navidad/vela-encendida/cutout.png",
+      "x": 80,
+      "y": 80,
+      "w": 16,
+      "capa": "frente"
+    },
+    {
+      "src": "../../assets/navidad/vela-encendida/cutout.png",
+      "x": 91,
+      "y": 86,
+      "w": 12,
+      "capa": "frente",
+      "flip": true
+    }
+  ]
+}

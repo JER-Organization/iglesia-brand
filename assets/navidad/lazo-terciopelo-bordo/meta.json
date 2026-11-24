@@ -1,0 +1,25 @@
+{
+  "cutout": "cutout.png",
+  "size": [
+    1021,
+    1550
+  ],
+  "aspect": 0.659,
+  "model_cutout": "birefnet-general",
+  "objeto": "lazo",
+  "material": "terciopelo",
+  "color": "bordó",
+  "campana": "navidad",
+  "vista": "frontal",
+  "luz": "arriba-izquierda, suave",
+  "generado": "gemini-3-pro-image 2026-11-23",
+  "uso": "prueba (piloto F5)",
+  "slug": "navidad/lazo-terciopelo-bordo",
+  "tema": "navidad",
+  "descripcion": "A large elegant bow tied from wide deep burgundy velvet ribbon, two long tails cut in a V, soft sheen on the velvet.",
+  "tags": [
+    "lazo",
+    "terciopelo"
+  ],
+  "origen": "gemini-3-pro-image (IA)"
+}

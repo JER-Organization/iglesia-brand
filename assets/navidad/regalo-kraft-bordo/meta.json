@@ -1,0 +1,20 @@
+{
+  "slug": "navidad/regalo-kraft-bordo",
+  "tema": "navidad",
+  "descripcion": "A small square gift box wrapped in plain brown kraft paper, tied with wide deep burgundy velvet ribbon and a neat bow.",
+  "vista": "frontal",
+  "aspect_gen": "1:1",
+  "tags": [
+    "regalo",
+    "papel",
+    "terciopelo"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "cutout": "cutout.png",
+  "size": [
+    1048,
+    995
+  ],
+  "aspect": 1.053,
+  "model_cutout": "birefnet-general"
+}

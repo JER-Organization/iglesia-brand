@@ -1,0 +1,25 @@
+{
+  "cutout": "cutout.png",
+  "size": [
+    1287,
+    1350
+  ],
+  "aspect": 0.953,
+  "model_cutout": "birefnet-general",
+  "objeto": "estrella",
+  "material": "lana tejida",
+  "color": "dorado",
+  "campana": "navidad",
+  "vista": "frontal",
+  "luz": "arriba-izquierda, suave",
+  "generado": "gemini-3-pro-image 2026-11-23",
+  "uso": "prueba (piloto F5)",
+  "slug": "navidad/estrella-tejida-dorada",
+  "tema": "navidad",
+  "descripcion": "A plump five-pointed star, hand-knitted from chunky mustard-gold wool yarn, visible stitches, slightly puffy like a cushion.",
+  "tags": [
+    "estrella",
+    "lana"
+  ],
+  "origen": "gemini-3-pro-image (IA)"
+}

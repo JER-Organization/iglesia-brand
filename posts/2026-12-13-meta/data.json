@@ -1,0 +1,35 @@
+{
+  "etiqueta": "Una Navidad más",
+  "titulo": "Llevamos",
+  "titulo2": "68",
+  "fecha": "Avance al domingo 13 dic",
+  "fondo": "../../assets/texturas/papel-crema/original.jpg",
+  "css": {
+    "--title2-size": "calc(var(--u) * 46)",
+    "--head-top": "calc(var(--u) * 3)",
+    "--script-x": "0%",
+    "--script-size": "calc(var(--u) * 9)",
+    "--foot-dir": "row",
+    "--foot-align": "flex-end"
+  },
+  "objetos": [
+    {
+      "src": "../../assets/navidad/rama-pino-pinas/cutout.png",
+      "x": 88,
+      "y": 14,
+      "w": 40,
+      "rot": 200,
+      "capa": "atras"
+    },
+    {
+      "src": "../../assets/navidad/canasta-mimbre/cutout.png",
+      "x": 73,
+      "y": 49,
+      "w": 46,
+      "rot": -4,
+      "capa": "frente"
+    }
+  ],
+  "script2": "de 120 canastas",
+  "subtitulo2": "¡Gracias, familia! Cada canasta es una mesa llena."
+}

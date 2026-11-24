@@ -1,0 +1,20 @@
+{
+  "slug": "navidad/arbol-espiral-lana",
+  "tema": "navidad",
+  "descripcion": "A Christmas tree formed by a thick tube of dark olive-green chunky knitted wool coiled upward in a spiral, narrowing to a point, no ornaments.",
+  "vista": "frontal",
+  "aspect_gen": "3:4",
+  "tags": [
+    "arbol",
+    "lana",
+    "espiral"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "cutout": "cutout.png",
+  "size": [
+    873,
+    1607
+  ],
+  "aspect": 0.543,
+  "model_cutout": "birefnet-general"
+}

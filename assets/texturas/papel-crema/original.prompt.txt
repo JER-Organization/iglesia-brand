@@ -1,0 +1,3 @@
+model=gemini-3-pro-image aspect=4:5 size=2K
+
+Top-down flat photograph of a sheet of warm cream handmade cotton paper filling the entire frame edge to edge, subtle paper fibers and very soft natural texture, perfectly even soft lighting, no objects, no vignette.

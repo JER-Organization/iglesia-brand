@@ -1,0 +1,20 @@
+{
+  "slug": "navidad/cascabeles-laton",
+  "tema": "navidad",
+  "descripcion": "Three antique brass jingle bells tied together with a thin deep burgundy velvet ribbon bow.",
+  "vista": "frontal",
+  "aspect_gen": "1:1",
+  "tags": [
+    "cascabel",
+    "metal",
+    "terciopelo"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "cutout": "cutout.png",
+  "size": [
+    1443,
+    883
+  ],
+  "aspect": 1.634,
+  "model_cutout": "birefnet-general"
+}

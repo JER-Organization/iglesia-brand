@@ -1,0 +1,26 @@
+{
+  "cutout": "cutout.png",
+  "size": [
+    959,
+    1989
+  ],
+  "aspect": 0.482,
+  "model_cutout": "birefnet-general",
+  "objeto": "esfera",
+  "material": "terciopelo",
+  "color": "bordó",
+  "campana": "navidad",
+  "vista": "frontal",
+  "luz": "arriba-izquierda, suave",
+  "generado": "gemini-3-pro-image 2026-11-23",
+  "uso": "prueba (piloto F5)",
+  "slug": "navidad/esfera-terciopelo-bordo",
+  "tema": "navidad",
+  "descripcion": "A Christmas bauble fully covered in deep burgundy velvet with an antique gold metal cap, hanging from a thin cream satin ribbon that goes up",
+  "tags": [
+    "esfera",
+    "terciopelo",
+    "colgante"
+  ],
+  "origen": "gemini-3-pro-image (IA)"
+}

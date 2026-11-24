@@ -26,6 +26,7 @@ brand/        BRAND.md (reglas) · tokens.json · logo/ fonts/ icons/ elements/ 
 lib/          base.css (lienzo, zona segura, clases tipográficas) · runtime.js (slots, ajuste de texto, QA) · tokens.css (GENERADO)
 templates/    <plantilla>/template.html — HTML con slots data-slot / data-slot-src / data-slot-bg
 series/       sub-identidades de series de prédicas (extienden los tokens, no los reemplazan)
+assets/       librería de objetos con alfa (assets/<tema>/<slug>/cutout.png) y texturas · CATALOG.md · catalogo.jpg
 refs/         referencias de Pinterest traducidas (material de terceros: no redistribuir)
 posts/        <AAAA-MM-DD-slug>/ data.json + assets/ → out/*.png
 tools/        render.sh → render.py (Playwright 1.54, chromium-1181 en caché)
@@ -53,6 +54,27 @@ Para previsualizar en el navegador: `python3 -m http.server` en la raíz del rep
   sin dato se oculta.
 - Un título variable lleva `data-fit data-fit-min="<px>"`, y su padre debe tener alto acotado.
 - Las variaciones por formato van con `body[data-format="story"] …`.
+
+## Librería de assets — el estilo de la línea gráfica
+
+La línea gráfica NO es «foto + texto»: son **objetos táctiles** (terciopelo, lana tejida, papel,
+madera) sobre fondos de textura, con el texto **entre capas** (un objeto `frente` tapa parte del título).
+
+```bash
+tools/asset.sh navidad/<slug> "<objeto, en inglés>" 3:4 frontal "tags"   # uno: genera + recorta + meta
+tools/asset_batch.sh assets/lotes/<lote>.tsv                             # lote: 3 en paralelo, 1 recorte, catálogo
+```
+
+- **Receta fija** en `tools/asset.sh` (fondo gris liso, luz suave arriba-izquierda, cámara frontal 100 mm,
+  paleta bordó/oliva/crema/dorado). No se cambia por asset: es lo que hace que los recortes convivan.
+  `frontal` y `cenital` no se mezclan en una misma escena.
+- **Sombra y grano los pone la plantilla** (`.obj.sombra`, `.grano`), iguales para todos.
+- **Recorte local:** rembg + BiRefNet (~1 GB de RAM por proceso). Nunca más de un recorte a la vez
+  (4 en paralelo mataron la sesión por memoria, exit 137).
+- Un asset ya generado no se regenera (`FORCE=1` para pagarlo de nuevo). ≈ US$ 0,13 c/u.
+- Composición: `templates/escena` + `"objetos"` en el data.json (x, y = centro en %; w = ancho en %;
+  `capa` atras|frente; `rot`; `flip`). Pocos objetos (2–3), uno protagonista grande que sale del borde.
+- Los originales de objetos no van a git (se guardan cutout + meta); las texturas sí.
 
 ## Fondos con IA — lo aprendido (prueba del 2026-11-23)
 

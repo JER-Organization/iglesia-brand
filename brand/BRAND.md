@@ -120,3 +120,23 @@ El logo está inclinado ~9° y la pata de la R también. Ese ángulo es la firma
   - **La ventana en arco** de «Mi casa»: en la pieza de meta se ilumina desde abajo a medida que avanza el progreso.
   - Alternancia de fondos bordó y oliva entre publicaciones seguidas.
 - **Meta visible:** la story de avance semanal (`pieza: meta`) con `meta_actual` y `meta_total`.
+
+## 11. Estilo de composición: objetos táctiles (v1.1, 2026-11-23)
+
+La firma visual de las campañas no es «foto + texto», sino **objetos táctiles reales** (terciopelo,
+lana tejida, papel plegado, madera, mimbre) sobre una **textura** (papel crema o terciopelo), con
+el texto **entre capas**.
+
+- **Librería:** `assets/` (catálogo en `assets/CATALOG.md` y `assets/catalogo.jpg`). Los objetos se
+  generan con la receta fija de `tools/asset.sh`: misma luz, cámara y paleta.
+- **Profundidad:** un objeto protagonista va en la capa `frente` y pisa una parte del título o del dato.
+  **Puede pisarlo, nunca volverlo ilegible**: el dato se tiene que leer entero (probado con el «68»).
+- **Pocos objetos por pieza:** de 1 a 3. Uno protagonista grande, que puede salir del borde, y como
+  mucho 2 de apoyo (colgante arriba, rama en la esquina).
+- **Objetos y logo:** un objeto nunca tapa el logo ni el texto chico (fechas, lugar, cuerpo).
+- **Sombra y grano:** los pone la plantilla y son iguales para todos los objetos. No se usan sombras
+  propias por objeto.
+- **Fondos:** el claro (papel crema) es para anuncios y avances; el oscuro (`"tono": "oscuro"`,
+  terciopelo bordó) es para cultos y momentos solemnes.
+- **Objetos con sentido de fe:** estrella de Belén, pesebre, vela, canasta (servicio). Están por encima
+  de los adornos genéricos.

@@ -1,0 +1,21 @@
+{
+  "slug": "navidad/pesebre-madera",
+  "tema": "navidad",
+  "descripcion": "A minimalist carved nativity scene in pale natural wood: Mary, Joseph and baby Jesus in a small manger, simple smooth faceless figures, soft rounded shapes, nothing else.",
+  "vista": "frontal",
+  "aspect_gen": "4:3",
+  "tags": [
+    "pesebre",
+    "madera",
+    "belen",
+    "fe"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "cutout": "cutout.png",
+  "size": [
+    669,
+    913
+  ],
+  "aspect": 0.733,
+  "model_cutout": "birefnet-general"
+}
