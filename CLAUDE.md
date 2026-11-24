@@ -1,7 +1,7 @@
 # iglesia-brand — orquestador de la línea gráfica de JER Iglesia
 
 Identidad visual de **JER Iglesia** («Mi casa, mi familia») y el sistema que la produce: planificación →
-artes para redes → publicación, y la pantalla del culto. **Todo se hace por skills**: este archivo dice cuál
+artes para redes → shorts y reels → publicación, y la pantalla del culto. **Todo se hace por skills**: este archivo dice cuál
 usar, cómo se pasan el trabajo y qué guarda cada carpeta. El detalle de cada una vive en su `SKILL.md`
 (repo `genai-resources`, `skills/jer/`); no se repite aquí.
 
@@ -17,10 +17,12 @@ usar, cómo se pasan el trabajo y qué guarda cada carpeta. El detalle de cada u
 | Crear o revisar una serie (de contenido o de prédicas), su portada o miniatura | `/jer-serie` | `series/<slug>/`, `templates/serie-<slug>/` |
 | Qué toca publicar, revisar un caption, el paquete/guía de la semana, marcar publicado, traer lo que el equipo marcó en la hoja | `/jer-publicar` | `publicar/…`, columnas de publicación del plan |
 | Las diapositivas, la pantalla, el proyector, fondos animados, loop de alabanza, exportar un video para la pantalla | `/jer-pantalla` | `cultos/<culto>/deck.json` |
+| Shorts, reels, clips de la prédica, «qué se puede publicar del culto», video rápido con tomas del celular | `/jer-clips` (elige y corta) → `/jer-short` (monta y renderiza) | `shorts/fuentes/<slug>/cortes.json` → `shorts/<id>/renders/<id>.mp4` |
 | Bajar o traducir referencias de Pinterest, armar un moodboard | `/jer-pinterest` | `refs/<pin>/` |
 
 Pedido suelto («una invitación al culto del domingo»): `/jer-brief` → `/jer-arte`; la fila del plan se crea
-sola en la campaña que corresponda. Video para redes: **no** es de este sistema (otro flujo).
+sola en la campaña que corresponda. Video para la pantalla del culto: `/jer-pantalla`; video para redes:
+`/jer-clips` → `/jer-short`.
 
 ## El ciclo
 
@@ -32,6 +34,9 @@ sola en la campaña que corresponda. Video para redes: **no** es de este sistema
      ▲                                              │                         │
      └──── hoja central (el equipo marca) ◄─────────┼──── sincronizar ────────┘
                                                     └── canal «pantalla» ──► /jer-pantalla (desde_arte) ──► domingo
+
+ grabación del culto ──► /jer-clips ──cortes.json──► /jer-short ──MP4──► /jer-publicar (pieza=short)
+                          (fila del plan con id = id del short)   portada: /jer-foto (fotograma) → /jer-arte
 ```
 
 Orden: `/jer-plan` → `/jer-brief` → `/jer-arte` → `/jer-pantalla` (filas con canal «pantalla») → `/jer-publicar`.
@@ -44,6 +49,8 @@ arte es respaldo y miniatura, no lo que se proyecta. Motor: `tools/pantalla.sh {
 Una semana típica: `/jer-plan confirmar` con los datos nuevos → `/jer-arte <campaña> --desde … --hasta …`
 (escribe los briefs que falten) → mirar el mosaico → `/jer-publicar paquete` → el equipo publica y marca
 en la hoja → `/jer-publicar sincronizar` → el sábado, `/jer-pantalla plan <campaña> --culto <domingo>`.
+Después del culto: `/jer-clips` sobre la grabación → `/jer-short` → se publican durante la semana con
+`/jer-publicar` (cubren primero las filas `pieza=short` del plan; su `fuente` es el slug de la grabación).
 
 ## Estados de una fila del plan
 
@@ -73,8 +80,9 @@ es dueño de `estado` (aprobado/cambios/publicado), `notas`, `url_post`, `public
 | `publicar/` | Paquetes por día/canal y guías de la semana | `/jer-publicar` | ninguno (se regenera) |
 | `pantalla/` | Deck vivo del culto: `index.html` (pantalla grande) · `control.html` (operador) · `ver.html` (teléfono) · `prueba.html` (carta de prueba) · `motor/` · `escenas/` | `/jer-pantalla` | git |
 | `cultos/` | `<AAAA-MM-DD-slug>/deck.json` (lo único por culto) → `build/ revision/ videos/` (generados) | `/jer-pantalla` | `deck.json` en git · generados en `.gitignore` |
+| `shorts/` | `fuentes/<slug>/`: análisis de una grabación (LEEME, transcripción, `cortes.json` con consentimiento por persona; los originales **no** se copian) · `<id>/`: proyecto HyperFrames del short → `renders/<id>.mp4`, `portada/` · `_kit/kits.json` (transiciones) | `/jer-clips`, `/jer-short` | texto y proyecto en git · fotogramas, hojas y MP4 no (se regeneran) |
 | `refs/` | Referencias de Pinterest traducidas (material de terceros: no se redistribuye) | `/jer-pinterest` | texto en git · imágenes no |
-| `tools/` | Motores: `render`, `arte`, `asset`, `cutout`, `foto`, `publicar`, `pantalla`, `drive`, `gen_image` | — | git |
+| `tools/` | Motores: `render`, `arte`, `asset`, `cutout`, `foto`, `publicar`, `pantalla`, `video`, `drive`, `gen_image` | — | git |
 | `docs/` | `motor.md` (render, contrato de plantilla, QA, Drive) · `aprendizajes.md` | — | git |
 | `posts/`, `specimens/` | Pilotos y láminas de la etapa de diseño (históricos) | — | git (binarios no) |
 
@@ -86,6 +94,8 @@ es dueño de `estado` (aprobado/cambios/publicado), `notas`, `url_post`, `public
 3. **No inventar datos:** horarios, lugares, cifras, nombres → `[POR CONFIRMAR: …]`; esa fila no se produce.
 4. **Personas reales, con consentimiento.** Las fotos de IA son solo de prueba. Sin `consentimiento: "si"`
    (y del representante si hay menores) el render se niega. Las fotos de personas nunca van a git ni a un enlace público.
+   En un short, cada persona de `cortes.json` que no sea predicador/pastor/alabanza necesita `si` o `de_espaldas`;
+   si no, el short se arma pero `/jer-publicar` no lo deja salir.
 5. **Nada se borra:** cada cambio es una versión nueva (`vN+1`) de un arte, asset o foto; volver atrás = cambiar la vigente.
 6. **Se mira antes de entregar:** la lupa (`/jer-arte`) o la hoja de revisión (`/jer-pantalla`), no solo el PNG.
    Un render con `DESBORDA` o texto tapado no se publica.
