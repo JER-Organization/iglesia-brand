@@ -33,6 +33,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 import unicodedata
 from pathlib import Path
@@ -315,6 +316,21 @@ def revisar_fila(camp: str, r: dict) -> list[tuple[str, str]]:
 SIN_RIESGO = {"predicador", "pastor", "pastores", "alabanza"}   # equipo en el escenario: consentimiento institucional
 
 
+def duracion(mp4):
+    """Segundos del video con ffprobe (None si no se puede medir)."""
+    try:
+        out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                              str(mp4)], capture_output=True, text=True, timeout=30).stdout.strip()
+        return float(out)
+    except (OSError, ValueError, subprocess.TimeoutExpired):
+        return None
+
+
+def canal_fuera_short(c):
+    """La pantalla del culto no proyecta shorts (va por /jer-pantalla)."""
+    return c == "pantalla"
+
+
 def revisar_short(r: dict, ok, av, mal) -> None:
     """Fila pieza=short: MP4 de /jer-short, portada de /jer-arte y consentimiento de cortes.json (/jer-clips)."""
     sid = r["id"]
@@ -332,7 +348,7 @@ def revisar_short(r: dict, ok, av, mal) -> None:
         mal(f"no encuentro «{sid}» en ningún cortes.json (columna `fuente`: {r.get('fuente') or 'vacía'})")
         return
     personas = [p.lower() for p in corte.get("personas", [])]
-    cons = corte.get("consentimiento")
+    cons = corte.get("consentimiento") or {}   # sin objeto = todos «pendiente»
     if not isinstance(cons, dict):
         mal(f"consentimiento en formato viejo (texto) en cortes.json: tiene que ser un objeto "
             f"{{persona: si|no|pendiente|de_espaldas}} — el short no se publica")
@@ -514,7 +530,10 @@ def cmd_paquete(a) -> int:
                 shutil.rmtree(d)
             d.mkdir(parents=True)
             shutil.copy(mp4, d / "01_reel.mp4")
-            hechos = [("01_reel.mp4", "reel", "instagram", (d / "01_reel.mp4").stat().st_size)]
+            tam = (d / "01_reel.mp4").stat().st_size
+            hechos = [("01_reel.mp4", "reel", "instagram", tam)]
+            if "whatsapp" in lista(r["canales"]) and (duracion(mp4) or 99) <= 60:   # estado de WhatsApp: ≤ 60 s
+                hechos.append(("01_reel.mp4", "reel", "whatsapp", tam))
             if v:                                  # portada de /jer-arte
                 for f in ("story", "screen"):
                     if f in v["archivos"] and (ROOT / v["archivos"][f]).exists():
@@ -607,7 +626,8 @@ def guia_md(camp: str, desde: str, items: list) -> str:
             continue
         L += ["", f"Archivos en `publicar/{camp}/{r['fecha']}/{r['id']}/`:", ""]
         drive = (v or {}).get("drive", {})
-        for canal in [c for c in ("instagram", "facebook", "whatsapp", "pantalla") if c in lista(r["canales"])]:
+        for canal in [c for c in ("instagram", "facebook", "whatsapp", "pantalla") if c in lista(r["canales"])
+                      and not (r["pieza"] == "short" and canal_fuera_short(c))]:
             pas = [(n, f) for n, f, c, _ in hechos if c == canal]
             if canal == "facebook" and "instagram" in lista(r["canales"]):
                 pas = [(n, f) for n, f, c, _ in hechos if c == "instagram"]
