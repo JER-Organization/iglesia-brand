@@ -8,10 +8,12 @@ Reglas y uso en [`CLAUDE.md`](CLAUDE.md).
 | Fase | Entregable | Estado |
 |---|---|---|
 | F1 | Repo + pipeline HTML→PNG + plantilla de prueba en 4 formatos | ✅ 2026-11-23 |
-| F2 | `/iglesia-pinterest`: pines de imagen → referencias traducidas + catálogo | ⏳ |
-| F3 | 2–3 direcciones visuales a partir del logo (páginas de muestra) | ⏳ falta logo |
+| F2 | `/jer-pinterest`: pines de imagen → referencias traducidas + catálogo + moodboard | ✅ 2026-11-23 (skill en genai-resources) — falta el tablero |
+| F3 | 3 direcciones visuales (marca madre JER + Navidad) sobre piezas reales del plan | ⏳ falta tablero + fotos |
 | F4 | `brand/BRAND.md` + `tokens.json` definitivos + elementos gráficos | ⏳ |
 | F5 | Plantillas recurrentes (versículo, culto, evento, anuncio, serie) | ⏳ |
-| F6 | `/iglesia-arte`: brief → fondo Gemini → PNG multiformato → QA visual | ⏳ falta API key |
+| F6 | Video: lower third, subtítulos, intro/cierre por serie (HyperFrames, mismos tokens) | ⏳ |
+| F7 | `/jer-arte` y `/jer-video`: brief → piezas listas, para Camila y Jorge | ⏳ |
+| F8 | Capacitación al equipo de redes | ⏳ |
 
 Los tokens y las fuentes actuales (Fraunces + Inter, OFL) son **provisionales** de F1.

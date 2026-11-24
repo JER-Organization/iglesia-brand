@@ -1,6 +1,7 @@
-# Material de terceros (Pinterest): referencia interna, no se versiona la imagen original
-refs/*/source.*
+# Referencias de Pinterest: material de terceros, no se versiona la imagen (sí source/analysis/traducción)
 refs/*/image.*
+refs/*/preview.jpg
+refs/moodboard.jpg
 # Salidas: se regeneran desde data.json + plantilla
 posts/*/out/
 __pycache__/
