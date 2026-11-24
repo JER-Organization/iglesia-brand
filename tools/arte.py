@@ -8,7 +8,7 @@
     tools/arte.sh mosaico  <campaña> [--ids a,b | --desde AAAA-MM-DD --hasta AAAA-MM-DD] [--titulo "…"]
     Drive (lo sube Claude con el conector de Google Drive; estos comandos preparan y registran):
     tools/arte.sh pendientes <campaña>[/<id>] [--todas]       # JSON: qué falta subir (ruta, sha256, carpeta)
-    tools/arte.sh carpeta "JER Artes/<c>/<id>" <folderId>     # recuerda el ID de una carpeta creada
+    tools/arte.sh carpeta "JER/Artes/<c>/<id>" <folderId>     # recuerda el ID de una carpeta creada
     tools/arte.sh registrar <campaña>/<id> <v> <formato> <url> [--carpeta <url>]   # enlace → manifest + plan
     tools/arte.sh hoja <campaña> · hoja-id <campaña> <id>      # CSV del plan ↔ su hoja en Drive
 
@@ -332,14 +332,14 @@ def cmd_pendientes(a) -> int:
                 out.append({"ref": f"{camp}/{ident}", "v": v["v"], "formato": f, "ruta": str(fp),
                             "sha256": hashlib.sha256(fp.read_bytes()).hexdigest(),
                             "nombre": f"{ident}_v{v['v']}_{f}.png",
-                            "carpeta": f"JER Artes/{camp}/{ident}",
-                            "carpeta_id": cache["carpetas"].get(f"JER Artes/{camp}/{ident}")})
+                            "carpeta": f"JER/Artes/{camp}/{ident}",
+                            "carpeta_id": cache["carpetas"].get(f"JER/Artes/{camp}/{ident}")})
     print(json.dumps({"carpetas_conocidas": cache["carpetas"], "archivos": out}, ensure_ascii=False, indent=2))
     return 0
 
 
 def cmd_carpeta(a) -> int:
-    """Recuerda el ID de Drive de una carpeta («JER Artes/<campaña>/<id>») para no duplicarla."""
+    """Recuerda el ID de Drive de una carpeta («JER/Artes/<campaña>/<id>») para no duplicarla."""
     c = drive_cache()
     c["carpetas"][a.ruta] = a.id
     (ROOT / "plan" / "drive.json").write_text(json.dumps(c, ensure_ascii=False, indent=2) + "\n")

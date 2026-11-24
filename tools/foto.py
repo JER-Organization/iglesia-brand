@@ -15,7 +15,7 @@
     tools/foto.sh catalogo                            # fotos/catalog.jsonl + fotos/CATALOG.md (solo texto)
 
 <evento> = AAAA-MM-DD-<slug> del culto o evento. Las fotos (jpg/png/heic) NUNCA van a git (.gitignore):
-viven en la carpeta PRIVADA «JER Fotos/<evento>» de Drive; git guarda meta.json (ficha + IDs).
+viven en la carpeta PRIVADA «JER/Fotos/<evento>» de Drive; git guarda meta.json (ficha + IDs).
 Uso en un data.json: «foto:<evento>/<slug>[@N][#recorte|#original]» (render.py exige consentimiento "si").
 """
 from __future__ import annotations
@@ -647,7 +647,7 @@ def cmd_catalogo() -> int:
         for it in items:
             fh.write(json.dumps({k: v for k, v in it.items() if k != "sin_subir"}, ensure_ascii=False) + "\n")
     lines = ["# Fotos reales de JER — GENERADO por tools/foto.py catalogo, no editar", "",
-             "Solo texto: las fotos viven en la carpeta PRIVADA «JER Fotos/<evento>» de Drive, nunca en git.",
+             "Solo texto: las fotos viven en la carpeta PRIVADA «JER/Fotos/<evento>» de Drive, nunca en git.",
              "Uso: `\"fondo\": \"foto:<evento>/<slug>\"` · objeto `{\"src\": \"foto:<evento>/<slug>#recorte\", …}`.",
              "Solo se publica lo que tiene **publ = sí** (consentimiento «si» + ficha válida). Ficha: skill jer-foto.", "",
              "| foto | v | publ | consent. | uso | momento | encuadre | orient. | luz | cal. | menores | personas | recorte | sirve para |",

@@ -1,6 +1,6 @@
 # Fotos reales de JER — GENERADO por tools/foto.py catalogo, no editar
 
-Solo texto: las fotos viven en la carpeta PRIVADA «JER Fotos/<evento>» de Drive, nunca en git.
+Solo texto: las fotos viven en la carpeta PRIVADA «JER/Fotos/<evento>» de Drive, nunca en git.
 Uso: `"fondo": "foto:<evento>/<slug>"` · objeto `{"src": "foto:<evento>/<slug>#recorte", …}`.
 Solo se publica lo que tiene **publ = sí** (consentimiento «si» + ficha válida). Ficha: skill jer-foto.
 

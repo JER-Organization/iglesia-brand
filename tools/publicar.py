@@ -584,7 +584,7 @@ def cmd_paquete(a) -> int:
     guia = base / f"guia-{desde}.md"
     guia.write_text(guia_md(camp, desde, items))
     sha = hashlib.sha256(guia.read_bytes()).hexdigest()
-    carpeta = "JER Artes/Guías de publicación"
+    carpeta = "JER/Artes/Guías de publicación"
     print(f"[publicar] guía → {guia.relative_to(ROOT)}")
     print(json.dumps({"guia": str(guia), "sha256": sha, "base64Content": f"sha256:{sha}:{guia}",
                       "titulo": f"JER · Guía de publicación · {camp} · semana del {desde}",

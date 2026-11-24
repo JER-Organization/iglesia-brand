@@ -10,9 +10,9 @@ git guarda el «qué» (meta.json con fichas, manifest.json, briefs, data.json, 
     tools/drive.sh estado                # cuántos binarios hay, cuántos con ID, cuántos faltan en local
 
 Carpetas en Drive (IDs en plan/drive.json):
-    JER Assets/<tema>/<slug>_v<N>_<cutout|original>.<ext>     (compartida: cualquiera con el enlace, lector)
-    JER Artes/<campaña>/<id>/<id>_v<N>_<formato>.png          (la campaña compartida igual)
-    JER Fotos/<evento>/<evento>_<slug>_v<N>_<original|foto|recorte>   (PRIVADA: personas reales, nunca por enlace)
+    JER/Assets/<tema>/<slug>_v<N>_<cutout|original>.<ext>     (compartida: cualquiera con el enlace, lector)
+    JER/Artes/<campaña>/<id>/<id>_v<N>_<formato>.png          (la campaña compartida igual)
+    JER/Fotos/<evento>/<evento>_<slug>_v<N>_<original|foto|recorte>   (PRIVADA: personas reales, nunca por enlace)
 
 La SUBIDA la hace Claude con el conector Google Drive (create_file con referencia «sha256:<hex>:<ruta>»).
 La BAJADA no usa el conector (devolvería base64 a la conversación): usa el enlace público con curl.
@@ -50,7 +50,7 @@ def binarios():
                 if kind == "cutout" and meta.get("vista") == "textura":
                     continue
                 yield {"tipo": "asset", "json": m, "v": v["v"], "clave": kind, "ruta": f, "id": ids.get(kind),
-                       "nombre": f"{slug}_v{v['v']}_{kind}{f.suffix}", "carpeta": f"JER Assets/{tema}"}
+                       "nombre": f"{slug}_v{v['v']}_{kind}{f.suffix}", "carpeta": f"JER/Assets/{tema}"}
     for m in sorted((ROOT / "fotos").glob("*/*/meta.json")):      # fotos reales (/jer-foto): PRIVADAS
         meta = json.loads(m.read_text())
         if (meta.get("ficha") or {}).get("origen") == "ia":       # fotos de prueba generadas con IA: nunca a Drive
@@ -64,7 +64,7 @@ def binarios():
                     continue
                 yield {"tipo": "foto", "json": m, "v": v["v"], "clave": kind, "ruta": f,
                        "id": v.get("drive", {}).get(kind), "privado": True,
-                       "nombre": f"{evento}_{slug}_v{v['v']}_{kind}{f.suffix}", "carpeta": f"JER Fotos/{evento}"}
+                       "nombre": f"{evento}_{slug}_v{v['v']}_{kind}{f.suffix}", "carpeta": f"JER/Fotos/{evento}"}
     for m in sorted((ROOT / "artes").glob("*/*/manifest.json")):
         man = json.loads(m.read_text())
         camp, ident = m.parent.parent.name, m.parent.name
@@ -73,7 +73,7 @@ def binarios():
                 url = v.get("drive", {}).get(f, "")
                 fid = url.split("/d/")[1].split("/")[0] if "/d/" in url else None
                 yield {"tipo": "arte", "json": m, "v": v["v"], "clave": f, "ruta": ROOT / rel, "id": fid,
-                       "nombre": f"{ident}_v{v['v']}_{f}.png", "carpeta": f"JER Artes/{camp}/{ident}"}
+                       "nombre": f"{ident}_v{v['v']}_{f}.png", "carpeta": f"JER/Artes/{camp}/{ident}"}
 
 
 def cmd_pendientes() -> int:
@@ -112,7 +112,7 @@ def cmd_pull(dry: bool) -> int:
     privadas = [b for b in todos if b.get("privado") and b["id"] and not b["ruta"].exists()]
     if privadas:
         print(f"[drive] {len(privadas)} fotos de personas son PRIVADAS (no tienen enlace público): bajar la carpeta "
-              f"«JER Fotos» desde Drive con la cuenta de EVA y copiarla a fotos/ (misma estructura), o con el conector.")
+              f"«JER/Fotos» desde Drive con la cuenta de EVA y copiarla a fotos/ (misma estructura), o con el conector.")
     falta = [b for b in todos if b["id"] and not b["ruta"].exists() and not b.get("privado")]
     sin_id = [b for b in binarios() if not b["id"] and not b["ruta"].exists()]
     print(f"[drive] {len(falta)} por bajar" + (f" · {len(sin_id)} sin ID en Drive (no se pueden bajar)" if sin_id else ""))

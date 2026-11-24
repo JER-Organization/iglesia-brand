@@ -73,10 +73,10 @@ es dueño de `estado` (aprobado/cambios/publicado), `notas`, `url_post`, `public
 | `series/` | Capas de tokens (campaña `navidad-2026`, series de prédica) y `SERIE.md` de cada serie; índice `series/README.md` | `/jer-serie` | git (muestras no) |
 | `templates/` | Plantillas HTML→PNG: `escena` (objetos táctiles), `jer` (foto + banda), `serie-<slug>` | `/jer-serie`, a mano | git |
 | `lib/` | `base.css`, `runtime.js` (slots, ajuste de texto, QA), `tokens.css` (generado) | a mano | git |
-| `assets/` | Objetos táctiles y texturas con versiones y ficha; `CATALOG.md`, `catalog.jsonl` | `/jer-asset` | meta en git · imágenes en Drive «JER Assets» |
-| `fotos/` | Fotos reales con versiones y ficha (consentimiento, menores, uso) | `/jer-foto` | meta en git · imágenes en Drive «JER Fotos» (**privada**) |
+| `assets/` | Objetos táctiles y texturas con versiones y ficha; `CATALOG.md`, `catalog.jsonl` | `/jer-asset` | meta en git · imágenes en Drive «JER/Assets» |
+| `fotos/` | Fotos reales con versiones y ficha (consentimiento, menores, uso) | `/jer-foto` | meta en git · imágenes en Drive «JER/Fotos» (**privada**) |
 | `plan/` | `<campaña>.csv` (la planificación), `drive.json` (IDs de carpetas y hojas), `README.md` (cadencia, datos por confirmar) | `/jer-plan`, `/jer-arte`, `/jer-publicar` | git |
-| `artes/` | `<campaña>/<id>/`: `brief.md`, `data.json`, `manifest.json`, `vN/` (PNG, lupa, QA); `mosaicos/` | `/jer-brief`, `/jer-arte` | texto en git · PNG en Drive «JER Artes» |
+| `artes/` | `<campaña>/<id>/`: `brief.md`, `data.json`, `manifest.json`, `vN/` (PNG, lupa, QA); `mosaicos/` | `/jer-brief`, `/jer-arte` | texto en git · PNG en Drive «JER/Artes» |
 | `publicar/` | Paquetes por día/canal y guías de la semana | `/jer-publicar` | ninguno (se regenera) |
 | `pantalla/` | Deck vivo del culto: `index.html` (pantalla grande) · `control.html` (operador) · `ver.html` (teléfono) · `prueba.html` (carta de prueba) · `motor/` · `escenas/` | `/jer-pantalla` | git |
 | `cultos/` | `<AAAA-MM-DD-slug>/deck.json` (lo único por culto) → `build/ revision/ videos/` (generados) | `/jer-pantalla` | `deck.json` en git · generados en `.gitignore` |
@@ -99,7 +99,9 @@ es dueño de `estado` (aprobado/cambios/publicado), `notas`, `url_post`, `public
 5. **Nada se borra:** cada cambio es una versión nueva (`vN+1`) de un arte, asset o foto; volver atrás = cambiar la vigente.
 6. **Se mira antes de entregar:** la lupa (`/jer-arte`) o la hoja de revisión (`/jer-pantalla`), no solo el PNG.
    Un render con `DESBORDA` o texto tapado no se publica.
-7. **Binarios en Drive, sus IDs en git.** `tools/drive.sh estado` antes de commitear assets, fotos o artes nuevos.
+7. **Binarios en Drive, sus IDs en git.** Todo vive bajo la carpeta `JER/` de Drive, que **nunca** se comparte
+   (el permiso baja a todo lo de adentro): se comparten por enlace solo `JER/Assets` y cada `JER/Artes/<campaña>`.
+   `tools/drive.sh estado` antes de commitear assets, fotos o artes nuevos.
 8. **Un solo recorte (BiRefNet) a la vez:** llega a ~9,6 GB de RAM; dos en paralelo matan la sesión.
 9. **Prohibido:** Papá Noel y su iconografía, versículos sueltos como pieza en redes (la escena `versiculo` de la pantalla es lectura en vivo y sí va), más de 2 familias tipográficas.
 10. **Pantalla = sala oscura** (BRAND §12): luminancia media ≤ 0,30, lectura ≥ 5u, Ballet ≥ 9u, ciclo lento
