@@ -20,7 +20,11 @@
         672,
         916
       ],
-      "nota": "versión inicial"
+      "nota": "versión inicial",
+      "drive": {
+        "cutout": "1Mn2F_6t8WnJojWhE8hVZFO10CAnZxOBe",
+        "original": "1MHWwaShiEROS3AMnxU7q3kmPVIAWOuXY"
+      }
     }
   ],
   "actual": 1,

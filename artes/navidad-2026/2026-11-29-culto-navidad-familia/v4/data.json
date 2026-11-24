@@ -1,0 +1,120 @@
+{
+  "plantilla": "escena",
+  "formatos": "feed,story,screen",
+  "tono": "claro",
+  "filtro": "calido",
+  "titulo": "Navidad",
+  "titulo2": "en familia",
+  "script": "Mi casa, mi familia",
+  "subtitulo": "Una invitación para toda la familia",
+  "fecha": "Este domingo",
+  "fondo": "asset:texturas/lino-crema@1",
+  "objetos": [
+    {
+      "src": "asset:navidad/rama-pino-pinas@2",
+      "x": 90,
+      "y": 7,
+      "w": 38,
+      "rot": 200,
+      "capa": "atras"
+    },
+    {
+      "src": "asset:navidad/sobre-lacre@1",
+      "x": 55,
+      "y": 71,
+      "w": 34,
+      "rot": -12,
+      "capa": "atras",
+      "z": 1
+    },
+    {
+      "src": "asset:navidad/mesa-cena@2",
+      "x": 86,
+      "y": 84,
+      "w": 62,
+      "rot": -6,
+      "capa": "frente"
+    }
+  ],
+  "css": {
+    "--justify": "flex-start",
+    "--head-top": "calc(var(--u) * 9)",
+    "--title-size": "calc(var(--u) * 17)",
+    "--title2-size": "calc(var(--u) * 10.5)",
+    "--script-size": "calc(var(--u) * 12)",
+    "--script-x": "2%",
+    "--script-top": "calc(var(--u) * 3)",
+    "--sub-size": "calc(var(--u) * 3.4)",
+    "--foot-size": "calc(var(--u) * 3.2)",
+    "--foot-dir": "column",
+    "--foot-align": "flex-start",
+    "--sub-w": "34ch"
+  },
+  "lugar": "29 de noviembre",
+  "objetos_story": [
+    {
+      "src": "asset:navidad/rama-pino-pinas@2",
+      "x": 88,
+      "y": 5,
+      "w": 44,
+      "rot": 200,
+      "capa": "atras"
+    },
+    {
+      "src": "asset:navidad/sobre-lacre@1",
+      "x": 72,
+      "y": 64,
+      "w": 38,
+      "rot": -12,
+      "capa": "atras",
+      "z": 1
+    },
+    {
+      "src": "asset:navidad/mesa-cena@2",
+      "x": 84,
+      "y": 85,
+      "w": 70,
+      "rot": -6,
+      "capa": "frente"
+    }
+  ],
+  "css_story": {
+    "--head-top": "calc(var(--u) * 14)",
+    "--title-size": "calc(var(--u) * 18)",
+    "--title2-size": "calc(var(--u) * 11)"
+  },
+  "objetos_screen": [
+    {
+      "src": "asset:navidad/rama-pino-pinas@2",
+      "x": 93,
+      "y": 8,
+      "w": 22,
+      "rot": 200,
+      "capa": "atras"
+    },
+    {
+      "src": "asset:navidad/sobre-lacre@1",
+      "x": 63,
+      "y": 66,
+      "w": 22,
+      "rot": -12,
+      "capa": "atras",
+      "z": 1
+    },
+    {
+      "src": "asset:navidad/mesa-cena@2",
+      "x": 82,
+      "y": 64,
+      "w": 40,
+      "rot": -6,
+      "capa": "frente"
+    }
+  ],
+  "css_screen": {
+    "--head-top": "calc(var(--u) * 6)",
+    "--title-size": "calc(var(--u) * 15)",
+    "--title2-size": "calc(var(--u) * 9.5)",
+    "--sub-size": "calc(var(--u) * 3.6)",
+    "--foot-size": "calc(var(--u) * 3.6)"
+  }
+}

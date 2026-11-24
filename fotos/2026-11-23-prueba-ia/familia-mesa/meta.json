@@ -1,0 +1,83 @@
+{
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "nota": "generada con IA: solo prueba",
+      "entrada": {
+        "n": 2,
+        "origen": "familia-mesa-copia.jpg",
+        "sha256": "5151acad4b52dca37d5a87be36913830a85dca154759ada4941212ee6c021cbc"
+      },
+      "size": [
+        2752,
+        1536
+      ],
+      "medidas": {
+        "nitidez": 773.7,
+        "luminancia": 66.7,
+        "clip_bajo": 0.0896,
+        "clip_alto": 0.0004
+      },
+      "drive": {},
+      "tratamiento": {
+        "auto": true,
+        "niveles": [
+          0.0,
+          1.0
+        ],
+        "rb": 1.686,
+        "ganancias": [
+          1.0,
+          0.983,
+          1.0
+        ],
+        "p98": 0.825,
+        "gamma": 1.0,
+        "calidez": 0.02,
+        "brillo": 1.0,
+        "contraste": 1.0
+      },
+      "size_foto": [
+        2560,
+        1429
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "evento": "2026-11-23-prueba-ia",
+    "origen": "ia",
+    "consentimiento": "no",
+    "consentimiento_por": "ninguno",
+    "uso_permitido": [
+      "interno"
+    ],
+    "personas": [],
+    "menores": true,
+    "orientacion": "horizontal",
+    "momento": [
+      "mesa",
+      "familia"
+    ],
+    "consentimiento_nota": "generada con IA: solo prueba",
+    "encuadre": "general",
+    "sujeto": {
+      "x": 28,
+      "y": 25,
+      "w": 66,
+      "h": 62
+    },
+    "luz": "interior-calida",
+    "zona_libre": [
+      "izquierda"
+    ],
+    "calidad": 4,
+    "notas_calidad": "generada con IA: solo prueba. Franja oscura a la izquierda (marco de puerta).",
+    "sirve_para": [
+      "agradecimiento",
+      "domingo",
+      "invitacion"
+    ]
+  }
+}

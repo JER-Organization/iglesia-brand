@@ -1,0 +1,88 @@
+{
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23 23:01",
+      "nota": "primera versión desde el brief",
+      "formatos": [
+        "feed"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v1/feed.png"
+      },
+      "qa": {
+        "feed": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-23 23:02",
+      "nota": "fecha en dos líneas, plato a la derecha, subtítulo en una línea",
+      "formatos": [
+        "feed"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v2/feed.png"
+      },
+      "qa": {
+        "feed": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 3,
+      "fecha": "2026-11-23 23:02",
+      "nota": "feed v2 + story y screen compuestos",
+      "formatos": [
+        "feed",
+        "story",
+        "screen"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v3/feed.png",
+        "story": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v3/story.png",
+        "screen": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v3/screen.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK",
+        "screen": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 4,
+      "fecha": "2026-11-23 23:02",
+      "nota": "story: sobre y plato a la derecha, pie libre",
+      "formatos": [
+        "feed",
+        "story",
+        "screen"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v4/feed.png",
+        "story": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v4/story.png",
+        "screen": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v4/screen.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK",
+        "screen": "OK"
+      },
+      "drive": {
+        "feed": "https://drive.google.com/file/d/1JJ_XAg761wGkkiWIM6XhWg2i883x7m3b/view",
+        "carpeta": "https://drive.google.com/drive/folders/1UnEZEiSg7q8JLo-eyBncFv_gGoXyIjgi",
+        "story": "https://drive.google.com/file/d/1_aG_SDrvDEXM-j8H7x0XHXFGd5kRTU5h/view",
+        "screen": "https://drive.google.com/file/d/1ZxouuxjQqaEU3_IE1BDpZMiJB8dzLKD1/view"
+      }
+    }
+  ],
+  "vigente": 4,
+  "id": "2026-11-29-culto-navidad-familia",
+  "campana": "navidad-2026"
+}

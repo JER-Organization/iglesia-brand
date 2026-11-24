@@ -1,0 +1,13 @@
+{
+  "$nota": "MUESTRA de /jer-serie con la capa de EJEMPLO (no aprobada) — no publicar.",
+  "plantilla": "serie-predica-60s",
+  "tokens": "ejemplo-serie-predicas",
+  "titulo": "Casa sobre la",
+  "titulo2": "roca",
+  "predicador": "[Nombre del pastor]",
+  "fecha": "Domingo [fecha]",
+  "fondo": "asset:texturas/papel-kraft",
+  "escena": "asset:general/casita-madera",
+  "css": {"--escena-w": "34%", "--escena-rot": "0deg"},
+  "css_screen": {"--escena-w": "26%", "--escena-x": "82%", "--escena-y": "62%"}
+}

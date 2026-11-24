@@ -1,0 +1,10 @@
+{
+  "$nota": "MUESTRA de /jer-serie — texto de ejemplo, no publicar. El título y el predicador reales salen del plan.",
+  "plantilla": "serie-predica-60s",
+  "titulo": "Perdonar no es",
+  "titulo2": "olvidar",
+  "predicador": "[Nombre del pastor]",
+  "fecha": "Domingo [fecha]",
+  "fondo": "asset:texturas/terciopelo-bordo",
+  "escena": "asset:general/biblia-abierta"
+}

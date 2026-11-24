@@ -6,8 +6,6 @@ refs/moodboard.jpg
 posts/*/out/
 __pycache__/
 specimens/**/out/
-assets/*/*/v*/original.*
-!assets/texturas/*/v*/original.*
 specimens/tipografia/*/
 artes/**/lupa_*.jpg
 assets/candidatos.jpg
@@ -15,3 +13,22 @@ assets/candidatos.jpg
 cultos/*/build/
 cultos/*/revision/
 cultos/*/videos/
+# Binarios pesados: viven en Google Drive (tools/drive.sh); git guarda sus IDs en meta.json / manifest.json
+assets/**/*.png
+assets/**/*.jpg
+artes/**/*.png
+artes/**/*.jpg
+specimens/**/*.png
+specimens/**/*.jpg
+brand/photo/**/*.jpg
+fotos/**/*.jpg
+fotos/**/*.jpeg
+fotos/**/*.png
+fotos/**/*.heic
+fotos/_entrada/
+# Publicación (/jer-publicar): paquetes, guías y exportación de la hoja; se regeneran desde el plan y artes/
+publicar/
+# Series (/jer-serie): los PNG de muestra se regeneran con series/<slug>/render-muestra.sh;
+# en git quedan la lámina series/<slug>/muestra.jpg, los datos de muestra y SERIE.md
+series/*/muestra/
+series/*/muestra.jpg

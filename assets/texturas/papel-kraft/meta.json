@@ -15,7 +15,10 @@
       "descripcion": "Plain brown kraft paper with subtle fibers and faint creases.",
       "vista": "textura",
       "aspect_gen": "4:5",
-      "nota": "versión inicial"
+      "nota": "versión inicial",
+      "drive": {
+        "original": "1L_IANennsZElFRwBxoBGqIt5i7ezt6qd"
+      }
     }
   ],
   "actual": 1,

@@ -19,7 +19,11 @@
       "size": [
         1459,
         1651
-      ]
+      ],
+      "drive": {
+        "cutout": "1uEfri3aBLJAr6Xojzyw-y7g-K1SsG2Ka",
+        "original": "1mUwmCvnFYEnEw4-h3Ki1xWp55KesSYXj"
+      }
     },
     {
       "v": 2,
@@ -31,7 +35,11 @@
       "size": [
         1331,
         1837
-      ]
+      ],
+      "drive": {
+        "cutout": "1dAZ0RchqraBzVwkjTqugHBL-TBXPfGgm",
+        "original": "1FYsXPMzYaXQIdSni7gbA8VjuHvx3RtS5"
+      }
     }
   ],
   "actual": 1,

@@ -19,7 +19,11 @@
         1164,
         1392
       ],
-      "nota": "versión inicial"
+      "nota": "versión inicial",
+      "drive": {
+        "cutout": "1hCZnrY8qZajmtG7oh-UD8jhrpTE9--FG",
+        "original": "1fP7HJ-tso6GBDWBBBTtD71Tgo01LEWmG"
+      }
     },
     {
       "v": 2,
@@ -31,7 +35,11 @@
       "size": [
         1026,
         1130
-      ]
+      ],
+      "drive": {
+        "cutout": "15_t66g3ZvqScMHPttRjB_T2Hcwo9hnL3",
+        "original": "19A7joyP99W7ZEQz67jl7Jy9Nw7KSCHk2"
+      }
     }
   ],
   "actual": 2,
@@ -76,7 +84,7 @@
       "acompañar la canasta en la meta",
       "marco de versículos"
     ],
-    "evitar": "Vista cenital: no mezclar en la misma escena con objetos frontales. Sobre fondo oscuro se ven los huecos grises entre agujas: solo sobre crema y chica.",
+    "evitar": "Solo cenital: no mezclar con objetos frontales. Funciona mejor saliendo por un borde que entera en el centro.",
     "calidad": 4,
     "notas_calidad": "v2: abeto de aguja corta, silueta compacta, sin acebo ni manchas grises entre agujas. Revisada en hoja comparativa sobre bordó, no al 100 %."
   }

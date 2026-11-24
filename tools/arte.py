@@ -38,7 +38,8 @@ ROOT = Path(__file__).resolve().parent.parent
 FORMATS = {"feed": (1080, 1350), "square": (1080, 1080), "story": (1080, 1920), "screen": (1920, 1080)}
 COLS = ["id", "fecha", "dia", "semana", "campana", "serie", "tematica", "pieza", "formatos", "canales",
         "objetivo", "titulo_arte", "texto_arte", "caption", "cta", "idea_visual", "estado", "version",
-        "url_arte", "url_carpeta", "actualizado", "notas"]
+        "url_arte", "url_carpeta", "actualizado", "notas", "alt", "publicado_el", "url_post"]
+# alt / publicado_el / url_post: /jer-publicar (texto alternativo, fecha real de publicación, enlace del post por canal)
 
 
 def now() -> str:
@@ -93,9 +94,16 @@ def save_manifest(d: Path, m: dict) -> None:
     (d / "manifest.json").write_text(json.dumps(m, ensure_ascii=False, indent=2) + "\n")
 
 
-def tokens_for(camp: str) -> Path:
-    t = ROOT / "series" / camp / "tokens.json"
-    return t if t.exists() else ROOT / "brand/tokens.json"
+def tokens_for(camp: str, data: dict | None = None) -> Path:
+    """Capa de tokens: «tokens» del data.json (una serie de /jer-serie) > series/<campaña> > marca madre."""
+    for slug in ((data or {}).get("tokens"), camp):
+        if slug:
+            t = ROOT / "series" / slug / "tokens.json"
+            if t.exists():
+                return t
+    if (data or {}).get("tokens"):
+        sys.exit(f"[arte] no existe series/{data['tokens']}/tokens.json")
+    return ROOT / "brand/tokens.json"
 
 
 # ── Comandos ─────────────────────────────────────────────────────────────────────────────────────
@@ -120,14 +128,16 @@ def cmd_render(a) -> int:
             return {k: pin(x) for k, x in v.items()}
         if isinstance(v, list):
             return [pin(x) for x in v]
-        if isinstance(v, str) and v.startswith("asset:") and "@" not in v:
-            meta = json.loads((ROOT / "assets" / v[6:] / "meta.json").read_text())
-            return f"{v}@{meta.get('actual', 1)}"
+        if isinstance(v, str) and v.startswith(("asset:", "foto:")) and "@" not in v:
+            kind, _, rest = v.partition(":")
+            ident, hash_, var = rest.partition("#")
+            meta = json.loads((ROOT / ("assets" if kind == "asset" else "fotos") / ident / "meta.json").read_text())
+            return f"{kind}:{ident}@{meta.get('actual', 1)}{hash_}{var}"
         return v
     (vdir / "data.json").write_text(json.dumps(pin(data), ensure_ascii=False, indent=2) + "\n")
     if tpl == d:
         shutil.copy(d / "template.html", vdir / "template.html")
-    cmd = [str(ROOT / "tools/render.sh"), str(tpl), "--data", str(data_f), "--tokens", str(tokens_for(camp)),
+    cmd = [str(ROOT / "tools/render.sh"), str(tpl), "--data", str(data_f), "--tokens", str(tokens_for(camp, data)),
            "--formats", fmts, "--out", str(vdir), "--report", str(vdir / "qa.json")]
     rc = subprocess.run(cmd).returncode
     qa = json.loads((vdir / "qa.json").read_text()) if (vdir / "qa.json").exists() else {}

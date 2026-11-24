@@ -1,0 +1,97 @@
+{
+  "feed": {
+    "png": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v1/feed_1080x1350.png",
+    "size": [
+      1080,
+      1350
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Navidad",
+        "px": 183.6,
+        "x": 79.90625,
+        "y": 177.09375,
+        "w": 920.1875,
+        "h": 168.90625
+      },
+      {
+        "slot": "titulo2",
+        "texto": "en familia",
+        "px": 113.4,
+        "x": 75.375,
+        "y": 346,
+        "w": 924.71875,
+        "h": 92.984375
+      },
+      {
+        "slot": "script",
+        "texto": "Mi casa, mi familia",
+        "px": 129.6,
+        "x": 98.296875,
+        "y": 449.78125,
+        "w": 901.796875,
+        "h": 142.546875
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Una invitación para toda la familia",
+        "px": 36.72,
+        "x": 79.90625,
+        "y": 624.71875,
+        "w": 547.984375,
+        "h": 95.46875
+      },
+      {
+        "slot": "fecha",
+        "texto": "Este domingo 29 de noviembre",
+        "px": 30.24,
+        "x": 79.90625,
+        "y": 1130.6875,
+        "w": 696.15625,
+        "h": 33
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/rama-pino-pinas/v2/cutout.png",
+        "z": 1,
+        "x": 701.8856201171875,
+        "y": -188.04412841796875,
+        "w": 540.228759765625,
+        "h": 565.0882568359375
+      },
+      {
+        "i": 1,
+        "src": "/assets/navidad/sobre-lacre/v1/cutout.png",
+        "z": 1,
+        "x": 333.732421875,
+        "y": 835.2819213867188,
+        "w": 412.53515625,
+        "h": 327.43609619140625
+      },
+      {
+        "i": 2,
+        "src": "/assets/navidad/mesa-cena/v2/cutout.png",
+        "z": 3,
+        "x": 514.9632568359375,
+        "y": 814.6541137695312,
+        "w": 741.260986328125,
+        "h": 584.6917114257812
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "fecha",
+        "objeto": "navidad/mesa-cena/v2",
+        "pct": 34
+      }
+    ],
+    "zonaSegura": []
+  }
+}

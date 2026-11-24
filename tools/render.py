@@ -16,6 +16,7 @@ import argparse
 import functools
 import http.server
 import json
+import os
 import sys
 import threading
 from pathlib import Path
@@ -85,11 +86,49 @@ def build_tokens_css(tokens: Path, out: Path) -> None:
     out.write_text(css)
 
 
+FOTO_ARCHIVOS = {"": "foto.jpg", "recorte": "recorte.png", "original": "original.jpg"}
+
+
+def foto_path(ref: str) -> tuple[Path, dict]:
+    """«foto:<evento>/<slug>[@N][#recorte|#original]» → foto real tratada (/jer-foto) + su ficha.
+
+    Sin consentimiento («consentimiento": "si") no se renderiza, salvo JER_PRUEBA=1 (no se publica).
+    """
+    body, _, var = ref[len("foto:"):].partition("#")
+    ident, _, ver = body.partition("@")
+    d = ROOT / "fotos" / ident
+    meta_p = d / "meta.json"
+    if not meta_p.exists():
+        sys.exit(f"[render] no existe la foto «{ident}» (fotos/{ident}/meta.json)")
+    meta = json.loads(meta_p.read_text())
+    ficha = meta.get("ficha") or {}
+    if ficha.get("consentimiento") != "si" and os.environ.get("JER_PRUEBA") != "1":
+        sys.exit(f"[render] la foto «{ident}» no tiene consentimiento confirmado "
+                 f"(ficha.consentimiento = {ficha.get('consentimiento')!r}); JER_PRUEBA=1 para una prueba que no se publica")
+    prueba = os.environ.get("JER_PRUEBA") == "1"
+    if ficha.get("origen") == "ia" and not prueba:
+        sys.exit(f"[render] la foto «{ident}» es de IA: solo pruebas (JER_PRUEBA=1), nunca se publica")
+    if ficha.get("menores") and ficha.get("consentimiento_por") != "representante" and not prueba:
+        sys.exit(f"[render] la foto «{ident}» tiene menores sin consentimiento del representante")
+    if not prueba and not set(ficha.get("uso_permitido") or []) & {"redes", "pantalla"}:
+        print(f"[render] aviso: la foto «{ident}» no tiene uso_permitido redes/pantalla", file=sys.stderr)
+    n = int(ver) if ver else meta.get("actual", 1)
+    f = d / f"v{n}" / FOTO_ARCHIVOS.get(var, var)
+    if not f.exists():
+        sys.exit(f"[render] la foto «{ident}» no tiene {f.relative_to(ROOT)}")
+    ficha = dict(ficha)
+    ficha.setdefault("sombra", "apoyo" if var == "recorte" else "ninguna")
+    return f, ficha
+
+
 def asset_path(ref: str) -> tuple[Path, dict]:
     """«asset:<tema>/<slug>[@N]» → archivo de la versión N (o la actual) + su ficha.
 
     Objetos → vN/cutout.png · texturas (vista «textura») → vN/original.*
+    «foto:…» (fotos reales de /jer-foto) se resuelve con foto_path.
     """
+    if ref.startswith("foto:"):
+        return foto_path(ref)
     ident, _, ver = ref[len("asset:"):].partition("@")
     d = ROOT / "assets" / ident
     meta_p = d / "meta.json"
@@ -116,14 +155,14 @@ def resolve_assets(data, base: Path):
     if isinstance(data, dict):
         out = {k: resolve_assets(v, base) for k, v in data.items()}
         src = data.get("src")
-        if isinstance(src, str) and src.startswith("asset:"):
+        if isinstance(src, str) and src.startswith(("asset:", "foto:")):
             _, ficha = asset_path(src)
             out.setdefault("sombra", ficha.get("sombra", "flotante"))
             out.setdefault("asset", src)
         return out
     if isinstance(data, list):
         return [resolve_assets(v, base) for v in data]
-    if isinstance(data, str) and data.startswith("asset:"):
+    if isinstance(data, str) and data.startswith(("asset:", "foto:")):
         f, _ = asset_path(data)
         return "/" + str(f.relative_to(ROOT))
     if isinstance(data, str) and data.startswith(("./", "../", "assets/")):

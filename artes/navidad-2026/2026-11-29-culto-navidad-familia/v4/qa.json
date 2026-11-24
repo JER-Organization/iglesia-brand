@@ -1,0 +1,302 @@
+{
+  "feed": {
+    "png": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v4/feed_1080x1350.png",
+    "size": [
+      1080,
+      1350
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Navidad",
+        "px": 183.6,
+        "x": 79.90625,
+        "y": 177.09375,
+        "w": 920.1875,
+        "h": 168.90625
+      },
+      {
+        "slot": "titulo2",
+        "texto": "en familia",
+        "px": 113.4,
+        "x": 75.375,
+        "y": 346,
+        "w": 924.71875,
+        "h": 92.984375
+      },
+      {
+        "slot": "script",
+        "texto": "Mi casa, mi familia",
+        "px": 129.6,
+        "x": 98.296875,
+        "y": 471.375,
+        "w": 901.796875,
+        "h": 142.546875
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Una invitación para toda la familia",
+        "px": 36.72,
+        "x": 79.90625,
+        "y": 646.3125,
+        "w": 716.59375,
+        "h": 47.734375
+      },
+      {
+        "slot": "fecha",
+        "texto": "Este domingo",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 1080.140625,
+        "w": 361.546875,
+        "h": 37
+      },
+      {
+        "slot": "lugar",
+        "texto": "29 de noviembre",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 1125.0625,
+        "w": 422.71875,
+        "h": 37
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/rama-pino-pinas/v2/cutout.png",
+        "z": 1,
+        "x": 701.8856201171875,
+        "y": -188.04412841796875,
+        "w": 540.228759765625,
+        "h": 565.0882568359375
+      },
+      {
+        "i": 1,
+        "src": "/assets/navidad/sobre-lacre/v1/cutout.png",
+        "z": 1,
+        "x": 387.732421875,
+        "y": 794.7819213867188,
+        "w": 412.53515625,
+        "h": 327.43609619140625
+      },
+      {
+        "i": 2,
+        "src": "/assets/navidad/mesa-cena/v2/cutout.png",
+        "z": 3,
+        "x": 569.7452392578125,
+        "y": 850.7855224609375,
+        "w": 718.103271484375,
+        "h": 566.428955078125
+      }
+    ],
+    "tapado": [],
+    "zonaSegura": []
+  },
+  "story": {
+    "png": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v4/story_1080x1920.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Navidad",
+        "px": 194.4,
+        "x": 79.90625,
+        "y": 491.09375,
+        "w": 920.1875,
+        "h": 178.84375
+      },
+      {
+        "slot": "titulo2",
+        "texto": "en familia",
+        "px": 118.8,
+        "x": 75.15625,
+        "y": 669.9375,
+        "w": 924.9375,
+        "h": 97.40625
+      },
+      {
+        "slot": "script",
+        "texto": "Mi casa, mi familia",
+        "px": 129.6,
+        "x": 98.296875,
+        "y": 799.734375,
+        "w": 901.796875,
+        "h": 142.546875
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Una invitación para toda la familia",
+        "px": 36.72,
+        "x": 79.90625,
+        "y": 974.671875,
+        "w": 716.59375,
+        "h": 47.734375
+      },
+      {
+        "slot": "fecha",
+        "texto": "Este domingo",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 1290.140625,
+        "w": 361.546875,
+        "h": 37
+      },
+      {
+        "slot": "lugar",
+        "texto": "29 de noviembre",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 1335.0625,
+        "w": 422.71875,
+        "h": 37
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/rama-pino-pinas/v2/cutout.png",
+        "z": 1,
+        "x": 637.6284790039062,
+        "y": -231.15298461914062,
+        "w": 625.5242309570312,
+        "h": 654.3059692382812
+      },
+      {
+        "i": 1,
+        "src": "/assets/navidad/sobre-lacre/v1/cutout.png",
+        "z": 1,
+        "x": 547.056884765625,
+        "y": 1045.8160400390625,
+        "w": 461.07373046875,
+        "h": 365.961669921875
+      },
+      {
+        "i": 2,
+        "src": "/assets/navidad/mesa-cena/v2/cutout.png",
+        "z": 3,
+        "x": 501.8032531738281,
+        "y": 1312.2427978515625,
+        "w": 810.7685546875,
+        "h": 639.514404296875
+      }
+    ],
+    "tapado": [],
+    "zonaSegura": []
+  },
+  "screen": {
+    "png": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v4/screen_1920x1080.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Navidad",
+        "px": 162,
+        "x": 79.90625,
+        "y": 144.703125,
+        "w": 1760.1875,
+        "h": 149.03125
+      },
+      {
+        "slot": "titulo2",
+        "texto": "en familia",
+        "px": 102.6,
+        "x": 75.8125,
+        "y": 293.734375,
+        "w": 1764.28125,
+        "h": 84.125
+      },
+      {
+        "slot": "script",
+        "texto": "Mi casa, mi familia",
+        "px": 129.6,
+        "x": 115.109375,
+        "y": 410.25,
+        "w": 1724.984375,
+        "h": 142.546875
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Una invitación para toda la familia",
+        "px": 38.88,
+        "x": 79.90625,
+        "y": 585.1875,
+        "w": 758.671875,
+        "h": 50.53125
+      },
+      {
+        "slot": "fecha",
+        "texto": "Este domingo",
+        "px": 38.88,
+        "x": 79.90625,
+        "y": 799.921875,
+        "w": 406.84375,
+        "h": 42
+      },
+      {
+        "slot": "lugar",
+        "texto": "29 de noviembre",
+        "px": 38.88,
+        "x": 79.90625,
+        "y": 850.453125,
+        "w": 475.6875,
+        "h": 42
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/rama-pino-pinas/v2/cutout.png",
+        "z": 1,
+        "x": 1507.5806884765625,
+        "y": -204.41639709472656,
+        "w": 556.0262451171875,
+        "h": 581.6140747070312
+      },
+      {
+        "i": 1,
+        "src": "/assets/navidad/sobre-lacre/v1/cutout.png",
+        "z": 1,
+        "x": 972.3157348632812,
+        "y": 524.4649658203125,
+        "w": 474.55609130859375,
+        "h": 376.663818359375
+      },
+      {
+        "i": 2,
+        "src": "/assets/navidad/mesa-cena/v2/cutout.png",
+        "z": 3,
+        "x": 1162.5712890625,
+        "y": 366.35113525390625,
+        "w": 823.638671875,
+        "h": 649.6727294921875
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "script",
+        "objeto": "navidad/mesa-cena/v2",
+        "pct": 19
+      }
+    ],
+    "zonaSegura": []
+  }
+}

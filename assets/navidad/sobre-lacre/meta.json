@@ -1,7 +1,7 @@
 {
   "slug": "navidad/sobre-lacre",
   "tema": "navidad",
-  "vista": "frontal",
+  "vista": "cenital",
   "tags": [
     "sobre",
     "invitacion",
@@ -19,7 +19,11 @@
       "size": [
         1263,
         883
-      ]
+      ],
+      "drive": {
+        "cutout": "1_ubkYLo5GbJrVq2tsNsaROZ_S8O3PwUL",
+        "original": "1aHAOK3_IjH1MEEiUoqrqY9kdLFvZVEew"
+      }
     }
   ],
   "actual": 1,

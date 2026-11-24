@@ -25,7 +25,11 @@
         1024,
         1554
       ],
-      "nota": "versión inicial"
+      "nota": "versión inicial",
+      "drive": {
+        "cutout": "1HVelHXRcgjgYA80uGBKiZDAucy0OLXBJ",
+        "original": "1a-_HR0q-uVWV5ZzZPr-LXlhdPY_JUla7"
+      }
     }
   ],
   "actual": 1,

@@ -19,7 +19,11 @@
       "size": [
         1137,
         1003
-      ]
+      ],
+      "drive": {
+        "cutout": "1VDp4F_KpCqYMa3m3GpyEC_JvEn4Nq_8L",
+        "original": "1KCbhgOWn2GqOdusu1a3WFf5jEqwEY4q2"
+      }
     },
     {
       "v": 2,
@@ -31,7 +35,11 @@
       "size": [
         1662,
         1239
-      ]
+      ],
+      "drive": {
+        "cutout": "155a0U-BugYX0jlJziN757OuonmkmGWBF",
+        "original": "1QwDM1qI1py6axXbh2se1OZ5PtEpq-eYk"
+      }
     }
   ],
   "actual": 2,
@@ -75,7 +83,7 @@
       "cena de familias",
       "invitación a la mesa de Navidad"
     ],
-    "evitar": "Los platos desaparecieron en el recorte: no usar como «puesto de mesa» completo. Solo cenital; no mezclar con objetos frontales.",
+    "evitar": "Solo cenital: no mezclar con objetos frontales. Es un solo cubierto: para una mesa larga, repetirlo con flip, no estirarlo.",
     "calidad": 4,
     "notas_calidad": "v2: el plato bordó sobre bajoplato de madera ya no se pierde en el recorte; servilleta y cubiertos forman un solo cubierto. Revisada en hoja comparativa sobre bordó, no al 100 %."
   }

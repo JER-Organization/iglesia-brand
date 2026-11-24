@@ -25,9 +25,11 @@ listos para publicar en todos los formatos.
 brand/        BRAND.md (reglas) · tokens.json · logo/ fonts/ icons/ elements/ photo/
 lib/          base.css (lienzo, zona segura, clases tipográficas) · runtime.js (slots, ajuste de texto, QA) · tokens.css (GENERADO)
 templates/    <plantilla>/template.html — HTML con slots data-slot / data-slot-src / data-slot-bg
-series/       sub-identidades de series de prédicas (extienden los tokens, no los reemplazan)
+series/       capas de campaña y series (/jer-serie): tokens.json · SERIE.md · muestra.jpg — índice en series/README.md
+fotos/        fotos REALES (/jer-foto): <evento>/<slug>/{meta.json, vN/} — binarios solo en Drive «JER Fotos» (PRIVADA)
 assets/       librería: <tema>/<slug>/{meta.json, vN/cutout.png} · catalog.jsonl · CATALOG.md · catalogo.jpg
-plan/         <campaña>.csv — planificación (/jer-plan) · google.json (IDs de Drive)
+plan/         <campaña>.csv — planificación (/jer-plan, /jer-publicar) · drive.json (IDs de Drive y de la hoja)
+publicar/     paquetes y guías de publicación (generados, no van a git)
 artes/        <campaña>/<id>/{brief.md, data.json, manifest.json, vN/} · mosaicos/
 refs/         referencias de Pinterest traducidas (material de terceros: no redistribuir)
 posts/        pilotos de la etapa de diseño (los artes nuevos van en artes/)
@@ -66,7 +68,11 @@ Para previsualizar en el navegador: `python3 -m http.server` en la raíz del rep
 /jer-asset → assets/<tema>/<slug>/vN/    objetos y texturas nuevos o versiones nuevas + su ficha
 ```
 
-Motor: `tools/arte.sh {render|inspeccionar|vigente|estado|mosaico|pendientes|carpeta|registrar|hoja|hoja-id}` (ver `tools/arte.py`).
+/jer-foto  → fotos/<evento>/<slug>/vN/  fotos reales: selección, tratamiento, recorte, ficha con CONSENTIMIENTO
+/jer-serie → series/<slug>/ + templates/serie-<slug>/   identidad de una serie (contenido fija o prédicas temporal)
+/jer-publicar → publicar/<c>/…          revisa copy, paquete por canal, guía semanal, marca publicado, sincroniza la hoja
+Motor: `tools/arte.sh {render|inspeccionar|vigente|estado|mosaico|pendientes|carpeta|registrar|hoja|hoja-id}` (ver `tools/arte.py`),
+`tools/foto.sh`, `tools/publicar.sh {pendientes|revisar|fijar|paquete|marcar|sincronizar|hoja}`, `tools/drive.sh`.
 La subida a Google Drive la hace Claude con el conector de Drive (cuenta de EVA); IDs en `plan/drive.json`.
 Cada render es una versión nueva (`v1`, `v2`…); no se borra ninguna.
 
@@ -90,7 +96,7 @@ uv run -q --no-project --with pillow python tools/asset_catalog.py       # catal
   paleta bordó/oliva/crema/dorado). No se cambia por asset. `frontal` y `cenital` no se mezclan.
 - **Sombra según la física** (`lib/base.css`): `apoyo` (contacto + corta), `colgante`, `flotante`, `ninguna`.
   Grano y filtros de escena (`filtro: "vineta calido"`) los pone la plantilla.
-- **Recorte local:** rembg + BiRefNet (~1 GB de RAM por proceso), máscara suave + descontaminación del gris.
+- **Recorte local:** rembg + BiRefNet (hasta ~9,6 GB de RAM por proceso, medido con fotos grandes), máscara suave + descontaminación del gris.
   Nunca más de un recorte a la vez (4 en paralelo mataron la sesión por memoria, exit 137).
 - ≈ US$ 0,13 por imagen. Los originales de objetos no van a git (cutout + meta sí); las texturas sí.
 
@@ -104,6 +110,22 @@ objeto al 100 %. Se mira la lupa, no solo el PNG.
 ## Fondos con IA — lo aprendido (prueba del 2026-11-23)
 
 - `tools/gen_image.sh` → Nano Banana Pro (`gemini-3-pro-image`), unos 20 s y US$ 0,13 por imagen en 2K.
+## Binarios en Drive (git guarda solo sus IDs)
+
+Recortes, originales, texturas y PNG de artes **no van a git** (`.gitignore`). Viven en Google Drive y el
+`meta.json` / `manifest.json` guarda el ID de cada uno.
+
+```bash
+tools/drive.sh estado        # cuántos binarios, cuántos con ID, cuántos en esta máquina
+tools/drive.sh pendientes    # JSON de lo que falta subir: nombre, carpeta (con ID) y referencia sha256
+tools/drive.sh registrar <ruta> <fileId>   # tras subir con el conector, anota el ID
+tools/drive.sh pull          # otra máquina: baja lo que falta con curl por el enlace de lectura
+```
+
+Subir = conector Google Drive, `create_file` con `base64Content: "sha256:<hex>:<ruta absoluta>"`,
+`disableConversionToGoogleType: true` y `parentId` de la carpeta (`plan/drive.json`). Un commit con assets o
+artes nuevos sin sus IDs deja a la otra máquina sin esos archivos: `drive.sh estado` antes de commitear.
+
   Necesita facturación: el plan gratuito tiene cuota 0 para todos los modelos de imagen.
 - **Un fondo por formato**, generado con `--ref` al primero para que sea la misma escena.
   En `data.json`: `fondo_feed`, `fondo_square`, `fondo_story`, `fondo_screen` (o `fondo` como genérico).

@@ -20,7 +20,11 @@
         1614,
         1420
       ],
-      "nota": "versión inicial"
+      "nota": "versión inicial",
+      "drive": {
+        "cutout": "1cI25AaQnKyAhy9SQ7sYKg2Req5NI8Tww",
+        "original": "1BSuzr40nb7ABg45lpdX2VSvah667LBkt"
+      }
     },
     {
       "v": 2,
@@ -32,7 +36,11 @@
       "size": [
         1692,
         1407
-      ]
+      ],
+      "drive": {
+        "cutout": "1Ex8XLh8WacGAp-cSMt2LyDK2GkCxc9a8",
+        "original": "1uD760TdpngIegVriF5kz0yMZ2sqWaAZi"
+      }
     }
   ],
   "actual": 2,

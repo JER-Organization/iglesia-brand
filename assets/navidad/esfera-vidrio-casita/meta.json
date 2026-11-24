@@ -20,7 +20,11 @@
       "size": [
         982,
         2073
-      ]
+      ],
+      "drive": {
+        "cutout": "1PzA6aSR2Dc7ymg-IILkWq8zjZZUriwV7",
+        "original": "1cCnjUCiCofghz8TniCFzz8jt0u1H40wl"
+      }
     },
     {
       "v": 2,
@@ -32,7 +36,11 @@
       "size": [
         1095,
         2041
-      ]
+      ],
+      "drive": {
+        "cutout": "1Te1VK7oiPgE6f8BWoEAS6wiqM1lwj4zw",
+        "original": "1vRtzWaAmRyVDGJBT6NXhkGJM7OwxuYsj"
+      }
     }
   ],
   "actual": 2,

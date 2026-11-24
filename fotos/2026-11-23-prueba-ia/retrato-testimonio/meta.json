@@ -1,0 +1,95 @@
+{
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "nota": "generada con IA: solo prueba",
+      "entrada": {
+        "n": 6,
+        "origen": "retrato-testimonio.jpg",
+        "sha256": "98975f9e3e3e6ae85993893336713c4bb1e4fbab754916635c8b3a79c0fbb9a2"
+      },
+      "size": [
+        1536,
+        2752
+      ],
+      "medidas": {
+        "nitidez": 556.9,
+        "luminancia": 45.1,
+        "clip_bajo": 0.0002,
+        "clip_alto": 0.0
+      },
+      "drive": {},
+      "tratamiento": {
+        "auto": true,
+        "niveles": [
+          0.0,
+          1.0
+        ],
+        "rb": 1.887,
+        "ganancias": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "p98": 0.818,
+        "gamma": 1.0,
+        "calidez": 0.02,
+        "brillo": 1.0,
+        "contraste": 1.0
+      },
+      "size_foto": [
+        1429,
+        2560
+      ],
+      "size_recorte": [
+        1429,
+        1844
+      ],
+      "recorte_corta": [
+        "abajo",
+        "izquierda",
+        "derecha"
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "evento": "2026-11-23-prueba-ia",
+    "origen": "ia",
+    "consentimiento": "no",
+    "consentimiento_por": "ninguno",
+    "uso_permitido": [
+      "interno"
+    ],
+    "personas": [],
+    "menores": false,
+    "orientacion": "vertical",
+    "momento": [
+      "retrato"
+    ],
+    "consentimiento_nota": "generada con IA: solo prueba",
+    "encuadre": "retrato",
+    "sujeto": {
+      "x": 28,
+      "y": 33,
+      "w": 42,
+      "h": 32
+    },
+    "luz": "natural-calida",
+    "zona_libre": [
+      "arriba"
+    ],
+    "puede_salir_por": [
+      "abajo",
+      "izquierda",
+      "derecha"
+    ],
+    "calidad": 4,
+    "notas_calidad": "generada con IA: solo prueba. Recorte limpio en el pelo; cortada por abajo y por los dos costados (hombros): como objeto va a todo el ancho y sale por abajo, o solo en story.",
+    "sirve_para": [
+      "testimonio",
+      "historia"
+    ]
+  }
+}

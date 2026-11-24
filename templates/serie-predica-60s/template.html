@@ -1,0 +1,118 @@
+<!doctype html>
+<!-- Serie de contenido «Prédica en 60 s» (/jer-serie, series/predica-60s/SERIE.md).
+     Portada de reel (story 9:16), feed 4:5 y miniatura de YouTube (screen 16:9).
+     ESTRUCTURA FIJA, atmósfera de la capa de tokens: no usa ningún color por nombre, solo roles, así que
+     sale igual de reconocible con la marca madre, con la campaña vigente o con una serie de prédicas.
+
+     Firma de la serie (lo que no cambia nunca):
+       1. chip «PRÉDICA EN 60 s» arriba a la izquierda + el reloj (anillo con el arco de 60 s y ▶) arriba a la derecha;
+       2. el título con la BASE FIJA: crece hacia arriba desde una línea que no se mueve, y debajo
+          el filete de acento, el predicador y la fecha;
+       3. fondo oscuro de la capa (--c-fondo) con la textura en relieve (soft-light): siempre texto claro;
+       4. un objeto opcional («escena») en la esquina de abajo a la derecha, saliendo por el borde;
+       5. logo JER abajo a la izquierda.
+     Capa de serie de prédicas (tokens): font.acento + type.acento_case/acento_style/acento_weight/acento_stretch/acento_scale
+     cambian SOLO la palabra de acento (titulo2); la estructura (Archivo, chip, reloj, logo, zonas) no cambia.
+     Slots: titulo (2–6 palabras) · titulo2 (opcional, una palabra de acento) · predicador · fecha ·
+            fondo (textura asset:texturas/…) · escena (asset:… un objeto) · objetos[] (libres, runtime.js).
+     Variables (data.css / css_<formato>): --title-size --textura --escena-x --escena-y --escena-w --escena-rot --escena-brillo -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../lib/tokens.css">
+<link rel="stylesheet" href="../../lib/base.css">
+<style>
+  .canvas { background: var(--c-fondo); color: var(--c-sobre-fondo); }
+  /* La textura da el relieve, el color lo pone el rol --c-fondo: funciona con cualquier capa y cualquier textura. */
+  .bg { position: absolute; inset: 0; background-size: cover; background-position: center;
+        filter: grayscale(1) contrast(1.15); mix-blend-mode: soft-light; opacity: var(--textura, .7); }
+  .sombra-capa { position: absolute; inset: 0; pointer-events: none;
+        background: radial-gradient(ellipse at 30% 40%, transparent 40%, rgb(0 0 0 / .32) 100%); }
+
+  .safe { display: flex; flex-direction: column; }
+
+  /* 1. Cabecera: chip + reloj */
+  .head { display: flex; align-items: center; justify-content: space-between; gap: calc(var(--u) * 3); }
+  .chip { background: var(--c-claro); color: var(--c-sobre-claro); font-family: var(--f-text), sans-serif;
+          font-stretch: 125%; font-weight: 800; font-style: italic; font-size: var(--chip-size, calc(var(--u) * 2.9));
+          letter-spacing: .08em; text-transform: uppercase; padding: calc(var(--u) * 1) calc(var(--u) * 2.4);
+          transform: skewX(calc(var(--t-angulo) * -1)); white-space: nowrap; line-height: 1.1; }
+  .chip > span { display: inline-block; transform: skewX(var(--t-angulo)); }
+  .chip .s { text-transform: none; letter-spacing: 0; }
+  .reloj { position: relative; flex-shrink: 0; width: var(--reloj-w, calc(var(--u) * 9)); aspect-ratio: 1; }
+  .reloj::before { content: ""; position: absolute; inset: 0; border-radius: 50%;
+        background: conic-gradient(var(--c-acento) 0 300deg, color-mix(in srgb, var(--c-sobre-fondo) 28%, transparent) 300deg 360deg);
+        -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - var(--u) * .9), #000 calc(100% - var(--u) * .9 + 1px));
+                mask: radial-gradient(farthest-side, transparent calc(100% - var(--u) * .9), #000 calc(100% - var(--u) * .9 + 1px)); }
+  .reloj::after { content: ""; position: absolute; left: 39%; top: 31%; width: 30%; height: 38%;
+        background: var(--c-sobre-fondo); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+
+  /* 2. Título con base fija: la caja tiene alto fijo y el texto se apoya abajo. */
+  .tbox { margin-top: var(--tbox-top, calc(var(--u) * 26)); height: var(--tbox-h, calc(var(--u) * 52));
+          width: var(--tbox-w, 100%); display: flex; flex-direction: column; }
+  /* El espaciador empuja el título abajo; si el título no cabe, el espaciador llega a 0 y el desborde
+     va hacia ABAJO (medible por data-fit). Con justify-content:flex-end desbordaría hacia arriba sin medirse. */
+  .tbox::before { content: ""; flex: 1 1 auto; }
+  .tbox > .titulo { flex-shrink: 0; padding-bottom: .2em; }  /* interlineado < 1: los rasgos bajan del renglón */
+  .tbox { flex-shrink: 0; }
+  .titulo { font-size: var(--title-size, calc(var(--u) * 13)); text-transform: uppercase; letter-spacing: -.02em;
+            color: var(--c-sobre-fondo); text-wrap: balance; }
+  .titulo .t2 { display: block; color: var(--c-acento); font-family: var(--f-acento, var(--f-display)), serif;
+            text-transform: var(--t-acento-case, uppercase); font-style: var(--t-acento-style, inherit);
+            font-weight: var(--t-acento-weight, inherit); font-stretch: var(--t-acento-stretch, inherit); letter-spacing: 0;
+            font-size: calc(1em * var(--t-acento-scale, 1)); line-height: .95; }
+  .filete { width: calc(var(--u) * 14); height: calc(var(--u) * .9); background: var(--c-acento); margin-top: calc(var(--u) * 3.4); }
+  .meta { margin-top: calc(var(--u) * 2.6); display: flex; flex-direction: column; gap: calc(var(--u) * 1);
+          max-width: var(--meta-w, 62%); font-family: var(--f-text), sans-serif; }
+  .predicador { font-stretch: 125%; font-weight: 800; font-style: italic; text-transform: uppercase; letter-spacing: .04em;
+          font-size: var(--pred-size, calc(var(--u) * 3.4)); line-height: 1.15; }
+  .fecha { font-stretch: 125%; font-weight: 600; font-style: italic; text-transform: uppercase; letter-spacing: .1em;
+          font-size: var(--fecha-size, calc(var(--u) * 2.7)); opacity: .88; }
+
+  /* 5. Pie: logo */
+  .foot { margin-top: auto; }
+  .foot .jer { width: var(--logo-w, calc(var(--u) * 15)); color: var(--c-sobre-fondo); }
+
+  /* 4. Objeto de la escena: esquina de abajo a la derecha, sale por el borde, detrás del texto. */
+  .escena { position: absolute; z-index: 1; left: var(--escena-x, 74%); top: var(--escena-y, 80%); width: var(--escena-w, 58%);
+            transform: translate(-50%, -50%) rotate(var(--escena-rot, -4deg)); }
+  .escena img { filter: brightness(var(--escena-brillo, .92)) saturate(.92) var(--f-sombra); }
+  body:not(:has(.escena img:not([hidden]))) .escena { display: none; }
+
+  /* ── Formatos ── (las variables van en .canvas, donde existe --u: en body, calc(var(--u)…) es inválido y gana el valor por defecto) */
+  body[data-format="story"] .canvas { --tbox-top: calc(var(--u) * 14); --tbox-h: calc(var(--u) * 46); --escena-y: 79%; --escena-w: 66%; --escena-x: 72%; }
+  body[data-format="feed"] .canvas { --tbox-top: calc(var(--u) * 6);  --tbox-h: calc(var(--u) * 48); --escena-y: 84%; --escena-w: 54%; --escena-x: 78%; }
+  /* Miniatura de YouTube: se ve a 320 px de ancho (÷6). Todo lo legible ≥ 5u (≥ 9 px en 320). Texto a la izquierda, objeto a la derecha. */
+  body[data-format="screen"] .canvas { --tbox-top: calc(var(--u) * 3); --tbox-h: calc(var(--u) * 46); --tbox-w: 60%;
+        --title-size: calc(var(--u) * 15); --chip-size: calc(var(--u) * 5.2); --reloj-w: calc(var(--u) * 12);
+        --pred-size: calc(var(--u) * 5.6); --fecha-size: calc(var(--u) * 5); --meta-w: 60%; --logo-w: calc(var(--u) * 20);
+        --escena-x: 80%; --escena-y: 66%; --escena-w: 46%; }
+  body[data-format="screen"] .filete { margin-top: calc(var(--u) * 2.6); }
+  body[data-format="square"] .canvas { --tbox-top: calc(var(--u) * 4); --tbox-h: calc(var(--u) * 38); --title-size: calc(var(--u) * 11);
+        --escena-y: 86%; --escena-w: 48%; --escena-x: 80%; }
+</style>
+</head>
+<body>
+<div class="canvas grano">
+  <div class="bg" data-slot-bg="fondo"></div>
+  <div class="sombra-capa"></div>
+  <div class="escena obj sombra-apoyo"><img data-slot-src="escena" alt=""></div>
+  <div class="safe">
+    <div class="head">
+      <div class="chip"><span>Prédica en 60 <span class="s">s</span></span></div>
+      <div class="reloj" aria-hidden="true"></div>
+    </div>
+    <div class="tbox">
+      <h1 class="titulo display" data-fit data-fit-min="62"><span data-slot="titulo"></span> <span class="t2" data-slot="titulo2"></span></h1>
+    </div>
+    <div class="filete"></div>
+    <div class="meta">
+      <div class="predicador" data-slot="predicador"></div>
+      <div class="fecha" data-slot="fecha"></div>
+    </div>
+    <div class="foot"><div class="jer"></div></div>
+  </div>
+</div>
+<script src="../../lib/runtime.js"></script>
+</body>
+</html>

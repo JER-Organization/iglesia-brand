@@ -1,0 +1,100 @@
+{
+  "feed": {
+    "png": "artes/navidad-2026/2026-11-29-culto-navidad-familia/v2/feed_1080x1350.png",
+    "size": [
+      1080,
+      1350
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Navidad",
+        "px": 183.6,
+        "x": 79.90625,
+        "y": 177.09375,
+        "w": 920.1875,
+        "h": 168.90625
+      },
+      {
+        "slot": "titulo2",
+        "texto": "en familia",
+        "px": 113.4,
+        "x": 75.375,
+        "y": 346,
+        "w": 924.71875,
+        "h": 92.984375
+      },
+      {
+        "slot": "script",
+        "texto": "Mi casa, mi familia",
+        "px": 129.6,
+        "x": 98.296875,
+        "y": 471.375,
+        "w": 901.796875,
+        "h": 142.546875
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Una invitación para toda la familia",
+        "px": 36.72,
+        "x": 79.90625,
+        "y": 646.3125,
+        "w": 716.59375,
+        "h": 47.734375
+      },
+      {
+        "slot": "fecha",
+        "texto": "Este domingo",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 1080.140625,
+        "w": 361.546875,
+        "h": 37
+      },
+      {
+        "slot": "lugar",
+        "texto": "29 de noviembre",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 1125.0625,
+        "w": 422.71875,
+        "h": 37
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/rama-pino-pinas/v2/cutout.png",
+        "z": 1,
+        "x": 701.8856201171875,
+        "y": -188.04412841796875,
+        "w": 540.228759765625,
+        "h": 565.0882568359375
+      },
+      {
+        "i": 1,
+        "src": "/assets/navidad/sobre-lacre/v1/cutout.png",
+        "z": 1,
+        "x": 387.732421875,
+        "y": 794.7819213867188,
+        "w": 412.53515625,
+        "h": 327.43609619140625
+      },
+      {
+        "i": 2,
+        "src": "/assets/navidad/mesa-cena/v2/cutout.png",
+        "z": 3,
+        "x": 569.7452392578125,
+        "y": 850.7855224609375,
+        "w": 718.103271484375,
+        "h": 566.428955078125
+      }
+    ],
+    "tapado": [],
+    "zonaSegura": []
+  }
+}
