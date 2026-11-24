@@ -1,0 +1,77 @@
+{
+  "culto": "2026-12-06-lanzamiento",
+  "titulo": "Domingo 6 de diciembre — lanzamiento de «Una Navidad más» (DEMO)",
+  "tokens": "series/navidad-2026/tokens.json",
+  "reposo": "reposo",
+  "notas": "Demo del sistema de pantalla. Texto de la campaña tomado de plan/navidad-2026.csv (fila 2026-12-06-lanzamiento). La bienvenida y el versículo son de ejemplo: confirmar con el equipo.",
+  "slides": [
+    {
+      "id": "reposo",
+      "escena": "reposo",
+      "notas": "Antes del culto y entre momentos (tecla R).",
+      "texto": { "lema": "Mi casa, mi familia" },
+      "fondo": "asset:texturas/terciopelo-bordo",
+      "particulas": 34,
+      "objetos": [
+        { "src": "asset:navidad/estrella-belen-papel", "x": 15, "y": 22, "w": 13, "capa": "atras", "mov": "cuelga", "prof": 0.5 },
+        { "src": "asset:navidad/vela-encendida", "x": 85, "y": 82, "w": 15, "capa": "frente", "mov": "base",
+          "luz": { "x": 37, "y": 4, "r": 70 }, "ajuste": { "brillo": 0.92 } }
+      ]
+    },
+    {
+      "id": "bienvenida",
+      "escena": "bienvenida",
+      "notas": "Al abrir el culto. [EJEMPLO] Confirmar la frase de bienvenida con el equipo.",
+      "texto": { "titulo": "Bienvenidos", "script": "a casa", "pie": "Mi casa, mi familia" },
+      "fondo": "asset:texturas/terciopelo-bordo",
+      "particulas": 22,
+      "objetos": [
+        { "src": "asset:navidad/esfera-terciopelo-bordo", "x": 80, "y": 15, "w": 9, "capa": "atras", "mov": "cuelga", "ajuste": { "brillo": 1.15 } },
+        { "src": "asset:navidad/estrella-tejida-dorada", "x": 88, "y": 70, "w": 17, "rot": 10, "capa": "atras", "mov": "flota", "ajuste": { "brillo": 0.9 } }
+      ]
+    },
+    {
+      "id": "campana",
+      "escena": "titulo",
+      "notas": "Presentación de la campaña (plan: 2026-12-06-lanzamiento).",
+      "texto": { "etiqueta": "Navidad 2026", "titulo": ["Una", "Navidad"], "script": "más", "fecha": "Del 6 al 27 de diciembre" },
+      "fondo": "asset:texturas/terciopelo-bordo",
+      "particulas": 26,
+      "objetos": [
+        { "src": "asset:navidad/estrella-belen-papel", "x": 80, "y": 20, "w": 15, "rot": 4, "capa": "atras", "mov": "cuelga" },
+        { "src": "asset:navidad/regalo-kraft-bordo", "x": 83, "y": 84, "w": 24, "rot": -6, "capa": "frente", "mov": "base", "ajuste": { "brillo": 0.9 } }
+      ]
+    },
+    {
+      "id": "lucas-2-11",
+      "escena": "versiculo",
+      "notas": "Lectura. [EJEMPLO] Lucas 2:11 (RVR1960). Confirmar versión de la Biblia que usa la iglesia.",
+      "texto": { "cita": "Que os ha nacido hoy, en la ciudad de David, un Salvador, que es Cristo el Señor.", "ref": "Lucas 2:11" },
+      "fondo": "asset:texturas/terciopelo-bordo",
+      "velo": 0.5,
+      "movimiento": 0.6,
+      "particulas": 18,
+      "objetos": [
+        { "src": "asset:navidad/vela-encendida", "x": 82, "y": 74, "w": 19, "capa": "frente", "mov": "base",
+          "luz": { "x": 37, "y": 4, "r": 80 }, "ajuste": { "brillo": 0.9 } }
+      ]
+    },
+    {
+      "id": "sumate",
+      "escena": "anuncio",
+      "notas": "Llamado a sumarse a la campaña (plan: CTA «Súmate»).",
+      "texto": {
+        "etiqueta": "Una Navidad más",
+        "titulo": "Súmate",
+        "subtitulo": "Personas que este año tienen algo que no tenían",
+        "fecha": "Del 6 al 27 de diciembre"
+      },
+      "fondo": "asset:texturas/terciopelo-bordo",
+      "particulas": 20,
+      "objetos": [
+        { "src": "asset:navidad/cascabeles-laton", "x": 64, "y": 12, "w": 9, "capa": "atras", "mov": "cuelga", "prof": 0.4 },
+        { "src": "asset:navidad/canasta-mimbre", "x": 78, "y": 76, "w": 34, "capa": "frente", "mov": "base", "ajuste": { "brillo": 0.9 } }
+      ]
+    }
+  ]
+}

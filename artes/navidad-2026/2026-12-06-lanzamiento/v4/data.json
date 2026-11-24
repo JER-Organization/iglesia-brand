@@ -1,0 +1,114 @@
+{
+  "plantilla": "escena",
+  "formatos": "feed,story,screen",
+  "tono": "claro",
+  "filtro": "vineta calido",
+  "titulo": "Una",
+  "titulo2": "Navidad",
+  "script": "más",
+  "subtitulo": "Personas que este año tienen algo que no tenían",
+  "fecha": "Del 6 al 27 de diciembre",
+  "fondo": "asset:texturas/papel-crema@1",
+  "objetos": [
+    {
+      "src": "asset:navidad/guirnalda-luces@2",
+      "x": 72,
+      "y": 50,
+      "w": 52,
+      "rot": -28,
+      "capa": "atras",
+      "brillo": 1.2
+    },
+    {
+      "src": "asset:navidad/estrella-belen-papel@1",
+      "x": 84,
+      "y": 10,
+      "w": 17,
+      "rot": 4,
+      "capa": "atras"
+    },
+    {
+      "src": "asset:general/casita-madera@1",
+      "x": 78,
+      "y": 87,
+      "w": 40,
+      "capa": "frente"
+    }
+  ],
+  "css": {
+    "--justify": "flex-start",
+    "--head-top": "calc(var(--u) * 14)",
+    "--title-size": "calc(var(--u) * 10)",
+    "--title2-size": "calc(var(--u) * 18)",
+    "--script-size": "calc(var(--u) * 30)",
+    "--script-x": "10%",
+    "--script-top": "calc(var(--u) * -7)",
+    "--sub-size": "calc(var(--u) * 3.2)",
+    "--foot-size": "calc(var(--u) * 2.7)",
+    "--foot-dir": "column",
+    "--foot-align": "flex-start"
+  },
+  "objetos_story": [
+    {
+      "src": "asset:navidad/guirnalda-luces@2",
+      "x": 70,
+      "y": 52,
+      "w": 56,
+      "rot": -30,
+      "capa": "atras",
+      "brillo": 1.2
+    },
+    {
+      "src": "asset:navidad/estrella-belen-papel@1",
+      "x": 82,
+      "y": 9,
+      "w": 18,
+      "rot": 4,
+      "capa": "atras"
+    },
+    {
+      "src": "asset:general/casita-madera@1",
+      "x": 72,
+      "y": 88,
+      "w": 58,
+      "capa": "frente"
+    }
+  ],
+  "css_story": {
+    "--head-top": "calc(var(--u) * 26)",
+    "--title2-size": "calc(var(--u) * 19)"
+  },
+  "objetos_screen": [
+    {
+      "src": "asset:navidad/guirnalda-luces@2",
+      "x": 60,
+      "y": 44,
+      "w": 34,
+      "rot": -14,
+      "capa": "atras",
+      "brillo": 1.2
+    },
+    {
+      "src": "asset:navidad/estrella-belen-papel@1",
+      "x": 88,
+      "y": 14,
+      "w": 9,
+      "rot": 4,
+      "capa": "atras"
+    },
+    {
+      "src": "asset:general/casita-madera@1",
+      "x": 78,
+      "y": 76,
+      "w": 30,
+      "capa": "frente"
+    }
+  ],
+  "css_screen": {
+    "--head-top": "calc(var(--u) * 6)",
+    "--title-size": "calc(var(--u) * 9)",
+    "--title2-size": "calc(var(--u) * 16)",
+    "--script-size": "calc(var(--u) * 24)",
+    "--script-top": "calc(var(--u) * -6)"
+  }
+}

@@ -21,9 +21,21 @@
         1822,
         911
       ]
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-23",
+      "descripcion": "A round rustic loaf of bread next to a cluster of dark purple grapes on a small folded linen cloth, the whole cloth fully in sharp focus with crisp edges, everything inside the frame, nothing blurred.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "nota": "v2 por calidad ≤ 3 (fichado 2026-11-23) · promovida a actual tras revisión",
+      "size": [
+        1629,
+        1081
+      ]
     }
   ],
-  "actual": 1,
+  "actual": 2,
   "ficha": {
     "nombre_es": "Pan rústico y racimo de uvas sobre paño de lino y bandeja de mimbre",
     "categoria": "comida",
@@ -69,7 +81,7 @@
       "mesa compartida"
     ],
     "evitar": "Que salga por la izquierda: la esquina izquierda del paño quedó desenfocada. No usarlo entero en primer plano.",
-    "calidad": 3,
-    "notas_calidad": "La punta izquierda del paño de lino quedó borrosa (desenfoque de profundidad del original), con borde difuso. Pan, uvas y bandeja de mimbre (no pedida) limpios. Las uvas salieron casi negro-azuladas."
+    "calidad": 4,
+    "notas_calidad": "v2: paño de lino nítido en todo su borde, sin bandeja. Revisada en hoja comparativa sobre bordó, no al 100 %."
   }
 }

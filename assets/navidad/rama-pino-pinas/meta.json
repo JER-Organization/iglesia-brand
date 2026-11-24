@@ -20,9 +20,21 @@
         1392
       ],
       "nota": "versión inicial"
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-23",
+      "descripcion": "A short fir branch with dense short needles and two brown pine cones, compact silhouette with no long thin stray needles, sharp focus, no holly leaves.",
+      "vista": "cenital",
+      "aspect_gen": "1:1",
+      "nota": "v2 por calidad ≤ 3 (fichado 2026-11-23) · promovida a actual tras revisión",
+      "size": [
+        1026,
+        1130
+      ]
     }
   ],
-  "actual": 1,
+  "actual": 2,
   "ficha": {
     "nombre_es": "Rama de pino con dos piñas y hojas de acebo",
     "categoria": "planta",
@@ -65,7 +77,7 @@
       "marco de versículos"
     ],
     "evitar": "Vista cenital: no mezclar en la misma escena con objetos frontales. Sobre fondo oscuro se ven los huecos grises entre agujas: solo sobre crema y chica.",
-    "calidad": 2,
-    "notas_calidad": "Con el alfa suave el gris ya no es mancha sólida, pero las agujas quedan punteadas/mordidas y con velos y sombras grisáceas entre ellas en todo el contorno; se nota sobre oscuro y sobre crema a tamaño medio. Regenerar con NUEVA=1 (agujas más cortas y densas)."
+    "calidad": 4,
+    "notas_calidad": "v2: abeto de aguja corta, silueta compacta, sin acebo ni manchas grises entre agujas. Revisada en hoja comparativa sobre bordó, no al 100 %."
   }
 }

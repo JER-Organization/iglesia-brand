@@ -21,9 +21,21 @@
         1420
       ],
       "nota": "versión inicial"
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-23",
+      "descripcion": "A round wicker basket full of food for a family Christmas: crusty bread loaves, red apples, oranges, a panettone wrapped in plain cream paper. Nothing sticking out beyond the basket rim except the bread. No pine, no greenery. No labels, no packaging with printing.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "nota": "v2 por calidad ≤ 3 (fichado 2026-11-23) · promovida a actual tras revisión",
+      "size": [
+        1692,
+        1407
+      ]
     }
   ],
-  "actual": 1,
+  "actual": 2,
   "ficha": {
     "nombre_es": "Canasta de mimbre con pan, manzanas, naranjas y panetón",
     "categoria": "comida",
@@ -67,8 +79,8 @@
       "cena de familias",
       "convocatoria a voluntarios"
     ],
-    "evitar": "No como adorno: es el símbolo de la campaña solidaria. Esconder la rama de pino (derecha) fuera del cuadro o detrás de otro objeto: tiene huecos de fondo gris.",
-    "calidad": 3,
-    "notas_calidad": "La rama de pino de la derecha sigue con velos y halos blanquecinos del fondo entre las agujas; sobre fondo oscuro se ve sucia. Canasta, panes y frutas limpios con alfa suave."
+    "evitar": "Es el símbolo de la campaña solidaria: no usarla como simple adorno.",
+    "calidad": 4,
+    "notas_calidad": "v2: canasta con asa, sin rama de pino; recorte limpio. Revisada en hoja comparativa sobre bordó, no al 100 %."
   }
 }

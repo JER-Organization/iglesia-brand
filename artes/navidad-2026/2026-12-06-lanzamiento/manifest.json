@@ -59,6 +59,28 @@
         "screen": "OK"
       },
       "drive": {}
+    },
+    {
+      "v": 4,
+      "fecha": "2026-11-23 22:48",
+      "nota": "guirnalda v2 (nítida)",
+      "formatos": [
+        "feed",
+        "story",
+        "screen"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-12-06-lanzamiento/v4/feed.png",
+        "story": "artes/navidad-2026/2026-12-06-lanzamiento/v4/story.png",
+        "screen": "artes/navidad-2026/2026-12-06-lanzamiento/v4/screen.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK",
+        "screen": "OK"
+      },
+      "drive": {}
     }
   ],
   "vigente": 3,

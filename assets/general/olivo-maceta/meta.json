@@ -20,9 +20,21 @@
         988,
         1825
       ]
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-23",
+      "descripcion": "A small olive tree with a compact dense rounded crown of silvery-green leaves in a plain terracotta pot, no ribbons, no tags, no burlap.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "nota": "v2 por calidad ≤ 3 (fichado 2026-11-23) · promovida a actual tras revisión",
+      "size": [
+        1069,
+        1710
+      ]
     }
   ],
-  "actual": 1,
+  "actual": 2,
   "ficha": {
     "nombre_es": "Olivo en maceta de barro con lazo de rafia y arpillera",
     "categoria": "planta",
@@ -63,8 +75,8 @@
       "crecimiento espiritual",
       "bienvenida a la casa nueva"
     ],
-    "evitar": "Sobre fondo oscuro se ven los huecos grises entre las hojas: solo sobre crema y a tamaño medio. Lleva dos etiquetas de madera en blanco (no escribirles nada encima) y un moño de rafia bordó/oliva + terciopelo dorado que no estaba en el pedido.",
-    "calidad": 3,
-    "notas_calidad": "La copa arrastra el gris claro del fondo en los huecos entre hojas y ramas, con halos blanquecinos alrededor de las hojas; sobre bordó se ve sucio. Maceta, lazo y etiquetas limpios. Proponer v2 con copa más compacta y sin adornos."
+    "evitar": "Funciona entero (no recortar la copa).",
+    "calidad": 4,
+    "notas_calidad": "v2: copa redonda compacta, maceta de terracota lisa, sin lazo ni etiquetas. Revisada en hoja comparativa sobre bordó, no al 100 %."
   }
 }

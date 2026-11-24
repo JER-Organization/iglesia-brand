@@ -20,9 +20,21 @@
         1243,
         991
       ]
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-23",
+      "descripcion": "A single strand of warm white fairy lights on thin brass wire, laid in a loose gentle wave, everything in sharp focus, wires clearly separated, small glowing bulbs, no blur, no depth of field.",
+      "vista": "cenital",
+      "aspect_gen": "16:9",
+      "nota": "v2 por calidad ≤ 3 (fichado 2026-11-23) · promovida a actual tras revisión",
+      "size": [
+        1571,
+        573
+      ]
     }
   ],
-  "actual": 1,
+  "actual": 2,
   "ficha": {
     "nombre_es": "Guirnalda de luces cálidas en alambre de latón",
     "categoria": "luz",
@@ -63,7 +75,7 @@
       "cierre de carrusel"
     ],
     "evitar": "Solo como acento chico al fondo y desenfocado; nunca de protagonista ni ampliada. Sobre crema desaparece.",
-    "calidad": 2,
-    "notas_calidad": "El original está desenfocado: los alambres salen borrosos y fundidos entre sí con membranas grisáceas y huecos (efecto «derretido»); las luces no tienen resplandor. Regenerar con NUEVA=1."
+    "calidad": 4,
+    "notas_calidad": "v2: hilo único nítido en onda suave, sin membranas grises; menos volumen que v1. Revisada en hoja comparativa sobre bordó, no al 100 %."
   }
 }

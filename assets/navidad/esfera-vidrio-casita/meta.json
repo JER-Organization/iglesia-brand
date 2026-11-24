@@ -21,11 +21,23 @@
         982,
         2073
       ]
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-23",
+      "descripcion": "A frosted opaque cream glass Christmas bauble with an antique gold cap, with a small round window opening showing a tiny cream wooden house with a warmly lit window inside, sitting on a bed of moss, hanging from a thin cream ribbon going up out of frame.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "nota": "v2 por calidad ≤ 3 (fichado 2026-11-23) · promovida a actual tras revisión",
+      "size": [
+        1095,
+        2041
+      ]
     }
   ],
-  "actual": 1,
+  "actual": 2,
   "ficha": {
-    "nombre_es": "Esfera de vidrio colgante con casita iluminada dentro",
+    "nombre_es": "Esfera esmerilada crema con casita iluminada",
     "categoria": "esfera",
     "significado": [
       "hogar",
@@ -66,7 +78,7 @@
       "invitación a hogares"
     ],
     "evitar": "No usar sobre fondo oscuro: el vidrio salió gris lechoso opaco y se ve como un disco gris. Lleva nieve falsa en la base (no encaja con Navidad en Ecuador): no ampliar la base.",
-    "calidad": 3,
-    "notas_calidad": "El vidrio no es transparente: el gris del fondo quedó horneado dentro de la esfera (alfa 255, RGB ≈ 200,198,196). Sobre papel crema pasa como vidrio esmerilado; sobre bordó se ve sucio. Además trae nieve artificial. Casita, tapa de latón y cinta crema limpias. Cinta sale por arriba."
+    "calidad": 4,
+    "notas_calidad": "v2: vidrio esmerilado crema opaco (sin gris dentro) y musgo en vez de nieve; la casita se ve por una ventana redonda. Revisada en hoja comparativa sobre bordó, no al 100 %."
   }
 }

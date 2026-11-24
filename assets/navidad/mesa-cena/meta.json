@@ -20,11 +20,23 @@
         1137,
         1003
       ]
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-23",
+      "descripcion": "Flat lay of one place setting of a family Christmas dinner: a dark burgundy glazed stoneware plate on a round natural wood charger, a dark olive linen napkin folded on the plate and tied with a burgundy velvet ribbon with a small pine sprig, antique gold fork, knife and spoon placed close to the right of the charger.",
+      "vista": "cenital",
+      "aspect_gen": "1:1",
+      "nota": "v2 por calidad ≤ 3 (fichado 2026-11-23) · promovida a actual tras revisión",
+      "size": [
+        1662,
+        1239
+      ]
     }
   ],
-  "actual": 1,
+  "actual": 2,
   "ficha": {
-    "nombre_es": "Servilleta oliva con lazo bordó y cubiertos dorados (cenital)",
+    "nombre_es": "Cubierto de cena navideña (plato bordó, servilleta oliva, cubiertos dorados)",
     "categoria": "mesa",
     "significado": [
       "familia",
@@ -64,7 +76,7 @@
       "invitación a la mesa de Navidad"
     ],
     "evitar": "Los platos desaparecieron en el recorte: no usar como «puesto de mesa» completo. Solo cenital; no mezclar con objetos frontales.",
-    "calidad": 2,
-    "notas_calidad": "El recorte borró los dos platos crema (se confundieron con el fondo gris): quedan solo dos medialunas blancas sueltas arriba y abajo de la servilleta, y la servilleta y los cubiertos son dos grupos separados por un hueco. Servilleta, lazo de terciopelo, ramita y cubiertos sí están limpios."
+    "calidad": 4,
+    "notas_calidad": "v2: el plato bordó sobre bajoplato de madera ya no se pierde en el recorte; servilleta y cubiertos forman un solo cubierto. Revisada en hoja comparativa sobre bordó, no al 100 %."
   }
 }

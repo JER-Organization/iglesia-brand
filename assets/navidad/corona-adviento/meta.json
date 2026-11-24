@@ -22,9 +22,21 @@
         1773,
         1329
       ]
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-23",
+      "descripcion": "An Advent wreath of dense dark green fir branches lying flat, seen slightly from above, with four tall cream candles all lit with calm flames, burgundy velvet ribbons and pine cones; compact wreath with tightly packed branches, no sparse needles sticking out against the background.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "nota": "v2 por calidad ≤ 3 (fichado 2026-11-23) · promovida a actual tras revisión",
+      "size": [
+        1445,
+        1226
+      ]
     }
   ],
-  "actual": 1,
+  "actual": 2,
   "ficha": {
     "nombre_es": "Corona de Adviento de pino con cuatro velas crema encendidas y moños bordó",
     "categoria": "simbolo-fe",
@@ -67,7 +79,7 @@
       "culto de Nochebuena"
     ],
     "evitar": "Esconder las ramas de atrás a la izquierda (detrás del título u otro objeto) o hacerla salir por abajo y recortarla: tienen relleno gris claro. Las llamas no deben llevar sombra oscura encima.",
-    "calidad": 3,
-    "notas_calidad": "Las ramas de pino del fondo (atrás a la izquierda y atrás al centro) arrastran relleno gris/blanquecino del fondo entre las agujas: parecen escarchadas y sobre bordó oscuro se ve sucio. Velas, llamas, piñas y moños limpios; agujas del frente con leve fleco claro."
+    "calidad": 4,
+    "notas_calidad": "v2: corona densa y compacta, velas encendidas, sin agujas sueltas grises. Revisada en hoja comparativa sobre bordó, no al 100 %."
   }
 }
