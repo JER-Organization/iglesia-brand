@@ -1,0 +1,70 @@
+{
+  "slug": "navidad/mono-cuadros",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "lazo",
+    "tela"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A large bow made of deep burgundy and dark olive tartan plaid wool ribbon.",
+      "vista": "frontal",
+      "aspect_gen": "1:1",
+      "nota": "versión inicial",
+      "size": [
+        1195,
+        1677
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Moño grande de lana a cuadros escoceses bordó, oliva, crema y mostaza",
+    "categoria": "lazo-cinta",
+    "significado": [
+      "celebracion",
+      "tradicion",
+      "calidez"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "esquina",
+      "apoyo"
+    ],
+    "silueta": "vertical",
+    "anclaje": "flota",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "claro",
+      "oscuro"
+    ],
+    "sombra": "flotante",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "bordo",
+      "oliva",
+      "crema"
+    ],
+    "combina_con": [
+      "navidad/bufanda-lana",
+      "navidad/sueter-tejido",
+      "navidad/regalo-kraft-bordo"
+    ],
+    "usos": [
+      "esquina superior de anuncios navideños",
+      "Navidad en familia",
+      "convivio de jóvenes"
+    ],
+    "evitar": "Las colas están cortadas en el borde inferior: o salen por abajo o se tapan. Fondo bordó le come los cuadros oscuros.",
+    "calidad": 4,
+    "notas_calidad": "Colas cortadas por el borde inferior de la imagen. Algunas pelusas sueltas sobre la tela (creíbles en lana). Bordes limpios; los cuadros incluyen rosa pálido y mostaza no pedidos."
+  }
+}

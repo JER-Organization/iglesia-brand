@@ -1,0 +1,69 @@
+{
+  "slug": "navidad/arbol-tela-plegada",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "arbol",
+    "tela"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A Christmas tree made of strips of fabric folded in tight pleats, alternating deep burgundy cotton and dark olive linen, standing on a small wooden base.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "nota": "versión inicial",
+      "size": [
+        761,
+        1687
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Árbol cónico de tela en espiral bordó y oliva sobre base de tronco",
+    "categoria": "arbol",
+    "significado": [
+      "celebracion",
+      "tradicion"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "protagonista",
+      "apoyo"
+    ],
+    "silueta": "vertical",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "claro",
+      "oscuro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "grande",
+    "color_dominante": [
+      "bordo",
+      "oliva",
+      "madera"
+    ],
+    "combina_con": [
+      "navidad/arbol-fieltro-capas",
+      "navidad/regalos-trio",
+      "texturas/lino-crema"
+    ],
+    "usos": [
+      "programación navideña",
+      "cultos de diciembre",
+      "agenda de Navidad"
+    ],
+    "evitar": "Salió como cono liso envuelto en espiral, no como pliegues en capas. Las franjas bordó se funden con fondo bordó: mejor sobre crema o lino.",
+    "calidad": 4,
+    "notas_calidad": "Borde derecho y ruedo inferior con pequeños dientes de tela deshilachada; el ruedo tiene un filo claro sobre la base. Usable a tamaño medio."
+  }
+}

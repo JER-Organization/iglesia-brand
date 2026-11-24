@@ -1,0 +1,70 @@
+{
+  "slug": "general/corazon-tejido",
+  "tema": "general",
+  "vista": "frontal",
+  "tags": [
+    "corazon",
+    "amor",
+    "familia",
+    "lana"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A plump hand-knitted heart in deep burgundy chunky wool.",
+      "vista": "frontal",
+      "aspect_gen": "1:1",
+      "nota": "versión inicial",
+      "size": [
+        1268,
+        1143
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Corazón de lana tejida bordó",
+    "categoria": "tejido",
+    "significado": [
+      "amor",
+      "familia",
+      "calidez",
+      "hogar"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad"
+    ],
+    "rol": [
+      "protagonista",
+      "apoyo"
+    ],
+    "silueta": "redonda",
+    "anclaje": "flota",
+    "puede_salir_por": [],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "flotante",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "bordo"
+    ],
+    "combina_con": [
+      "general/casita-madera",
+      "navidad/bufanda-lana",
+      "texturas/lino-crema"
+    ],
+    "usos": [
+      "serie Familia",
+      "Mi casa, mi familia",
+      "San Valentín / matrimonios",
+      "agradecimiento"
+    ],
+    "evitar": "Bordó sobre terciopelo o papel bordó desaparece: va sobre crema o lino. Es tierno, no solemne: no para piezas de Santa Cena o duelo.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio con alfa suave; el vello de la lana queda natural sobre fondo oscuro. Motas crema y mostaza en el tejido."
+  }
+}

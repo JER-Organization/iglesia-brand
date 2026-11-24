@@ -1,19 +1,73 @@
 {
   "slug": "navidad/vela-encendida",
   "tema": "navidad",
-  "descripcion": "A thick cream pillar candle, lit, with a calm warm flame and a soft glow, a sprig of olive-green pine at its base.",
   "vista": "frontal",
-  "aspect_gen": "3:4",
   "tags": [
     "vela",
     "luz"
   ],
   "origen": "gemini-3-pro-image (IA)",
-  "cutout": "cutout.png",
-  "size": [
-    780,
-    1271
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A thick cream pillar candle, lit, with a calm warm flame and a soft glow, a sprig of olive-green pine at its base.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "size": [
+        785,
+        1277
+      ],
+      "nota": "versión inicial"
+    }
   ],
-  "aspect": 0.614,
-  "model_cutout": "birefnet-general"
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Vela de pilar crema encendida con ramita de pino",
+    "categoria": "luz",
+    "significado": [
+      "luz",
+      "fe",
+      "esperanza",
+      "adviento"
+    ],
+    "temporada": [
+      "navidad",
+      "adviento",
+      "todo-el-ano"
+    ],
+    "rol": [
+      "protagonista",
+      "apoyo"
+    ],
+    "silueta": "vertical",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "oscuro"
+    ],
+    "sombra": "ninguna",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "crema",
+      "verde-natural",
+      "bordo"
+    ],
+    "combina_con": [
+      "navidad/pesebre-madera",
+      "navidad/estrella-belen-papel",
+      "texturas/terciopelo-bordo"
+    ],
+    "usos": [
+      "culto de Nochebuena",
+      "encendido de Adviento",
+      "culto de oración",
+      "pantalla del culto"
+    ],
+    "evitar": "Crema sobre papel crema se pierde: va sobre fondo oscuro. La llama no trae resplandor: agregar glow en la plantilla si se amplía.",
+    "calidad": 4,
+    "notas_calidad": "Alfa suave: la llama ya tiene borde suave (sin resplandor propio) y la ramita de la base quedó mucho más limpia, con un filo claro tenue en algunas agujas. Cuerpo de la vela limpio."
+  }
 }

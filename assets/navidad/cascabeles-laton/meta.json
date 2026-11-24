@@ -1,20 +1,66 @@
 {
   "slug": "navidad/cascabeles-laton",
   "tema": "navidad",
-  "descripcion": "Three antique brass jingle bells tied together with a thin deep burgundy velvet ribbon bow.",
   "vista": "frontal",
-  "aspect_gen": "1:1",
   "tags": [
     "cascabel",
     "metal",
     "terciopelo"
   ],
   "origen": "gemini-3-pro-image (IA)",
-  "cutout": "cutout.png",
-  "size": [
-    1443,
-    883
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "Three antique brass jingle bells tied together with a thin deep burgundy velvet ribbon bow.",
+      "vista": "frontal",
+      "aspect_gen": "1:1",
+      "size": [
+        1447,
+        886
+      ],
+      "nota": "versión inicial"
+    }
   ],
-  "aspect": 1.634,
-  "model_cutout": "birefnet-general"
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Cascabeles de latón con lazo de terciopelo",
+    "categoria": "lazo-cinta",
+    "significado": [
+      "celebracion",
+      "invitacion"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "apoyo",
+      "colgante"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "flota",
+    "puede_salir_por": [],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "flotante",
+    "escala_real": "chica",
+    "color_dominante": [
+      "laton",
+      "bordo"
+    ],
+    "combina_con": [
+      "navidad/lazo-terciopelo-bordo",
+      "navidad/regalo-kraft-bordo",
+      "texturas/papel-crema"
+    ],
+    "usos": [
+      "recordatorio de evento",
+      "invitación a la cena navideña",
+      "detalle en historias"
+    ],
+    "evitar": "Nunca de protagonista en piezas de culto (es festivo, no de fe). Se ven 2 cascabeles, no 3. El latón oscuro se pierde sobre terciopelo bordó.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio con alfa suave; la pelusa del canto del terciopelo es del material. El tercer cascabel queda casi oculto detrás."
+  }
 }

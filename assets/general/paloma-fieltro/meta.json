@@ -1,0 +1,75 @@
+{
+  "slug": "general/paloma-fieltro",
+  "tema": "general",
+  "vista": "frontal",
+  "tags": [
+    "paloma",
+    "paz",
+    "espiritu",
+    "fe"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A cream wool felt dove with spread wings carrying a tiny olive sprig in its beak.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "nota": "versión inicial",
+      "size": [
+        1095,
+        985
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Paloma de fieltro crema con ramita de olivo",
+    "categoria": "simbolo-fe",
+    "significado": [
+      "paz",
+      "esperanza",
+      "fe"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad",
+      "pascua"
+    ],
+    "rol": [
+      "protagonista",
+      "apoyo",
+      "esquina"
+    ],
+    "silueta": "irregular",
+    "anclaje": "flota",
+    "puede_salir_por": [
+      "izquierda",
+      "arriba"
+    ],
+    "tono_fondo": [
+      "oscuro"
+    ],
+    "sombra": "flotante",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "crema",
+      "oliva"
+    ],
+    "combina_con": [
+      "general/ramita-olivo",
+      "navidad/estrella-belen-papel",
+      "texturas/terciopelo-bordo"
+    ],
+    "usos": [
+      "Paz en Navidad",
+      "Pentecostés / Espíritu Santo",
+      "bautizos",
+      "mensaje de reconciliación"
+    ],
+    "evitar": "Sobre papel crema se funde (es crema sobre crema): usarla en fondo oscuro. Vuela hacia la derecha: colocarla mirando hacia el texto.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio, borde de fieltro con pelusa suave creíble, sin halo gris visible sobre bordó."
+  }
+}

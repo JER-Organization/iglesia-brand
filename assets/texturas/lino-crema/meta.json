@@ -1,0 +1,66 @@
+{
+  "slug": "texturas/lino-crema",
+  "tema": "texturas",
+  "vista": "textura",
+  "tags": [
+    "lino",
+    "crema",
+    "fondo"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "Natural cream linen fabric with fine visible weave, slightly rumpled.",
+      "vista": "textura",
+      "aspect_gen": "4:5",
+      "nota": "versión inicial"
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Lino crema natural con arrugas suaves",
+    "categoria": "textura",
+    "significado": [
+      "hogar",
+      "calidez",
+      "santa-cena"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "rol": [
+      "fondo"
+    ],
+    "silueta": "vertical",
+    "anclaje": "plano",
+    "puede_salir_por": [
+      "arriba",
+      "abajo",
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "ninguna",
+    "escala_real": "grande",
+    "color_dominante": [
+      "crema"
+    ],
+    "combina_con": [
+      "navidad/sueter-tejido",
+      "general/biblia-abierta",
+      "navidad/canasta-mimbre"
+    ],
+    "usos": [
+      "fondo claro de mesa o hogar",
+      "versículos",
+      "cena de familias"
+    ],
+    "evitar": "Las arrugas forman sombras más oscuras en diagonal: no poner texto fino justo encima de un pliegue.",
+    "calidad": 5,
+    "notas_calidad": "Trama fina uniforme, sin texto ni marcas; leves zonas más oscuras por los pliegues."
+  }
+}

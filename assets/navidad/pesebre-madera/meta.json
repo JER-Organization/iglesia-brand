@@ -1,9 +1,7 @@
 {
   "slug": "navidad/pesebre-madera",
   "tema": "navidad",
-  "descripcion": "A minimalist carved nativity scene in pale natural wood: Mary, Joseph and baby Jesus in a small manger, simple smooth faceless figures, soft rounded shapes, nothing else.",
   "vista": "frontal",
-  "aspect_gen": "4:3",
   "tags": [
     "pesebre",
     "madera",
@@ -11,11 +9,66 @@
     "fe"
   ],
   "origen": "gemini-3-pro-image (IA)",
-  "cutout": "cutout.png",
-  "size": [
-    669,
-    913
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A minimalist carved nativity scene in pale natural wood: Mary, Joseph and baby Jesus in a small manger, simple smooth faceless figures, soft rounded shapes, nothing else.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "size": [
+        672,
+        916
+      ],
+      "nota": "versión inicial"
+    }
   ],
-  "aspect": 0.733,
-  "model_cutout": "birefnet-general"
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Pesebre de madera minimalista (María, José y el niño)",
+    "categoria": "simbolo-fe",
+    "significado": [
+      "nacimiento",
+      "fe",
+      "familia",
+      "esperanza"
+    ],
+    "temporada": [
+      "navidad",
+      "adviento"
+    ],
+    "rol": [
+      "protagonista"
+    ],
+    "silueta": "vertical",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "madera",
+      "bordo",
+      "oliva"
+    ],
+    "combina_con": [
+      "navidad/estrella-belen-papel",
+      "navidad/vela-encendida",
+      "texturas/terciopelo-bordo"
+    ],
+    "usos": [
+      "culto de Nochebuena",
+      "prédica de Navidad",
+      "serie «Mi casa, mi familia»",
+      "versículo de Lucas 2"
+    ],
+    "evitar": "Resolución baja (669×913): no estirarlo más allá de ~60% del lienzo. No ponerlo junto a adornos festivos (cascabeles) que le resten peso.",
+    "calidad": 4,
+    "notas_calidad": "Recorte limpio con alfa suave, sin filo claro; el límite es la resolución baja (669×913): pierde nitidez a tamaño grande."
+  }
 }

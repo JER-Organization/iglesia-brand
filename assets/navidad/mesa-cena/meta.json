@@ -1,0 +1,70 @@
+{
+  "slug": "navidad/mesa-cena",
+  "tema": "navidad",
+  "vista": "cenital",
+  "tags": [
+    "mesa",
+    "cena",
+    "familia"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "Flat lay of one place setting of a family Christmas dinner: cream ceramic plate, linen napkin in dark olive tied with a burgundy velvet ribbon, antique gold cutlery, a small pine sprig.",
+      "vista": "cenital",
+      "aspect_gen": "1:1",
+      "nota": "versión inicial",
+      "size": [
+        1137,
+        1003
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Servilleta oliva con lazo bordó y cubiertos dorados (cenital)",
+    "categoria": "mesa",
+    "significado": [
+      "familia",
+      "santa-cena",
+      "comunidad",
+      "celebracion"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "apoyo"
+    ],
+    "silueta": "cuadrada",
+    "anclaje": "plano",
+    "puede_salir_por": [
+      "izquierda",
+      "abajo"
+    ],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "oliva",
+      "dorado",
+      "bordo"
+    ],
+    "combina_con": [
+      "navidad/canasta-mimbre",
+      "navidad/taza-chocolate",
+      "texturas/lino-crema"
+    ],
+    "usos": [
+      "cena de familias",
+      "invitación a la mesa de Navidad"
+    ],
+    "evitar": "Los platos desaparecieron en el recorte: no usar como «puesto de mesa» completo. Solo cenital; no mezclar con objetos frontales.",
+    "calidad": 2,
+    "notas_calidad": "El recorte borró los dos platos crema (se confundieron con el fondo gris): quedan solo dos medialunas blancas sueltas arriba y abajo de la servilleta, y la servilleta y los cubiertos son dos grupos separados por un hueco. Servilleta, lazo de terciopelo, ramita y cubiertos sí están limpios."
+  }
+}

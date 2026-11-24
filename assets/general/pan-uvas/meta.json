@@ -1,0 +1,75 @@
+{
+  "slug": "general/pan-uvas",
+  "tema": "general",
+  "vista": "frontal",
+  "tags": [
+    "pan",
+    "uvas",
+    "santa-cena",
+    "fe"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A round rustic loaf of bread next to a cluster of dark purple grapes on a small linen cloth.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "nota": "versión inicial",
+      "size": [
+        1822,
+        911
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Pan rústico y racimo de uvas sobre paño de lino y bandeja de mimbre",
+    "categoria": "comida",
+    "significado": [
+      "santa-cena",
+      "provision",
+      "comunidad",
+      "gratitud"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "pascua"
+    ],
+    "rol": [
+      "protagonista"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "izquierda",
+      "abajo"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "madera",
+      "crema",
+      "morado"
+    ],
+    "combina_con": [
+      "texturas/lino-crema",
+      "general/ramita-olivo",
+      "navidad/mesa-cena"
+    ],
+    "usos": [
+      "Santa Cena",
+      "acción de gracias",
+      "culto de comunión",
+      "mesa compartida"
+    ],
+    "evitar": "Que salga por la izquierda: la esquina izquierda del paño quedó desenfocada. No usarlo entero en primer plano.",
+    "calidad": 3,
+    "notas_calidad": "La punta izquierda del paño de lino quedó borrosa (desenfoque de profundidad del original), con borde difuso. Pan, uvas y bandeja de mimbre (no pedida) limpios. Las uvas salieron casi negro-azuladas."
+  }
+}

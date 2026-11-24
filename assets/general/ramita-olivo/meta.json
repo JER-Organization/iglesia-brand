@@ -1,0 +1,74 @@
+{
+  "slug": "general/ramita-olivo",
+  "tema": "general",
+  "vista": "frontal",
+  "tags": [
+    "olivo",
+    "paz",
+    "natural"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A small olive branch with silvery green leaves and a few dark olives.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "nota": "versión inicial",
+      "size": [
+        1397,
+        742
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Rama de olivo con aceitunas negras",
+    "categoria": "planta",
+    "significado": [
+      "paz",
+      "provision",
+      "esperanza"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "rol": [
+      "apoyo",
+      "esquina",
+      "linea"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "flota",
+    "puede_salir_por": [
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "flotante",
+    "escala_real": "chica",
+    "color_dominante": [
+      "verde-natural",
+      "oliva",
+      "morado"
+    ],
+    "combina_con": [
+      "general/paloma-fieltro",
+      "general/cruz-madera",
+      "general/biblia-abierta"
+    ],
+    "usos": [
+      "acento de paz",
+      "esquina de versículo",
+      "serie Familia",
+      "acompañar a la paloma"
+    ],
+    "evitar": "No ampliarla mucho: las hojas tienen rayas y manchas claras que de cerca parecen suciedad.",
+    "calidad": 4,
+    "notas_calidad": "Silueta limpia, pero varias hojas traen marcas claras (como cicatrices o mordidas) y un ribete claro fino en el borde; a tamaño de acento no se nota."
+  }
+}

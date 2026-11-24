@@ -1,0 +1,72 @@
+{
+  "slug": "navidad/esfera-vidrio-casita",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "esfera",
+    "vidrio",
+    "casa",
+    "colgante"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A clear glass Christmas bauble with an antique gold cap, containing a tiny cream wooden house with a warmly lit window inside, hanging from a thin cream ribbon going up out of frame.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "nota": "versión inicial",
+      "size": [
+        982,
+        2073
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Esfera de vidrio colgante con casita iluminada dentro",
+    "categoria": "esfera",
+    "significado": [
+      "hogar",
+      "familia",
+      "luz",
+      "calidez"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "colgante",
+      "protagonista"
+    ],
+    "silueta": "vertical",
+    "anclaje": "cuelga",
+    "puede_salir_por": [
+      "arriba"
+    ],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "colgante",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "crema",
+      "blanco",
+      "laton"
+    ],
+    "combina_con": [
+      "general/casita-madera",
+      "navidad/farol-vela",
+      "texturas/papel-crema"
+    ],
+    "usos": [
+      "Mi casa, mi familia",
+      "culto de Nochebuena en familia",
+      "invitación a hogares"
+    ],
+    "evitar": "No usar sobre fondo oscuro: el vidrio salió gris lechoso opaco y se ve como un disco gris. Lleva nieve falsa en la base (no encaja con Navidad en Ecuador): no ampliar la base.",
+    "calidad": 3,
+    "notas_calidad": "El vidrio no es transparente: el gris del fondo quedó horneado dentro de la esfera (alfa 255, RGB ≈ 200,198,196). Sobre papel crema pasa como vidrio esmerilado; sobre bordó se ve sucio. Además trae nieve artificial. Casita, tapa de latón y cinta crema limpias. Cinta sale por arriba."
+  }
+}

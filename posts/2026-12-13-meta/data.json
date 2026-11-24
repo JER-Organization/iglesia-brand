@@ -3,7 +3,7 @@
   "titulo": "Llevamos",
   "titulo2": "68",
   "fecha": "Avance al domingo 13 dic",
-  "fondo": "../../assets/texturas/papel-crema/original.jpg",
+  "fondo": "asset:texturas/papel-crema",
   "css": {
     "--title2-size": "calc(var(--u) * 52)",
     "--head-top": "calc(var(--u) * 3)",
@@ -15,7 +15,7 @@
   },
   "objetos": [
     {
-      "src": "../../assets/navidad/rama-pino-pinas/cutout.png",
+      "src": "asset:navidad/rama-pino-pinas",
       "x": 88,
       "y": 14,
       "w": 40,
@@ -23,7 +23,7 @@
       "capa": "atras"
     },
     {
-      "src": "../../assets/navidad/canasta-mimbre/cutout.png",
+      "src": "asset:navidad/canasta-mimbre",
       "x": 73,
       "y": 49,
       "w": 46,

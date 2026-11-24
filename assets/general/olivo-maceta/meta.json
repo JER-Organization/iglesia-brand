@@ -1,0 +1,70 @@
+{
+  "slug": "general/olivo-maceta",
+  "tema": "general",
+  "vista": "frontal",
+  "tags": [
+    "planta",
+    "crecimiento",
+    "olivo"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A small olive tree in a terracotta pot.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "nota": "versión inicial",
+      "size": [
+        988,
+        1825
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Olivo en maceta de barro con lazo de rafia y arpillera",
+    "categoria": "planta",
+    "significado": [
+      "paz",
+      "crecimiento",
+      "esperanza",
+      "hogar"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "rol": [
+      "protagonista"
+    ],
+    "silueta": "vertical",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "verde-natural",
+      "terracota",
+      "oliva"
+    ],
+    "combina_con": [
+      "general/ramita-olivo",
+      "general/paloma-fieltro",
+      "texturas/lino-crema"
+    ],
+    "usos": [
+      "serie de paz",
+      "crecimiento espiritual",
+      "bienvenida a la casa nueva"
+    ],
+    "evitar": "Sobre fondo oscuro se ven los huecos grises entre las hojas: solo sobre crema y a tamaño medio. Lleva dos etiquetas de madera en blanco (no escribirles nada encima) y un moño de rafia bordó/oliva + terciopelo dorado que no estaba en el pedido.",
+    "calidad": 3,
+    "notas_calidad": "La copa arrastra el gris claro del fondo en los huecos entre hojas y ramas, con halos blanquecinos alrededor de las hojas; sobre bordó se ve sucio. Maceta, lazo y etiquetas limpios. Proponer v2 con copa más compacta y sin adornos."
+  }
+}

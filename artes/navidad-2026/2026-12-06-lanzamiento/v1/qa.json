@@ -1,0 +1,292 @@
+{
+  "feed": {
+    "png": "artes/navidad-2026/2026-12-06-lanzamiento/v1/feed_1080x1350.png",
+    "size": [
+      1080,
+      1350
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Una",
+        "px": 108,
+        "x": 79.90625,
+        "y": 276.53125,
+        "w": 920.1875,
+        "h": 99.359375
+      },
+      {
+        "slot": "titulo2",
+        "texto": "Navidad",
+        "px": 194.4,
+        "x": 72.140625,
+        "y": 375.890625,
+        "w": 927.953125,
+        "h": 159.40625
+      },
+      {
+        "slot": "script",
+        "texto": "más",
+        "px": 205.2,
+        "x": 355.953125,
+        "y": 502.90625,
+        "w": 644.140625,
+        "h": 225.71875
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Personas que este año tienen algo que no tenían",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 761.015625,
+        "w": 515.5625,
+        "h": 89.84375
+      },
+      {
+        "slot": "fecha",
+        "texto": "Del 6 al 27 de diciembre",
+        "px": 32.4,
+        "x": 79.90625,
+        "y": 1127.859375,
+        "w": 572.484375,
+        "h": 35
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/guirnalda-luces/v1/cutout.png",
+        "z": 1,
+        "x": 216.96922302246094,
+        "y": 136.58177185058594,
+        "w": 905.2490234375,
+        "h": 806.83642578125
+      },
+      {
+        "i": 1,
+        "src": "/assets/navidad/estrella-belen-papel/v1/cutout.png",
+        "z": 1,
+        "x": 805.3273315429688,
+        "y": -18.512948989868164,
+        "w": 203.7203369140625,
+        "h": 307.02587890625
+      },
+      {
+        "i": 2,
+        "src": "/assets/general/casita-madera/v1/cutout.png",
+        "z": 3,
+        "x": 539.9921875,
+        "y": 818.03125,
+        "w": 496.796875,
+        "h": 523.9375
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "fecha",
+        "objeto": "general/casita-madera/v1",
+        "pct": 12
+      }
+    ],
+    "zonaSegura": []
+  },
+  "story": {
+    "png": "artes/navidad-2026/2026-12-06-lanzamiento/v1/story_1080x1920.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Una",
+        "px": 108,
+        "x": 79.90625,
+        "y": 536.53125,
+        "w": 920.1875,
+        "h": 99.359375
+      },
+      {
+        "slot": "titulo2",
+        "texto": "Navidad",
+        "px": 194.4,
+        "x": 72.140625,
+        "y": 635.890625,
+        "w": 927.953125,
+        "h": 159.40625
+      },
+      {
+        "slot": "script",
+        "texto": "más",
+        "px": 205.2,
+        "x": 355.953125,
+        "y": 762.90625,
+        "w": 644.140625,
+        "h": 225.71875
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Personas que este año tienen algo que no tenían",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 1021.015625,
+        "w": 515.5625,
+        "h": 89.84375
+      },
+      {
+        "slot": "fecha",
+        "texto": "Del 6 al 27 de diciembre",
+        "px": 32.4,
+        "x": 79.90625,
+        "y": 1337.859375,
+        "w": 572.484375,
+        "h": 35
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/guirnalda-luces/v1/cutout.png",
+        "z": 1,
+        "x": 216.96922302246094,
+        "y": 364.581787109375,
+        "w": 905.2490234375,
+        "h": 806.83642578125
+      },
+      {
+        "i": 1,
+        "src": "/assets/navidad/estrella-belen-papel/v1/cutout.png",
+        "z": 1,
+        "x": 805.3273315429688,
+        "y": 38.4870491027832,
+        "w": 203.7203369140625,
+        "h": 307.02587890625
+      },
+      {
+        "i": 2,
+        "src": "/assets/general/casita-madera/v1/cutout.png",
+        "z": 3,
+        "x": 539.9921875,
+        "y": 1274.03125,
+        "w": 496.796875,
+        "h": 523.9375
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "fecha",
+        "objeto": "general/casita-madera/v1",
+        "pct": 2
+      }
+    ],
+    "zonaSegura": []
+  },
+  "screen": {
+    "png": "artes/navidad-2026/2026-12-06-lanzamiento/v1/screen_1920x1080.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Una",
+        "px": 108,
+        "x": 79.90625,
+        "y": 276.53125,
+        "w": 1760.1875,
+        "h": 99.359375
+      },
+      {
+        "slot": "titulo2",
+        "texto": "Navidad",
+        "px": 194.4,
+        "x": 72.140625,
+        "y": 375.890625,
+        "w": 1767.953125,
+        "h": 159.40625
+      },
+      {
+        "slot": "script",
+        "texto": "más",
+        "px": 205.2,
+        "x": 607.953125,
+        "y": 502.90625,
+        "w": 1232.140625,
+        "h": 225.71875
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Personas que este año tienen algo que no tenían",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 761.015625,
+        "w": 515.5625,
+        "h": 89.84375
+      },
+      {
+        "slot": "fecha",
+        "texto": "Del 6 al 27 de diciembre",
+        "px": 32.4,
+        "x": 79.90625,
+        "y": 857.859375,
+        "w": 572.484375,
+        "h": 35
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/guirnalda-luces/v1/cutout.png",
+        "z": 1,
+        "x": 385.7223815917969,
+        "y": -285.19537353515625,
+        "w": 1609.33642578125,
+        "h": 1434.390869140625
+      },
+      {
+        "i": 1,
+        "src": "/assets/navidad/estrella-belen-papel/v1/cutout.png",
+        "z": 1,
+        "x": 1431.7109375,
+        "y": -164.9171600341797,
+        "w": 362.171875,
+        "h": 545.8343505859375
+      },
+      {
+        "i": 2,
+        "src": "/assets/general/casita-madera/v1/cutout.png",
+        "z": 3,
+        "x": 960,
+        "y": 398.28125,
+        "w": 883.1875,
+        "h": 931.4375
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "titulo2",
+        "objeto": "general/casita-madera/v1",
+        "pct": 17
+      },
+      {
+        "slot": "script",
+        "objeto": "general/casita-madera/v1",
+        "pct": 50
+      }
+    ],
+    "zonaSegura": []
+  }
+}

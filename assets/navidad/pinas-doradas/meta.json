@@ -1,0 +1,72 @@
+{
+  "slug": "navidad/pinas-doradas",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "pino",
+    "natural"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A cluster of three natural pine cones, one of them painted antique gold.",
+      "vista": "frontal",
+      "aspect_gen": "1:1",
+      "nota": "versión inicial",
+      "size": [
+        1265,
+        918
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Tres piñas naturales, una pintada de dorado",
+    "categoria": "naturaleza",
+    "significado": [
+      "tradicion",
+      "celebracion",
+      "calidez"
+    ],
+    "temporada": [
+      "navidad",
+      "adviento"
+    ],
+    "rol": [
+      "apoyo",
+      "esquina"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo",
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "chica",
+    "color_dominante": [
+      "madera",
+      "dorado"
+    ],
+    "combina_con": [
+      "navidad/farol-vela",
+      "navidad/rama-pino-pinas",
+      "navidad/vela-encendida"
+    ],
+    "usos": [
+      "acento en esquina inferior",
+      "base de composición con vela o farol",
+      "Adviento"
+    ],
+    "evitar": "Son pequeñas en la realidad: no ponerlas más grandes que un farol o un árbol en la misma escena.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio, escamas bien definidas, sin halo gris."
+  }
+}

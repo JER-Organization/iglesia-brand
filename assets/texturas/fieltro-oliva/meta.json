@@ -1,0 +1,67 @@
+{
+  "slug": "texturas/fieltro-oliva",
+  "tema": "texturas",
+  "vista": "textura",
+  "tags": [
+    "fieltro",
+    "oliva",
+    "fondo"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "Dark olive green wool felt fabric (#3C412D) with soft fuzzy fibers.",
+      "vista": "textura",
+      "aspect_gen": "4:5",
+      "nota": "versión inicial"
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Fieltro de lana verde oliva",
+    "categoria": "textura",
+    "significado": [
+      "calidez",
+      "hogar"
+    ],
+    "temporada": [
+      "navidad",
+      "adviento",
+      "todo-el-ano"
+    ],
+    "rol": [
+      "fondo"
+    ],
+    "silueta": "vertical",
+    "anclaje": "plano",
+    "puede_salir_por": [
+      "arriba",
+      "abajo",
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "oscuro"
+    ],
+    "sombra": "ninguna",
+    "escala_real": "grande",
+    "color_dominante": [
+      "oliva"
+    ],
+    "combina_con": [
+      "navidad/estrella-paja",
+      "navidad/sobre-lacre",
+      "general/papel-rasgado-bordo"
+    ],
+    "usos": [
+      "fondo de anuncios de Adviento",
+      "versículo en crema",
+      "serie Familia"
+    ],
+    "evitar": "Objetos oliva (árboles, bufanda) se empastan encima. Texto solo en crema o dorado.",
+    "calidad": 5,
+    "notas_calidad": "Textura uniforme de fibras sueltas sin viñeta fuerte ni costuras; sin marcas ni texto."
+  }
+}

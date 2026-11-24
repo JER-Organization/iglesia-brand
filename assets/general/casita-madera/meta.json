@@ -1,0 +1,73 @@
+{
+  "slug": "general/casita-madera",
+  "tema": "general",
+  "vista": "frontal",
+  "tags": [
+    "casa",
+    "familia",
+    "hogar"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A small wooden house figurine in cream painted wood with a dark burgundy roof and one warmly lit window.",
+      "vista": "frontal",
+      "aspect_gen": "1:1",
+      "nota": "versión inicial",
+      "size": [
+        1208,
+        1274
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Casita de madera crema con techo bordó y ventana encendida",
+    "categoria": "hogar",
+    "significado": [
+      "hogar",
+      "familia",
+      "calidez"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad"
+    ],
+    "rol": [
+      "protagonista",
+      "apoyo"
+    ],
+    "silueta": "vertical",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "crema",
+      "bordo",
+      "naranja"
+    ],
+    "combina_con": [
+      "general/llave-antigua",
+      "navidad/vela-encendida",
+      "texturas/terciopelo-bordo"
+    ],
+    "usos": [
+      "serie Mi casa, mi familia",
+      "bienvenida a nuevos",
+      "Navidad en familia",
+      "grupos en casas"
+    ],
+    "evitar": "La ventana encendida es el punto focal: no taparla con texto ni con otro objeto. Vista de tres cuartos: no ponerla junto a objetos cenitales.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio en techo y paredes; madera pintada con desgaste creíble."
+  }
+}

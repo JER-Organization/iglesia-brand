@@ -1,0 +1,71 @@
+{
+  "slug": "navidad/arbol-papel-rasgado",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "arbol",
+    "papel"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A Christmas tree made of several layers of torn dark olive-green paper with rough fibrous torn edges, stacked like a layered paper cutout standing upright, slight shadows between layers.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "nota": "versión inicial",
+      "size": [
+        923,
+        1513
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Árbol de capas de papel rasgado oliva y bordó",
+    "categoria": "arbol",
+    "significado": [
+      "celebracion",
+      "tradicion",
+      "calidez"
+    ],
+    "temporada": [
+      "navidad",
+      "adviento"
+    ],
+    "rol": [
+      "protagonista",
+      "apoyo"
+    ],
+    "silueta": "vertical",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "claro",
+      "oscuro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "grande",
+    "color_dominante": [
+      "oliva",
+      "bordo",
+      "crema"
+    ],
+    "combina_con": [
+      "general/papel-rasgado-bordo",
+      "navidad/estrella-belen-papel",
+      "texturas/papel-crema"
+    ],
+    "usos": [
+      "portada de campaña navideña",
+      "programa de Navidad",
+      "cuenta regresiva"
+    ],
+    "evitar": "Tiene capas bordó, crema y dorado, y adornos de mimbre y bayas secas que no pidió el prompt: no es un árbol solo oliva. Sobre bordó las capas bordó se pierden.",
+    "calidad": 4,
+    "notas_calidad": "Recorte limpio con alfa suave; filos claros del rasgado propios del papel. Alguna punta fina con leve contaminación del fondo; base apenas visible."
+  }
+}

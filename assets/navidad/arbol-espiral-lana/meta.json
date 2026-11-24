@@ -1,20 +1,69 @@
 {
   "slug": "navidad/arbol-espiral-lana",
   "tema": "navidad",
-  "descripcion": "A Christmas tree formed by a thick tube of dark olive-green chunky knitted wool coiled upward in a spiral, narrowing to a point, no ornaments.",
   "vista": "frontal",
-  "aspect_gen": "3:4",
   "tags": [
     "arbol",
     "lana",
     "espiral"
   ],
   "origen": "gemini-3-pro-image (IA)",
-  "cutout": "cutout.png",
-  "size": [
-    873,
-    1607
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A Christmas tree formed by a thick tube of dark olive-green chunky knitted wool coiled upward in a spiral, narrowing to a point, no ornaments.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "size": [
+        878,
+        1611
+      ],
+      "nota": "versión inicial"
+    }
   ],
-  "aspect": 0.543,
-  "model_cutout": "birefnet-general"
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Árbol de lana tejida en espiral",
+    "categoria": "arbol",
+    "significado": [
+      "calidez",
+      "hogar",
+      "tradicion"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "protagonista",
+      "esquina"
+    ],
+    "silueta": "vertical",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo",
+      "izquierda"
+    ],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "grande",
+    "color_dominante": [
+      "oliva"
+    ],
+    "combina_con": [
+      "navidad/estrella-tejida-dorada",
+      "navidad/arbol-lana-bordo-oliva",
+      "texturas/papel-crema"
+    ],
+    "usos": [
+      "serie Familia",
+      "anuncio de cultos de diciembre",
+      "portada de Adviento"
+    ],
+    "evitar": "Oliva oscuro sobre terciopelo bordó se empasta: va sobre crema. La espiral sin adornos se lee como resorte si sale muy chica: usarlo grande.",
+    "calidad": 4,
+    "notas_calidad": "Alfa suave; desapareció el borde duro, pero bajo cada vuelta de la espiral queda un filo claro tenue del fondo gris, visible solo sobre oscuro y ampliado."
+  }
 }

@@ -1,13 +1,69 @@
 {
   "slug": "texturas/terciopelo-bordo",
   "tema": "texturas",
-  "descripcion": "Close-up of deep burgundy crushed velvet fabric (#67171A) with soft natural folds and sheen.",
   "vista": "textura",
-  "aspect_gen": "4:5",
   "tags": [
     "terciopelo",
     "bordo",
     "fondo"
   ],
-  "origen": "gemini-3-pro-image (IA)"
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "Close-up of deep burgundy crushed velvet fabric (#67171A) with soft natural folds and sheen.",
+      "vista": "textura",
+      "aspect_gen": "4:5",
+      "size": null,
+      "nota": "versión inicial"
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Terciopelo bordó arrugado",
+    "categoria": "textura",
+    "significado": [
+      "celebracion",
+      "calidez",
+      "tradicion"
+    ],
+    "temporada": [
+      "navidad",
+      "adviento"
+    ],
+    "rol": [
+      "fondo"
+    ],
+    "silueta": "cuadrada",
+    "anclaje": "plano",
+    "puede_salir_por": [
+      "arriba",
+      "abajo",
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "oscuro"
+    ],
+    "sombra": "ninguna",
+    "escala_real": "grande",
+    "color_dominante": [
+      "bordo"
+    ],
+    "combina_con": [
+      "navidad/estrella-belen-papel",
+      "navidad/vela-encendida",
+      "navidad/pesebre-madera"
+    ],
+    "usos": [
+      "culto de Nochebuena",
+      "portada de Adviento",
+      "pantalla del culto",
+      "serie de prédicas de Navidad"
+    ],
+    "evitar": "El remolino central compite con el texto: poner el título sobre una zona calma o una banda. Objetos bordó (lazo, cinta, esfera) desaparecen encima.",
+    "calidad": 5,
+    "notas_calidad": "Textura nítida con brillo creíble; remolino fuerte en el centro. 1856×2304, sin marcas."
+  }
 }

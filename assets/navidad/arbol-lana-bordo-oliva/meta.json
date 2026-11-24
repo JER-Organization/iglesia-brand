@@ -1,19 +1,67 @@
 {
   "slug": "navidad/arbol-lana-bordo-oliva",
   "tema": "navidad",
-  "descripcion": "A cone-shaped Christmas tree made of three tiers of chunky hand-knitted wool, like stacked knitted skirts, alternating deep burgundy and dark olive green tiers, no ornaments, no star.",
   "vista": "frontal",
-  "aspect_gen": "3:4",
   "tags": [
     "arbol",
     "lana"
   ],
   "origen": "gemini-3-pro-image (IA)",
-  "cutout": "cutout.png",
-  "size": [
-    1135,
-    1752
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A cone-shaped Christmas tree made of three tiers of chunky hand-knitted wool, like stacked knitted skirts, alternating deep burgundy and dark olive green tiers, no ornaments, no star.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "size": [
+        1141,
+        1757
+      ],
+      "nota": "versión inicial"
+    }
   ],
-  "aspect": 0.648,
-  "model_cutout": "birefnet-general"
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Árbol de lana tejida bordó y oliva",
+    "categoria": "arbol",
+    "significado": [
+      "calidez",
+      "hogar",
+      "familia"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "protagonista"
+    ],
+    "silueta": "vertical",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "grande",
+    "color_dominante": [
+      "bordo",
+      "oliva"
+    ],
+    "combina_con": [
+      "navidad/estrella-tejida-dorada",
+      "navidad/regalo-kraft-bordo",
+      "texturas/papel-crema"
+    ],
+    "usos": [
+      "serie Familia",
+      "campaña «Una Navidad más»",
+      "culto de Nochebuena (invitación)"
+    ],
+    "evitar": "Parece un gorro de lana apilado si va solo y sin contexto: acompañarlo con estrella o regalo. Sobre terciopelo bordó el tramo bordó desaparece.",
+    "calidad": 4,
+    "notas_calidad": "Alfa suave, el vello de la lana se ve natural; en los rebordes de los conos queda un velo grisáceo tenue que asoma sobre fondo oscuro a tamaño grande."
+  }
 }

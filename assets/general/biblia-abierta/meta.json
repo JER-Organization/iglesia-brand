@@ -1,0 +1,74 @@
+{
+  "slug": "general/biblia-abierta",
+  "tema": "general",
+  "vista": "frontal",
+  "tags": [
+    "biblia",
+    "fe",
+    "palabra"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "An old open Bible with soft cream pages gently curved, worn dark burgundy leather cover, a thin ribbon bookmark. The pages show only soft blurred lines, no readable text.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "nota": "versión inicial",
+      "size": [
+        2152,
+        735
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Biblia antigua abierta con cinta marcapáginas",
+    "categoria": "simbolo-fe",
+    "significado": [
+      "palabra",
+      "fe",
+      "tradicion"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "rol": [
+      "protagonista",
+      "apoyo"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo",
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "crema",
+      "kraft",
+      "bordo"
+    ],
+    "combina_con": [
+      "general/cruz-madera",
+      "navidad/vela-encendida",
+      "general/ramita-olivo"
+    ],
+    "usos": [
+      "serie de prédica",
+      "versículo de la semana",
+      "culto dominical",
+      "estudio bíblico"
+    ],
+    "evitar": "Las páginas tienen falso texto borroso y una franja de encabezado: no ampliarla tanto que parezca que se puede leer, ni poner texto encima de las páginas.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio; tapa bordó muy oscura, casi marrón. Cinta marcapáginas oliva cuelga bajo el lomo. Muy apaisada (≈3:1)."
+  }
+}

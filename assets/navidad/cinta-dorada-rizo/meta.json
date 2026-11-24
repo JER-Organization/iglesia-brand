@@ -1,0 +1,73 @@
+{
+  "slug": "navidad/cinta-dorada-rizo",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "cinta",
+    "linea",
+    "dorado"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A long antique-gold satin ribbon curling in loose spirals, floating.",
+      "vista": "frontal",
+      "aspect_gen": "16:9",
+      "nota": "versión inicial",
+      "size": [
+        1660,
+        871
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Cinta de raso dorada en espiral con filetes bordó y oliva",
+    "categoria": "lazo-cinta",
+    "significado": [
+      "celebracion",
+      "generosidad"
+    ],
+    "temporada": [
+      "navidad",
+      "aniversario"
+    ],
+    "rol": [
+      "linea",
+      "apoyo"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "flota",
+    "puede_salir_por": [
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "flotante",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "dorado",
+      "bordo",
+      "oliva"
+    ],
+    "combina_con": [
+      "navidad/lazo-terciopelo-bordo",
+      "navidad/regalo-kraft-bordo",
+      "navidad/cinta-terciopelo-ondulante"
+    ],
+    "usos": [
+      "subrayar un título",
+      "cruzar la pieza en diagonal",
+      "Nochebuena",
+      "aniversario"
+    ],
+    "evitar": "No es lisa: tiene filetes bordó, crema y oliva en los bordes. Va en diagonal; no forzarla a horizontal.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio, raso creíble. Diagonal de abajo-izquierda a arriba-derecha."
+  }
+}

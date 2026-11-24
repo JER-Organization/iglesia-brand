@@ -1,11 +1,4 @@
 {
-  "cutout": "cutout.png",
-  "size": [
-    959,
-    1989
-  ],
-  "aspect": 0.482,
-  "model_cutout": "birefnet-general",
   "objeto": "esfera",
   "material": "terciopelo",
   "color": "bordó",
@@ -16,11 +9,68 @@
   "uso": "prueba (piloto F5)",
   "slug": "navidad/esfera-terciopelo-bordo",
   "tema": "navidad",
-  "descripcion": "A Christmas bauble fully covered in deep burgundy velvet with an antique gold metal cap, hanging from a thin cream satin ribbon that goes up",
   "tags": [
     "esfera",
     "terciopelo",
     "colgante"
   ],
-  "origen": "gemini-3-pro-image (IA)"
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A Christmas bauble fully covered in deep burgundy velvet with an antique gold metal cap, hanging from a thin cream satin ribbon that goes up",
+      "vista": "frontal",
+      "aspect_gen": null,
+      "size": [
+        961,
+        1991
+      ],
+      "nota": "versión inicial"
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Esfera de terciopelo bordó colgante",
+    "categoria": "esfera",
+    "significado": [
+      "celebracion",
+      "tradicion"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "colgante",
+      "apoyo"
+    ],
+    "silueta": "vertical",
+    "anclaje": "cuelga",
+    "puede_salir_por": [
+      "arriba"
+    ],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "colgante",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "bordo",
+      "crema",
+      "dorado"
+    ],
+    "combina_con": [
+      "navidad/estrella-belen-papel",
+      "navidad/lazo-terciopelo-bordo",
+      "texturas/papel-crema"
+    ],
+    "usos": [
+      "agenda de cultos de diciembre",
+      "historias de cuenta regresiva",
+      "portada de Adviento"
+    ],
+    "evitar": "La cinta toca el borde superior: siempre debe salir por arriba, nunca flotando a media altura.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio con alfa suave; la cinta crema llega al borde superior a propósito."
+  }
 }

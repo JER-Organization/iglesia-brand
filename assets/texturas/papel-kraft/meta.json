@@ -1,0 +1,67 @@
+{
+  "slug": "texturas/papel-kraft",
+  "tema": "texturas",
+  "vista": "textura",
+  "tags": [
+    "kraft",
+    "papel",
+    "fondo"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "Plain brown kraft paper with subtle fibers and faint creases.",
+      "vista": "textura",
+      "aspect_gen": "4:5",
+      "nota": "versión inicial"
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Papel kraft liso con fibras y arrugas suaves",
+    "categoria": "textura",
+    "significado": [
+      "calidez",
+      "tradicion",
+      "hogar"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad"
+    ],
+    "rol": [
+      "fondo"
+    ],
+    "silueta": "vertical",
+    "anclaje": "plano",
+    "puede_salir_por": [
+      "arriba",
+      "abajo",
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "ninguna",
+    "escala_real": "grande",
+    "color_dominante": [
+      "kraft"
+    ],
+    "combina_con": [
+      "navidad/regalos-trio",
+      "navidad/galleta-estrella",
+      "navidad/sobre-lacre"
+    ],
+    "usos": [
+      "fondo de anuncios cálidos",
+      "serie Mi casa, mi familia",
+      "programación navideña"
+    ],
+    "evitar": "Contraste medio: texto en bordó oscuro o crema sobre pastilla, nunca dorado ni oliva claro encima. Objetos kraft encima se pierden.",
+    "calidad": 5,
+    "notas_calidad": "Textura pareja, con manchas tonales suaves y arrugas leves; sin marcas ni texto."
+  }
+}

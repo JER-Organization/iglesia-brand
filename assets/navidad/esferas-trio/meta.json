@@ -1,0 +1,70 @@
+{
+  "slug": "navidad/esferas-trio",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "esfera",
+    "colgante",
+    "terciopelo"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "Three Christmas baubles hanging at different heights from thin cream ribbons going up out of frame: one deep burgundy velvet, one dark olive velvet, one brushed antique gold.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "nota": "versión inicial",
+      "size": [
+        1338,
+        1805
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Tres esferas colgantes: terciopelo bordó, terciopelo oliva y dorado cepillado",
+    "categoria": "esfera",
+    "significado": [
+      "celebracion",
+      "tradicion"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "colgante"
+    ],
+    "silueta": "vertical",
+    "anclaje": "cuelga",
+    "puede_salir_por": [
+      "arriba"
+    ],
+    "tono_fondo": [
+      "claro",
+      "oscuro"
+    ],
+    "sombra": "colgante",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "bordo",
+      "oliva",
+      "dorado",
+      "crema"
+    ],
+    "combina_con": [
+      "navidad/esfera-terciopelo-bordo",
+      "navidad/cinta-dorada-rizo",
+      "texturas/lino-crema"
+    ],
+    "usos": [
+      "portadas de programación navideña",
+      "anuncios de diciembre",
+      "historias de cuenta regresiva"
+    ],
+    "evitar": "Las cintas están cortadas arriba: siempre que entren desde el borde superior.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio; cintas crema rectas y bordes de las esferas nítidos."
+  }
+}

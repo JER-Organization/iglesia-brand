@@ -1,0 +1,71 @@
+{
+  "slug": "navidad/corona-puerta",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "corona",
+    "pino",
+    "terciopelo"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A round Christmas door wreath of dense fresh pine with a large deep burgundy velvet bow at the bottom and a few small pine cones.",
+      "vista": "frontal",
+      "aspect_gen": "1:1",
+      "nota": "versión inicial",
+      "size": [
+        1459,
+        1651
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Corona de pino con lazo de terciopelo bordó y piñas",
+    "categoria": "naturaleza",
+    "significado": [
+      "invitacion",
+      "hogar",
+      "celebracion"
+    ],
+    "temporada": [
+      "navidad",
+      "adviento"
+    ],
+    "rol": [
+      "protagonista",
+      "colgante"
+    ],
+    "silueta": "redonda",
+    "anclaje": "cuelga",
+    "puede_salir_por": [
+      "arriba"
+    ],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "colgante",
+    "escala_real": "grande",
+    "color_dominante": [
+      "verde-natural",
+      "bordo",
+      "madera"
+    ],
+    "combina_con": [
+      "navidad/lazo-terciopelo-bordo",
+      "navidad/rama-pino-pinas",
+      "general/llave-antigua"
+    ],
+    "usos": [
+      "invitación a casa",
+      "Mi casa, mi familia",
+      "bienvenida a los cultos de Navidad"
+    ],
+    "evitar": "No es la corona de Adviento (sin velas): no usarla para encendido de velas. Sobre fondo oscuro se nota el halo claro de las puntas: va sobre crema.",
+    "calidad": 3,
+    "notas_calidad": "Las puntas de las agujas en todo el contorno traen un halo blanquecino del fondo gris; sobre bordó se ve como un aura. Lazo y piñas limpios. Proponer v2 con borde más denso y compacto."
+  }
+}

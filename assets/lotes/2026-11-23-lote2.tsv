@@ -1,0 +1,35 @@
+navidad/arbol-fieltro-capas	A Christmas tree built from stacked layers of thick dark olive-green wool felt cut into scalloped tiers, small burgundy felt pompoms between layers, simple wooden trunk.	3:4	frontal	arbol,fieltro
+navidad/arbol-tela-plegada	A Christmas tree made of strips of fabric folded in tight pleats, alternating deep burgundy cotton and dark olive linen, standing on a small wooden base.	3:4	frontal	arbol,tela
+navidad/arbol-papel-rasgado	A Christmas tree made of several layers of torn dark olive-green paper with rough fibrous torn edges, stacked like a layered paper cutout standing upright, slight shadows between layers.	3:4	frontal	arbol,papel
+navidad/arbol-regalos-apilados	A tall stack of gift boxes of decreasing size forming the silhouette of a Christmas tree, wrapped in burgundy, olive green and cream paper, with thin antique-gold ribbons, a small gold star box on top.	3:4	frontal	arbol,regalo
+navidad/corona-adviento	An Advent wreath of fresh pine branches lying on its side with four tall cream candles standing in it, all four lit with calm flames, a few burgundy velvet ribbons and pine cones.	4:3	frontal	adviento,vela,corona,fe,luz
+navidad/corona-puerta	A round Christmas door wreath of dense fresh pine with a large deep burgundy velvet bow at the bottom and a few small pine cones.	1:1	frontal	corona,pino,terciopelo
+navidad/esfera-vidrio-casita	A clear glass Christmas bauble with an antique gold cap, containing a tiny cream wooden house with a warmly lit window inside, hanging from a thin cream ribbon going up out of frame.	3:4	frontal	esfera,vidrio,casa,colgante
+navidad/esferas-trio	Three Christmas baubles hanging at different heights from thin cream ribbons going up out of frame: one deep burgundy velvet, one dark olive velvet, one brushed antique gold.	3:4	frontal	esfera,colgante,terciopelo
+navidad/galleta-estrella	A thick gingerbread cookie shaped like a five-pointed star decorated with fine cream royal icing lines and dots.	1:1	frontal	galleta,estrella,comida
+navidad/taza-chocolate	A handmade cream ceramic mug full of hot chocolate with a little foam, a cinnamon stick and a small pine sprig beside it.	1:1	frontal	taza,bebida,comunidad
+navidad/mesa-cena	Flat lay of one place setting of a family Christmas dinner: cream ceramic plate, linen napkin in dark olive tied with a burgundy velvet ribbon, antique gold cutlery, a small pine sprig.	1:1	cenital	mesa,cena,familia
+navidad/panettone-kraft	A tall panettone wrapped in plain brown kraft paper tied with a deep burgundy velvet ribbon, no labels.	3:4	frontal	pan,comida,regalo
+navidad/sobre-lacre	A cream textured paper envelope sealed with a deep burgundy wax seal, a small pine sprig tucked under it.	4:3	frontal	sobre,invitacion,carta
+navidad/guirnalda-luces	A loose curving strand of warm white fairy lights on thin brass wire, glowing softly.	16:9	cenital	luces,luz,linea
+navidad/farol-vela	An antique brass lantern with glass panes and a lit cream candle inside glowing warmly.	3:4	frontal	farol,vela,luz
+navidad/pinas-doradas	A cluster of three natural pine cones, one of them painted antique gold.	1:1	frontal	pino,natural
+navidad/estrella-paja	A traditional woven straw star ornament with eight points tied with thin burgundy thread.	1:1	frontal	estrella,paja,tradicion
+navidad/regalos-trio	Three small gift boxes grouped together, wrapped in kraft paper, deep burgundy paper and dark olive paper, with thin antique-gold and cream ribbons.	4:3	frontal	regalo
+navidad/sueter-tejido	A neatly folded chunky hand-knitted wool sweater in deep burgundy with a simple dark olive and cream geometric Christmas tree pattern.	1:1	frontal	tejido,lana,ropa
+navidad/bufanda-lana	A chunky knitted wool scarf in dark olive green with cream fringe, loosely draped in an S shape.	4:3	frontal	tejido,lana
+navidad/cinta-dorada-rizo	A long antique-gold satin ribbon curling in loose spirals, floating.	16:9	frontal	cinta,linea,dorado
+navidad/mono-cuadros	A large bow made of deep burgundy and dark olive tartan plaid wool ribbon.	1:1	frontal	lazo,tela
+general/biblia-abierta	An old open Bible with soft cream pages gently curved, worn dark burgundy leather cover, a thin ribbon bookmark. The pages show only soft blurred lines, no readable text.	4:3	frontal	biblia,fe,palabra
+general/cruz-madera	A simple handmade cross of pale natural wood with visible grain, standing upright.	3:4	frontal	cruz,fe,madera
+general/casita-madera	A small wooden house figurine in cream painted wood with a dark burgundy roof and one warmly lit window.	1:1	frontal	casa,familia,hogar
+general/llave-antigua	An antique brass key with a deep burgundy velvet ribbon tied to its bow.	4:3	frontal	llave,casa,bienvenida
+general/pan-uvas	A round rustic loaf of bread next to a cluster of dark purple grapes on a small linen cloth.	4:3	frontal	pan,uvas,santa-cena,fe
+general/ramita-olivo	A small olive branch with silvery green leaves and a few dark olives.	4:3	frontal	olivo,paz,natural
+general/paloma-fieltro	A cream wool felt dove with spread wings carrying a tiny olive sprig in its beak.	4:3	frontal	paloma,paz,espiritu,fe
+general/corazon-tejido	A plump hand-knitted heart in deep burgundy chunky wool.	1:1	frontal	corazon,amor,familia,lana
+general/olivo-maceta	A small olive tree in a terracotta pot.	3:4	frontal	planta,crecimiento,olivo
+general/papel-rasgado-bordo	A horizontal strip of deep burgundy paper with rough fibrous torn edges on top and bottom.	16:9	frontal	papel,banda,rasgado
+texturas/fieltro-oliva	Dark olive green wool felt fabric (#3C412D) with soft fuzzy fibers.	4:5	textura	fieltro,oliva,fondo
+texturas/lino-crema	Natural cream linen fabric with fine visible weave, slightly rumpled.	4:5	textura	lino,crema,fondo
+texturas/papel-kraft	Plain brown kraft paper with subtle fibers and faint creases.	4:5	textura	kraft,papel,fondo

@@ -1,0 +1,132 @@
+{
+  "feed": {
+    "png": "artes/navidad-2026/2026-12-25-agradecimiento/v1/feed_1080x1350.png",
+    "size": [
+      1080,
+      1350
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo2",
+        "texto": "Gracias",
+        "px": 205.2,
+        "x": 71.703125,
+        "y": 511.90625,
+        "w": 928.390625,
+        "h": 168.265625
+      },
+      {
+        "slot": "script2",
+        "texto": "Feliz Navidad",
+        "px": 162,
+        "x": 79.90625,
+        "y": 883.421875,
+        "w": 920.1875,
+        "h": 178.1875
+      },
+      {
+        "slot": "subtitulo2",
+        "texto": "Por hacer posible una Navidad más",
+        "px": 38.88,
+        "x": 79.90625,
+        "y": 1085.359375,
+        "w": 580.171875,
+        "h": 101.0625
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/estrella-paja/v1/cutout.png",
+        "z": 1,
+        "x": 95.6893310546875,
+        "y": 17.911911010742188,
+        "w": 197.402587890625,
+        "h": 261.1761474609375
+      },
+      {
+        "i": 1,
+        "src": "/assets/general/corazon-tejido/v1/cutout.png",
+        "z": 3,
+        "x": 345.309326171875,
+        "y": 294.6040954589844,
+        "w": 389.38134765625,
+        "h": 355.7918395996094
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "titulo2",
+        "objeto": "general/corazon-tejido/v1",
+        "pct": 15
+      }
+    ],
+    "zonaSegura": []
+  },
+  "story": {
+    "png": "artes/navidad-2026/2026-12-25-agradecimiento/v1/story_1080x1920.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo2",
+        "texto": "Gracias",
+        "px": 205.2,
+        "x": 71.703125,
+        "y": 1009.5,
+        "w": 928.390625,
+        "h": 168.265625
+      },
+      {
+        "slot": "script2",
+        "texto": "Feliz Navidad",
+        "px": 162,
+        "x": 79.90625,
+        "y": 1177.765625,
+        "w": 920.1875,
+        "h": 178.1875
+      },
+      {
+        "slot": "subtitulo2",
+        "texto": "Por hacer posible una Navidad más",
+        "px": 38.88,
+        "x": 79.90625,
+        "y": 1379.703125,
+        "w": 580.171875,
+        "h": 101.0625
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/estrella-paja/v1/cutout.png",
+        "z": 1,
+        "x": 104.96446990966797,
+        "y": 198.68731689453125,
+        "w": 222.071044921875,
+        "h": 293.8128662109375
+      },
+      {
+        "i": 1,
+        "src": "/assets/general/corazon-tejido/v1/cutout.png",
+        "z": 3,
+        "x": 299.4947509765625,
+        "y": 490.6305847167969,
+        "w": 481.010498046875,
+        "h": 439.5201110839844
+      }
+    ],
+    "tapado": [],
+    "zonaSegura": []
+  }
+}

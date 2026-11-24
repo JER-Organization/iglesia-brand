@@ -1,0 +1,73 @@
+{
+  "slug": "navidad/farol-vela",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "farol",
+    "vela",
+    "luz"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "An antique brass lantern with glass panes and a lit cream candle inside glowing warmly.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "nota": "versión inicial",
+      "size": [
+        720,
+        1455
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Farol de latón antiguo con vela encendida",
+    "categoria": "luz",
+    "significado": [
+      "luz",
+      "esperanza",
+      "adviento",
+      "calidez"
+    ],
+    "temporada": [
+      "navidad",
+      "adviento"
+    ],
+    "rol": [
+      "protagonista",
+      "apoyo"
+    ],
+    "silueta": "vertical",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "laton",
+      "crema"
+    ],
+    "combina_con": [
+      "navidad/vela-encendida",
+      "navidad/pinas-doradas",
+      "texturas/terciopelo-bordo"
+    ],
+    "usos": [
+      "culto de velas",
+      "Adviento",
+      "«Él es la luz»",
+      "Nochebuena"
+    ],
+    "evitar": "No poner texto detrás de los vidrios: son opacos (gris claro), no dejan ver lo de atrás.",
+    "calidad": 4,
+    "notas_calidad": "Contorno limpio. Los vidrios quedaron opacos con el gris del fondo (alfa 255), legibles como vidrio envejecido/esmerilado; sobre bordó se ven algo grises. Llama y vela bien."
+  }
+}

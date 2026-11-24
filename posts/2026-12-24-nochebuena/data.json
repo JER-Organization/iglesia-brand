@@ -6,7 +6,7 @@
   "script": "Ven con tu familia",
   "fecha": "19:00",
   "lugar": "Auditorio principal",
-  "fondo": "../../assets/texturas/terciopelo-bordo/original.jpg",
+  "fondo": "asset:texturas/terciopelo-bordo",
   "css": {
     "--head-top": "auto",
     "--title2-size": "calc(var(--u) * 15)",
@@ -18,7 +18,7 @@
   },
   "objetos": [
     {
-      "src": "../../assets/navidad/estrella-belen-papel/cutout.png",
+      "src": "asset:navidad/estrella-belen-papel",
       "x": 77,
       "y": 22,
       "w": 22,
@@ -26,14 +26,14 @@
       "capa": "atras"
     },
     {
-      "src": "../../assets/navidad/vela-encendida/cutout.png",
+      "src": "asset:navidad/vela-encendida",
       "x": 80,
       "y": 80,
       "w": 16,
       "capa": "frente"
     },
     {
-      "src": "../../assets/navidad/vela-encendida/cutout.png",
+      "src": "asset:navidad/vela-encendida",
       "x": 91,
       "y": 86,
       "w": 12,

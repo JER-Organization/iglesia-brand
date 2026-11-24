@@ -1,0 +1,73 @@
+{
+  "slug": "navidad/galleta-estrella",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "galleta",
+    "estrella",
+    "comida"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A thick gingerbread cookie shaped like a five-pointed star decorated with fine cream royal icing lines and dots.",
+      "vista": "frontal",
+      "aspect_gen": "1:1",
+      "nota": "versión inicial",
+      "size": [
+        1471,
+        1211
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Galleta de jengibre en estrella de seis puntas con glaseado crema, bordó, oliva y pan de oro",
+    "categoria": "comida",
+    "significado": [
+      "celebracion",
+      "familia",
+      "calidez",
+      "tradicion"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "apoyo",
+      "esquina"
+    ],
+    "silueta": "irregular",
+    "anclaje": "plano",
+    "puede_salir_por": [
+      "derecha",
+      "abajo"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "chica",
+    "color_dominante": [
+      "madera",
+      "crema",
+      "bordo"
+    ],
+    "combina_con": [
+      "navidad/taza-chocolate",
+      "navidad/estrella-paja",
+      "texturas/papel-kraft"
+    ],
+    "usos": [
+      "Navidad en familia",
+      "convivio de jóvenes",
+      "chocolatada navideña"
+    ],
+    "evitar": "Salió de SEIS puntas (no cinco) y con decoración recargada: no usarla como estrella de Belén ni como símbolo, solo como golosina de apoyo. Escala chica: no más grande que una taza.",
+    "calidad": 4,
+    "notas_calidad": "Recorte limpio. Defecto de forma: 6 puntas en vez de 5 y glaseado muy ornamental con pan de oro, más pastelería fina que galleta casera. Vista en ángulo, no cenital pura."
+  }
+}

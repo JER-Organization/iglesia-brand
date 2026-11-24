@@ -1,0 +1,72 @@
+{
+  "slug": "navidad/regalos-trio",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "regalo"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "Three small gift boxes grouped together, wrapped in kraft paper, deep burgundy paper and dark olive paper, with thin antique-gold and cream ribbons.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "nota": "versión inicial",
+      "size": [
+        1492,
+        740
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Tres regalos: kraft, bordó y oliva con cintas dorada y crema",
+    "categoria": "regalo",
+    "significado": [
+      "generosidad",
+      "celebracion",
+      "amor"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "apoyo",
+      "protagonista"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo",
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "claro",
+      "oscuro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "kraft",
+      "bordo",
+      "oliva",
+      "dorado"
+    ],
+    "combina_con": [
+      "navidad/regalo-kraft-bordo",
+      "navidad/canasta-mimbre",
+      "navidad/arbol-fieltro-capas"
+    ],
+    "usos": [
+      "campaña de regalos solidarios",
+      "Navidad en familia",
+      "intercambio de regalos"
+    ],
+    "evitar": "La caja bordó del centro se funde con fondo bordó: preferir crema o kraft. No usar como símbolo de consumo: acompañar con mensaje de dar.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio en cajas y moños; papel creíble."
+  }
+}

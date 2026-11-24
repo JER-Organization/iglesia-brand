@@ -6,6 +6,8 @@ refs/moodboard.jpg
 posts/*/out/
 __pycache__/
 specimens/**/out/
-assets/*/*/original.*
-!assets/texturas/*/original.*
+assets/*/*/v*/original.*
+!assets/texturas/*/v*/original.*
 specimens/tipografia/*/
+artes/**/lupa_*.jpg
+assets/candidatos.jpg

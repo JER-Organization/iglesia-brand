@@ -1,0 +1,72 @@
+{
+  "slug": "navidad/sueter-tejido",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "tejido",
+    "lana",
+    "ropa"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A neatly folded chunky hand-knitted wool sweater in deep burgundy with a simple dark olive and cream geometric Christmas tree pattern.",
+      "vista": "frontal",
+      "aspect_gen": "1:1",
+      "nota": "versión inicial",
+      "size": [
+        1192,
+        874
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Suéter de lana bordó doblado con árbol tejido",
+    "categoria": "tejido",
+    "significado": [
+      "calidez",
+      "hogar",
+      "familia"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "apoyo",
+      "protagonista"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo",
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "bordo",
+      "oliva",
+      "crema"
+    ],
+    "combina_con": [
+      "navidad/taza-chocolate",
+      "navidad/bufanda-lana",
+      "texturas/lino-crema"
+    ],
+    "usos": [
+      "Navidad en casa",
+      "serie Familia",
+      "jóvenes: noche de juegos"
+    ],
+    "evitar": "Sobre terciopelo bordó desaparece (bordó sobre bordó): usar papel crema, lino o fieltro oliva.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio, punto grueso creíble, pelusa de lana fina sin manchas grises."
+  }
+}

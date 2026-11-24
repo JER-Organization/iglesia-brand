@@ -1,0 +1,67 @@
+{
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23 22:43",
+      "nota": "primera versión desde el brief",
+      "formatos": [
+        "feed",
+        "story",
+        "screen"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-12-06-lanzamiento/v1/feed.png",
+        "story": "artes/navidad-2026/2026-12-06-lanzamiento/v1/story.png",
+        "screen": "artes/navidad-2026/2026-12-06-lanzamiento/v1/screen.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK",
+        "screen": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-23 22:43",
+      "nota": "fecha libre, más grande, guirnalda contenida, sin chip vacío",
+      "formatos": [
+        "feed"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-12-06-lanzamiento/v2/feed.png"
+      },
+      "qa": {
+        "feed": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 3,
+      "fecha": "2026-11-23 22:43",
+      "nota": "casa anclada abajo; story y pantalla compuestos",
+      "formatos": [
+        "feed",
+        "story",
+        "screen"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-12-06-lanzamiento/v3/feed.png",
+        "story": "artes/navidad-2026/2026-12-06-lanzamiento/v3/story.png",
+        "screen": "artes/navidad-2026/2026-12-06-lanzamiento/v3/screen.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK",
+        "screen": "OK"
+      },
+      "drive": {}
+    }
+  ],
+  "vigente": 3,
+  "id": "2026-12-06-lanzamiento",
+  "campana": "navidad-2026"
+}

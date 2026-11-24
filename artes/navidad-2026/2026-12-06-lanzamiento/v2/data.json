@@ -1,0 +1,51 @@
+{
+  "plantilla": "escena",
+  "formatos": "feed,story,screen",
+  "tono": "claro",
+  "filtro": "vineta calido",
+  "titulo": "Una",
+  "titulo2": "Navidad",
+  "script": "más",
+  "subtitulo": "Personas que este año tienen algo que no tenían",
+  "fecha": "Del 6 al 27 de diciembre",
+  "fondo": "asset:texturas/papel-crema@1",
+  "objetos": [
+    {
+      "src": "asset:navidad/guirnalda-luces@1",
+      "x": 76,
+      "y": 47,
+      "w": 44,
+      "rot": -12,
+      "capa": "atras",
+      "brillo": 1.2
+    },
+    {
+      "src": "asset:navidad/estrella-belen-papel@1",
+      "x": 84,
+      "y": 10,
+      "w": 17,
+      "rot": 4,
+      "capa": "atras"
+    },
+    {
+      "src": "asset:general/casita-madera@1",
+      "x": 78,
+      "y": 81,
+      "w": 40,
+      "capa": "frente"
+    }
+  ],
+  "css": {
+    "--justify": "flex-start",
+    "--head-top": "calc(var(--u) * 14)",
+    "--title-size": "calc(var(--u) * 10)",
+    "--title2-size": "calc(var(--u) * 18)",
+    "--script-size": "calc(var(--u) * 30)",
+    "--script-x": "10%",
+    "--script-top": "calc(var(--u) * -7)",
+    "--sub-size": "calc(var(--u) * 3.2)",
+    "--foot-size": "calc(var(--u) * 2.7)",
+    "--foot-dir": "column",
+    "--foot-align": "flex-start"
+  }
+}

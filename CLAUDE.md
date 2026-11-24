@@ -26,10 +26,12 @@ brand/        BRAND.md (reglas) · tokens.json · logo/ fonts/ icons/ elements/ 
 lib/          base.css (lienzo, zona segura, clases tipográficas) · runtime.js (slots, ajuste de texto, QA) · tokens.css (GENERADO)
 templates/    <plantilla>/template.html — HTML con slots data-slot / data-slot-src / data-slot-bg
 series/       sub-identidades de series de prédicas (extienden los tokens, no los reemplazan)
-assets/       librería de objetos con alfa (assets/<tema>/<slug>/cutout.png) y texturas · CATALOG.md · catalogo.jpg
+assets/       librería: <tema>/<slug>/{meta.json, vN/cutout.png} · catalog.jsonl · CATALOG.md · catalogo.jpg
+plan/         <campaña>.csv — planificación (/jer-plan) · google.json (IDs de Drive)
+artes/        <campaña>/<id>/{brief.md, data.json, manifest.json, vN/} · mosaicos/
 refs/         referencias de Pinterest traducidas (material de terceros: no redistribuir)
-posts/        <AAAA-MM-DD-slug>/ data.json + assets/ → out/*.png
-tools/        render.sh → render.py (Playwright 1.54, chromium-1181 en caché)
+posts/        pilotos de la etapa de diseño (los artes nuevos van en artes/)
+tools/        render.sh → render.py (Playwright 1.54) · arte.sh · asset.sh · gdrive.py · google_auth.sh
 ```
 
 ## Renderizar
@@ -55,26 +57,48 @@ Para previsualizar en el navegador: `python3 -m http.server` en la raíz del rep
 - Un título variable lleva `data-fit data-fit-min="<px>"`, y su padre debe tener alto acotado.
 - Las variaciones por formato van con `body[data-format="story"] …`.
 
+## Cómo se trabaja: todo por skills (nadie edita artes a mano)
+
+```
+/jer-plan  → plan/<campaña>.csv          qué se publica, cuándo y con qué texto exacto
+/jer-brief → artes/<c>/<id>/brief.md     el sueño: concepto, composición, tipografía, objetos
+/jer-arte  → artes/<c>/<id>/vN/*.png     produce, inspecciona, versiona, publica en Drive, mosaico
+/jer-asset → assets/<tema>/<slug>/vN/    objetos y texturas nuevos o versiones nuevas + su ficha
+```
+
+Motor: `tools/arte.sh {render|inspeccionar|vigente|estado|mosaico|publicar|hoja}` (ver `tools/arte.py`).
+Cada render es una versión nueva (`v1`, `v2`…); no se borra ninguna.
+
 ## Librería de assets — el estilo de la línea gráfica
 
 La línea gráfica NO es «foto + texto»: son **objetos táctiles** (terciopelo, lana tejida, papel,
 madera) sobre fondos de textura, con el texto **entre capas** (un objeto `frente` tapa parte del título).
 
 ```bash
-tools/asset.sh navidad/<slug> "<objeto, en inglés>" 3:4 frontal "tags"   # uno: genera + recorta + meta
+tools/asset.sh navidad/<slug> "<objeto, en inglés>" 3:4 frontal "tags"   # nuevo: genera + recorta + meta
+NUEVA=1 [REF=1] [ACTUAL=1] NOTA="…" tools/asset.sh navidad/<slug> "<desc>" # versión nueva (vN+1), no borra
 tools/asset_batch.sh assets/lotes/<lote>.tsv                             # lote: 3 en paralelo, 1 recorte, catálogo
+uv run -q --no-project --with pillow python tools/asset_catalog.py       # catalog.jsonl + CATALOG.md + catalogo.jpg
 ```
 
+- **Uso en un data.json:** `"asset:navidad/canasta-mimbre"` (versión actual) o `"…@2"`. `render.py` lo
+  resuelve y completa la `sombra` del objeto desde su ficha.
+- **Ficha obligatoria** (`meta.json → ficha`, taxonomía en la skill jer-asset): significado, rol, anclaje,
+  sombra, tono de fondo, calidad… Un asset sin ficha no existe para `/jer-arte`.
 - **Receta fija** en `tools/asset.sh` (fondo gris liso, luz suave arriba-izquierda, cámara frontal 100 mm,
-  paleta bordó/oliva/crema/dorado). No se cambia por asset: es lo que hace que los recortes convivan.
-  `frontal` y `cenital` no se mezclan en una misma escena.
-- **Sombra y grano los pone la plantilla** (`.obj.sombra`, `.grano`), iguales para todos.
-- **Recorte local:** rembg + BiRefNet (~1 GB de RAM por proceso). Nunca más de un recorte a la vez
-  (4 en paralelo mataron la sesión por memoria, exit 137).
-- Un asset ya generado no se regenera (`FORCE=1` para pagarlo de nuevo). ≈ US$ 0,13 c/u.
-- Composición: `templates/escena` + `"objetos"` en el data.json (x, y = centro en %; w = ancho en %;
-  `capa` atras|frente; `rot`; `flip`). Pocos objetos (2–3), uno protagonista grande que sale del borde.
-- Los originales de objetos no van a git (se guardan cutout + meta); las texturas sí.
+  paleta bordó/oliva/crema/dorado). No se cambia por asset. `frontal` y `cenital` no se mezclan.
+- **Sombra según la física** (`lib/base.css`): `apoyo` (contacto + corta), `colgante`, `flotante`, `ninguna`.
+  Grano y filtros de escena (`filtro: "vineta calido"`) los pone la plantilla.
+- **Recorte local:** rembg + BiRefNet (~1 GB de RAM por proceso), máscara suave + descontaminación del gris.
+  Nunca más de un recorte a la vez (4 en paralelo mataron la sesión por memoria, exit 137).
+- ≈ US$ 0,13 por imagen. Los originales de objetos no van a git (cutout + meta sí); las texturas sí.
+
+## QA de un render
+
+`render.py --report` (lo usa `arte.sh render`) mide por formato: desbordes, texto al mínimo, **cuánto de
+cada texto tapa cada objeto en píxeles opacos**, textos fuera de la zona segura del story y el tamaño real
+de cada texto. `arte.sh inspeccionar` arma la lupa: el arte al tamaño de un móvil + cada texto y cada
+objeto al 100 %. Se mira la lupa, no solo el PNG.
 
 ## Fondos con IA — lo aprendido (prueba del 2026-11-23)
 

@@ -1,0 +1,71 @@
+{
+  "slug": "navidad/estrella-paja",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "estrella",
+    "paja",
+    "tradicion"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A traditional woven straw star ornament with eight points tied with thin burgundy thread.",
+      "vista": "frontal",
+      "aspect_gen": "1:1",
+      "nota": "versión inicial",
+      "size": [
+        1266,
+        1791
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Estrella de paja de ocho puntas atada con hilo bordó",
+    "categoria": "estrella",
+    "significado": [
+      "nacimiento",
+      "tradicion",
+      "esperanza"
+    ],
+    "temporada": [
+      "navidad",
+      "adviento"
+    ],
+    "rol": [
+      "colgante",
+      "apoyo"
+    ],
+    "silueta": "redonda",
+    "anclaje": "cuelga",
+    "puede_salir_por": [
+      "arriba"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "colgante",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "mimbre",
+      "bordo"
+    ],
+    "combina_con": [
+      "navidad/estrella-belen-papel",
+      "navidad/canasta-mimbre",
+      "texturas/terciopelo-bordo"
+    ],
+    "usos": [
+      "Nochebuena",
+      "cuenta regresiva de Adviento",
+      "tradiciones de familia"
+    ],
+    "evitar": "El hilo para colgar toca el borde superior: siempre sale por arriba. No mezclar con otras estrellas en la misma pieza.",
+    "calidad": 4,
+    "notas_calidad": "Recorte bueno con alfa suave; quedan pequeños velos grises en algunos huecos entre las espigas y briznas sueltas. Se lee muy bien sobre bordó."
+  }
+}

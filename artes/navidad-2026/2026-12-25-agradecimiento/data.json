@@ -1,0 +1,61 @@
+{
+  "plantilla": "escena",
+  "formatos": "feed,story",
+  "tono": "oscuro",
+  "filtro": "vineta",
+  "titulo2": "Gracias",
+  "subtitulo2": "Por hacer posible una Navidad más",
+  "script2": "Feliz Navidad",
+  "fondo": "asset:texturas/fieltro-oliva",
+  "objetos": [
+    {
+      "src": "asset:navidad/estrella-paja",
+      "x": 18,
+      "y": 11,
+      "w": 16,
+      "rot": -6,
+      "capa": "atras",
+      "blur": 0.15
+    },
+    {
+      "src": "asset:general/corazon-tejido",
+      "x": 50,
+      "y": 29.5,
+      "w": 30,
+      "rot": -4,
+      "capa": "frente",
+      "sombra": "apoyo"
+    }
+  ],
+  "objetos_story": [
+    {
+      "src": "asset:navidad/estrella-paja",
+      "x": 20,
+      "y": 18,
+      "w": 18,
+      "rot": -6,
+      "capa": "atras",
+      "blur": 0.15
+    },
+    {
+      "src": "asset:general/corazon-tejido",
+      "x": 50,
+      "y": 32.5,
+      "w": 38,
+      "rot": -4,
+      "capa": "frente",
+      "sombra": "apoyo"
+    }
+  ],
+  "css": {
+    "--justify": "flex-start",
+    "--head-top": "calc(var(--u) * 40)",
+    "--title2-size": "calc(var(--u) * 19)",
+    "--script-size": "calc(var(--u) * 15)",
+    "--sub-size": "calc(var(--u) * 3.6)",
+    "--sub-w": "18ch"
+  },
+  "css_story": {
+    "--head-top": "calc(var(--u) * 62)"
+  }
+}

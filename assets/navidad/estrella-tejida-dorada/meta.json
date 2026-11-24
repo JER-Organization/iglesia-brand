@@ -1,11 +1,4 @@
 {
-  "cutout": "cutout.png",
-  "size": [
-    1287,
-    1350
-  ],
-  "aspect": 0.953,
-  "model_cutout": "birefnet-general",
   "objeto": "estrella",
   "material": "lana tejida",
   "color": "dorado",
@@ -16,10 +9,67 @@
   "uso": "prueba (piloto F5)",
   "slug": "navidad/estrella-tejida-dorada",
   "tema": "navidad",
-  "descripcion": "A plump five-pointed star, hand-knitted from chunky mustard-gold wool yarn, visible stitches, slightly puffy like a cushion.",
   "tags": [
     "estrella",
     "lana"
   ],
-  "origen": "gemini-3-pro-image (IA)"
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A plump five-pointed star, hand-knitted from chunky mustard-gold wool yarn, visible stitches, slightly puffy like a cushion.",
+      "vista": "frontal",
+      "aspect_gen": null,
+      "size": [
+        1291,
+        1354
+      ],
+      "nota": "versión inicial"
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Estrella de lana tejida mostaza con franjas",
+    "categoria": "estrella",
+    "significado": [
+      "calidez",
+      "esperanza",
+      "familia"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "apoyo",
+      "protagonista"
+    ],
+    "silueta": "redonda",
+    "anclaje": "flota",
+    "puede_salir_por": [],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "flotante",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "dorado",
+      "bordo",
+      "oliva"
+    ],
+    "combina_con": [
+      "navidad/arbol-lana-bordo-oliva",
+      "navidad/arbol-espiral-lana",
+      "texturas/terciopelo-bordo"
+    ],
+    "usos": [
+      "serie Familia",
+      "contenido para niños y jóvenes",
+      "campaña «Una Navidad más»"
+    ],
+    "evitar": "Es un cojín, no la estrella de Belén: para mensajes de fe/nacimiento usar la de papel. Tiene franjas bordó/oliva/crema que no pidió el prompt.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio con alfa suave; vista levemente en ángulo (no frontal pura)."
+  }
 }

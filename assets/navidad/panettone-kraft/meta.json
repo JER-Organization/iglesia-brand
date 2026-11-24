@@ -1,0 +1,71 @@
+{
+  "slug": "navidad/panettone-kraft",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "pan",
+    "comida",
+    "regalo"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A tall panettone wrapped in plain brown kraft paper tied with a deep burgundy velvet ribbon, no labels.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "nota": "versión inicial",
+      "size": [
+        1053,
+        1264
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Panetón envuelto en kraft con lazo de terciopelo bordó",
+    "categoria": "comida",
+    "significado": [
+      "provision",
+      "generosidad",
+      "familia",
+      "celebracion"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "protagonista",
+      "apoyo"
+    ],
+    "silueta": "cuadrada",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "claro",
+      "oscuro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "kraft",
+      "bordo"
+    ],
+    "combina_con": [
+      "navidad/canasta-mimbre",
+      "navidad/regalo-kraft-bordo",
+      "navidad/taza-chocolate"
+    ],
+    "usos": [
+      "meta de canastas",
+      "cena de familias",
+      "regalo a voluntarios"
+    ],
+    "evitar": "Salió bajo y redondeado (no alto): sin contexto puede leerse como bolsa de papel; acompañarlo de la canasta o la taza.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio con alfa suave; kraft y terciopelo creíbles."
+  }
+}

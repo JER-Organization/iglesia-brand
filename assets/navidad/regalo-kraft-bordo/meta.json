@@ -1,20 +1,70 @@
 {
   "slug": "navidad/regalo-kraft-bordo",
   "tema": "navidad",
-  "descripcion": "A small square gift box wrapped in plain brown kraft paper, tied with wide deep burgundy velvet ribbon and a neat bow.",
   "vista": "frontal",
-  "aspect_gen": "1:1",
   "tags": [
     "regalo",
     "papel",
     "terciopelo"
   ],
   "origen": "gemini-3-pro-image (IA)",
-  "cutout": "cutout.png",
-  "size": [
-    1048,
-    995
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A small square gift box wrapped in plain brown kraft paper, tied with wide deep burgundy velvet ribbon and a neat bow.",
+      "vista": "frontal",
+      "aspect_gen": "1:1",
+      "size": [
+        1051,
+        999
+      ],
+      "nota": "versión inicial"
+    }
   ],
-  "aspect": 1.053,
-  "model_cutout": "birefnet-general"
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Regalo de papel kraft con lazo de terciopelo bordó",
+    "categoria": "regalo",
+    "significado": [
+      "generosidad",
+      "amor",
+      "provision"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "apoyo",
+      "protagonista"
+    ],
+    "silueta": "cuadrada",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "claro",
+      "oscuro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "chica",
+    "color_dominante": [
+      "kraft",
+      "bordo"
+    ],
+    "combina_con": [
+      "navidad/canasta-mimbre",
+      "navidad/lazo-terciopelo-bordo",
+      "texturas/papel-crema"
+    ],
+    "usos": [
+      "campaña «Una Navidad más»",
+      "donaciones / meta de canastas",
+      "intercambio de regalos de jóvenes"
+    ],
+    "evitar": "No sugerir consumo: es el regalo sencillo que se da, no el que se compra. Vista ligeramente cenital: no apoyar en una línea de suelo frontal muy marcada.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio con alfa suave."
+  }
 }

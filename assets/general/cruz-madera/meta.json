@@ -1,0 +1,72 @@
+{
+  "slug": "general/cruz-madera",
+  "tema": "general",
+  "vista": "frontal",
+  "tags": [
+    "cruz",
+    "fe",
+    "madera"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A simple handmade cross of pale natural wood with visible grain, standing upright.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "nota": "versión inicial",
+      "size": [
+        1089,
+        1823
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Cruz de madera clara tallada a mano",
+    "categoria": "simbolo-fe",
+    "significado": [
+      "fe",
+      "esperanza",
+      "amor"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "pascua"
+    ],
+    "rol": [
+      "protagonista",
+      "esquina"
+    ],
+    "silueta": "vertical",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "madera",
+      "crema"
+    ],
+    "combina_con": [
+      "general/biblia-abierta",
+      "general/ramita-olivo",
+      "texturas/terciopelo-bordo"
+    ],
+    "usos": [
+      "Viernes Santo y Pascua",
+      "culto dominical",
+      "bautizos",
+      "mensaje de fe"
+    ],
+    "evitar": "Sobre fondo crema claro pierde contraste (madera muy pálida): preferir terciopelo bordó o fieltro oliva.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio. Madera pálida con astillas; unas manchas verdosas y rojizas leves en el travesaño, creíbles como veta."
+  }
+}

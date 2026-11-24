@@ -1,0 +1,71 @@
+{
+  "slug": "general/papel-rasgado-bordo",
+  "tema": "general",
+  "vista": "frontal",
+  "tags": [
+    "papel",
+    "banda",
+    "rasgado"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A horizontal strip of deep burgundy paper with rough fibrous torn edges on top and bottom.",
+      "vista": "frontal",
+      "aspect_gen": "16:9",
+      "nota": "versión inicial",
+      "size": [
+        1847,
+        591
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Tira de papel bordó rasgado",
+    "categoria": "banda",
+    "significado": [
+      "calidez",
+      "tradicion"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad",
+      "adviento"
+    ],
+    "rol": [
+      "banda",
+      "linea"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "plano",
+    "puede_salir_por": [
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "claro",
+      "oscuro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "grande",
+    "color_dominante": [
+      "bordo"
+    ],
+    "combina_con": [
+      "texturas/papel-crema",
+      "texturas/lino-crema",
+      "navidad/arbol-papel-rasgado"
+    ],
+    "usos": [
+      "franja detrás del título",
+      "separador de versículo",
+      "fecha y hora de un evento"
+    ],
+    "evitar": "Texto encima en crema o blanco, nunca bordó. Sobre terciopelo bordó solo se lee el filo blanco del rasgado: mejor sobre crema.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio; el filo blanco fibroso del rasgado es del papel, no del fondo. Un bucle de fibra suelto arriba a la izquierda."
+  }
+}

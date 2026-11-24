@@ -1,0 +1,69 @@
+{
+  "slug": "navidad/guirnalda-luces",
+  "tema": "navidad",
+  "vista": "cenital",
+  "tags": [
+    "luces",
+    "luz",
+    "linea"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A loose curving strand of warm white fairy lights on thin brass wire, glowing softly.",
+      "vista": "cenital",
+      "aspect_gen": "16:9",
+      "nota": "versión inicial",
+      "size": [
+        1243,
+        991
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Guirnalda de luces cálidas en alambre de latón",
+    "categoria": "luz",
+    "significado": [
+      "luz",
+      "celebracion",
+      "calidez"
+    ],
+    "temporada": [
+      "navidad",
+      "adviento"
+    ],
+    "rol": [
+      "linea"
+    ],
+    "silueta": "irregular",
+    "anclaje": "flota",
+    "puede_salir_por": [
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "oscuro"
+    ],
+    "sombra": "ninguna",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "laton",
+      "dorado"
+    ],
+    "combina_con": [
+      "navidad/estrella-belen-papel",
+      "navidad/vela-encendida",
+      "texturas/terciopelo-bordo"
+    ],
+    "usos": [
+      "fondo de anuncios de cultos",
+      "cierre de carrusel"
+    ],
+    "evitar": "Solo como acento chico al fondo y desenfocado; nunca de protagonista ni ampliada. Sobre crema desaparece.",
+    "calidad": 2,
+    "notas_calidad": "El original está desenfocado: los alambres salen borrosos y fundidos entre sí con membranas grisáceas y huecos (efecto «derretido»); las luces no tienen resplandor. Regenerar con NUEVA=1."
+  }
+}

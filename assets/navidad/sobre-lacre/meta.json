@@ -1,0 +1,69 @@
+{
+  "slug": "navidad/sobre-lacre",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "sobre",
+    "invitacion",
+    "carta"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A cream textured paper envelope sealed with a deep burgundy wax seal, a small pine sprig tucked under it.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "nota": "versión inicial",
+      "size": [
+        1263,
+        883
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Sobre crema con sello de lacre bordó y ramita de pino",
+    "categoria": "papeleria",
+    "significado": [
+      "invitacion",
+      "palabra",
+      "familia"
+    ],
+    "temporada": [
+      "navidad",
+      "todo-el-ano"
+    ],
+    "rol": [
+      "protagonista",
+      "apoyo"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "plano",
+    "puede_salir_por": [],
+    "tono_fondo": [
+      "oscuro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "chica",
+    "color_dominante": [
+      "crema",
+      "bordo",
+      "dorado"
+    ],
+    "combina_con": [
+      "texturas/terciopelo-bordo",
+      "navidad/rama-pino-pinas",
+      "general/llave-antigua"
+    ],
+    "usos": [
+      "invitación a cultos de Navidad",
+      "carta a la familia",
+      "invita a un amigo"
+    ],
+    "evitar": "Vista cenital: no mezclar con objetos frontales. Crema sobre papel crema se pierde. El sello lleva un escudo grabado con formas que pueden leerse como letras: no ampliarlo.",
+    "calidad": 4,
+    "notas_calidad": "Recorte limpio con alfa suave; borde recto bien definido. Una gota bordó bajo la ramita y un par de motas oscuras en la esquina inferior."
+  }
+}

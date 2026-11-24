@@ -1,0 +1,70 @@
+{
+  "slug": "general/llave-antigua",
+  "tema": "general",
+  "vista": "frontal",
+  "tags": [
+    "llave",
+    "casa",
+    "bienvenida"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "An antique brass key with a deep burgundy velvet ribbon tied to its bow.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "nota": "versión inicial",
+      "size": [
+        1241,
+        1329
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Llave antigua de latón con moño de terciopelo bordó",
+    "categoria": "hogar",
+    "significado": [
+      "hogar",
+      "invitacion",
+      "familia"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad"
+    ],
+    "rol": [
+      "apoyo",
+      "protagonista"
+    ],
+    "silueta": "vertical",
+    "anclaje": "flota",
+    "puede_salir_por": [],
+    "tono_fondo": [
+      "claro",
+      "oscuro"
+    ],
+    "sombra": "flotante",
+    "escala_real": "chica",
+    "color_dominante": [
+      "laton",
+      "bordo"
+    ],
+    "combina_con": [
+      "general/casita-madera",
+      "navidad/sobre-lacre",
+      "texturas/lino-crema"
+    ],
+    "usos": [
+      "serie Mi casa, mi familia",
+      "bienvenida a nuevos miembros",
+      "invitación a casa",
+      "las puertas abiertas"
+    ],
+    "evitar": "El moño bordó se pierde sobre fondo bordó: sobre terciopelo bordó separarlo con sombra o usar fondo crema. Es un objeto chico: no escalarlo más que una casa o una mesa.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio, incluido el hueco del anillo y los dientes. Latón envejecido creíble."
+  }
+}

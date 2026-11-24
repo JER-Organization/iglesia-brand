@@ -1,0 +1,71 @@
+{
+  "slug": "navidad/bufanda-lana",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "tejido",
+    "lana"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A chunky knitted wool scarf in dark olive green with cream fringe, loosely draped in an S shape.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "nota": "versión inicial",
+      "size": [
+        1435,
+        1169
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Bufanda de lana oliva enrollada con flecos crema",
+    "categoria": "tejido",
+    "significado": [
+      "calidez",
+      "hogar",
+      "familia"
+    ],
+    "temporada": [
+      "navidad",
+      "todo-el-ano"
+    ],
+    "rol": [
+      "apoyo",
+      "esquina"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "izquierda",
+      "abajo"
+    ],
+    "tono_fondo": [
+      "claro",
+      "oscuro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "oliva",
+      "crema"
+    ],
+    "combina_con": [
+      "general/corazon-tejido",
+      "navidad/taza-chocolate",
+      "navidad/sueter-tejido"
+    ],
+    "usos": [
+      "noche de chocolate",
+      "abrigo solidario",
+      "serie Familia"
+    ],
+    "evitar": "Salió enrollada en espiral, no drapeada en S: no sirve como línea que cruza la pieza. Oliva sobre fieltro oliva se empasta.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio con alfa suave; flecos crema completos, apenas difusos por profundidad de campo."
+  }
+}

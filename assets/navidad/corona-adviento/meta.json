@@ -1,0 +1,73 @@
+{
+  "slug": "navidad/corona-adviento",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "adviento",
+    "vela",
+    "corona",
+    "fe",
+    "luz"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "An Advent wreath of fresh pine branches lying on its side with four tall cream candles standing in it, all four lit with calm flames, a few burgundy velvet ribbons and pine cones.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "nota": "versión inicial",
+      "size": [
+        1773,
+        1329
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Corona de Adviento de pino con cuatro velas crema encendidas y moños bordó",
+    "categoria": "simbolo-fe",
+    "significado": [
+      "adviento",
+      "luz",
+      "esperanza",
+      "fe"
+    ],
+    "temporada": [
+      "adviento",
+      "navidad"
+    ],
+    "rol": [
+      "protagonista"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "oscuro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "grande",
+    "color_dominante": [
+      "verde-natural",
+      "crema",
+      "bordo"
+    ],
+    "combina_con": [
+      "navidad/vela-encendida",
+      "navidad/pinas-doradas",
+      "texturas/terciopelo-bordo"
+    ],
+    "usos": [
+      "domingos de Adviento",
+      "encendido de velas",
+      "culto de Nochebuena"
+    ],
+    "evitar": "Esconder las ramas de atrás a la izquierda (detrás del título u otro objeto) o hacerla salir por abajo y recortarla: tienen relleno gris claro. Las llamas no deben llevar sombra oscura encima.",
+    "calidad": 3,
+    "notas_calidad": "Las ramas de pino del fondo (atrás a la izquierda y atrás al centro) arrastran relleno gris/blanquecino del fondo entre las agujas: parecen escarchadas y sobre bordó oscuro se ve sucio. Velas, llamas, piñas y moños limpios; agujas del frente con leve fleco claro."
+  }
+}

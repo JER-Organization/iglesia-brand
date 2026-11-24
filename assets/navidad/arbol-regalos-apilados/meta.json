@@ -1,0 +1,70 @@
+{
+  "slug": "navidad/arbol-regalos-apilados",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "arbol",
+    "regalo"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A tall stack of gift boxes of decreasing size forming the silhouette of a Christmas tree, wrapped in burgundy, olive green and cream paper, with thin antique-gold ribbons, a small gold star box on top.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "nota": "versión inicial",
+      "size": [
+        1153,
+        1918
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Árbol hecho de regalos apilados con estrella dorada",
+    "categoria": "arbol",
+    "significado": [
+      "generosidad",
+      "celebracion",
+      "familia"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "protagonista"
+    ],
+    "silueta": "vertical",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "claro",
+      "oscuro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "grande",
+    "color_dominante": [
+      "bordo",
+      "oliva",
+      "crema",
+      "dorado"
+    ],
+    "combina_con": [
+      "navidad/regalo-kraft-bordo",
+      "navidad/regalos-trio",
+      "texturas/papel-crema"
+    ],
+    "usos": [
+      "campaña de regalos solidarios",
+      "Nochebuena",
+      "invitación a la fiesta navideña"
+    ],
+    "evitar": "Sobre terciopelo bordó las cajas bordó se pierden: preferir papel crema o fieltro oliva.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio; cajas bordó, oliva y crema con cinta dorada mate, estrella dorada arriba. Las cintas sueltas de los costados están completas."
+  }
+}

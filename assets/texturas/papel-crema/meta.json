@@ -1,1 +1,70 @@
-{"slug":"texturas/papel-crema","tema":"texturas","vista":"textura","tags":["papel","crema","fondo"],"origen":"gemini-3-pro-image (IA)"}
+{
+  "slug": "texturas/papel-crema",
+  "tema": "texturas",
+  "vista": "textura",
+  "tags": [
+    "papel",
+    "crema",
+    "fondo"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "",
+      "vista": "textura",
+      "aspect_gen": null,
+      "size": null,
+      "nota": "versión inicial"
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Papel crema artesanal",
+    "categoria": "textura",
+    "significado": [
+      "hogar",
+      "calidez",
+      "palabra"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad",
+      "adviento"
+    ],
+    "rol": [
+      "fondo"
+    ],
+    "silueta": "cuadrada",
+    "anclaje": "plano",
+    "puede_salir_por": [
+      "arriba",
+      "abajo",
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "ninguna",
+    "escala_real": "grande",
+    "color_dominante": [
+      "crema"
+    ],
+    "combina_con": [
+      "navidad/canasta-mimbre",
+      "navidad/arbol-lana-bordo-oliva",
+      "navidad/lazo-terciopelo-bordo"
+    ],
+    "usos": [
+      "fondo de invitaciones",
+      "versículo del día",
+      "anuncios generales",
+      "serie Familia"
+    ],
+    "evitar": "Muy plano: necesita el grano de la plantilla para no verse como color sólido. Objetos crema o cremosos (vela) se pierden encima.",
+    "calidad": 5,
+    "notas_calidad": "Textura uniforme con fibras sutiles y leve viñeta; 1856×2304, sin marcas ni texto."
+  }
+}

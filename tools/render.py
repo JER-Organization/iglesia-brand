@@ -85,12 +85,47 @@ def build_tokens_css(tokens: Path, out: Path) -> None:
     out.write_text(css)
 
 
+def asset_path(ref: str) -> tuple[Path, dict]:
+    """«asset:<tema>/<slug>[@N]» → archivo de la versión N (o la actual) + su ficha.
+
+    Objetos → vN/cutout.png · texturas (vista «textura») → vN/original.*
+    """
+    ident, _, ver = ref[len("asset:"):].partition("@")
+    d = ROOT / "assets" / ident
+    meta_p = d / "meta.json"
+    if not meta_p.exists():
+        sys.exit(f"[render] no existe el asset «{ident}» (assets/{ident}/meta.json)")
+    meta = json.loads(meta_p.read_text())
+    n = int(ver) if ver else meta.get("actual", 1)
+    vdir = d / f"v{n}"
+    f = vdir / "cutout.png"
+    if meta.get("vista") == "textura" or not f.exists():
+        f = next(iter(sorted(vdir.glob("original.*[gG]"))), f)
+    if not f.exists():
+        sys.exit(f"[render] el asset «{ident}» no tiene la versión v{n} renderizable")
+    return f, meta.get("ficha") or {}
+
+
 def resolve_assets(data, base: Path):
-    """Rutas relativas del data.json → URL absolutas del servidor local (también dentro de listas/objetos)."""
+    """Rutas del data.json → URL absolutas del servidor local (también dentro de listas/objetos).
+
+    - «asset:<tema>/<slug>[@N]» → la versión N (o la actual) de la librería.
+    - «./…», «../…», «assets/…» → relativas a la carpeta del data.json.
+    - En `objetos`, si un objeto no declara `sombra`, se toma la de su ficha (la física del objeto).
+    """
     if isinstance(data, dict):
-        return {k: resolve_assets(v, base) for k, v in data.items()}
+        out = {k: resolve_assets(v, base) for k, v in data.items()}
+        src = data.get("src")
+        if isinstance(src, str) and src.startswith("asset:"):
+            _, ficha = asset_path(src)
+            out.setdefault("sombra", ficha.get("sombra", "flotante"))
+            out.setdefault("asset", src)
+        return out
     if isinstance(data, list):
         return [resolve_assets(v, base) for v in data]
+    if isinstance(data, str) and data.startswith("asset:"):
+        f, _ = asset_path(data)
+        return "/" + str(f.relative_to(ROOT))
     if isinstance(data, str) and data.startswith(("./", "../", "assets/")):
         p = (base / data).resolve()
         if not p.exists():
@@ -118,6 +153,7 @@ def main() -> int:
     ap.add_argument("--out", type=Path)
     ap.add_argument("--scale", type=float, default=1.0, help="2 = PNG al doble de resolución")
     ap.add_argument("--debug", action="store_true", help="dibuja la zona segura")
+    ap.add_argument("--report", type=Path, help="escribe el QA por formato en JSON (lo usa tools/arte.py)")
     ap.add_argument("--tokens", type=Path, default=ROOT / "brand/tokens.json",
                     help="tokens alternativos (direcciones visuales, campañas en series/)")
     a = ap.parse_args()
@@ -144,6 +180,7 @@ def main() -> int:
     srv, port = serve()
     url = f"http://127.0.0.1:{port}/{(tpl / 'template.html').relative_to(ROOT)}"
     failed = False
+    report: dict = {}
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
         for f in fmts:
@@ -174,9 +211,17 @@ def main() -> int:
                 status = f"AVISO texto al mínimo {rep['tooSmall']}"
             shown = png.relative_to(ROOT) if png.is_relative_to(ROOT) else png
             print(f"[render] {f:7s} {w}x{h} → {shown}  {status}")
+            report[f] = {"png": str(shown), "size": [w, h], "status": status, "overflow": rep["overflow"],
+                         "tooSmall": rep["tooSmall"], "errors": errors, "textos": rep.get("textos", []),
+                         "objetos": rep.get("objetos", []), "tapado": rep.get("tapado", []),
+                         "zonaSegura": rep.get("zonaSegura", [])}
+            for t in rep.get("tapado", []):
+                print(f"[render] {f}: «{t['slot']}» tapado {t['pct']}% por {t['objeto']}")
             page.close()
         browser.close()
     srv.shutdown()
+    if a.report:
+        a.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     return 2 if failed else 0
 
 

@@ -1,0 +1,72 @@
+{
+  "slug": "navidad/taza-chocolate",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "taza",
+    "bebida",
+    "comunidad"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A handmade cream ceramic mug full of hot chocolate with a little foam, a cinnamon stick and a small pine sprig beside it.",
+      "vista": "frontal",
+      "aspect_gen": "1:1",
+      "nota": "versión inicial",
+      "size": [
+        1253,
+        948
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Taza de cerámica crema con chocolate caliente, canela y ramita de pino",
+    "categoria": "bebida",
+    "significado": [
+      "calidez",
+      "familia",
+      "comunidad"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "apoyo",
+      "protagonista"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "crema",
+      "madera",
+      "verde-natural"
+    ],
+    "combina_con": [
+      "navidad/galleta-estrella",
+      "navidad/bufanda-lana",
+      "navidad/panettone-kraft"
+    ],
+    "usos": [
+      "chocolatada navideña",
+      "convivio de jóvenes",
+      "Navidad en familia",
+      "invitación a reunión en casa"
+    ],
+    "evitar": "Sobre crema claro la taza se pierde: va mejor sobre bordó o terciopelo. La ramita de pino se ve mejor recortada por un objeto o por el borde.",
+    "calidad": 4,
+    "notas_calidad": "Recorte limpio en la taza y la canela; la ramita de pino (izquierda) tiene un leve fleco claro entre las agujas, visible solo ampliado sobre fondo oscuro."
+  }
+}

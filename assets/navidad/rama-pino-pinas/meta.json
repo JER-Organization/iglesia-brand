@@ -1,20 +1,71 @@
 {
   "slug": "navidad/rama-pino-pinas",
   "tema": "navidad",
-  "descripcion": "A fresh pine branch sprig with two natural brown pine cones and a few small dark olive leaves.",
   "vista": "cenital",
-  "aspect_gen": "1:1",
   "tags": [
     "pino",
     "rama",
     "natural"
   ],
   "origen": "gemini-3-pro-image (IA)",
-  "cutout": "cutout.png",
-  "size": [
-    1157,
-    1386
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A fresh pine branch sprig with two natural brown pine cones and a few small dark olive leaves.",
+      "vista": "cenital",
+      "aspect_gen": "1:1",
+      "size": [
+        1164,
+        1392
+      ],
+      "nota": "versión inicial"
+    }
   ],
-  "aspect": 0.835,
-  "model_cutout": "birefnet-general"
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Rama de pino con dos piñas y hojas de acebo",
+    "categoria": "planta",
+    "significado": [
+      "tradicion",
+      "calidez"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "esquina",
+      "apoyo"
+    ],
+    "silueta": "irregular",
+    "anclaje": "plano",
+    "puede_salir_por": [
+      "abajo",
+      "izquierda",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "verde-natural",
+      "oliva",
+      "madera"
+    ],
+    "combina_con": [
+      "navidad/canasta-mimbre",
+      "navidad/vela-encendida",
+      "texturas/papel-crema"
+    ],
+    "usos": [
+      "esquina de invitaciones",
+      "acompañar la canasta en la meta",
+      "marco de versículos"
+    ],
+    "evitar": "Vista cenital: no mezclar en la misma escena con objetos frontales. Sobre fondo oscuro se ven los huecos grises entre agujas: solo sobre crema y chica.",
+    "calidad": 2,
+    "notas_calidad": "Con el alfa suave el gris ya no es mancha sólida, pero las agujas quedan punteadas/mordidas y con velos y sombras grisáceas entre ellas en todo el contorno; se nota sobre oscuro y sobre crema a tamaño medio. Regenerar con NUEVA=1 (agujas más cortas y densas)."
+  }
 }

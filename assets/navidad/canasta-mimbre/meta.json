@@ -1,9 +1,7 @@
 {
   "slug": "navidad/canasta-mimbre",
   "tema": "navidad",
-  "descripcion": "A round wicker basket full of food for a family Christmas: crusty bread loaves, red apples, oranges, a panettone wrapped in plain cream paper, a sprig of pine. No labels, no packaging with printing.",
   "vista": "frontal",
-  "aspect_gen": "4:3",
   "tags": [
     "canasta",
     "comida",
@@ -11,11 +9,66 @@
     "mimbre"
   ],
   "origen": "gemini-3-pro-image (IA)",
-  "cutout": "cutout.png",
-  "size": [
-    1607,
-    1417
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A round wicker basket full of food for a family Christmas: crusty bread loaves, red apples, oranges, a panettone wrapped in plain cream paper, a sprig of pine. No labels, no packaging with printing.",
+      "vista": "frontal",
+      "aspect_gen": "4:3",
+      "size": [
+        1614,
+        1420
+      ],
+      "nota": "versión inicial"
+    }
   ],
-  "aspect": 1.134,
-  "model_cutout": "birefnet-general"
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Canasta de mimbre con pan, manzanas, naranjas y panetón",
+    "categoria": "comida",
+    "significado": [
+      "servicio",
+      "provision",
+      "familia",
+      "generosidad"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "protagonista"
+    ],
+    "silueta": "horizontal",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo",
+      "derecha"
+    ],
+    "tono_fondo": [
+      "claro",
+      "oscuro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "mimbre",
+      "naranja",
+      "bordo"
+    ],
+    "combina_con": [
+      "navidad/rama-pino-pinas",
+      "navidad/regalo-kraft-bordo",
+      "texturas/papel-crema"
+    ],
+    "usos": [
+      "meta de canastas",
+      "agradecimiento a donantes",
+      "cena de familias",
+      "convocatoria a voluntarios"
+    ],
+    "evitar": "No como adorno: es el símbolo de la campaña solidaria. Esconder la rama de pino (derecha) fuera del cuadro o detrás de otro objeto: tiene huecos de fondo gris.",
+    "calidad": 3,
+    "notas_calidad": "La rama de pino de la derecha sigue con velos y halos blanquecinos del fondo entre las agujas; sobre fondo oscuro se ve sucia. Canasta, panes y frutas limpios con alfa suave."
+  }
 }

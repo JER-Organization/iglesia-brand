@@ -6,10 +6,10 @@
   "subtitulo": "Para quienes este año tienen algo que no tenían.",
   "fecha": "6 — 27 dic",
   "lugar": "Domingos · 10:00",
-  "fondo": "../../assets/texturas/papel-crema/original.jpg",
+  "fondo": "asset:texturas/papel-crema",
   "objetos": [
     {
-      "src": "../../assets/navidad/esfera-terciopelo-bordo/cutout.png",
+      "src": "asset:navidad/esfera-terciopelo-bordo",
       "x": 86,
       "y": 10,
       "w": 19,
@@ -17,14 +17,14 @@
       "capa": "atras"
     },
     {
-      "src": "../../assets/navidad/arbol-terciopelo-oliva/cutout.png",
+      "src": "asset:navidad/arbol-terciopelo-oliva",
       "x": 72,
       "y": 74,
       "w": 44,
       "capa": "frente"
     },
     {
-      "src": "../../assets/navidad/estrella-tejida-dorada/cutout.png",
+      "src": "asset:navidad/estrella-tejida-dorada",
       "x": 72.5,
       "y": 38,
       "w": 16,

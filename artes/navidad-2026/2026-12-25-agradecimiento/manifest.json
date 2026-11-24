@@ -1,0 +1,45 @@
+{
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23 22:44",
+      "nota": "primera versión desde el brief",
+      "formatos": [
+        "feed",
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-12-25-agradecimiento/v1/feed.png",
+        "story": "artes/navidad-2026/2026-12-25-agradecimiento/v1/story.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-23 22:44",
+      "nota": "corazón apoyado sobre GRACIAS sin tapar la C; subtítulo sin viuda",
+      "formatos": [
+        "feed",
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-12-25-agradecimiento/v2/feed.png",
+        "story": "artes/navidad-2026/2026-12-25-agradecimiento/v2/story.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK"
+      },
+      "drive": {}
+    }
+  ],
+  "vigente": 2,
+  "id": "2026-12-25-agradecimiento",
+  "campana": "navidad-2026"
+}

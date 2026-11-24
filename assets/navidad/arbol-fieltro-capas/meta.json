@@ -1,0 +1,70 @@
+{
+  "slug": "navidad/arbol-fieltro-capas",
+  "tema": "navidad",
+  "vista": "frontal",
+  "tags": [
+    "arbol",
+    "fieltro"
+  ],
+  "origen": "gemini-3-pro-image (IA)",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A Christmas tree built from stacked layers of thick dark olive-green wool felt cut into scalloped tiers, small burgundy felt pompoms between layers, simple wooden trunk.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "nota": "versión inicial",
+      "size": [
+        926,
+        1666
+      ]
+    }
+  ],
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Árbol de fieltro oliva en capas festoneadas con pompones bordó",
+    "categoria": "arbol",
+    "significado": [
+      "celebracion",
+      "tradicion",
+      "calidez"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "rol": [
+      "protagonista",
+      "apoyo"
+    ],
+    "silueta": "vertical",
+    "anclaje": "base",
+    "puede_salir_por": [
+      "abajo"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "apoyo",
+    "escala_real": "grande",
+    "color_dominante": [
+      "oliva",
+      "bordo",
+      "madera"
+    ],
+    "combina_con": [
+      "navidad/arbol-tela-plegada",
+      "navidad/regalos-trio",
+      "texturas/fieltro-oliva"
+    ],
+    "usos": [
+      "programación navideña",
+      "cultos de diciembre",
+      "Navidad en familia"
+    ],
+    "evitar": "Oliva oscuro sobre fieltro oliva desaparece: ponerlo sobre bordó o crema.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio; pelusa del fieltro natural en el borde sin halo."
+  }
+}

@@ -1,0 +1,3 @@
+model=gemini-3-pro-image aspect=4:5 size=2K
+
+Dark olive green wool felt fabric (#3C412D) with soft fuzzy fibers. Fills the entire frame edge to edge, seen straight from above, perfectly even soft lighting, no objects, no vignette.

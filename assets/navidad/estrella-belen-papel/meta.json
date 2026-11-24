@@ -1,9 +1,7 @@
 {
   "slug": "navidad/estrella-belen-papel",
   "tema": "navidad",
-  "descripcion": "A large eight-pointed Star of Bethlehem folded from textured antique-gold paper, crisp origami facets, hanging from a thin cream thread that goes up out of frame.",
   "vista": "frontal",
-  "aspect_gen": "3:4",
   "tags": [
     "estrella",
     "papel",
@@ -11,11 +9,65 @@
     "colgante"
   ],
   "origen": "gemini-3-pro-image (IA)",
-  "cutout": "cutout.png",
-  "size": [
-    1255,
-    2019
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-23",
+      "descripcion": "A large eight-pointed Star of Bethlehem folded from textured antique-gold paper, crisp origami facets, hanging from a thin cream thread that goes up out of frame.",
+      "vista": "frontal",
+      "aspect_gen": "3:4",
+      "size": [
+        1258,
+        2021
+      ],
+      "nota": "versión inicial"
+    }
   ],
-  "aspect": 0.622,
-  "model_cutout": "birefnet-general"
+  "actual": 1,
+  "ficha": {
+    "nombre_es": "Estrella de Belén de papel dorado plegado",
+    "categoria": "estrella",
+    "significado": [
+      "nacimiento",
+      "esperanza",
+      "luz",
+      "fe"
+    ],
+    "temporada": [
+      "navidad",
+      "adviento"
+    ],
+    "rol": [
+      "colgante",
+      "protagonista"
+    ],
+    "silueta": "vertical",
+    "anclaje": "cuelga",
+    "puede_salir_por": [
+      "arriba"
+    ],
+    "tono_fondo": [
+      "oscuro",
+      "claro"
+    ],
+    "sombra": "colgante",
+    "escala_real": "mediana",
+    "color_dominante": [
+      "dorado"
+    ],
+    "combina_con": [
+      "navidad/pesebre-madera",
+      "navidad/vela-encendida",
+      "texturas/terciopelo-bordo"
+    ],
+    "usos": [
+      "culto de Nochebuena",
+      "portada de Adviento",
+      "serie de prédicas de Navidad",
+      "pantalla del culto"
+    ],
+    "evitar": "El hilo toca el borde superior: sale por arriba, no flota. No mezclar con la estrella tejida en la misma pieza.",
+    "calidad": 5,
+    "notas_calidad": "Recorte limpio con alfa suave, puntas completas; hilo fino cortado al borde superior a propósito."
+  }
 }
