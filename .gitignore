@@ -8,3 +8,4 @@ __pycache__/
 specimens/**/out/
 assets/*/*/original.*
 !assets/texturas/*/original.*
+specimens/tipografia/*/
