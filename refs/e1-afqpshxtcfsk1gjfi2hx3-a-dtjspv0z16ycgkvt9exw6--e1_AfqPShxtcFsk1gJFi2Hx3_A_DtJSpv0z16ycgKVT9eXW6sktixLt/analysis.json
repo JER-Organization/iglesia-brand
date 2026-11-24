@@ -1,0 +1,116 @@
+{
+  "imagen": {
+    "archivo": "image.jpg",
+    "ancho": 900,
+    "alto": 1200,
+    "aspect": "3:4",
+    "baja_resolucion": false
+  },
+  "luminancia_media": 0.22,
+  "clave": "oscura",
+  "paleta": {
+    "base": [
+      {
+        "hex": "#780710",
+        "share": 0.241
+      },
+      {
+        "hex": "#660509",
+        "share": 0.203
+      },
+      {
+        "hex": "#830C18",
+        "share": 0.181
+      },
+      {
+        "hex": "#780B13",
+        "share": 0.152
+      },
+      {
+        "hex": "#84131D",
+        "share": 0.123
+      },
+      {
+        "hex": "#8D8B74",
+        "share": 0.1
+      }
+    ],
+    "acentos": [
+      {
+        "hex": "#77060F",
+        "share_de_la_imagen": 0.262
+      },
+      {
+        "hex": "#820E19",
+        "share_de_la_imagen": 0.242
+      },
+      {
+        "hex": "#7C0A14",
+        "share_de_la_imagen": 0.195
+      },
+      {
+        "hex": "#650409",
+        "share_de_la_imagen": 0.163
+      },
+      {
+        "hex": "#6E3A31",
+        "share_de_la_imagen": 0.074
+      }
+    ]
+  },
+  "zonas": {
+    "grilla": [
+      {
+        "zona": "arriba-izq",
+        "luminancia": 0.22,
+        "detalle": 31.5
+      },
+      {
+        "zona": "arriba-centro",
+        "luminancia": 0.32,
+        "detalle": 47.6
+      },
+      {
+        "zona": "arriba-der",
+        "luminancia": 0.21,
+        "detalle": 28.9
+      },
+      {
+        "zona": "medio-izq",
+        "luminancia": 0.18,
+        "detalle": 24.5
+      },
+      {
+        "zona": "medio-centro",
+        "luminancia": 0.24,
+        "detalle": 38.6
+      },
+      {
+        "zona": "medio-der",
+        "luminancia": 0.17,
+        "detalle": 20.7
+      },
+      {
+        "zona": "abajo-izq",
+        "luminancia": 0.18,
+        "detalle": 25.5
+      },
+      {
+        "zona": "abajo-centro",
+        "luminancia": 0.26,
+        "detalle": 39.6
+      },
+      {
+        "zona": "abajo-der",
+        "luminancia": 0.19,
+        "detalle": 25.9
+      }
+    ],
+    "zonas_calmas": [
+      "medio-der",
+      "medio-izq",
+      "abajo-izq"
+    ]
+  },
+  "analizado_at": "2026-11-23T20:13:42"
+}

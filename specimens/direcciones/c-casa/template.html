@@ -1,0 +1,123 @@
+<!doctype html>
+<!-- Dirección C · Mi casa — estructura en Archivo expandida (la voz del logo), títulos en serif,
+     la foto vive en una ventana en arco. En la meta, la ventana se «ilumina» con el avance. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../../lib/tokens.css">
+<link rel="stylesheet" href="../../../lib/base.css">
+<style>
+  .canvas { background: var(--c-crema); color: var(--c-bordo); }
+  .safe { display: flex; flex-direction: column; align-items: center; text-align: center; }
+
+  .label { font-family: var(--f-text); font-stretch: 125%; font-weight: 800; font-style: italic;
+           font-size: calc(var(--u) * 2.3); letter-spacing: .1em; text-transform: uppercase; }
+  .title { font-size: calc(var(--u) * 12.5); line-height: .9; letter-spacing: -.01em; }
+  .script { font-size: calc(var(--u) * 6); color: var(--c-oliva); }
+  .sub { font-size: calc(var(--u) * 2.6); max-width: 30ch; }
+  .data { width: 100%; display: flex; justify-content: space-between; align-items: flex-end;
+          font-family: var(--f-text); font-stretch: 125%; font-weight: 700; font-style: italic;
+          font-size: calc(var(--u) * 2.2); text-transform: uppercase; letter-spacing: .03em; line-height: 1.3; }
+  .data > :first-child { text-align: left; }
+  .data > :last-child { text-align: right; }
+  .jer { width: calc(var(--u) * 13); color: currentColor; }
+
+  /* Ventana en arco con doble contorno (el marco de la ventana). */
+  .arch { position: relative; border-radius: 999px 999px 0 0; overflow: hidden; }
+  .arch .photo { position: absolute; inset: 0; background-size: cover; background-position: var(--pos, center); }
+  .arch-wrap { position: relative; padding: calc(var(--u) * 1.3); border: 2px solid currentColor; border-radius: 999px 999px 0 0; border-bottom: 0; }
+
+  /* ── Lanzamiento (feed) ── */
+  body[data-pieza="lanzamiento"] .safe { justify-content: space-between; }
+  body[data-pieza="lanzamiento"] .arch-wrap { width: 58%; flex: 1; min-height: 0; margin: calc(var(--u) * 3) 0 0; display: flex; }
+  body[data-pieza="lanzamiento"] .arch { flex: 1; }
+  body[data-pieza="lanzamiento"] .ttl { margin-top: calc(var(--u) * -9); position: relative; }
+  body[data-pieza="lanzamiento"] .ttl .title { color: var(--c-bordo); background: var(--c-crema); padding: calc(var(--u) * 1.5) calc(var(--u) * 3) 0; }
+
+  /* ── Reel (9:16): verde, arco al centro, título encima ── */
+  body[data-pieza="reel"] .canvas { background: var(--c-oliva); color: var(--c-crema); }
+  body[data-pieza="reel"] .safe { justify-content: center; gap: calc(var(--u) * 2.6); }
+  body[data-pieza="reel"] .arch-wrap { width: 66%; aspect-ratio: 3 / 3.7; display: flex; }
+  body[data-pieza="reel"] .arch { flex: 1; }
+  body[data-pieza="reel"] .title { font-size: calc(var(--u) * 15); }
+  body[data-pieza="reel"] .script { color: var(--c-crema); margin-top: calc(var(--u) * -3.5); }
+  body[data-pieza="reel"] .quote { font-family: var(--f-display); font-size: calc(var(--u) * 5.2); line-height: 1.04; max-width: 17ch; }
+
+  /* ── Pantalla (16:9): crema, texto a la izquierda, arco a la derecha ── */
+  body[data-pieza="pantalla"] .safe { flex-direction: row; align-items: stretch; text-align: left; gap: calc(var(--u) * 7); }
+  body[data-pieza="pantalla"] .col { flex: 1; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; }
+  body[data-pieza="pantalla"] .arch-wrap { width: 38%; display: flex; margin-bottom: calc(var(--m) * -1); }
+  body[data-pieza="pantalla"] .arch { flex: 1; }
+  body[data-pieza="pantalla"] .title { font-size: calc(var(--u) * 15); }
+  body[data-pieza="pantalla"] .data { justify-content: flex-start; gap: calc(var(--u) * 6); }
+  body[data-pieza="pantalla"] .data > :last-child { text-align: left; }
+
+  /* ── Meta (story): la ventana se ilumina desde abajo según el avance ── */
+  body[data-pieza="meta"] .canvas { background: var(--c-bordo); color: var(--c-crema); }
+  body[data-pieza="meta"] .safe { justify-content: space-between; }
+  body[data-pieza="meta"] .arch-wrap { width: 62%; aspect-ratio: 3 / 3.6; display: flex; }
+  body[data-pieza="meta"] .arch { flex: 1; }
+  body[data-pieza="meta"] .dark { position: absolute; inset: 0 0 auto 0; height: calc(100% - var(--p, 0%));
+        background: var(--c-bordo); opacity: .93; border-bottom: 3px solid var(--c-crema); }
+  body[data-pieza="meta"] .level { position: absolute; left: 0; right: 0; bottom: var(--p, 0%); transform: translateY(50%);
+        display: flex; justify-content: center; }
+  body[data-pieza="meta"] .level span { background: var(--c-crema); color: var(--c-bordo); padding: calc(var(--u) * .6) calc(var(--u) * 2);
+        font-family: var(--f-text); font-stretch: 125%; font-weight: 800; font-style: italic; font-size: calc(var(--u) * 2.6); }
+  body[data-pieza="meta"] .num { font-family: var(--f-display); font-size: calc(var(--u) * 26); line-height: .8; }
+  body[data-pieza="meta"] .num small { font-size: .32em; }
+  body[data-pieza="meta"] .script { color: var(--c-crema); }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="safe">
+    <!-- Lanzamiento -->
+    <div class="label" data-show="lanzamiento" data-slot="etiqueta"></div>
+    <div class="arch-wrap" data-show="lanzamiento"><div class="arch"><div class="photo" data-slot-bg="foto"></div></div></div>
+    <div class="ttl" data-show="lanzamiento">
+      <h1 class="title display"><span data-slot="titulo"></span> <span data-slot="titulo2"></span></h1>
+      <div class="script" data-slot="script"></div>
+    </div>
+    <div class="data" data-show="lanzamiento"><span><span data-slot="fecha"></span><br><span data-slot="lugar"></span></span><div class="jer"></div></div>
+
+    <!-- Reel -->
+    <div class="label" data-show="reel" data-slot="etiqueta"></div>
+    <h1 class="title display" data-show="reel" data-slot="titulo"></h1>
+    <div class="script" data-show="reel" data-slot="script"></div>
+    <div class="arch-wrap" data-show="reel"><div class="arch"><div class="photo" data-slot-bg="foto"></div></div></div>
+    <p class="quote" data-show="reel" data-slot="subtitulo"></p>
+    <div class="label" data-show="reel" data-slot="nombre"></div>
+
+    <!-- Pantalla -->
+    <div class="col" data-show="pantalla">
+      <div class="label" data-slot="etiqueta"></div>
+      <div>
+        <h1 class="title display"><span data-slot="titulo"></span><br><span data-slot="titulo2"></span></h1>
+        <div class="script" data-slot="script"></div>
+      </div>
+      <div class="data"><span><span data-slot="fecha"></span><br><span data-slot="lugar"></span></span><div class="jer"></div></div>
+    </div>
+    <div class="arch-wrap" data-show="pantalla"><div class="arch"><div class="photo" data-slot-bg="foto"></div></div></div>
+
+    <!-- Meta -->
+    <div class="label" data-show="meta" data-slot="etiqueta"></div>
+    <div class="arch-wrap" data-show="meta"><div class="arch">
+      <div class="photo" data-slot-bg="foto"></div><div class="dark"></div>
+      <div class="level"><span><span data-slot="meta_actual"></span> / <span data-slot="meta_total"></span></span></div>
+    </div></div>
+    <div data-show="meta">
+      <div class="num display"><span data-slot="meta_actual"></span><small> / <span data-slot="meta_total"></span></small></div>
+      <div class="label" data-slot="titulo"></div>
+      <div class="script" data-slot="script"></div>
+    </div>
+    <div class="data" data-show="meta"><span data-slot="fecha"></span><div class="jer"></div></div>
+  </div>
+</div>
+<script>
+  window.__afterFit = ({ data }) => {
+    if (data.meta_total) document.body.style.setProperty("--p", (100 * data.meta_actual / data.meta_total) + "%");
+  };
+</script>
+<script src="../../../lib/runtime.js"></script>
+</body>
+</html>

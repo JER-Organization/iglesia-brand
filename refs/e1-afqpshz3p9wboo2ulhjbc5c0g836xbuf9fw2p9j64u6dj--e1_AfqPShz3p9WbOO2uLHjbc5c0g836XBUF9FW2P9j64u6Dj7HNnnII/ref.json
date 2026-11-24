@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Titular serif escalonado con objeto recortado sobre papel crema",
+  "pieza": ["story", "poster-serie"],
+  "composicion": ["asimetrica", "recorte", "espacio-negativo"],
+  "tipografia": ["serif-display", "caja-alta-espaciada", "titular-gigante"],
+  "imagen": ["textura"],
+  "elementos": ["papel"],
+  "mood": ["elegante", "minimal", "editorial"],
+  "temporada": ["navidad"],
+  "toma": "Un objeto recortado + titular en escalera de tres líneas con el mismo color del objeto, sobre papel crema con el tercio superior vacío",
+  "evitar": "El gorro de Papá Noel y el «ho ho ho»: prohibidos por ser iglesia; tampoco el serif display si va junto al logo de sans extendida",
+  "usos_jer": ["Story o portada de reel del anuncio semanal de la campaña con un objeto recortado distinto cada domingo", "Pantalla 16:9 de «Una Navidad más» con el titular escalonado a 9°"],
+  "afinidad_jer": 1,
+  "complejidad": 1,
+  "formato": {"ancho": 675, "alto": 1200, "aspect": "9:16"}
+}

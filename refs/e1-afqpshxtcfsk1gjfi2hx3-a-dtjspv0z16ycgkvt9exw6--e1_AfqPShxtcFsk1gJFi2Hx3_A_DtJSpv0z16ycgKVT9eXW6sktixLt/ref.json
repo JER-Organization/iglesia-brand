@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Póster de suéter tejido rojo con árbol bordado",
+  "pieza": ["poster-serie"],
+  "composicion": ["centrada", "foto-completa"],
+  "tipografia": ["mixta", "script", "caja-alta-espaciada"],
+  "imagen": ["3d-render", "textura", "calida"],
+  "elementos": ["estrella", "pastilla"],
+  "mood": ["calido", "festivo", "intimo"],
+  "temporada": ["navidad"],
+  "toma": "Fondo, texto e ilustración del mismo material, sobre rojo profundo + crema + un solo acento verde; dato grande con dato chico y pie en tres partes con sello",
+  "evitar": "Bordado falso con IA que escriba las palabras, textos en inglés/chino y «winter»: en Ecuador no hay invierno; el árbol no debe opacar el sentido de la fecha",
+  "usos_jer": ["Pantalla o story de la meta de la campaña: objeto central y el avance como dato", "Fondo de la pantalla de Navidad del culto con tejido real de la comunidad"],
+  "afinidad_jer": 3,
+  "complejidad": 4,
+  "formato": {"ancho": 900, "alto": 1200, "aspect": "3:4"}
+}

@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Cuatro tarjetas de Año Nuevo en rojo monocromo",
+  "pieza": ["identidad", "poster-serie"],
+  "composicion": ["grilla-modular", "centrada", "asimetrica"],
+  "tipografia": ["mixta", "script", "caja-alta-espaciada"],
+  "imagen": ["textura", "sin-imagen"],
+  "elementos": ["formas-geometricas", "estrella", "franjas", "papel", "grano"],
+  "mood": ["festivo", "juvenil", "editorial"],
+  "temporada": ["navidad", "ano-nuevo"],
+  "toma": "Un solo tono de rojo en tres valores + crema, una forma gigante tono sobre tono por pieza y microtexto en las esquinas: un sistema que se repite con solo cambiar la forma",
+  "evitar": "El copo de nieve (no nieva en Ecuador), el «ho-ho» de la tarjeta 2, el naranja-rojizo exacto, y el abeto como único símbolo de la fecha",
+  "usos_jer": ["Plantilla de la serie de Navidad con estrella o franjas a 9° como forma gigante", "Pantalla 16:9 y portada de reel de la campaña con foto duotono debajo"],
+  "afinidad_jer": 4,
+  "complejidad": 2,
+  "formato": {"ancho": 736, "alto": 1029, "aspect": "0.72:1"}
+}

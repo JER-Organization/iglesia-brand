@@ -1,0 +1,14 @@
+{
+  "pieza": "lanzamiento",
+  "etiqueta": "Navidad en JER",
+  "titulo": "Una Navidad",
+  "titulo2": "más",
+  "script": "Mi casa, mi familia",
+  "subtitulo": "Para quienes este año tienen algo que no tenían.",
+  "fecha": "6 — 27 dic",
+  "lugar": "Domingos · 10:00",
+  "foto": "../../../brand/photo/prueba-ia/familia-mesa.jpg",
+  "css": {
+    "--pos": "68% 50%"
+  }
+}

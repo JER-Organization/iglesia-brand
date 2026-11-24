@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Árbol de papel que se levanta del suelo, rojo y verde",
+  "pieza": ["poster-serie"],
+  "composicion": ["centrada", "espacio-negativo", "marco"],
+  "tipografia": ["sans-geometrica"],
+  "imagen": ["3d-render", "textura"],
+  "elementos": ["papel", "estrella"],
+  "mood": ["minimal", "elegante", "festivo"],
+  "temporada": ["navidad"],
+  "toma": "Un recorte que se despega del fondo y revela lo de abajo, centrado, con dos colores y una trama, y tres niveles de texto",
+  "evitar": "El árbol como único protagonista, el saludo genérico de marca y el papel plegado 3D generado con IA cada semana",
+  "usos_jer": ["Post de feed del domingo de avance: el recorte revela una foto real de una familia o canasta", "Portada de reel de la campaña con la estrella como ventana"],
+  "afinidad_jer": 4,
+  "complejidad": 3,
+  "formato": {"ancho": 1638, "alto": 2048, "aspect": "4:5"}
+}

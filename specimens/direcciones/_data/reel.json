@@ -1,0 +1,12 @@
+{
+  "pieza": "reel",
+  "etiqueta": "Serie",
+  "titulo": "Historias",
+  "script": "Vida y Familia",
+  "subtitulo": "«Este año volví a tener una mesa llena»",
+  "nombre": "María, mamá de tres",
+  "foto": "../../../brand/photo/prueba-ia/retrato-testimonio.jpg",
+  "css": {
+    "--pos": "50% 30%"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Cajas de regalo que dibujan un árbol en negativo sobre bordó",
+  "pieza": ["dato", "poster-serie"],
+  "composicion": ["centrada", "foto-completa", "marco"],
+  "tipografia": ["sans-geometrica", "caja-alta-espaciada"],
+  "imagen": ["foto-real"],
+  "elementos": ["estrella", "iconos"],
+  "mood": ["elegante", "minimal", "calido"],
+  "temporada": ["navidad"],
+  "toma": "Un objeto repetido que deja un hueco con forma navideña, y el texto centrado sobre el color liso del hueco",
+  "evitar": "Cajas aguamarina con logos de marca, texto comercial sobre cuotas y el árbol como único protagonista sin el sentido cristiano",
+  "usos_jer": ["Pantalla 16:9 del avance semanal de la meta de canastas", "Post de feed del domingo con las canastas fotografiadas desde arriba"],
+  "afinidad_jer": 4,
+  "complejidad": 3,
+  "formato": {"ancho": 1440, "alto": 1800, "aspect": "4:5"}
+}

@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Bola de terciopelo rojo con 2026 en serif gigante",
+  "pieza": ["story", "dato"],
+  "composicion": ["asimetrica", "recorte"],
+  "tipografia": ["serif-display", "titular-gigante", "texto-en-imagen"],
+  "imagen": ["3d-render", "textura"],
+  "elementos": ["degradado", "numeros-grandes"],
+  "mood": ["festivo", "elegante", "editorial"],
+  "temporada": ["navidad"],
+  "toma": "Un objeto enorme recortado por el borde + un número en serif gigante que se apoya en él + deseo en sans extendida diminuta, sobre degradado liso",
+  "evitar": "El rojo carmesí y el casquillo dorado (no son la paleta del cliente); el terciopelo 3D hiperrealista como requisito; poner el número y la firma en la franja inferior que tapa la interfaz de story",
+  "usos_jer": ["Story y portada de reel del avance semanal de la meta (número gigante de familias)", "Pantalla 16:9 del domingo con el dato de la campaña"],
+  "afinidad_jer": 4,
+  "complejidad": 3,
+  "formato": {"ancho": 1080, "alto": 1920, "aspect": "9:16"}
+}

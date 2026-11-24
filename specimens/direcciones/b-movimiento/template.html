@@ -1,0 +1,117 @@
+<!doctype html>
+<!-- Dirección B · JER en movimiento — la tipografía del logo manda; cortes y franjas a 9° (tan 9° ≈ 0,158). -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../../lib/tokens.css">
+<link rel="stylesheet" href="../../../lib/base.css">
+<style>
+  .canvas { background: var(--c-bordo); color: var(--c-crema); --tan: .158; }
+  .photo, .cut { position: absolute; inset: 0; }
+  .photo { background-size: cover; background-position: var(--pos, center); filter: saturate(.92) contrast(1.04); }
+  .cut { background: var(--c-crema); }
+  .shade { position: absolute; inset: 0; pointer-events: none; }
+
+  .title { font-size: calc(var(--u) * 11.5); text-transform: uppercase; letter-spacing: -.02em; line-height: .88; }
+  .chip { display: inline-block; align-self: flex-start; background: var(--c-crema); color: var(--c-bordo);
+          font-family: var(--f-text); font-stretch: 125%; font-weight: 800; font-style: italic;
+          font-size: calc(var(--u) * 2.2); letter-spacing: .08em; text-transform: uppercase;
+          padding: calc(var(--u) * .9) calc(var(--u) * 2.2); transform: skewX(-9deg); }
+  .chip > * { display: inline-block; transform: skewX(9deg); }
+  .script { font-size: calc(var(--u) * 5.4); color: var(--c-blanco); }
+  .sub { font-size: calc(var(--u) * 2.7); max-width: 32ch; opacity: .92; }
+  .foot { display: flex; align-items: flex-end; justify-content: space-between; gap: calc(var(--u) * 4);
+          font-family: var(--f-text); font-stretch: 125%; font-weight: 700; font-style: italic;
+          font-size: calc(var(--u) * 2.3); text-transform: uppercase; letter-spacing: .02em; line-height: 1.3; }
+  .foot .jer { width: calc(var(--u) * 15); color: var(--c-crema); flex-shrink: 0; }
+  .safe { display: flex; flex-direction: column; }
+
+  /* ── Lanzamiento (feed): foto arriba cortada a 9°, texto en el bordó ── */
+  body[data-pieza="lanzamiento"] .photo { clip-path: polygon(0 0, 100% 0, 100% 41%, 0 53.7%); }
+  body[data-pieza="lanzamiento"] .cut   { clip-path: polygon(0 53.7%, 100% 41%, 100% 42.4%, 0 55.1%); }
+  body[data-pieza="lanzamiento"] .safe  { justify-content: flex-end; gap: calc(var(--u) * 2.6); }
+  body[data-pieza="lanzamiento"] .chip  { margin-bottom: calc(var(--u) * 1); }
+
+  /* ── Reel (9:16): foto a sangre, banda bordó inclinada con el título en el centro (recorte 3:4) ── */
+  body[data-pieza="reel"] .shade { background: linear-gradient(180deg, rgb(0 0 0 / .35), transparent 22%, transparent 62%, rgb(30 26 23 / .85) 100%); }
+  body[data-pieza="reel"] .band { position: absolute; left: -15%; right: -15%; top: 57%; padding: calc(var(--u) * 3) 0 calc(var(--u) * 3.6);
+        background: var(--c-bordo); transform: rotate(-9deg); text-align: center; box-shadow: 0 0 0 calc(var(--u) * .9) var(--c-crema); }
+  body[data-pieza="reel"] .band .title { font-size: calc(var(--u) * 13); }
+  body[data-pieza="reel"] .band .script { margin-top: calc(var(--u) * -1); font-size: calc(var(--u) * 6.5); }
+  body[data-pieza="reel"] .safe { justify-content: space-between; align-items: center; text-align: center; }
+  body[data-pieza="reel"] .chip { align-self: center; }
+  body[data-pieza="reel"] .band .quote { margin: calc(var(--u) * 2.4) auto 0; }
+  body[data-pieza="reel"] .quote { font-family: var(--f-text); font-stretch: 125%; font-weight: 800; font-style: italic;
+        font-size: calc(var(--u) * 3); line-height: 1.1; max-width: 26ch; text-transform: none; }
+  body[data-pieza="reel"] .name { font-size: calc(var(--u) * 2.2); letter-spacing: .2em; text-transform: uppercase; margin-top: calc(var(--u) * 1.5); opacity: .85; }
+
+  /* ── Pantalla (16:9): foto a la derecha con borde a 9° del vertical ── */
+  body[data-pieza="pantalla"] .photo { clip-path: polygon(46% 0, 100% 0, 100% 100%, 37.1% 100%); }
+  body[data-pieza="pantalla"] .cut   { clip-path: polygon(45.2% 0, 46% 0, 37.1% 100%, 36.3% 100%); }
+  body[data-pieza="pantalla"] .safe  { right: 50%; justify-content: space-between; }
+  body[data-pieza="pantalla"] .title { font-size: calc(var(--u) * 9.6); }
+  body[data-pieza="pantalla"] .foot  { justify-content: flex-start; flex-wrap: wrap; }
+
+  /* ── Meta (story): foto arriba cortada, número gigante, barra de bloques inclinados ── */
+  body[data-pieza="meta"] .photo { clip-path: polygon(0 0, 100% 0, 100% 34%, 0 42.9%); }
+  body[data-pieza="meta"] .cut   { clip-path: polygon(0 42.9%, 100% 34%, 100% 34.8%, 0 43.7%); }
+  body[data-pieza="meta"] .safe  { justify-content: flex-end; gap: calc(var(--u) * 2.4); }
+  body[data-pieza="meta"] .num   { font-size: calc(var(--u) * 34); line-height: .8; letter-spacing: -.04em; }
+  body[data-pieza="meta"] .num small { font-size: .3em; letter-spacing: 0; opacity: .75; }
+  body[data-pieza="meta"] .what  { font-size: calc(var(--u) * 4.4); text-transform: uppercase; line-height: .95; }
+  body[data-pieza="meta"] .blocks { display: grid; grid-template-columns: repeat(12, 1fr); gap: calc(var(--u) * 1); margin: calc(var(--u) * 1.5) 0; }
+  body[data-pieza="meta"] .blocks i { height: calc(var(--u) * 5); transform: skewX(-9deg); border: 2px solid var(--c-crema); }
+  body[data-pieza="meta"] .blocks i.on { background: var(--c-crema); }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="photo" data-slot-bg="foto"></div>
+  <div class="cut" data-show="lanzamiento pantalla meta"></div>
+  <div class="shade" data-show="reel"></div>
+
+  <!-- Reel: banda fuera de .safe (gira y sangra los bordes) -->
+  <div class="band" data-show="reel">
+    <h1 class="title display" data-slot="titulo"></h1>
+    <div class="script" data-slot="script"></div>
+    <p class="quote" data-slot="subtitulo"></p><div class="name" data-slot="nombre"></div>
+  </div>
+
+  <div class="safe">
+    <!-- Lanzamiento -->
+    <div class="chip" data-show="lanzamiento"><span data-slot="etiqueta"></span></div>
+    <h1 class="title display" data-show="lanzamiento"><span data-slot="titulo"></span> <span data-slot="titulo2"></span></h1>
+    <p class="sub" data-show="lanzamiento" data-slot="subtitulo"></p>
+    <div class="foot" data-show="lanzamiento"><span><span data-slot="fecha"></span><br><span data-slot="lugar"></span></span><div class="jer"></div></div>
+
+    <!-- Reel -->
+    <div class="chip" data-show="reel"><span data-slot="etiqueta"></span></div>
+
+    <!-- Pantalla -->
+    <div class="chip" data-show="pantalla"><span data-slot="etiqueta"></span></div>
+    <div data-show="pantalla">
+      <h1 class="title display"><span data-slot="titulo"></span><br><span data-slot="titulo2"></span></h1>
+      <div class="script" data-slot="script"></div>
+    </div>
+    <div class="foot" data-show="pantalla"><span><span data-slot="fecha"></span><br><span data-slot="lugar"></span></span><div class="jer" style="display:block;position:static"></div></div>
+
+    <!-- Meta -->
+    <div class="chip" data-show="meta"><span data-slot="etiqueta"></span></div>
+    <div class="num display" data-show="meta"><span data-slot="meta_actual"></span><small>/<span data-slot="meta_total"></span></small></div>
+    <div class="what display" data-show="meta" data-slot="titulo"></div>
+    <div class="blocks" data-show="meta"></div>
+    <div class="foot" data-show="meta"><span data-slot="fecha"></span><div class="jer"></div></div>
+  </div>
+</div>
+<script>
+  window.__afterFit = ({ data }) => {
+    const b = document.querySelector(".blocks");
+    if (b && data.meta_total) {
+      const on = Math.round(12 * data.meta_actual / data.meta_total);
+      b.innerHTML = Array.from({ length: 12 }, (_, i) => `<i class="${i < on ? "on" : ""}"></i>`).join("");
+    }
+  };
+</script>
+<script src="../../../lib/runtime.js"></script>
+</body>
+</html>

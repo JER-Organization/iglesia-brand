@@ -49,3 +49,19 @@ body[data-format="story"] { --safe-top: 260px; --safe-bottom: 360px; }
 
 /* Modo depuración (?debug=1): muestra la zona segura. */
 body.debug .safe { outline: 3px dashed #ff00aa; }
+
+/* Logo JER coloreable: <div class="jer"></div> toma el color de `color`. */
+.jer { aspect-ratio: 2725 / 1008; background: currentColor;
+       -webkit-mask: url("/brand/logo/jer.svg") center / contain no-repeat;
+               mask: url("/brand/logo/jer.svg") center / contain no-repeat; }
+
+/* Clases tipográficas de marca (los tokens definen familia, peso, ancho e inclinación). */
+.display { font-stretch: var(--t-display-stretch, 100%); font-style: var(--t-display-style, normal); }
+.script { font-family: var(--f-script), cursive; font-weight: 400; line-height: 1; }
+.wide { font-family: var(--f-text); font-stretch: 125%; font-weight: 800; }
+
+/* data-show="lanzamiento reel": el elemento solo existe en esas piezas (data.pieza). */
+body[data-pieza="lanzamiento"] [data-show]:not([data-show~="lanzamiento"]),
+body[data-pieza="reel"] [data-show]:not([data-show~="reel"]),
+body[data-pieza="pantalla"] [data-show]:not([data-show~="pantalla"]),
+body[data-pieza="meta"] [data-show]:not([data-show~="meta"]) { display: none !important; }

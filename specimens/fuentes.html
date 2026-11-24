@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:Archivo;src:url(../brand/fonts/Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:Archivo;src:url(../brand/fonts/Archivo-Italic.ttf);font-weight:100 900;font-stretch:62% 125%;font-style:italic}
+@font-face{font-family:Bodoni;src:url(../brand/fonts/BodoniModa.ttf);font-weight:400 900}
+@font-face{font-family:Bodoni;src:url(../brand/fonts/BodoniModa-Italic.ttf);font-weight:400 900;font-style:italic}
+@font-face{font-family:Pinyon;src:url(../brand/fonts/PinyonScript.ttf)}
+@font-face{font-family:Instrument;src:url(../brand/fonts/InstrumentSerif.ttf)}
+body{margin:0;width:1600px;background:#E2D7C3;color:#67171A;font-family:Archivo;padding:50px;box-sizing:border-box}
+.row{display:flex;align-items:center;gap:50px;margin-bottom:34px}
+.logo{width:300px;color:#67171A} .logo svg{width:100%;display:block}
+.ext{font-weight:900;font-stretch:125%;font-style:italic;font-size:96px;line-height:.9;letter-spacing:-.01em;text-transform:uppercase}
+.bod{font-family:Bodoni;font-size:110px;line-height:.9;font-weight:500;text-transform:uppercase;letter-spacing:-.01em}
+.pin{font-family:Pinyon;font-size:110px;line-height:1;color:#3B402C}
+.ins{font-family:Instrument;font-size:110px;line-height:.9}
+small{font-size:22px;font-weight:500;display:block;color:#3B402C;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+</style></head><body>
+<div class="row"><div class="logo" id="logo"></div><div><small>Archivo · expandida 125 % · black · itálica</small><div class="ext">Una Navidad más</div></div></div>
+<div class="row"><div><small>Bodoni Moda · 500</small><div class="bod">Una Navidad más</div></div></div>
+<div class="row"><div><small>Pinyon Script</small><div class="pin">Mi casa, mi familia · Año · Ñandú</div></div></div>
+<div class="row"><div><small>Instrument Serif</small><div class="ins">Una Navidad más · ¿Qué tenés?</div></div></div>
+<script>fetch('../brand/logo/jer.svg').then(r=>r.text()).then(t=>{document.getElementById('logo').innerHTML=t;document.body.dataset.ready=1})</script>
+</body></html>

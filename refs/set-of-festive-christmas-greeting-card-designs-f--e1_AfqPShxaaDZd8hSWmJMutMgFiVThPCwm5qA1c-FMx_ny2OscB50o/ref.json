@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Cuatro tarjetas navideñas con título serif partido y estrellas doradas",
+  "pieza": ["identidad", "poster-serie"],
+  "composicion": ["grilla-modular", "asimetrica"],
+  "tipografia": ["serif-display"],
+  "imagen": ["ilustracion"],
+  "elementos": ["estrella", "formas-geometricas"],
+  "mood": ["festivo", "calido", "elegante"],
+  "temporada": ["navidad"],
+  "toma": "Una fórmula fija (título serif partido en sílabas + estrellas doradas de 4 puntas) sobre tres fondos de la paleta bordó, verde y crema",
+  "evitar": "Casa nevada, pinos con nieve y humo de chimenea, esferas y regalos como protagonistas, y el texto en inglés",
+  "usos_jer": ["Serie de posts de las cuatro semanas de la campaña, un fondo por semana", "Fórmula de la portada de la campaña «Una Navidad más»"],
+  "afinidad_jer": 4,
+  "complejidad": 3,
+  "formato": {"ancho": 3044, "alto": 4096, "aspect": "3:4"}
+}

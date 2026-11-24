@@ -1,0 +1,3 @@
+model=gemini-3-pro-image aspect=4:5 size=2K
+
+Product-style still life: a single large hand-tied ribbon bow made of deep burgundy velvet (#67171A), soft tactile texture, centered, on a seamless flat cream background (#E2D7C3), soft studio light, subtle shadow. Minimal, editorial, high detail of the velvet fibers. No text.

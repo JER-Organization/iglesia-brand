@@ -1,0 +1,14 @@
+{
+  "pieza": "pantalla",
+  "etiqueta": "Navidad en JER",
+  "titulo": "Cena de",
+  "titulo2": "familias",
+  "script": "Una mesa para todos",
+  "subtitulo": "Trae a los tuyos: aquí siempre hay lugar.",
+  "fecha": "Sáb 19 dic · 19:00",
+  "lugar": "Auditorio principal",
+  "foto": "../../../brand/photo/prueba-ia/familia-mesa.jpg",
+  "css": {
+    "--pos": "70% 50%"
+  }
+}

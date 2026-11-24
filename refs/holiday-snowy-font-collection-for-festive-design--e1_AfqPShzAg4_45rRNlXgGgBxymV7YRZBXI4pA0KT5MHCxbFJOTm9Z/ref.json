@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Letras gigantes inclinadas sobre verde con grano y confeti",
+  "pieza": ["poster-serie", "portada-reel"],
+  "composicion": ["asimetrica", "diagonal"],
+  "tipografia": ["titular-gigante", "sans-extendida"],
+  "imagen": ["ilustracion", "textura"],
+  "elementos": ["grano", "lineas-finas", "formas-organicas", "iconos"],
+  "mood": ["festivo", "juvenil", "energico"],
+  "temporada": ["navidad"],
+  "toma": "Letras inclinadas que ocupan un tercio del alto y sangran por el borde, crema sobre verde con grano de salpicadura y confeti de líneas",
+  "evitar": "El «ho ho ho» y el gorro rojo con pompón (Papá Noel), los copos de nieve, los personajes y su paleta rojo + azul + turquesa",
+  "usos_jer": ["Miniatura de YouTube del especial navideño con una palabra gigante", "Portada de reel de la campaña «Una Navidad más»"],
+  "afinidad_jer": 3,
+  "complejidad": 3,
+  "formato": {"ancho": 1080, "alto": 1350, "aspect": "4:5"}
+}

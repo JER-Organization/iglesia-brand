@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Esferas de vidrio con un objeto adentro colgadas sobre rojo",
+  "pieza": ["poster-serie", "portada-reel"],
+  "composicion": ["asimetrica", "foto-completa"],
+  "tipografia": ["sans-geometrica"],
+  "imagen": ["foto-real", "luz"],
+  "elementos": ["brillo"],
+  "mood": ["elegante", "calido", "festivo"],
+  "temporada": ["navidad"],
+  "toma": "Un objeto transparente que contiene otro objeto, sobre un fondo de un solo color, con el titular en la esquina libre",
+  "evitar": "Nieve, lenguaje y producto comerciales, etiquetas encima de la rama y vidrio generado con IA cada semana",
+  "usos_jer": ["Post de feed semanal: una esfera con un objeto real que una familia recibió", "Portada del reel de la campaña «Una Navidad más»"],
+  "afinidad_jer": 4,
+  "complejidad": 3,
+  "formato": {"ancho": 1650, "alto": 2048, "aspect": "4:5"}
+}

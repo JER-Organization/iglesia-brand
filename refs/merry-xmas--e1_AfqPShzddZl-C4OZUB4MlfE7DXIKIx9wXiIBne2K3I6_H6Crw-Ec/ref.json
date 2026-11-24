@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Árbol de felpa 3D con título que se esconde y barra de contacto",
+  "pieza": ["poster-serie"],
+  "composicion": ["asimetrica", "recorte", "banda"],
+  "tipografia": ["sans-geometrica", "texto-en-imagen"],
+  "imagen": ["3d-render"],
+  "elementos": ["iconos", "lineas-finas"],
+  "mood": ["festivo", "juvenil", "energico"],
+  "temporada": ["navidad"],
+  "toma": "Un objeto recortado que sangra y tapa una letra del título, fondo claro con un solo rojo, barra de contacto fija al pie",
+  "evitar": "El render de felpa 3D cada semana, los copos plateados, los íconos de Instagram del mockup y el saludo genérico",
+  "usos_jer": ["Anuncio de feed de un evento navideño con la barra de datos al pie", "Barra inferior de logo, usuario y horario para las miniaturas"],
+  "afinidad_jer": 2,
+  "complejidad": 5,
+  "formato": {"ancho": 2611, "alto": 3264, "aspect": "4:5"}
+}

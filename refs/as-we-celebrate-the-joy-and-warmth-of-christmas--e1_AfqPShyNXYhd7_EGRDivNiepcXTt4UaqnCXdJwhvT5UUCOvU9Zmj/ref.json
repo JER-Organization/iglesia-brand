@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Árbol de papel rasgado en rojo y verde con titular en sans",
+  "pieza": ["poster-serie"],
+  "composicion": ["asimetrica", "banda"],
+  "tipografia": ["sans-geometrica", "caja-alta-espaciada"],
+  "imagen": ["3d-render", "textura", "calida"],
+  "elementos": ["papel", "estrella", "sombra-larga", "grano"],
+  "mood": ["festivo", "calido", "esperanzador"],
+  "temporada": ["navidad"],
+  "toma": "Un rasgado del papel que revela un segundo color y se enrolla hasta formar el objeto, con el titular en la zona calma y el énfasis en color y escala",
+  "evitar": "Los copos de nieve (Ecuador es tropical); el escudo y el logo del colegio; el árbol como símbolo único; el rojo y verde brillantes y el amarillo saturado fuera de la paleta vino-oliva-crema",
+  "usos_jer": ["Post de feed 4:5 de felicitación navideña con papel real fotografiado", "Portada del lanzamiento de la campaña con el rasgado que revela la estrella"],
+  "afinidad_jer": 3,
+  "complejidad": 4,
+  "formato": {"ancho": 1349, "alto": 1685, "aspect": "4:5"}
+}

@@ -1,0 +1,14 @@
+{
+  "pieza": "meta",
+  "etiqueta": "Una Navidad más",
+  "titulo": "Canastas entregadas",
+  "script": "¡Gracias, familia!",
+  "meta_actual": "68",
+  "meta_total": "120",
+  "subtitulo": "Cada canasta es una familia con algo que no tenía.",
+  "fecha": "Avance al domingo 13 dic",
+  "foto": "../../../brand/photo/prueba-ia/canasta-manos.jpg",
+  "css": {
+    "--pos": "50% 35%"
+  }
+}

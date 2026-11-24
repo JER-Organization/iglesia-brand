@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Árbol de tela roja y verde con titular negro sobre crema",
+  "pieza": ["poster-serie"],
+  "composicion": ["centrada", "recorte"],
+  "tipografia": ["sans-extendida", "script", "mixta"],
+  "imagen": ["3d-render", "textura"],
+  "elementos": ["estrella"],
+  "mood": ["festivo", "elegante", "calido"],
+  "temporada": ["navidad"],
+  "toma": "Un objeto de tela que sangra por tres lados, titular negro pesado de una línea arriba y texto blanco sobre la zona plana del objeto abajo, sobre crema",
+  "evitar": "Marca de agua de IA, texto generado por la IA, rojo y verde puros saturados y el árbol como único símbolo de la fecha",
+  "usos_jer": ["Póster de la serie «Una Navidad más» con un objeto fotografiado de la comunidad", "Pantalla 16:9 de la campaña con el objeto a un costado"],
+  "afinidad_jer": 3,
+  "complejidad": 4,
+  "formato": {"ancho": 1728, "alto": 2304, "aspect": "3:4"}
+}

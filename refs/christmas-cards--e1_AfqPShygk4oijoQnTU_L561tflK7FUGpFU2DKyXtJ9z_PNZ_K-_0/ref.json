@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Doce láminas navideñas en vino, oliva y crema con serif y script",
+  "pieza": ["identidad", "poster-evento"],
+  "composicion": ["grilla-modular", "centrada", "marco"],
+  "tipografia": ["serif-display", "script", "mixta"],
+  "imagen": ["foto-real", "blanco-negro"],
+  "elementos": ["franjas", "formas-organicas", "formas-geometricas", "estrella", "lineas-finas"],
+  "mood": ["calido", "elegante", "editorial"],
+  "temporada": ["navidad"],
+  "toma": "Paleta de tres fondos que alternan (vino, oliva, crema) + título serif condensado en mayúsculas pisado por un script de pluma fina + una sola idea por lámina; fotos en blanco y negro dentro de un marco",
+  "evitar": "Trineo, «ho ho ho», astas de reno y sombrero rojo (iconografía de Papá Noel, láminas 10, 11 y 12); nieve y suéteres (Ecuador); fotos de banco y textos placeholder; más de un script por pieza; árbol y regalos como protagonistas sin el sentido cristiano",
+  "usos_jer": ["Sistema base de toda la campaña: post de feed, pantalla 16:9 de la meta y portada de reel", "Miniatura de YouTube del servicio de Navidad con foto real en blanco y negro dentro de un marco", "Lower third en barra crema con el nombre en oliva"],
+  "afinidad_jer": 5,
+  "complejidad": 2,
+  "formato": {"ancho": 1000, "alto": 1500, "aspect": "2:3"}
+}

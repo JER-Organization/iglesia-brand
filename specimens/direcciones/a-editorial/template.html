@@ -1,0 +1,109 @@
+<!doctype html>
+<!-- Dirección A · Navidad editorial — serif condensada en caja alta + script, aire, foto en marco. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../../lib/tokens.css">
+<link rel="stylesheet" href="../../../lib/base.css">
+<style>
+  .canvas { background: var(--c-bordo); color: var(--c-crema); }
+  .safe { display: flex; flex-direction: column; align-items: center; text-align: center; }
+
+  .label { font-size: calc(var(--u) * 2.2); font-weight: 600; letter-spacing: .3em; text-transform: uppercase; opacity: .85; }
+  .title { font-size: calc(var(--u) * 15); text-transform: uppercase; letter-spacing: -.005em; }
+  .title2 { display: block; font-family: var(--f-script); text-transform: none; font-size: .72em; line-height: .6;
+            margin-top: -.08em; letter-spacing: 0; color: var(--c-blanco); }
+  .script { font-size: calc(var(--u) * 6); color: var(--c-blanco); }
+  .sub { font-size: calc(var(--u) * 2.6); max-width: 30ch; opacity: .9; }
+  .meta-row { width: 100%; display: flex; justify-content: space-between; align-items: flex-end;
+              font-size: calc(var(--u) * 2.3); line-height: 1.3; text-align: left; }
+  .meta-row > :last-child { text-align: right; }
+  .jer { width: calc(var(--u) * 13); color: var(--c-crema); }
+
+  /* Marco: la foto vive en un recuadro con borde crema, como las láminas del ejemplar. */
+  .frame { position: relative; background: var(--c-crema); padding: calc(var(--u) * 1.4); }
+  .frame .photo { width: 100%; height: 100%; background-size: cover; background-position: var(--pos, center);
+                  filter: sepia(.12) saturate(.9) contrast(1.02); }
+
+  /* ── Lanzamiento (feed 4:5) ── */
+  body[data-pieza="lanzamiento"] .safe { justify-content: space-between; }
+  body[data-pieza="lanzamiento"] .frame { width: 62%; flex: 1; margin: calc(var(--u) * 4) 0; min-height: 0; }
+
+  /* ── Reel (9:16, todo lo importante en el recorte central 3:4) ── */
+  body[data-pieza="reel"] .canvas { background: var(--c-oliva); }
+  body[data-pieza="reel"] .safe { justify-content: center; gap: calc(var(--u) * 3); }
+  body[data-pieza="reel"] .frame { width: 70%; aspect-ratio: 3 / 4; }
+  body[data-pieza="reel"] .title { font-size: calc(var(--u) * 17); line-height: .8; }
+  body[data-pieza="reel"] .script { margin-top: calc(var(--u) * -4.5); font-size: calc(var(--u) * 8); }
+  body[data-pieza="reel"] .quote { font-family: var(--f-display); font-size: calc(var(--u) * 5); line-height: 1.05; max-width: 16ch; }
+  body[data-pieza="reel"] .name { font-size: calc(var(--u) * 2.2); letter-spacing: .25em; text-transform: uppercase; opacity: .8; }
+
+  /* ── Pantalla (16:9): texto a la izquierda, foto enmarcada a la derecha ── */
+  body[data-pieza="pantalla"] .safe { flex-direction: row; align-items: stretch; gap: calc(var(--u) * 6); text-align: left; }
+  body[data-pieza="pantalla"] .col { flex: 1; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; }
+  body[data-pieza="pantalla"] .frame { width: 44%; }
+  body[data-pieza="pantalla"] .title { font-size: calc(var(--u) * 16); }
+  body[data-pieza="pantalla"] .meta-row { justify-content: flex-start; gap: calc(var(--u) * 6); }
+  body[data-pieza="pantalla"] .meta-row > :last-child { text-align: left; }
+
+  /* ── Meta (story): número enorme + barra fina ── */
+  body[data-pieza="meta"] .safe { justify-content: space-between; }
+  body[data-pieza="meta"] .num { font-family: var(--f-display); font-size: calc(var(--u) * 46); line-height: .8; }
+  body[data-pieza="meta"] .of { font-size: calc(var(--u) * 3); letter-spacing: .22em; text-transform: uppercase; }
+  body[data-pieza="meta"] .bar { width: 100%; height: 2px; background: rgb(226 215 195 / .35); position: relative; margin: calc(var(--u) * 4) 0 calc(var(--u) * 1); }
+  body[data-pieza="meta"] .bar i { position: absolute; inset: 0 auto 0 0; width: var(--p, 0%); background: var(--c-crema); }
+  body[data-pieza="meta"] .bar i::after { content: ""; position: absolute; right: -9px; top: -8px; width: 18px; height: 18px; border-radius: 50%; background: var(--c-crema); }
+  body[data-pieza="meta"] .frame { width: 54%; aspect-ratio: 4 / 5; }
+
+
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="safe">
+
+    <!-- Lanzamiento -->
+    <div class="label" data-show="lanzamiento" data-slot="etiqueta"></div>
+    <h1 class="title display" data-show="lanzamiento"><span data-slot="titulo"></span><span class="title2" data-slot="titulo2"></span></h1>
+    <div class="frame" data-show="lanzamiento"><div class="photo" data-slot-bg="foto"></div></div>
+    <div class="meta-row" data-show="lanzamiento"><span data-slot="fecha"></span><div class="jer"></div><span data-slot="lugar"></span></div>
+
+    <!-- Reel -->
+    <div class="label" data-show="reel" data-slot="etiqueta"></div>
+    <h1 class="title display" data-show="reel" data-slot="titulo"></h1>
+    <div class="script" data-show="reel" data-slot="script"></div>
+    <div class="frame" data-show="reel"><div class="photo" data-slot-bg="foto"></div></div>
+    <p class="quote" data-show="reel" data-slot="subtitulo"></p>
+    <div class="name" data-show="reel" data-slot="nombre"></div>
+
+    <!-- Pantalla -->
+    <div class="col" data-show="pantalla">
+      <div class="label" data-slot="etiqueta"></div>
+      <div>
+        <h1 class="title display"><span data-slot="titulo"></span><br><span data-slot="titulo2"></span></h1>
+        <div class="script" data-slot="script"></div>
+      </div>
+      <div class="meta-row"><span data-slot="fecha"></span><span data-slot="lugar"></span></div>
+    </div>
+    <div class="frame" data-show="pantalla"><div class="photo" data-slot-bg="foto"></div></div>
+
+    <!-- Meta -->
+    <div class="label" data-show="meta" data-slot="etiqueta"></div>
+    <div data-show="meta">
+      <div class="num" data-slot="meta_actual"></div>
+      <div class="of">de <span data-slot="meta_total"></span> · <span data-slot="titulo"></span></div>
+      <div class="bar"><i></i></div>
+    </div>
+    <div class="frame" data-show="meta"><div class="photo" data-slot-bg="foto"></div></div>
+    <div class="script" data-show="meta" data-slot="script"></div>
+    <div class="meta-row" data-show="meta"><span data-slot="fecha"></span><div class="jer"></div></div>
+  </div>
+</div>
+<script>
+  window.__afterFit = ({ data }) => {
+    if (data.meta_total) document.body.style.setProperty("--p", (100 * data.meta_actual / data.meta_total) + "%");
+  };
+</script>
+<script src="../../../lib/runtime.js"></script>
+</body>
+</html>

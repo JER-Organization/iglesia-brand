@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Árbol espiral de lana verde con titular dorado girado",
+  "pieza": ["poster-serie", "carrusel"],
+  "composicion": ["asimetrica", "recorte", "espacio-negativo"],
+  "tipografia": ["serif-display", "titular-gigante", "texto-en-imagen"],
+  "imagen": ["3d-render", "luz"],
+  "elementos": ["estrella"],
+  "mood": ["elegante", "calido", "esperanzador"],
+  "temporada": ["navidad", "ano-nuevo"],
+  "toma": "Titular girado 90° escalonado en el hueco de la silueta de un objeto único, con el color del texto sacado del acento del objeto",
+  "evitar": "Dorado sobre fondo claro para texto chico (≈ 1,8:1), el árbol como único símbolo de la fecha y un objeto generado con IA que escriba texto",
+  "usos_jer": ["Post de feed de «Una Navidad más» con un objeto tejido real de la comunidad", "Lámina de carrusel de las personas de la campaña"],
+  "afinidad_jer": 3,
+  "complejidad": 4,
+  "formato": {"ancho": 736, "alto": 920, "aspect": "4:5"}
+}

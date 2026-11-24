@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Cascabeles grises con moño rojo cruzando el 2026",
+  "pieza": ["story", "dato"],
+  "composicion": ["centrada", "recorte"],
+  "tipografia": ["serif-display", "titular-gigante", "texto-en-imagen"],
+  "imagen": ["3d-render", "textura"],
+  "elementos": ["degradado", "numeros-grandes"],
+  "mood": ["festivo", "elegante", "esperanzador"],
+  "temporada": ["navidad"],
+  "toma": "Un lazo delgado que cruza por delante el último dígito de un número serif gigante + un único acento vivo sobre fondo liso",
+  "evitar": "El gris frío y el rojo vivo como colores de marca; asociar los cascabeles con trineo o renos; el deseo y el primer renglón dentro de los 260 px superiores de story",
+  "usos_jer": ["Story de cuenta regresiva de la campaña (número gigante con los días)", "Portada de reel del recordatorio del domingo"],
+  "afinidad_jer": 4,
+  "complejidad": 3,
+  "formato": {"ancho": 1080, "alto": 1920, "aspect": "9:16"}
+}

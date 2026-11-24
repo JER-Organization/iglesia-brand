@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Flat lay navideño con cinta que dibuja un árbol sobre bordó",
+  "pieza": ["poster-serie", "carrusel"],
+  "composicion": ["centrada", "foto-completa"],
+  "tipografia": ["serif-display", "titular-gigante"],
+  "imagen": ["foto-real", "calida"],
+  "elementos": ["brillo"],
+  "mood": ["elegante", "calido", "festivo"],
+  "temporada": ["navidad"],
+  "toma": "Fondo plano bordó con una silueta dibujada por objetos reales fotografiados desde arriba, titular dorado arriba y pie de una línea abajo",
+  "evitar": "Productos comerciales, exceso de esferas doradas y un árbol que opaque el sentido cristiano de la fecha",
+  "usos_jer": ["Post de feed 4:5 del avance semanal de la meta con los objetos de las canastas", "Pantalla de la campaña de Navidad con los objetos reales a un lado"],
+  "afinidad_jer": 4,
+  "complejidad": 2,
+  "formato": {"ancho": 1080, "alto": 1350, "aspect": "4:5"}
+}

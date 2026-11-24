@@ -31,14 +31,18 @@ FORMATS = {
 }
 
 
-def build_tokens_css() -> None:
-    t = json.loads((ROOT / "brand/tokens.json").read_text())
+def build_tokens_css(tokens: Path, out: Path) -> None:
+    """tokens.json → CSS. Una fuente puede declarar `files` (normal + italic) y `stretch`."""
+    t = json.loads(tokens.read_text())
     lines = []
     for f in t["font"].values():
-        lines.append(
-            f'@font-face {{ font-family: "{f["family"]}"; src: url("../brand/{f["file"]}"); '
-            f'font-weight: {f["weight"]}; font-display: block; }}'
-        )
+        files = f.get("files") or {"normal": f["file"]}
+        for style, file in files.items():
+            stretch = f"font-stretch: {f['stretch']}; " if f.get("stretch") else ""
+            lines.append(
+                f'@font-face {{ font-family: "{f["family"]}"; src: url("/brand/{file}"); '
+                f'font-weight: {f["weight"]}; font-style: {style}; {stretch}font-display: block; }}'
+            )
     v = [f"--c-{k}: {val};" for k, val in t["color"].items()]
     v += [f'--f-{k}: "{f["family"]}";' for k, f in t["font"].items()]
     v += [f"--t-{k.replace('_', '-')}: {val};" for k, val in t["type"].items()]
@@ -46,7 +50,7 @@ def build_tokens_css() -> None:
     v += [f"--r-{k}: {val};" for k, val in t["radius"].items()]
     css = "/* GENERADO por tools/render.py desde brand/tokens.json — no editar */\n"
     css += "\n".join(lines) + "\n:root {\n  " + "\n  ".join(v) + "\n}\n"
-    (ROOT / "lib/tokens.css").write_text(css)
+    out.write_text(css)
 
 
 def resolve_assets(data: dict, base: Path) -> dict:
@@ -81,6 +85,8 @@ def main() -> int:
     ap.add_argument("--out", type=Path)
     ap.add_argument("--scale", type=float, default=1.0, help="2 = PNG al doble de resolución")
     ap.add_argument("--debug", action="store_true", help="dibuja la zona segura")
+    ap.add_argument("--tokens", type=Path, default=ROOT / "brand/tokens.json",
+                    help="tokens alternativos (direcciones visuales, campañas en series/)")
     a = ap.parse_args()
 
     tpl = (a.template if a.template.is_absolute() else Path.cwd() / a.template).resolve()
@@ -92,7 +98,16 @@ def main() -> int:
     if bad := [f for f in fmts if f not in FORMATS]:
         sys.exit(f"[render] formato desconocido: {bad}. Válidos: {list(FORMATS)}")
 
-    build_tokens_css()
+    # Con --tokens distinto al de marca, el CSS va junto a ese tokens.json y la plantilla lo
+    # recibe por ?tokens=; sin él, lib/tokens.css como siempre.
+    tok = a.tokens.resolve()
+    if tok == (ROOT / "brand/tokens.json").resolve():
+        build_tokens_css(tok, ROOT / "lib/tokens.css")
+        tok_q = ""
+    else:
+        css_out = tok.with_suffix(".css")
+        build_tokens_css(tok, css_out)
+        tok_q = "/" + str(css_out.relative_to(ROOT))
     srv, port = serve()
     url = f"http://127.0.0.1:{port}/{(tpl / 'template.html').relative_to(ROOT)}"
     failed = False
@@ -104,8 +119,18 @@ def main() -> int:
             page.add_init_script(
                 f"window.__DATA = {json.dumps(data)}; window.__FORMAT = {json.dumps(f)};"
             )
-            page.goto(url + ("?debug=1" if a.debug else ""))
-            page.wait_for_selector("body[data-ready='1']", timeout=20000)
+            qs = "&".join(x for x in ("debug=1" if a.debug else "", f"tokens={tok_q}" if tok_q else "") if x)
+            errors: list[str] = []
+            page.on("pageerror", lambda e: errors.append(f"JS: {e}"))
+            page.on("console", lambda m: errors.append(f"console.{m.type}: {m.text}") if m.type == "error" else None)
+            page.on("requestfailed", lambda r: errors.append(f"404/red: {r.url}"))
+            page.goto(url + ("?" + qs if qs else ""))
+            try:
+                page.wait_for_selector("body[data-ready='1']", state="attached", timeout=20000)
+            except Exception:
+                sys.exit(f"[render] {f}: la plantilla no terminó de cargar.\n  " + "\n  ".join(errors or ["(sin errores capturados)"]))
+            for e in errors:
+                print(f"[render] {f}: {e}")
             rep = page.evaluate("window.__REPORT")
             png = out / f"{f}_{w}x{h}.png"
             page.screenshot(path=str(png), clip={"x": 0, "y": 0, "width": w, "height": h})
@@ -114,7 +139,8 @@ def main() -> int:
                 status, failed = f"DESBORDA {rep['overflow']}", True
             elif rep["tooSmall"]:
                 status = f"AVISO texto al mínimo {rep['tooSmall']}"
-            print(f"[render] {f:7s} {w}x{h} → {png.relative_to(ROOT)}  {status}")
+            shown = png.relative_to(ROOT) if png.is_relative_to(ROOT) else png
+            print(f"[render] {f:7s} {w}x{h} → {shown}  {status}")
             page.close()
         browser.close()
     srv.shutdown()

@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Muñeco de jengibre gigante con gorro de Papá Noel y cena festiva",
+  "pieza": ["story", "poster-evento"],
+  "composicion": ["asimetrica", "recorte"],
+  "tipografia": ["serif-display", "sans-geometrica"],
+  "imagen": ["3d-render", "calida"],
+  "elementos": [],
+  "mood": ["festivo", "calido", "familiar"],
+  "temporada": ["navidad"],
+  "toma": "Objeto macro recortado por el borde que deja una columna libre para título serif, llamada en negrita y dato en light, alineados a la derecha",
+  "evitar": "El gorro rojo con pompón de Papá Noel (iconografía prohibida); el fondo caramelo y el rojo del gorro; el texto blanco chico sobre caramelo (≈ 2,9:1); el bloque de texto dentro de los 360 px inferiores de story; el CTA comercial de reservar mesa",
+  "usos_jer": ["Story o pantalla 16:9 de la cena navideña de la comunidad con una galleta real sin gorro sobre vino", "Anuncio de un evento de convivencia con objeto macro de la mesa"],
+  "afinidad_jer": 2,
+  "complejidad": 2,
+  "formato": {"ancho": 563, "alto": 1000, "aspect": "9:16"}
+}

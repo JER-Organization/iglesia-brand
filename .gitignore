@@ -5,3 +5,4 @@ refs/moodboard.jpg
 # Salidas: se regeneran desde data.json + plantilla
 posts/*/out/
 __pycache__/
+specimens/**/out/

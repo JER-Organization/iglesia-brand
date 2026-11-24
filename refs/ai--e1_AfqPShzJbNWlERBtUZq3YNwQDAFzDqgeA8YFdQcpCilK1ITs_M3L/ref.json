@@ -1,0 +1,16 @@
+{
+  "titulo_es": "Árbol de terciopelo verde tapando un 2026 en serif",
+  "pieza": ["story", "dato"],
+  "composicion": ["asimetrica", "recorte", "diagonal"],
+  "tipografia": ["serif-display", "titular-gigante", "texto-en-imagen"],
+  "imagen": ["3d-render", "textura", "fria"],
+  "elementos": ["degradado", "estrella", "numeros-grandes"],
+  "mood": ["festivo", "elegante", "solemne"],
+  "temporada": ["navidad"],
+  "toma": "Monocromía total: objeto del mismo tono que el fondo, entrando en diagonal y tapando parcialmente un número serif gigante",
+  "evitar": "El árbol como protagonista y los pompones (le quitan el sentido a la fecha); el verde esmeralda saturado (choca con vino y crema); el número y el deseo dentro de las franjas que tapa la interfaz de story",
+  "usos_jer": ["Portada de story de la serie de adviento (usando solo la estrella)", "Lanzamiento de la campaña con la fecha o la meta en serif gigante"],
+  "afinidad_jer": 4,
+  "complejidad": 3,
+  "formato": {"ancho": 1080, "alto": 1920, "aspect": "9:16"}
+}
