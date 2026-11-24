@@ -332,15 +332,18 @@ def revisar_short(r: dict, ok, av, mal) -> None:
         mal(f"no encuentro «{sid}» en ningún cortes.json (columna `fuente`: {r.get('fuente') or 'vacía'})")
         return
     personas = [p.lower() for p in corte.get("personas", [])]
-    cons = (corte.get("consentimiento") or "").lower()
-    sin = [p for p in personas if p not in SIN_RIESGO
-           and not any(f"{p}: {x}" in cons for x in ("sí", "si"))
-           and not (p == "publico" and "de espaldas" in cons)]
-    if sin:
-        mal(f"personas sin consentimiento en cortes.json: {', '.join(sin)} — el short no se publica "
-            f"(«{corte.get('consentimiento') or 'sin dato'}»)")
+    cons = corte.get("consentimiento")
+    if not isinstance(cons, dict):
+        mal(f"consentimiento en formato viejo (texto) en cortes.json: tiene que ser un objeto "
+            f"{{persona: si|no|pendiente|de_espaldas}} — el short no se publica")
     else:
-        ok(f"consentimiento: {corte.get('consentimiento') or 'solo equipo en escenario'}")
+        cons = {k.lower(): v for k, v in cons.items()}
+        sin = [f"{p} ({cons.get(p, 'pendiente')})" for p in personas
+               if p not in SIN_RIESGO and cons.get(p, "pendiente") not in ("si", "de_espaldas")]
+        if sin:
+            mal(f"personas sin consentimiento en cortes.json: {', '.join(sin)} — el short no se publica")
+        else:
+            ok("consentimiento: " + (", ".join(f"{p} {cons.get(p, 'equipo')}" for p in personas) or "nadie reconocible"))
     portada = list((ROOT / "artes").glob(f"*/{sid}/manifest.json"))
     if portada and json.loads(portada[0].read_text()).get("vigente"):
         ok("portada: vigente en /jer-arte")
