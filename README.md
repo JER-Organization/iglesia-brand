@@ -11,7 +11,7 @@ Reglas y uso en [`CLAUDE.md`](CLAUDE.md).
 | F2 | `/jer-pinterest`: pines de imagen → referencias traducidas + catálogo + moodboard | ✅ 2026-11-23 (skill en genai-resources) — falta el tablero |
 | F3 | 3 direcciones visuales (marca madre JER + Navidad) sobre piezas reales del plan | ⏳ falta tablero + fotos |
 | F4 | `brand/BRAND.md` + `tokens.json` definitivos + elementos gráficos | ⏳ |
-| F5 | Plantillas recurrentes (versículo, culto, evento, anuncio, serie) | ⏳ |
+| F5 | Plantillas: portada de reel por serie (7), anuncio de pantalla, story de avance de meta, feed, slides de prédica, miniatura YouTube | ⏳ |
 | F6 | Video: lower third, subtítulos, intro/cierre por serie (HyperFrames, mismos tokens) | ⏳ |
 | F7 | `/jer-arte` y `/jer-video`: brief → piezas listas, para Camila y Jorge | ⏳ |
 | F8 | Capacitación al equipo de redes | ⏳ |
