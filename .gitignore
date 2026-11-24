@@ -1,0 +1,6 @@
+# Material de terceros (Pinterest): referencia interna, no se versiona la imagen original
+refs/*/source.*
+refs/*/image.*
+# Salidas: se regeneran desde data.json + plantilla
+posts/*/out/
+__pycache__/

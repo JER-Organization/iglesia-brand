@@ -1,0 +1,51 @@
+/* Base de todas las plantillas. tokens.css (generado desde brand/tokens.json) se carga antes. */
+/* El lienzo es el viewport: el renderizador lo fija al tamaño exacto del formato. */
+:root { --w: 100vw; --h: 100vh; }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { width: var(--w); height: var(--h); overflow: hidden; }
+body {
+  background: var(--c-paper);
+  color: var(--c-ink);
+  font-family: var(--f-text), sans-serif;
+  font-weight: var(--t-text-weight);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+  font-kerning: normal;
+  font-feature-settings: "kern", "liga";
+}
+
+/* Lienzo: --u = 1% del lado corto. Todo se mide en --u para que un diseño escale entre formatos. */
+.canvas {
+  position: relative; width: var(--w); height: var(--h); overflow: hidden;
+  --u: calc(min(var(--w), var(--h)) / 100);
+  --m: calc(min(var(--w), var(--h)) * var(--s-margin-ratio));
+}
+
+/* Zona segura: dentro de ella va todo lo que deba leerse.
+   Stories: Instagram tapa ~14% arriba (perfil) y ~20% abajo (respuesta/CTA). */
+.safe {
+  position: absolute;
+  top: calc(var(--m) + var(--safe-top, 0px));
+  bottom: calc(var(--m) + var(--safe-bottom, 0px));
+  left: var(--m); right: var(--m);
+}
+body[data-format="story"] { --safe-top: 260px; --safe-bottom: 360px; }
+
+.display {
+  font-family: var(--f-display), serif;
+  font-weight: var(--t-display-weight);
+  line-height: var(--t-leading-display);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.caps { text-transform: uppercase; letter-spacing: var(--t-tracking-caps); }
+.text { line-height: var(--t-leading-text); text-wrap: pretty; }
+
+/* [data-fit]: el runtime reduce el font-size hasta que el texto quepa en su CONTENEDOR (el padre,
+   que debe tener alto acotado: fila 1fr de grid o flex con min-height:0). */
+:has(> [data-fit]) { overflow: hidden; min-height: 0; }
+
+/* Modo depuración (?debug=1): muestra la zona segura. */
+body.debug .safe { outline: 3px dashed #ff00aa; }

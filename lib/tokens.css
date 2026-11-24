@@ -1,0 +1,21 @@
+/* GENERADO por tools/render.py desde brand/tokens.json — no editar */
+@font-face { font-family: "Fraunces"; src: url("../brand/fonts/Fraunces.ttf"); font-weight: 300 900; font-display: block; }
+@font-face { font-family: "Inter"; src: url("../brand/fonts/Inter.ttf"); font-weight: 100 900; font-display: block; }
+:root {
+  --c-ink: #141414;
+  --c-paper: #F4EFE6;
+  --c-primary: #1F3A5F;
+  --c-accent: #C8893B;
+  --c-muted: #8A8275;
+  --f-display: "Fraunces";
+  --f-text: "Inter";
+  --t-display-weight: 600;
+  --t-text-weight: 450;
+  --t-tracking-caps: 0.14em;
+  --t-leading-display: 0.95;
+  --t-leading-text: 1.35;
+  --s-margin-ratio: 0.074;
+  --s-gap-ratio: 0.03;
+  --r-sm: 8px;
+  --r-lg: 28px;
+}
