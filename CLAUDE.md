@@ -18,6 +18,7 @@ usar, cómo se pasan el trabajo y qué guarda cada carpeta. El detalle de cada u
 | Qué toca publicar, revisar un caption, el paquete/guía de la semana, marcar publicado, traer lo que el equipo marcó en la hoja | `/jer-publicar` | `publicar/…`, columnas de publicación del plan |
 | Las diapositivas, la pantalla, el proyector, fondos animados, loop de alabanza, exportar un video para la pantalla | `/jer-pantalla` | `cultos/<culto>/deck.json` |
 | Shorts, reels, clips de la prédica, «qué se puede publicar del culto», video rápido con tomas del celular | `/jer-clips` (elige y corta) → `/jer-short` (monta y renderiza) | `shorts/fuentes/<slug>/cortes.json` → `shorts/<id>/renders/<id>.mp4` |
+| Música, efectos, ambientes o la firma sonora para un video; elegir o calificar un sonido | `/jer-sonido` | `sonidos/<tipo>/<slug>/` |
 | Bajar o traducir referencias de Pinterest, armar un moodboard | `/jer-pinterest` | `refs/<pin>/` |
 
 Pedido suelto («una invitación al culto del domingo»): `/jer-brief` → `/jer-arte`; la fila del plan se crea
@@ -81,8 +82,9 @@ es dueño de `estado` (aprobado/cambios/publicado), `notas`, `url_post`, `public
 | `pantalla/` | Deck vivo del culto: `index.html` (pantalla grande) · `control.html` (operador) · `ver.html` (teléfono) · `prueba.html` (carta de prueba) · `motor/` · `escenas/` | `/jer-pantalla` | git |
 | `cultos/` | `<AAAA-MM-DD-slug>/deck.json` (lo único por culto) → `build/ revision/ videos/` (generados) | `/jer-pantalla` | `deck.json` en git · generados en `.gitignore` |
 | `shorts/` | `fuentes/<slug>/`: análisis de una grabación (LEEME, transcripción, `cortes.json` con consentimiento por persona; los originales **no** se copian) · `<id>/`: proyecto HyperFrames del short → `renders/<id>.mp4`, `portada/` · `_kit/kits.json` (transiciones) | `/jer-clips`, `/jer-short` | texto y proyecto en git · fotogramas, hojas y MP4 no (se regeneran) |
+| `sonidos/` | Librería de sonidos (camas, ambientes en loop, efectos, firma) con versiones y ficha; `CATALOG.md`, `escuchar.html` | `/jer-sonido` | meta en git · audio en Drive «JER/Sonidos» |
 | `refs/` | Referencias de Pinterest traducidas (material de terceros: no se redistribuye) | `/jer-pinterest` | texto en git · imágenes no |
-| `tools/` | Motores: `render`, `arte`, `asset`, `cutout`, `foto`, `publicar`, `pantalla`, `video`, `drive`, `gen_image` | — | git |
+| `tools/` | Motores: `render`, `arte`, `asset`, `cutout`, `foto`, `publicar`, `pantalla`, `video`, `sonido`, `drive`, `gen_image` | — | git |
 | `docs/` | `motor.md` (render, contrato de plantilla, QA, Drive) · `aprendizajes.md` | — | git |
 | `posts/`, `specimens/` | Pilotos y láminas de la etapa de diseño (históricos) | — | git (binarios no) |
 
@@ -100,7 +102,7 @@ es dueño de `estado` (aprobado/cambios/publicado), `notas`, `url_post`, `public
 6. **Se mira antes de entregar:** la lupa (`/jer-arte`) o la hoja de revisión (`/jer-pantalla`), no solo el PNG.
    Un render con `DESBORDA` o texto tapado no se publica.
 7. **Binarios en Drive, sus IDs en git.** Todo vive bajo la carpeta `JER/` de Drive, que **nunca** se comparte
-   (el permiso baja a todo lo de adentro): se comparten por enlace solo `JER/Assets` y cada `JER/Artes/<campaña>`.
+   (el permiso baja a todo lo de adentro): se comparten por enlace solo `JER/Assets`, `JER/Sonidos` y cada `JER/Artes/<campaña>`.
    `tools/drive.sh estado` antes de commitear assets, fotos o artes nuevos.
 8. **Un solo recorte (BiRefNet) a la vez:** llega a ~9,6 GB de RAM; dos en paralelo matan la sesión.
 9. **Prohibido:** Papá Noel y su iconografía, versículos sueltos como pieza en redes (la escena `versiculo` de la pantalla es lectura en vivo y sí va), más de 2 familias tipográficas.
