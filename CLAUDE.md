@@ -1,140 +1,112 @@
-# iglesia-brand — línea gráfica y producción de artes para redes
+# iglesia-brand — orquestador de la línea gráfica de JER Iglesia
 
-Fuente de la verdad de la identidad visual de la iglesia y pipeline que convierte un brief en PNGs
-listos para publicar en todos los formatos.
+Identidad visual de **JER Iglesia** («Mi casa, mi familia») y el sistema que la produce: planificación →
+artes para redes → publicación, y la pantalla del culto. **Todo se hace por skills**: este archivo dice cuál
+usar, cómo se pasan el trabajo y qué guarda cada carpeta. El detalle de cada una vive en su `SKILL.md`
+(repo `genai-resources`, `skills/jer/`); no se repite aquí.
 
-## Reglas duras
+## Qué skill para qué pedido
 
-1. **El modelo de imagen nunca pone texto ni logo.** Gemini genera solo fondos, fotos e
-   ilustraciones. Todo el texto, el logo y la composición salen de la plantilla HTML. Así no hay
-   errores de ortografía ni tildes deformadas, y la tipografía es siempre la de la marca.
-2. **Los tokens se tocan solo en `brand/tokens.json` (marca madre) y `series/<campaña>/tokens.json`**
-   (hereda con `"$extends"`). `lib/tokens.css` se genera en cada render. Las plantillas usan solo
-   **roles** de color (`--c-fondo`, `--c-claro`, `--c-acento`…), nunca nombres (`--c-bordo`), y los
-   motivos de campaña se activan con `body[data-campana="…"]` / `data-campana-only` / `data-campana-hide`.
-3. **Las medidas van en `--u`** (1% del lado corto), no en px. Así una plantilla escala entre formatos.
-4. **Un render que reporta `DESBORDA` no se publica.** Se acorta el texto o se ajusta la plantilla.
-5. **Las referencias inspiran y `brand/BRAND.md` manda.** Una referencia de Pinterest aporta
-   composición o técnica; nunca su paleta, su tipografía ni sus imágenes.
-6. **Se revisa cada PNG con la vista antes de entregarlo:** contraste, zona segura, ortografía,
-   jerarquía y que se lea en el tamaño del móvil.
+| Si piden… | Skill | Deja |
+|---|---|---|
+| Planificar un mes o campaña, agregar/mover publicaciones, confirmar datos (horarios, metas, nombres) | `/jer-plan` | `plan/<campaña>.csv` |
+| La idea o dirección creativa de un arte (o de todo un plan) | `/jer-brief` | `artes/<c>/<id>/brief.md` |
+| Producir, rehacer o cambiar un arte, «los artes de la semana», el mosaico | `/jer-arte` | `artes/<c>/<id>/vN/*.png` + Drive |
+| Un objeto o textura nueva, una versión de uno, fichar la librería | `/jer-asset` | `assets/<tema>/<slug>/vN/` |
+| Llegaron fotos de un culto/evento; elegir, mejorar, recortar o fichar fotos de personas | `/jer-foto` | `fotos/<evento>/<slug>/vN/` |
+| Crear o revisar una serie (de contenido o de prédicas), su portada o miniatura | `/jer-serie` | `series/<slug>/`, `templates/serie-<slug>/` |
+| Qué toca publicar, revisar un caption, el paquete/guía de la semana, marcar publicado, traer lo que el equipo marcó en la hoja | `/jer-publicar` | `publicar/…`, columnas de publicación del plan |
+| Las diapositivas, la pantalla, el proyector, fondos animados, loop de alabanza, exportar un video para la pantalla | `/jer-pantalla` | `cultos/<culto>/deck.json` |
+| Bajar o traducir referencias de Pinterest, armar un moodboard | `/jer-pinterest` | `refs/<pin>/` |
 
-## Estructura
+Pedido suelto («una invitación al culto del domingo»): `/jer-brief` → `/jer-arte`; la fila del plan se crea
+sola en la campaña que corresponda. Video para redes: **no** es de este sistema (otro flujo).
 
-```
-brand/        BRAND.md (reglas) · tokens.json · logo/ fonts/ icons/ elements/ photo/
-lib/          base.css (lienzo, zona segura, clases tipográficas) · runtime.js (slots, ajuste de texto, QA) · tokens.css (GENERADO)
-templates/    <plantilla>/template.html — HTML con slots data-slot / data-slot-src / data-slot-bg
-series/       capas de campaña y series (/jer-serie): tokens.json · SERIE.md · muestra.jpg — índice en series/README.md
-fotos/        fotos REALES (/jer-foto): <evento>/<slug>/{meta.json, vN/} — binarios solo en Drive «JER Fotos» (PRIVADA)
-assets/       librería: <tema>/<slug>/{meta.json, vN/cutout.png} · catalog.jsonl · CATALOG.md · catalogo.jpg
-plan/         <campaña>.csv — planificación (/jer-plan, /jer-publicar) · drive.json (IDs de Drive y de la hoja)
-publicar/     paquetes y guías de publicación (generados, no van a git)
-artes/        <campaña>/<id>/{brief.md, data.json, manifest.json, vN/} · mosaicos/
-refs/         referencias de Pinterest traducidas (material de terceros: no redistribuir)
-posts/        pilotos de la etapa de diseño (los artes nuevos van en artes/)
-tools/        render.sh → render.py (Playwright 1.54) · arte.sh · asset.sh · cutout.sh
-```
-
-## Renderizar
-
-```bash
-tools/render.sh templates/<plantilla> --data posts/<post>/data.json            # los 4 formatos
-tools/render.sh templates/<plantilla> --data ... --formats feed,story --debug  # con la zona segura dibujada
-tools/render.sh templates/jer --data ... --tokens series/navidad-2026/tokens.json  # capa de campaña
-```
-
-Formatos: `feed` 1080×1350 · `square` 1080×1080 · `story` 1080×1920 (zona segura: 260 px arriba y
-360 px abajo) · `screen` 1920×1080 (pantallas del culto, YouTube).
-
-Para previsualizar en el navegador: `python3 -m http.server` en la raíz del repo y abrir
-`/templates/<plantilla>/template.html?f=story&debug=1`. Sin `data.json` los slots quedan vacíos.
-
-## Contrato de una plantilla
-
-- Carga `../../lib/tokens.css`, `../../lib/base.css` y al final `../../lib/runtime.js`.
-- Estructura: `.canvas` > capas de fondo + `.safe` (todo lo legible va dentro de `.safe`).
-- Slots: `data-slot="x"` (texto), `data-slot-src="x"` (img), `data-slot-bg="x"` (fondo). Un slot
-  sin dato se oculta.
-- Un título variable lleva `data-fit data-fit-min="<px>"`, y su padre debe tener alto acotado.
-- Las variaciones por formato van con `body[data-format="story"] …`.
-
-## Cómo se trabaja: todo por skills (nadie edita artes a mano)
+## El ciclo
 
 ```
-/jer-plan  → plan/<campaña>.csv          qué se publica, cuándo y con qué texto exacto
-/jer-brief → artes/<c>/<id>/brief.md     el sueño: concepto, composición, tipografía, objetos
-/jer-arte  → artes/<c>/<id>/vN/*.png     produce, inspecciona, versiona, publica en Drive, mosaico
-/jer-asset → assets/<tema>/<slug>/vN/    objetos y texturas nuevos o versiones nuevas + su ficha
+                      /jer-serie (estructura)   /jer-asset (objetos)   /jer-foto (personas)
+                                 └────────────────────┼────────────────────┘
+                                                      ▼
+ /jer-plan ──fila──► /jer-brief ──brief.md──► /jer-arte ──PNG + Drive──► /jer-publicar ──► redes (el equipo)
+     ▲                                              │                         │
+     └──── hoja central (el equipo marca) ◄─────────┼──── sincronizar ────────┘
+                                                    └── canal «pantalla» ──► /jer-pantalla (desde_arte) ──► domingo
 ```
 
-/jer-foto  → fotos/<evento>/<slug>/vN/  fotos reales: selección, tratamiento, recorte, ficha con CONSENTIMIENTO
-/jer-serie → series/<slug>/ + templates/serie-<slug>/   identidad de una serie (contenido fija o prédicas temporal)
-/jer-publicar → publicar/<c>/…          revisa copy, paquete por canal, guía semanal, marca publicado, sincroniza la hoja
-Motor: `tools/arte.sh {render|inspeccionar|vigente|estado|mosaico|pendientes|carpeta|registrar|hoja|hoja-id}` (ver `tools/arte.py`),
-`tools/foto.sh`, `tools/publicar.sh {pendientes|revisar|fijar|paquete|marcar|sincronizar|hoja}`, `tools/drive.sh`.
-La subida a Google Drive la hace Claude con el conector de Drive (cuenta de EVA); IDs en `plan/drive.json`.
-Cada render es una versión nueva (`v1`, `v2`…); no se borra ninguna.
+Orden: `/jer-plan` → `/jer-brief` → `/jer-arte` → `/jer-pantalla` (filas con canal «pantalla») → `/jer-publicar`.
 
-## Librería de assets — el estilo de la línea gráfica
+**Deck del domingo desde el plan:** `tools/pantalla.sh plan <campaña> --culto <AAAA-MM-DD>` toma las filas con
+canal `pantalla` de lunes a domingo, cada una como `"desde_arte": "<campaña>/<id>"` (hereda del snapshot
+vigente del arte); las filas con `[POR CONFIRMAR]` quedan «pendiente» y no se proyectan. El `screen.png` del
+arte es respaldo y miniatura, no lo que se proyecta. Motor: `tools/pantalla.sh {plan|build|snap|video|serve}`.
 
-La línea gráfica NO es «foto + texto»: son **objetos táctiles** (terciopelo, lana tejida, papel,
-madera) sobre fondos de textura, con el texto **entre capas** (un objeto `frente` tapa parte del título).
+Una semana típica: `/jer-plan confirmar` con los datos nuevos → `/jer-arte <campaña> --desde … --hasta …`
+(escribe los briefs que falten) → mirar el mosaico → `/jer-publicar paquete` → el equipo publica y marca
+en la hoja → `/jer-publicar sincronizar` → el sábado, `/jer-pantalla plan <campaña> --culto <domingo>`.
 
-```bash
-tools/asset.sh navidad/<slug> "<objeto, en inglés>" 3:4 frontal "tags"   # nuevo: genera + recorta + meta
-NUEVA=1 [REF=1] [ACTUAL=1] NOTA="…" tools/asset.sh navidad/<slug> "<desc>" # versión nueva (vN+1), no borra
-tools/asset_batch.sh assets/lotes/<lote>.tsv                             # lote: 3 en paralelo, 1 recorte, catálogo
-uv run -q --no-project --with pillow python tools/asset_catalog.py       # catalog.jsonl + CATALOG.md + catalogo.jpg
-```
+## Estados de una fila del plan
 
-- **Uso en un data.json:** `"asset:navidad/canasta-mimbre"` (versión actual) o `"…@2"`. `render.py` lo
-  resuelve y completa la `sombra` del objeto desde su ficha.
-- **Ficha obligatoria** (`meta.json → ficha`, taxonomía en la skill jer-asset): significado, rol, anclaje,
-  sombra, tono de fondo, calidad… Un asset sin ficha no existe para `/jer-arte`.
-- **Receta fija** en `tools/asset.sh` (fondo gris liso, luz suave arriba-izquierda, cámara frontal 100 mm,
-  paleta bordó/oliva/crema/dorado). No se cambia por asset. `frontal` y `cenital` no se mezclan.
-- **Sombra según la física** (`lib/base.css`): `apoyo` (contacto + corta), `colgante`, `flotante`, `ninguna`.
-  Grano y filtros de escena (`filtro: "vineta calido"`) los pone la plantilla.
-- **Recorte local:** rembg + BiRefNet (hasta ~9,6 GB de RAM por proceso, medido con fotos grandes), máscara suave + descontaminación del gris.
-  Nunca más de un recorte a la vez (4 en paralelo mataron la sesión por memoria, exit 137).
-- ≈ US$ 0,13 por imagen. Los originales de objetos no van a git (cutout + meta sí); las texturas sí.
+| Estado | Lo pone | Significa |
+|---|---|---|
+| `idea` | `/jer-plan` | Existe la fila; puede tener `[POR CONFIRMAR]` (entonces no se produce) |
+| `brief` | `/jer-brief` | Hay `brief.md` |
+| `generado` | `/jer-arte` | Hay versión vigente que pasó QA, subida a Drive |
+| `aprobado` / `cambios` | el equipo (hoja) o `/jer-publicar marcar` | Visto bueno / pedido en `notas` → `/jer-arte` hace `vN+1` |
+| `publicado` | `/jer-publicar` | Salió (fecha real y enlace del post); en pantalla = el culto ocurrió |
 
-## QA de un render
+El `id` de una fila es permanente (es la carpeta del arte). La hoja de Drive es espejo del CSV: el equipo
+es dueño de `estado` (aprobado/cambios/publicado), `notas`, `url_post`, `publicado_el`; Claude del resto.
 
-`render.py --report` (lo usa `arte.sh render`) mide por formato: desbordes, texto al mínimo, **cuánto de
-cada texto tapa cada objeto en píxeles opacos**, textos fuera de la zona segura del story y el tamaño real
-de cada texto. `arte.sh inspeccionar` arma la lupa: el arte al tamaño de un móvil + cada texto y cada
-objeto al 100 %. Se mira la lupa, no solo el PNG.
+## Qué guarda cada carpeta
 
-## Fondos con IA — lo aprendido (prueba del 2026-11-23)
+| Carpeta | Qué | Escribe | git / Drive |
+|---|---|---|---|
+| `brand/` | `BRAND.md` (reglas de marca: **manda**), `tokens.json` (marca madre), logo, fuentes | a mano, con aprobación | git |
+| `series/` | Capas de tokens (campaña `navidad-2026`, series de prédica) y `SERIE.md` de cada serie; índice `series/README.md` | `/jer-serie` | git (muestras no) |
+| `templates/` | Plantillas HTML→PNG: `escena` (objetos táctiles), `jer` (foto + banda), `serie-<slug>` | `/jer-serie`, a mano | git |
+| `lib/` | `base.css`, `runtime.js` (slots, ajuste de texto, QA), `tokens.css` (generado) | a mano | git |
+| `assets/` | Objetos táctiles y texturas con versiones y ficha; `CATALOG.md`, `catalog.jsonl` | `/jer-asset` | meta en git · imágenes en Drive «JER Assets» |
+| `fotos/` | Fotos reales con versiones y ficha (consentimiento, menores, uso) | `/jer-foto` | meta en git · imágenes en Drive «JER Fotos» (**privada**) |
+| `plan/` | `<campaña>.csv` (la planificación), `drive.json` (IDs de carpetas y hojas), `README.md` (cadencia, datos por confirmar) | `/jer-plan`, `/jer-arte`, `/jer-publicar` | git |
+| `artes/` | `<campaña>/<id>/`: `brief.md`, `data.json`, `manifest.json`, `vN/` (PNG, lupa, QA); `mosaicos/` | `/jer-brief`, `/jer-arte` | texto en git · PNG en Drive «JER Artes» |
+| `publicar/` | Paquetes por día/canal y guías de la semana | `/jer-publicar` | ninguno (se regenera) |
+| `pantalla/` | Deck vivo del culto: `index.html` (pantalla grande) · `control.html` (operador) · `ver.html` (teléfono) · `prueba.html` (carta de prueba) · `motor/` · `escenas/` | `/jer-pantalla` | git |
+| `cultos/` | `<AAAA-MM-DD-slug>/deck.json` (lo único por culto) → `build/ revision/ videos/` (generados) | `/jer-pantalla` | `deck.json` en git · generados en `.gitignore` |
+| `refs/` | Referencias de Pinterest traducidas (material de terceros: no se redistribuye) | `/jer-pinterest` | texto en git · imágenes no |
+| `tools/` | Motores: `render`, `arte`, `asset`, `cutout`, `foto`, `publicar`, `pantalla`, `drive`, `gen_image` | — | git |
+| `docs/` | `motor.md` (render, contrato de plantilla, QA, Drive) · `aprendizajes.md` | — | git |
+| `posts/`, `specimens/` | Pilotos y láminas de la etapa de diseño (históricos) | — | git (binarios no) |
 
-- `tools/gen_image.sh` → Nano Banana Pro (`gemini-3-pro-image`), unos 20 s y US$ 0,13 por imagen en 2K.
-## Binarios en Drive (git guarda solo sus IDs)
+## Reglas duras (todas las skills)
 
-Recortes, originales, texturas y PNG de artes **no van a git** (`.gitignore`). Viven en Google Drive y el
-`meta.json` / `manifest.json` guarda el ID de cada uno.
+1. **`brand/BRAND.md` manda.** Las referencias inspiran composición o técnica, nunca paleta, tipografía ni imágenes.
+2. **La IA nunca pone texto ni logo.** Gemini genera objetos y texturas; el texto, el logo y la composición
+   salen de la plantilla HTML.
+3. **No inventar datos:** horarios, lugares, cifras, nombres → `[POR CONFIRMAR: …]`; esa fila no se produce.
+4. **Personas reales, con consentimiento.** Las fotos de IA son solo de prueba. Sin `consentimiento: "si"`
+   (y del representante si hay menores) el render se niega. Las fotos de personas nunca van a git ni a un enlace público.
+5. **Nada se borra:** cada cambio es una versión nueva (`vN+1`) de un arte, asset o foto; volver atrás = cambiar la vigente.
+6. **Se mira antes de entregar:** la lupa (`/jer-arte`) o la hoja de revisión (`/jer-pantalla`), no solo el PNG.
+   Un render con `DESBORDA` o texto tapado no se publica.
+7. **Binarios en Drive, sus IDs en git.** `tools/drive.sh estado` antes de commitear assets, fotos o artes nuevos.
+8. **Un solo recorte (BiRefNet) a la vez:** llega a ~9,6 GB de RAM; dos en paralelo matan la sesión.
+9. **Prohibido:** Papá Noel y su iconografía, versículos sueltos como pieza en redes (la escena `versiculo` de la pantalla es lectura en vivo y sí va), más de 2 familias tipográficas.
+10. **Pantalla = sala oscura** (BRAND §12): luminancia media ≤ 0,30, lectura ≥ 5u, Ballet ≥ 9u, ciclo lento
+    sin salto, nada parpadea más de 3 veces por segundo, nunca el escritorio (siempre el reposo). Un deck no se
+    proyecta sin `snap` y la hoja de revisión mirada. Escenas deterministas (sin `Math.random` ni `Date.now`; todo
+    en la línea de tiempo GSAP): el deck, el snap y el MP4 dan lo mismo.
+11. **Publicar es del equipo:** las skills preparan y registran; no hay publicación automática (sin API de Meta por ahora).
 
-```bash
-tools/drive.sh estado        # cuántos binarios, cuántos con ID, cuántos en esta máquina
-tools/drive.sh pendientes    # JSON de lo que falta subir: nombre, carpeta (con ID) y referencia sha256
-tools/drive.sh registrar <ruta> <fileId>   # tras subir con el conector, anota el ID
-tools/drive.sh pull          # otra máquina: baja lo que falta con curl por el enlace de lectura
-```
+## Máquina nueva y conexiones
 
-Subir = conector Google Drive, `create_file` con `base64Content: "sha256:<hex>:<ruta absoluta>"`,
-`disableConversionToGoogleType: true` y `parentId` de la carpeta (`plan/drive.json`). Un commit con assets o
-artes nuevos sin sus IDs deja a la otra máquina sin esos archivos: `drive.sh estado` antes de commitear.
+Ver «Trabajar desde otra máquina» en `README.md` (clone, `tools/drive.sh pull`, Playwright, skills de
+`genai-resources`). Además:
 
-  Necesita facturación: el plan gratuito tiene cuota 0 para todos los modelos de imagen.
-- **Un fondo por formato**, generado con `--ref` al primero para que sea la misma escena.
-  En `data.json`: `fondo_feed`, `fondo_square`, `fondo_story`, `fondo_screen` (o `fondo` como genérico).
-- **La IA no respeta proporciones exactas** («lower 45% empty»). Por eso el contraste se garantiza en
-  la plantilla, no en el prompt: la foto va en una banda que se funde a color sólido justo antes del
-  título (lo mide `__afterFit`). El prompt solo tiene que poner al **sujeto** en la parte de arriba,
-  porque si no, el fundido se lo come.
-- Texto chico de color sobre una zona clara de la foto no se lee, ni siquiera con velo: va sobre una pastilla sólida.
+- **Conector Google Drive** (claude.ai, cuenta de EVA): subir assets, fotos y artes, leer la hoja.
+- **Conector Google Sheets**: escribir la hoja sin cambiarle el enlace (pendiente de autorizar).
+- **Clave de Gemini** en el llavero (`secret check iglesia/gemini/api-key`): generar assets (≈ US$ 0,13 c/u).
 
 ## Estado
 
-Ver `README.md` para saber en qué fase va la construcción.
+Fases de construcción y pendientes en `README.md`.

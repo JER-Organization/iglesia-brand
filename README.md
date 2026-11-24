@@ -1,7 +1,7 @@
 # iglesia-brand
 
 Línea gráfica de la iglesia y pipeline de artes para redes (brief → PNG multiformato).
-Reglas y uso en [`CLAUDE.md`](CLAUDE.md).
+Qué skill usar y para qué sirve cada carpeta: [`CLAUDE.md`](CLAUDE.md). Motor: [`docs/motor.md`](docs/motor.md).
 
 ## Qué vive dónde
 
@@ -28,7 +28,7 @@ cd ~/Repositorios/EVA/genai-resources && git pull && \
 - `tools/drive.sh pull` usa el enlace de lectura de las carpetas de Drive: «JER Assets» y la carpeta de cada
   campaña tienen que estar compartidas como «cualquiera con el enlace: lector».
 - En Claude Code, conectar el conector **Google Drive** (cuenta de EVA) para publicar artes y assets nuevos.
-- Después de generar assets o artes, subirlos (ver «Binarios en Drive» en `CLAUDE.md`) y commitear los IDs.
+- Después de generar assets o artes, subirlos (ver «Binarios en Drive» en `docs/motor.md`) y commitear los IDs.
 
 ## Construcción
 
