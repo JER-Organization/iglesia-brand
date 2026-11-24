@@ -1,9 +1,11 @@
 /* GENERADO por tools/render.py desde tokens.json (con herencia) — no editar */
+@font-face { font-family: "Playfair Display"; src: url("/brand/fonts/PlayfairDisplay.ttf"); font-weight: 400 900; font-style: normal; font-stretch: 62% 125%; font-display: block; }
+@font-face { font-family: "Playfair Display"; src: url("/brand/fonts/PlayfairDisplay-Italic.ttf"); font-weight: 400 900; font-style: italic; font-stretch: 62% 125%; font-display: block; }
 @font-face { font-family: "Archivo"; src: url("/brand/fonts/Archivo.ttf"); font-weight: 100 900; font-style: normal; font-stretch: 62% 125%; font-display: block; }
 @font-face { font-family: "Archivo"; src: url("/brand/fonts/Archivo-Italic.ttf"); font-weight: 100 900; font-style: italic; font-stretch: 62% 125%; font-display: block; }
 @font-face { font-family: "Instrument Serif"; src: url("/brand/fonts/InstrumentSerif.ttf"); font-weight: 400; font-style: normal; font-display: block; }
 @font-face { font-family: "Instrument Serif"; src: url("/brand/fonts/InstrumentSerif-Italic.ttf"); font-weight: 400; font-style: italic; font-display: block; }
-@font-face { font-family: "Pinyon Script"; src: url("/brand/fonts/PinyonScript.ttf"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "Ballet"; src: url("/brand/fonts/Ballet.ttf"); font-weight: 400; font-style: normal; font-display: block; }
 :root {
   --c-noche: #16233F;
   --c-ambar: #E2A33C;
@@ -21,14 +23,14 @@
   --c-sobre-claro: var(--c-bordo);
   --c-acento: var(--c-crema);
   --c-sombra: var(--c-tinta);
-  --f-display: "Archivo";
+  --f-display: "Playfair Display";
   --f-text: "Archivo";
   --f-serif: "Instrument Serif";
-  --f-script: "Pinyon Script";
-  --t-display-weight: 900;
-  --t-display-stretch: 125%;
-  --t-display-style: italic;
-  --t-leading-display: 0.88;
+  --f-script: "Ballet";
+  --t-display-weight: 700;
+  --t-display-stretch: 100%;
+  --t-display-style: normal;
+  --t-leading-display: 0.92;
   --t-text-weight: 450;
   --t-leading-text: 1.35;
   --t-tracking-caps: 0.1em;

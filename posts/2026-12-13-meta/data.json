@@ -5,12 +5,13 @@
   "fecha": "Avance al domingo 13 dic",
   "fondo": "../../assets/texturas/papel-crema/original.jpg",
   "css": {
-    "--title2-size": "calc(var(--u) * 46)",
+    "--title2-size": "calc(var(--u) * 52)",
     "--head-top": "calc(var(--u) * 3)",
     "--script-x": "0%",
-    "--script-size": "calc(var(--u) * 9)",
+    "--script-size": "calc(var(--u) * 15)",
     "--foot-dir": "row",
-    "--foot-align": "flex-end"
+    "--foot-align": "flex-end",
+    "--title-size": "calc(var(--u) * 11)"
   },
   "objetos": [
     {

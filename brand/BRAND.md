@@ -50,8 +50,8 @@ Una campaña **nunca** cambia:
 | Etiquetas, fechas, datos | Archivo expandida, ExtraBold o Bold, itálica | MAYÚSCULAS, tracking de 0.02 a 0.1em |
 | Cuerpo | Archivo normal, 450 | interlineado 1.35 |
 | Frase emocional (marca madre) | Archivo itálica 500, en color acento | — |
-| Frase emocional (Navidad) | **Pinyon Script** | Solo frases cortas, nunca en MAYÚSCULAS |
-| Serif de campaña (Navidad) | Instrument Serif | Disponible como `.serif`, para citas largas |
+| Frase emocional (Navidad) | **Ballet** | Solo frases cortas y GRANDES (≥ 8u: a menos se rompe el trazo fino). Nunca en MAYÚSCULAS |
+| Títulos de campaña (Navidad) | **Playfair Display** 700 | MAYÚSCULAS · interlineado 0.92. Reemplaza a Archivo solo en el título; datos y etiquetas siguen en Archivo |
 
 Archivo es la voz del logo: expandida, negra e inclinada. Todas las fuentes son de Google Fonts con licencia OFL, así que también sirven en CapCut y Canva.
 

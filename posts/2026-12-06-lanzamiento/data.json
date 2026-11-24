@@ -18,15 +18,15 @@
     },
     {
       "src": "../../assets/navidad/arbol-terciopelo-oliva/cutout.png",
-      "x": 70,
-      "y": 73,
+      "x": 72,
+      "y": 74,
       "w": 44,
       "capa": "frente"
     },
     {
       "src": "../../assets/navidad/estrella-tejida-dorada/cutout.png",
-      "x": 70.5,
-      "y": 37,
+      "x": 72.5,
+      "y": 38,
       "w": 16,
       "rot": -9,
       "capa": "frente"
@@ -35,10 +35,12 @@
   "css": {
     "--justify": "flex-start",
     "--head-top": "calc(var(--u) * 20)",
-    "--script-size": "calc(var(--u) * 16)",
-    "--script-x": "3%",
+    "--script-size": "calc(var(--u) * 20)",
+    "--script-x": "18%",
     "--foot-dir": "column",
     "--foot-align": "flex-start",
-    "--title2-size": "calc(var(--u) * 14.6)"
+    "--title2-size": "calc(var(--u) * 19)",
+    "--title-size": "calc(var(--u) * 11)",
+    "--script-top": "calc(var(--u) * -4)"
   }
 }

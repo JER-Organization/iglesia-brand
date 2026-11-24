@@ -9,11 +9,12 @@
   "fondo": "../../assets/texturas/terciopelo-bordo/original.jpg",
   "css": {
     "--head-top": "auto",
-    "--title2-size": "calc(var(--u) * 13)",
+    "--title2-size": "calc(var(--u) * 15)",
     "--script-x": "0%",
-    "--script-size": "calc(var(--u) * 9)",
+    "--script-size": "calc(var(--u) * 13)",
     "--foot-dir": "column",
-    "--foot-align": "flex-start"
+    "--foot-align": "flex-start",
+    "--script-top": "calc(var(--u) * 1.5)"
   },
   "objetos": [
     {
