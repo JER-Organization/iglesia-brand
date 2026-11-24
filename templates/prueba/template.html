@@ -9,7 +9,16 @@
 <style>
   /* Fondo: foto (slot «fondo») o, si no hay, composición de luz cálida sobre el primario. */
   .bg, .bg-fallback, .veil, .grain { position: absolute; inset: 0; }
-  .bg { background-size: cover; background-position: center; }
+  /* La foto ocupa una banda (--img) y se funde al color de fondo: el texto siempre cae sobre color
+     sólido, sin importar dónde dejó espacio la IA. Contraste garantizado por construcción. */
+  .canvas { background: var(--night, #0E1626); }
+  .bg { background-size: cover; background-position: center top; bottom: auto; height: var(--img, 60%);
+        -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 70%, transparent 100%);
+                mask-image: linear-gradient(180deg, #000 0%, #000 70%, transparent 100%); }
+  /* --img lo fija __afterFit: la banda termina donde empieza el bloque de texto. */
+  body[data-format="screen"] .bg { inset: 0 0 0 auto; width: 62%; height: 100%; background-position: right center;
+        -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 35%);
+                mask-image: linear-gradient(90deg, transparent 0%, #000 35%); }
   .bg-fallback {
     background:
       radial-gradient(60% 50% at 78% 18%, color-mix(in oklab, var(--c-accent) 75%, transparent), transparent 70%),
@@ -17,7 +26,10 @@
       var(--c-primary);
   }
   .bg:not([hidden]) ~ .bg-fallback { display: none; }
-  .veil { background: linear-gradient(180deg, rgb(0 0 0 / .05) 30%, rgb(0 0 0 / .55) 100%); }
+  /* Velo: oscurece arriba (etiqueta) y abajo (título y pie). El centro queda libre para la escena. */
+  /* Velo superior: solo para que la etiqueta se lea sobre la foto. */
+  .veil { background: linear-gradient(180deg, rgb(0 0 0 / .7) 0%, rgb(0 0 0 / .35) calc(var(--veil, 0px) * .6), rgb(0 0 0 / 0) var(--veil, 18%)); }
+  body[data-format="screen"] .veil { display: none; }
   .grain {
     opacity: .22; mix-blend-mode: overlay;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
@@ -64,6 +76,18 @@
     </div>
   </div>
 </div>
+<script>
+  // La foto se funde a color sólido justo antes del título: el texto nunca queda sobre la escena.
+  window.__afterFit = ({ format }) => {
+    const c = document.querySelector(".canvas");
+    const u = Math.min(innerWidth, innerHeight) / 100;
+    const label = document.querySelector(".label").getBoundingClientRect();
+    c.style.setProperty("--veil", (label.bottom + u * 6) + "px");
+    if (format === "screen") return;
+    const top = document.querySelector(".head").firstElementChild.getBoundingClientRect().top;
+    c.style.setProperty("--img", (top + u * 4) + "px");
+  };
+</script>
 <script src="../../lib/runtime.js"></script>
 </body>
 </html>

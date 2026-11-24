@@ -6,8 +6,9 @@ Uso (la key la inyecta `secret run`, nunca se ve):
                        [--ref ruta.jpg ...] [--model gemini-3-pro-image]
 
 Aspectos: 1:1 2:3 3:2 3:4 4:3 4:5 5:4 9:16 16:9 21:9. Tamaño: 1K, 2K o 4K.
-Para un post multiformato conviene generar 9:16 a 2K o más y que la plantilla lo recorte
-(background-position) en vez de pedir un fondo distinto por formato: así es la MISMA escena.
+Multiformato: UN fondo por formato (fondo_feed, fondo_story…), no un recorte del mismo. Se genera
+primero uno y los demás con --ref a ese, pidiendo «same scene, only the framing changes». Probado
+2026-11-23: recortar un 9:16 a 4:5, 1:1 o 16:9 deja el texto encima del sujeto.
 """
 from __future__ import annotations
 

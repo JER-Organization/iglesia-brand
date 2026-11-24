@@ -1,8 +1,12 @@
 {
-  "etiqueta": "Nueva serie · Adviento",
-  "titulo": "La luz que espera",
-  "subtitulo": "Cuatro domingos para preparar el corazón antes de la Navidad.",
-  "fecha": "Domingos de diciembre · 10:00",
+  "etiqueta": "Navidad en JER · Mi casa, mi familia",
+  "titulo": "Una mesa para todos",
+  "subtitulo": "Cena navideña de familias. Trae a los tuyos: aquí siempre hay lugar.",
+  "fecha": "Sábado 19 de diciembre · 19:00",
   "lugar": "Auditorio principal",
-  "marca": "Iglesia"
+  "logo": "../../brand/logo/jer-white.svg",
+  "fondo_story": "./assets/fondo.jpg",
+  "fondo_feed": "./assets/fondo_feed.jpg",
+  "fondo_square": "./assets/fondo_square.jpg",
+  "fondo_screen": "./assets/fondo_screen.jpg"
 }
