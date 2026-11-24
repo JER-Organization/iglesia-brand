@@ -36,7 +36,11 @@
         "feed": "OK",
         "story": "OK"
       },
-      "drive": {}
+      "drive": {
+        "feed": "https://drive.google.com/file/d/1dpb1e0eXSUhZGEPQZKv7wuv8XzSp753F/view",
+        "carpeta": "https://drive.google.com/drive/folders/1TRzvzccv7RYFKcr4KKmK8Zsg2jp4NHTa",
+        "story": "https://drive.google.com/file/d/1Yggmmjt4o-R3OWJjTfj0DB5LbZtAYeWT/view"
+      }
     }
   ],
   "vigente": 2,

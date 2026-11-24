@@ -58,7 +58,12 @@
         "story": "OK",
         "screen": "OK"
       },
-      "drive": {}
+      "drive": {
+        "feed": "https://drive.google.com/file/d/13Nk-lwBZtEosVALGukKyVGectoscM5vC/view",
+        "carpeta": "https://drive.google.com/drive/folders/1B3fXkwYu9XKYBVB4VmxdTNhtIBA767uC",
+        "story": "https://drive.google.com/file/d/10jIswo1k5mhz6W8nTd9Q2QFItHFmVq0U/view",
+        "screen": "https://drive.google.com/file/d/1R-M_zEKL0x_qiFs2R-DdfqYIV6zruM74/view"
+      }
     },
     {
       "v": 4,

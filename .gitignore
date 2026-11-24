@@ -11,3 +11,7 @@ assets/*/*/v*/original.*
 specimens/tipografia/*/
 artes/**/lupa_*.jpg
 assets/candidatos.jpg
+# Pantalla: lo generado por tools/pantalla.py
+cultos/*/build/
+cultos/*/revision/
+cultos/*/videos/

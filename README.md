@@ -13,7 +13,7 @@ Reglas y uso en [`CLAUDE.md`](CLAUDE.md).
 | F4 | `brand/BRAND.md` + tokens en capas (madre + `series/navidad-2026`) + plantilla base `templates/jer` | ✅ 2026-11-23 — paleta anual por aprobar |
 | F5 | Plantillas (la `escena` de objetos táctiles cubre feed/story/pantalla; faltan las portadas por serie): portada de reel por serie (7), anuncio de pantalla, story de avance de meta, feed, slides de prédica, miniatura YouTube | ⏳ |
 | F6 | Video: lower third, subtítulos, intro/cierre por serie (HyperFrames, mismos tokens) | ⏳ |
-| F7 | Flujo AI-driven de imágenes: `/jer-plan` → `/jer-brief` → `/jer-arte` (+ `/jer-asset`), versiones, lupa de QA, mosaico, Drive | 🔶 2026-11-23 — skills y motor listos; plan Navidad (18 artes) en `plan/`; falta autorizar Drive y producir los artes |
+| F7 | Flujo AI-driven de imágenes: `/jer-plan` → `/jer-brief` → `/jer-arte` (+ `/jer-asset`), versiones, lupa de QA, mosaico, Drive | 🔶 2026-11-23 — skills y motor listos; plan Navidad (18 artes) en `plan/`; 2 artes publicados en Drive y hoja del plan creada; faltan los datos POR CONFIRMAR |
 | F7b | `/jer-video` | ⏳ |
 | F8 | Capacitación al equipo de redes | ⏳ |
 

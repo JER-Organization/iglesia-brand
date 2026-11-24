@@ -31,7 +31,7 @@ plan/         <campaña>.csv — planificación (/jer-plan) · google.json (IDs 
 artes/        <campaña>/<id>/{brief.md, data.json, manifest.json, vN/} · mosaicos/
 refs/         referencias de Pinterest traducidas (material de terceros: no redistribuir)
 posts/        pilotos de la etapa de diseño (los artes nuevos van en artes/)
-tools/        render.sh → render.py (Playwright 1.54) · arte.sh · asset.sh · gdrive.py · google_auth.sh
+tools/        render.sh → render.py (Playwright 1.54) · arte.sh · asset.sh · cutout.sh
 ```
 
 ## Renderizar
@@ -66,7 +66,8 @@ Para previsualizar en el navegador: `python3 -m http.server` en la raíz del rep
 /jer-asset → assets/<tema>/<slug>/vN/    objetos y texturas nuevos o versiones nuevas + su ficha
 ```
 
-Motor: `tools/arte.sh {render|inspeccionar|vigente|estado|mosaico|publicar|hoja}` (ver `tools/arte.py`).
+Motor: `tools/arte.sh {render|inspeccionar|vigente|estado|mosaico|pendientes|carpeta|registrar|hoja|hoja-id}` (ver `tools/arte.py`).
+La subida a Google Drive la hace Claude con el conector de Drive (cuenta de EVA); IDs en `plan/drive.json`.
 Cada render es una versión nueva (`v1`, `v2`…); no se borra ninguna.
 
 ## Librería de assets — el estilo de la línea gráfica

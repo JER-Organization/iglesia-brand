@@ -6,9 +6,11 @@
     tools/arte.sh inspeccionar <campaña>/<id> [--v N]           # lupa: móvil real + recortes de textos y bordes
     tools/arte.sh estado   <campaña>                          # plan vs artes: qué falta, qué cambió
     tools/arte.sh mosaico  <campaña> [--ids a,b | --desde AAAA-MM-DD --hasta AAAA-MM-DD] [--titulo "…"]
-    tools/arte.sh publicar <campaña>/<id> [--v N]             # Drive: sube la versión, enlace público → plan
-    tools/arte.sh publicar <campaña> --todos                  # todos los artes con versión sin publicar
-    tools/arte.sh hoja     <campaña>                          # plan CSV → hoja de cálculo compartida
+    Drive (lo sube Claude con el conector de Google Drive; estos comandos preparan y registran):
+    tools/arte.sh pendientes <campaña>[/<id>] [--todas]       # JSON: qué falta subir (ruta, sha256, carpeta)
+    tools/arte.sh carpeta "JER Artes/<c>/<id>" <folderId>     # recuerda el ID de una carpeta creada
+    tools/arte.sh registrar <campaña>/<id> <v> <formato> <url> [--carpeta <url>]   # enlace → manifest + plan
+    tools/arte.sh hoja <campaña> · hoja-id <campaña> <id>      # CSV del plan ↔ su hoja en Drive
 
 Estructura (nunca se borra trabajo: cada render es una versión nueva):
 
@@ -291,43 +293,79 @@ def cmd_mosaico(a) -> int:
     return 0
 
 
-def cmd_publicar(a) -> int:
-    import gdrive  # tools/gdrive.py — necesita las credenciales de Google (ver tools/google_auth.py)
-    camps = []
-    if a.todos:
-        camp = a.ref.split("/")[0]
-        for r in plan_read(camp):
-            m = manifest(ROOT / "artes" / camp / r["id"])
-            v = next((x for x in m["versiones"] if x["v"] == m.get("vigente")), None)
-            if v and not v.get("drive"):
-                camps.append(f"{camp}/{r['id']}")
-    else:
-        camps = [a.ref]
-    for ref in camps:
-        camp, ident, d = art_dir(ref)
+def drive_cache() -> dict:
+    p = ROOT / "plan" / "drive.json"
+    return json.loads(p.read_text()) if p.exists() else {"carpetas": {}, "hojas": {}}
+
+
+def cmd_pendientes(a) -> int:
+    """Lo que falta subir a Drive, en JSON, para que Claude lo suba con el conector de Google Drive.
+
+    Por cada archivo: ruta absoluta, sha256 (la referencia de archivo del conector es
+    «sha256:<hex>:<ruta absoluta>»), nombre en Drive y la carpeta destino (con su ID si ya existe).
+    """
+    import hashlib
+    camp = a.ref.split("/")[0]
+    ids = [a.ref.split("/", 1)[1]] if "/" in a.ref else [r["id"] for r in plan_read(camp)] or \
+        [d.name for d in sorted((ROOT / "artes" / camp).iterdir()) if (d / "manifest.json").exists()]
+    cache = drive_cache()
+    out = []
+    for ident in ids:
+        d = ROOT / "artes" / camp / ident
         m = manifest(d)
-        n = a.v or m.get("vigente")
-        v = next((x for x in m["versiones"] if x["v"] == n), None)
-        if not v:
-            sys.exit(f"[arte] {ref}: no hay versión {n}")
-        folder = gdrive.ensure_path(["JER Artes", camp, ident])
-        links = {"carpeta": gdrive.folder_url(folder)}
-        for f, p in v["archivos"].items():
-            links[f] = gdrive.upload_public(ROOT / p, folder, name=f"{ident}_v{n}_{f}.png")
-        v["drive"] = links
-        save_manifest(d, m)
-        if n == m.get("vigente"):
-            plan_update(camp, ident, url_arte=" · ".join(f"{f}: {u}" for f, u in links.items() if f != "carpeta"),
-                        url_carpeta=links["carpeta"])
-        print(f"[arte] {ref} v{n} publicado → {links['carpeta']}")
+        vs = [v for v in m["versiones"] if (a.todas or v["v"] == m.get("vigente"))]
+        for v in vs:
+            for f, rel in v["archivos"].items():
+                if v.get("drive", {}).get(f):
+                    continue
+                fp = ROOT / rel
+                out.append({"ref": f"{camp}/{ident}", "v": v["v"], "formato": f, "ruta": str(fp),
+                            "sha256": hashlib.sha256(fp.read_bytes()).hexdigest(),
+                            "nombre": f"{ident}_v{v['v']}_{f}.png",
+                            "carpeta": f"JER Artes/{camp}/{ident}",
+                            "carpeta_id": cache["carpetas"].get(f"JER Artes/{camp}/{ident}")})
+    print(json.dumps({"carpetas_conocidas": cache["carpetas"], "archivos": out}, ensure_ascii=False, indent=2))
     return 0
 
 
-def cmd_hoja(a) -> int:
-    import gdrive
-    rows = plan_read(a.camp)
-    url = gdrive.sync_sheet(a.camp, [COLS] + [[r[c] for c in COLS] for r in rows])
-    print(f"[arte] plan/{a.camp}.csv → {url}")
+def cmd_carpeta(a) -> int:
+    """Recuerda el ID de Drive de una carpeta («JER Artes/<campaña>/<id>») para no duplicarla."""
+    c = drive_cache()
+    c["carpetas"][a.ruta] = a.id
+    (ROOT / "plan" / "drive.json").write_text(json.dumps(c, ensure_ascii=False, indent=2) + "\n")
+    return 0
+
+
+def cmd_registrar(a) -> int:
+    """Anota en el manifest y en el plan el enlace público de un archivo ya subido a Drive."""
+    camp, ident, d = art_dir(a.ref)
+    m = manifest(d)
+    v = next((x for x in m["versiones"] if x["v"] == a.v), None)
+    if not v:
+        sys.exit(f"[arte] {a.ref}: no existe v{a.v}")
+    v.setdefault("drive", {})[a.formato] = a.url
+    if a.carpeta:
+        v["drive"]["carpeta"] = a.carpeta
+    save_manifest(d, m)
+    if a.v == m.get("vigente"):
+        links = {f: u for f, u in v["drive"].items() if f != "carpeta"}
+        plan_update(camp, ident, url_arte=" · ".join(f"{f}: {u}" for f, u in links.items()),
+                    url_carpeta=v["drive"].get("carpeta", ""))
+    print(f"[arte] {a.ref} v{a.v} {a.formato} → {a.url}")
+    return 0
+
+
+def cmd_hoja_csv(a) -> int:
+    """Imprime la ruta del CSV del plan y el ID de su hoja en Drive (si ya existe) para sincronizarla."""
+    c = drive_cache()
+    print(json.dumps({"csv": str(plan_path(a.camp)), "hoja_id": c["hojas"].get(a.camp)}, ensure_ascii=False))
+    return 0
+
+
+def cmd_hoja_id(a) -> int:
+    c = drive_cache()
+    c["hojas"][a.camp] = a.id
+    (ROOT / "plan" / "drive.json").write_text(json.dumps(c, ensure_ascii=False, indent=2) + "\n")
     return 0
 
 
@@ -341,12 +379,17 @@ def main() -> int:
     p = sub.add_parser("estado"); p.add_argument("camp")
     p = sub.add_parser("mosaico"); p.add_argument("camp"); p.add_argument("--ids"); p.add_argument("--desde")
     p.add_argument("--hasta"); p.add_argument("--titulo"); p.add_argument("--cols", type=int)
-    p = sub.add_parser("publicar"); p.add_argument("ref"); p.add_argument("--v", type=int); p.add_argument("--todos", action="store_true")
+    p = sub.add_parser("pendientes"); p.add_argument("ref"); p.add_argument("--todas", action="store_true")
+    p = sub.add_parser("carpeta"); p.add_argument("ruta"); p.add_argument("id")
+    p = sub.add_parser("registrar"); p.add_argument("ref"); p.add_argument("v", type=int); p.add_argument("formato")
+    p.add_argument("url"); p.add_argument("--carpeta")
     p = sub.add_parser("hoja"); p.add_argument("camp")
+    p = sub.add_parser("hoja-id"); p.add_argument("camp"); p.add_argument("id")
     a = ap.parse_args()
     sys.path.insert(0, str(Path(__file__).parent))
     return {"render": cmd_render, "vigente": cmd_vigente, "estado": cmd_estado, "inspeccionar": cmd_inspeccionar, "mosaico": cmd_mosaico,
-            "publicar": cmd_publicar, "hoja": cmd_hoja}[a.cmd](a)
+            "pendientes": cmd_pendientes, "carpeta": cmd_carpeta,
+            "registrar": cmd_registrar, "hoja": cmd_hoja_csv, "hoja-id": cmd_hoja_id}[a.cmd](a)
 
 
 if __name__ == "__main__":
