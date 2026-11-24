@@ -1,0 +1,46 @@
+{
+  "id": "sfx/cerillo-vela",
+  "tipo": "sfx",
+  "slug": "cerillo-vela",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Match strike and ignite, then a soft candle flame catching, close and quiet room.",
+      "dur_pedida": 2.0,
+      "lufs": -24.3,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 2.04,
+      "ganancia_db": -2.8,
+      "drive": {
+        "audio": "105ZbM8h9pXtv9oco3HAMbLIYH2xGltdy"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Cerillo que enciende una vela",
+    "animo": [
+      "intimo",
+      "esperanza"
+    ],
+    "uso": [
+      "intro",
+      "revelacion",
+      "navidad"
+    ],
+    "temporada": [
+      "navidad",
+      "todo-el-ano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.4,
+    "evitar": "",
+    "calidad": null
+  }
+}

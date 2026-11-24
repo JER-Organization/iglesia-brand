@@ -1,0 +1,435 @@
+{
+ "fuente": "2026-11-29-prueba",
+ "short": {
+  "id": "2026-11-29-casa-perfecta",
+  "titulo": "Dios no espera una casa perfecta",
+  "tipo": "reel",
+  "serie": "predica-60s",
+  "gancho": "La primera Navidad no fue perfecta",
+  "por_que": "Idea completa en 22 s: contraste (lo que creemos de la Navidad / lo que fue) y remate personal («tu casa»). Sirve sola, sin contexto del culto.",
+  "enfasis": [
+   "Navidad",
+   "perfecta",
+   "desorden",
+   "mesa"
+  ],
+  "segmentos": [
+   {
+    "toma": "t01",
+    "in": 17.7,
+    "out": 24.21,
+    "encuadre": "auto",
+    "texto": "Pero la primera Navidad no tuvo nada de eso. Hubo un pesebre, hubo frío, hubo una familia cansada que no encontró lugar."
+   },
+   {
+    "toma": "t01",
+    "in": 24.27,
+    "out": 32.17,
+    "texto": "Y aún así fue la noche más importante de la historia, porque Dios no esperó a que todo estuviera perfecto para llegar. Llegó en medio del desorden."
+   },
+   {
+    "toma": "t01",
+    "in": 32.08,
+    "out": 39.82,
+    "texto": "Y quiero que escuches esto, Dios tampoco está esperando a que tu casa esté perfecta. Él quiere llegar hoy a tu mesa, a tu familia, tal como está."
+   }
+  ],
+  "portada": {
+   "toma": "t01",
+   "t": 33.0,
+   "titulo": "Dios no espera una casa perfecta"
+  },
+  "personas": [],
+  "cta": "Una Navidad más · JER Iglesia",
+  "duracion": 22.2,
+  "avisos": []
+ },
+ "formato": "9x16",
+ "kit": "navidad",
+ "tokens": "series/navidad-2026/tokens.json",
+ "duracion": 23.85,
+ "palabras": [
+  {
+   "w": "Pero",
+   "s": 0.12,
+   "e": 0.44
+  },
+  {
+   "w": "la",
+   "s": 0.44,
+   "e": 0.56
+  },
+  {
+   "w": "primera",
+   "s": 0.56,
+   "e": 0.8
+  },
+  {
+   "w": "Navidad",
+   "s": 0.8,
+   "e": 1.22
+  },
+  {
+   "w": "no",
+   "s": 1.22,
+   "e": 1.42
+  },
+  {
+   "w": "tuvo",
+   "s": 1.42,
+   "e": 1.64
+  },
+  {
+   "w": "nada",
+   "s": 1.64,
+   "e": 1.86
+  },
+  {
+   "w": "de",
+   "s": 1.86,
+   "e": 2.02
+  },
+  {
+   "w": "eso.",
+   "s": 2.02,
+   "e": 2.24
+  },
+  {
+   "w": "Hubo",
+   "s": 2.54,
+   "e": 3.02
+  },
+  {
+   "w": "un",
+   "s": 3.02,
+   "e": 3.14
+  },
+  {
+   "w": "pesebre,",
+   "s": 3.14,
+   "e": 3.56
+  },
+  {
+   "w": "hubo",
+   "s": 3.64,
+   "e": 3.86
+  },
+  {
+   "w": "frío,",
+   "s": 3.86,
+   "e": 4.22
+  },
+  {
+   "w": "hubo",
+   "s": 4.26,
+   "e": 4.56
+  },
+  {
+   "w": "una",
+   "s": 4.56,
+   "e": 4.66
+  },
+  {
+   "w": "familia",
+   "s": 4.66,
+   "e": 5.0
+  },
+  {
+   "w": "cansada",
+   "s": 5.0,
+   "e": 5.62
+  },
+  {
+   "w": "que",
+   "s": 5.62,
+   "e": 5.78
+  },
+  {
+   "w": "no",
+   "s": 5.78,
+   "e": 5.92
+  },
+  {
+   "w": "encontró",
+   "s": 5.92,
+   "e": 6.34
+  },
+  {
+   "w": "lugar.",
+   "s": 6.34,
+   "e": 6.54
+  },
+  {
+   "w": "aún",
+   "s": 6.55,
+   "e": 6.73
+  },
+  {
+   "w": "así",
+   "s": 6.73,
+   "e": 6.95
+  },
+  {
+   "w": "fue",
+   "s": 6.95,
+   "e": 7.21
+  },
+  {
+   "w": "la",
+   "s": 7.21,
+   "e": 7.37
+  },
+  {
+   "w": "noche",
+   "s": 7.37,
+   "e": 7.59
+  },
+  {
+   "w": "más",
+   "s": 7.59,
+   "e": 7.77
+  },
+  {
+   "w": "importante",
+   "s": 7.77,
+   "e": 8.29
+  },
+  {
+   "w": "de",
+   "s": 8.29,
+   "e": 8.55
+  },
+  {
+   "w": "la",
+   "s": 8.55,
+   "e": 8.59
+  },
+  {
+   "w": "historia,",
+   "s": 8.59,
+   "e": 8.87
+  },
+  {
+   "w": "porque",
+   "s": 9.09,
+   "e": 9.57
+  },
+  {
+   "w": "Dios",
+   "s": 9.57,
+   "e": 9.83
+  },
+  {
+   "w": "no",
+   "s": 9.83,
+   "e": 10.03
+  },
+  {
+   "w": "esperó",
+   "s": 10.03,
+   "e": 10.45
+  },
+  {
+   "w": "a",
+   "s": 10.45,
+   "e": 10.51
+  },
+  {
+   "w": "que",
+   "s": 10.51,
+   "e": 10.57
+  },
+  {
+   "w": "todo",
+   "s": 10.57,
+   "e": 10.77
+  },
+  {
+   "w": "estuviera",
+   "s": 10.77,
+   "e": 11.23
+  },
+  {
+   "w": "perfecto",
+   "s": 11.23,
+   "e": 11.77
+  },
+  {
+   "w": "para",
+   "s": 11.77,
+   "e": 11.89
+  },
+  {
+   "w": "llegar.",
+   "s": 11.89,
+   "e": 12.15
+  },
+  {
+   "w": "Llegó",
+   "s": 12.39,
+   "e": 12.83
+  },
+  {
+   "w": "en",
+   "s": 12.83,
+   "e": 12.93
+  },
+  {
+   "w": "medio",
+   "s": 12.93,
+   "e": 13.19
+  },
+  {
+   "w": "del",
+   "s": 13.19,
+   "e": 13.37
+  },
+  {
+   "w": "desorden.",
+   "s": 13.37,
+   "e": 13.81
+  },
+  {
+   "w": "Y",
+   "s": 13.63,
+   "e": 13.95
+  },
+  {
+   "w": "quiero",
+   "s": 13.95,
+   "e": 14.17
+  },
+  {
+   "w": "que",
+   "s": 14.17,
+   "e": 14.31
+  },
+  {
+   "w": "escuches",
+   "s": 14.31,
+   "e": 14.77
+  },
+  {
+   "w": "esto,",
+   "s": 14.77,
+   "e": 15.03
+  },
+  {
+   "w": "Dios",
+   "s": 15.23,
+   "e": 15.47
+  },
+  {
+   "w": "tampoco",
+   "s": 15.47,
+   "e": 15.77
+  },
+  {
+   "w": "está",
+   "s": 15.77,
+   "e": 16.07
+  },
+  {
+   "w": "esperando",
+   "s": 16.07,
+   "e": 16.47
+  },
+  {
+   "w": "a",
+   "s": 16.47,
+   "e": 16.67
+  },
+  {
+   "w": "que",
+   "s": 16.67,
+   "e": 16.71
+  },
+  {
+   "w": "tu",
+   "s": 16.71,
+   "e": 16.83
+  },
+  {
+   "w": "casa",
+   "s": 16.83,
+   "e": 17.07
+  },
+  {
+   "w": "esté",
+   "s": 17.07,
+   "e": 17.25
+  },
+  {
+   "w": "perfecta.",
+   "s": 17.25,
+   "e": 17.89
+  },
+  {
+   "w": "Él",
+   "s": 18.09,
+   "e": 18.35
+  },
+  {
+   "w": "quiere",
+   "s": 18.35,
+   "e": 18.55
+  },
+  {
+   "w": "llegar",
+   "s": 18.55,
+   "e": 18.83
+  },
+  {
+   "w": "hoy",
+   "s": 18.83,
+   "e": 19.09
+  },
+  {
+   "w": "a",
+   "s": 19.09,
+   "e": 19.23
+  },
+  {
+   "w": "tu",
+   "s": 19.23,
+   "e": 19.35
+  },
+  {
+   "w": "mesa,",
+   "s": 19.35,
+   "e": 19.65
+  },
+  {
+   "w": "a",
+   "s": 19.71,
+   "e": 19.79
+  },
+  {
+   "w": "tu",
+   "s": 19.79,
+   "e": 19.91
+  },
+  {
+   "w": "familia,",
+   "s": 19.91,
+   "e": 20.33
+  },
+  {
+   "w": "tal",
+   "s": 20.37,
+   "e": 20.57
+  },
+  {
+   "w": "como",
+   "s": 20.57,
+   "e": 20.77
+  },
+  {
+   "w": "está.",
+   "s": 20.77,
+   "e": 21.03
+  }
+ ],
+ "armado": "2026-11-23T23:56:19",
+ "campana": "navidad-2026"
+}

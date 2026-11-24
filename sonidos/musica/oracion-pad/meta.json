@@ -1,0 +1,47 @@
+{
+  "id": "musica/oracion-pad",
+  "tipo": "musica",
+  "slug": "oracion-pad",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_music",
+      "prompt": "Instrumental ambient worship pad: slow evolving warm synth pads and soft swells, very sparse felt piano notes, no rhythm, no drums, peaceful prayer atmosphere, deep calm, spacious reverb. No vocals.",
+      "dur_pedida": 120,
+      "lufs": -16.0,
+      "pico": -1.4,
+      "canales": 2,
+      "dur": 120.072,
+      "ganancia_db": -1.0,
+      "bpm": 32.0,
+      "drive": {
+        "audio": "1iXkCvNSV_X8A96Yu9UZKVWQRD_Zr4ZYo"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Pad de oración (sin ritmo)",
+    "animo": [
+      "paz",
+      "intimo",
+      "solemne"
+    ],
+    "uso": [
+      "oracion",
+      "pantalla",
+      "cama-predica"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.15,
+    "evitar": "",
+    "calidad": null
+  }
+}

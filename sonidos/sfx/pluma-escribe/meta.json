@@ -1,0 +1,44 @@
+{
+  "id": "sfx/pluma-escribe",
+  "tipo": "sfx",
+  "slug": "pluma-escribe",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Fountain pen writing elegant cursive on thick paper, soft scratching strokes, close and intimate, about two seconds.",
+      "dur_pedida": 2.0,
+      "lufs": -22.6,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 2.04,
+      "ganancia_db": 7.9,
+      "drive": {
+        "audio": "1W1alh1ejM4ibROrHvYgFOsAPyIh5Ktbu"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Pluma que escribe (caligrafía Ballet)",
+    "animo": [
+      "intimo",
+      "calido"
+    ],
+    "uso": [
+      "texto",
+      "titulo"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.35,
+    "evitar": "Con la palabra en Ballet que se escribe.",
+    "calidad": null
+  }
+}

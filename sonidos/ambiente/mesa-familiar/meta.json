@@ -1,0 +1,46 @@
+{
+  "id": "ambiente/mesa-familiar",
+  "tipo": "ambiente",
+  "slug": "mesa-familiar",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.wav",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Family dinner at home: gentle clinking of plates and cutlery, soft indistinct happy conversation and light laughter in the next room, cozy kitchen, no clear words.",
+      "dur_pedida": 25,
+      "lufs": -24.0,
+      "pico": -3.1,
+      "canales": 2,
+      "dur": 25.0,
+      "ganancia_db": 1.3,
+      "costura_db": 7.6,
+      "costura_rel": 0.34,
+      "drive": {
+        "audio": "1rJW1l-E3c4v9KP5hh5wvfaGdOsZVMkTc"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": true,
+  "ficha": {
+    "nombre_es": "Mesa familiar (platos y risas lejanas)",
+    "animo": [
+      "calido",
+      "tierno"
+    ],
+    "uso": [
+      "ambiente-escena"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "",
+    "calidad": null
+  }
+}

@@ -1,0 +1,476 @@
+{
+ "fuente": "2026-11-22-culto",
+ "campana": "navidad-2026",
+ "short": {
+  "id": "2026-11-26-el-manana-no-existe",
+  "titulo": "El mañana no existe",
+  "tipo": "reel",
+  "kit": "estandar",
+  "gancho": "El mañana no existe, existe el hoy",
+  "por_que": "Humor que la gente reconoce («quizás vuelva a llover… o mucho sol») y un remate fuerte contra la procrastinación. Planos medios del predicador en todo el tramo.",
+  "enfasis": [
+   "decidir",
+   "mañana",
+   "hoy"
+  ],
+  "segmentos": [
+   {
+    "toma": "t01",
+    "in": 989.25,
+    "out": 997.63,
+    "encuadre": "auto",
+    "texto": "oh si pastor yo estoy pensando sabe que hace 20 años en decidir dejar el alcohol y todavía no lo puedo dejar"
+   },
+   {
+    "toma": "t01",
+    "in": 1002.47,
+    "out": 1015.68,
+    "encuadre": "auto",
+    "texto": "decidir si trabajo o no trabajo a veces decido ir a la iglesia pero digo quizás vuelva a llover o mucho sol"
+   },
+   {
+    "toma": "t01",
+    "in": 1027.75,
+    "out": 1042.2,
+    "encuadre": "auto",
+    "transicion": "barrido",
+    "texto": "Hay personas que literalmente han fracasado porque todo lo han procrastinado, porque todo lo han dejado para mañana y el mañana no existe. Dígale a la persona, ayúdeme a predicar, el mañana no existe, existe el hoy.",
+    "reubicar": [
+     "Hay"
+    ]
+   }
+  ],
+  "portada": {
+   "toma": "t01",
+   "t": 1036.0,
+   "titulo": "El mañana no existe"
+  },
+  "personas": [
+   "predicador"
+  ],
+  "consentimiento": {
+   "predicador": "si"
+  },
+  "duracion": 36.0,
+  "avisos": [
+   "t01 00:17:07: entrada en silencio: 2.0 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)",
+   "t01 00:17:07: entrada movida +1.91 s (revisar que sea la frase pensada)"
+  ]
+ },
+ "formato": "9x16",
+ "kit": "estandar",
+ "tokens": "series/navidad-2026/tokens.json",
+ "duracion": 39.64,
+ "palabras": [
+  {
+   "w": "oh",
+   "s": 0.0,
+   "e": 0.57
+  },
+  {
+   "w": "si",
+   "s": 0.57,
+   "e": 0.91
+  },
+  {
+   "w": "pastor",
+   "s": 0.91,
+   "e": 1.21
+  },
+  {
+   "w": "yo",
+   "s": 1.21,
+   "e": 1.49
+  },
+  {
+   "w": "estoy",
+   "s": 1.49,
+   "e": 1.69
+  },
+  {
+   "w": "pensando",
+   "s": 1.69,
+   "e": 2.19
+  },
+  {
+   "w": "sabe",
+   "s": 2.19,
+   "e": 2.57
+  },
+  {
+   "w": "que",
+   "s": 2.57,
+   "e": 2.71
+  },
+  {
+   "w": "hace",
+   "s": 2.71,
+   "e": 2.81
+  },
+  {
+   "w": "20",
+   "s": 2.81,
+   "e": 3.23
+  },
+  {
+   "w": "años",
+   "s": 3.23,
+   "e": 3.83
+  },
+  {
+   "w": "en",
+   "s": 3.83,
+   "e": 4.49
+  },
+  {
+   "w": "decidir",
+   "s": 4.49,
+   "e": 5.61
+  },
+  {
+   "w": "dejar",
+   "s": 5.61,
+   "e": 5.95
+  },
+  {
+   "w": "el",
+   "s": 5.95,
+   "e": 6.31
+  },
+  {
+   "w": "alcohol",
+   "s": 6.31,
+   "e": 6.61
+  },
+  {
+   "w": "y",
+   "s": 6.61,
+   "e": 7.03
+  },
+  {
+   "w": "todavía",
+   "s": 7.03,
+   "e": 7.29
+  },
+  {
+   "w": "no",
+   "s": 7.29,
+   "e": 7.55
+  },
+  {
+   "w": "lo",
+   "s": 7.55,
+   "e": 7.65
+  },
+  {
+   "w": "puedo",
+   "s": 7.65,
+   "e": 7.83
+  },
+  {
+   "w": "dejar",
+   "s": 7.83,
+   "e": 8.09
+  },
+  {
+   "w": "decidir",
+   "s": 8.38,
+   "e": 8.85
+  },
+  {
+   "w": "si",
+   "s": 8.85,
+   "e": 8.99
+  },
+  {
+   "w": "trabajo",
+   "s": 8.99,
+   "e": 9.31
+  },
+  {
+   "w": "o",
+   "s": 9.31,
+   "e": 9.65
+  },
+  {
+   "w": "no",
+   "s": 9.65,
+   "e": 9.85
+  },
+  {
+   "w": "trabajo",
+   "s": 9.85,
+   "e": 10.15
+  },
+  {
+   "w": "a",
+   "s": 10.15,
+   "e": 11.29
+  },
+  {
+   "w": "veces",
+   "s": 14.49,
+   "e": 14.71
+  },
+  {
+   "w": "decido",
+   "s": 14.71,
+   "e": 15.25
+  },
+  {
+   "w": "ir",
+   "s": 15.25,
+   "e": 15.49
+  },
+  {
+   "w": "a",
+   "s": 15.49,
+   "e": 15.63
+  },
+  {
+   "w": "la",
+   "s": 15.63,
+   "e": 15.69
+  },
+  {
+   "w": "iglesia",
+   "s": 15.69,
+   "e": 16.03
+  },
+  {
+   "w": "pero",
+   "s": 16.03,
+   "e": 17.07
+  },
+  {
+   "w": "digo",
+   "s": 17.07,
+   "e": 17.29
+  },
+  {
+   "w": "quizás",
+   "s": 17.29,
+   "e": 18.07
+  },
+  {
+   "w": "vuelva",
+   "s": 18.07,
+   "e": 18.71
+  },
+  {
+   "w": "a",
+   "s": 18.71,
+   "e": 18.71
+  },
+  {
+   "w": "llover",
+   "s": 18.71,
+   "e": 18.97
+  },
+  {
+   "w": "o",
+   "s": 18.97,
+   "e": 20.05
+  },
+  {
+   "w": "mucho",
+   "s": 20.41,
+   "e": 20.73
+  },
+  {
+   "w": "sol",
+   "s": 20.73,
+   "e": 21.13
+  },
+  {
+   "w": "Hay",
+   "s": 21.69,
+   "e": 21.83
+  },
+  {
+   "w": "personas",
+   "s": 21.83,
+   "e": 22.11
+  },
+  {
+   "w": "que",
+   "s": 22.11,
+   "e": 22.41
+  },
+  {
+   "w": "literalmente",
+   "s": 22.41,
+   "e": 23.15
+  },
+  {
+   "w": "han",
+   "s": 23.15,
+   "e": 23.37
+  },
+  {
+   "w": "fracasado",
+   "s": 23.37,
+   "e": 24.43
+  },
+  {
+   "w": "porque",
+   "s": 24.43,
+   "e": 24.77
+  },
+  {
+   "w": "todo",
+   "s": 24.77,
+   "e": 25.05
+  },
+  {
+   "w": "lo",
+   "s": 25.05,
+   "e": 25.21
+  },
+  {
+   "w": "han",
+   "s": 25.21,
+   "e": 25.35
+  },
+  {
+   "w": "procrastinado,",
+   "s": 25.35,
+   "e": 26.27
+  },
+  {
+   "w": "porque",
+   "s": 26.43,
+   "e": 26.89
+  },
+  {
+   "w": "todo",
+   "s": 26.89,
+   "e": 27.35
+  },
+  {
+   "w": "lo",
+   "s": 27.35,
+   "e": 27.55
+  },
+  {
+   "w": "han",
+   "s": 27.55,
+   "e": 27.77
+  },
+  {
+   "w": "dejado",
+   "s": 27.77,
+   "e": 28.17
+  },
+  {
+   "w": "para",
+   "s": 28.17,
+   "e": 28.43
+  },
+  {
+   "w": "mañana",
+   "s": 28.43,
+   "e": 28.83
+  },
+  {
+   "w": "y",
+   "s": 28.83,
+   "e": 29.39
+  },
+  {
+   "w": "el",
+   "s": 29.39,
+   "e": 29.53
+  },
+  {
+   "w": "mañana",
+   "s": 29.53,
+   "e": 29.83
+  },
+  {
+   "w": "no",
+   "s": 29.83,
+   "e": 30.19
+  },
+  {
+   "w": "existe.",
+   "s": 30.19,
+   "e": 30.59
+  },
+  {
+   "w": "Dígale",
+   "s": 31.43,
+   "e": 32.03
+  },
+  {
+   "w": "a",
+   "s": 32.03,
+   "e": 32.17
+  },
+  {
+   "w": "la",
+   "s": 32.17,
+   "e": 32.23
+  },
+  {
+   "w": "persona,",
+   "s": 32.23,
+   "e": 32.53
+  },
+  {
+   "w": "ayúdeme",
+   "s": 32.61,
+   "e": 32.89
+  },
+  {
+   "w": "a",
+   "s": 32.89,
+   "e": 32.99
+  },
+  {
+   "w": "predicar,",
+   "s": 32.99,
+   "e": 33.21
+  },
+  {
+   "w": "el",
+   "s": 33.37,
+   "e": 33.45
+  },
+  {
+   "w": "mañana",
+   "s": 33.45,
+   "e": 33.75
+  },
+  {
+   "w": "no",
+   "s": 33.75,
+   "e": 34.11
+  },
+  {
+   "w": "existe,",
+   "s": 34.11,
+   "e": 34.61
+  },
+  {
+   "w": "existe",
+   "s": 34.67,
+   "e": 34.93
+  },
+  {
+   "w": "el",
+   "s": 34.93,
+   "e": 35.37
+  },
+  {
+   "w": "hoy.",
+   "s": 35.37,
+   "e": 35.91
+  }
+ ],
+ "sonido": {
+  "cama": "musica/navidad-calida",
+  "ambiente": null
+ },
+ "armado": "2026-11-24T08:17:32"
+}

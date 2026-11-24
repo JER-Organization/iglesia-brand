@@ -1,0 +1,19 @@
+{
+  "slug": "2026-11-22-culto",
+  "tipo": "culto",
+  "analizado": "2026-11-24T07:40:40",
+  "tomas": [
+    {
+      "id": "t01",
+      "archivo": "/home/eeveloza/Downloads/videoplayback.mp4",
+      "nombre": "videoplayback.mp4",
+      "huella": "123749357:8c939378241d93dc",
+      "duracion": 2981.349,
+      "ancho": 640,
+      "alto": 360,
+      "fps": 30.0,
+      "audio": true,
+      "creado": "2026-11-23T05:33:59.000000Z"
+    }
+  ]
+}

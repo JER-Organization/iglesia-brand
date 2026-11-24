@@ -1,0 +1,46 @@
+{
+  "id": "musica/alegre-divertido",
+  "tipo": "musica",
+  "slug": "alegre-divertido",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_music",
+      "prompt": "Instrumental playful and fun: ukulele, pizzicato strings, glockenspiel, light finger snaps and a bouncy upright bass, 118 BPM, cheerful, lighthearted, a bit quirky but warm, family friendly comedy. No vocals.",
+      "dur_pedida": 60,
+      "lufs": -16.0,
+      "pico": -1.0,
+      "canales": 2,
+      "dur": 60.12,
+      "ganancia_db": -0.9,
+      "bpm": 117.85,
+      "drive": {
+        "audio": "1QClyzb7Gmxboy75XLOLTQ-W-ue3Ff9U0"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Alegre y divertido (ukelele y glockenspiel)",
+    "animo": [
+      "divertido",
+      "alegria"
+    ],
+    "uso": [
+      "humor",
+      "cama-anuncio"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "ninos"
+    ],
+    "energia": 3,
+    "bajo_voz": true,
+    "volumen": 0.12,
+    "evitar": "Nunca en temas serios (oración, duelo, testimonio).",
+    "calidad": null
+  }
+}

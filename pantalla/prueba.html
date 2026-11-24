@@ -1,0 +1,101 @@
+<!doctype html>
+<!--
+  Carta de prueba de la pantalla del culto.
+  Uso: en la laptop, `python3 -m http.server` en la raíz del repo → abrir
+  http://localhost:8000/pantalla/prueba.html, arrastrar la ventana a la pantalla HDMI y pulsar F.
+  Anota lo que dice el recuadro y toma una foto desde el fondo del salón con las luces del culto.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>JER · prueba de pantalla</title>
+<link rel="stylesheet" href="../lib/tokens.css">
+<style>
+  @font-face { font-family: "Playfair Display"; src: url("/brand/fonts/PlayfairDisplay.ttf"); }
+  @font-face { font-family: "Ballet"; src: url("/brand/fonts/Ballet.ttf"); }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: #000; color: var(--c-sobre-fondo); font-family: Archivo, sans-serif; cursor: none; }
+  :root { --u: 1vmin; --m: calc(min(100vw, 100vh) * var(--s-margin-ratio)); }
+  /* rejilla de tercios + margen seguro */
+  .grid { position: fixed; inset: 0; background:
+      linear-gradient(to right, transparent calc(33.333% - 1px), #ffffff22 0 calc(33.333% + 1px), transparent 0 calc(66.666% - 1px), #ffffff22 0 calc(66.666% + 1px), transparent 0),
+      linear-gradient(to bottom, transparent calc(33.333% - 1px), #ffffff22 0 calc(33.333% + 1px), transparent 0 calc(66.666% - 1px), #ffffff22 0 calc(66.666% + 1px), transparent 0); }
+  .safe { position: fixed; inset: var(--m); border: 2px dashed var(--c-acento); }
+  .edge { position: fixed; inset: 0; border: 4px solid #ff2a2a; }  /* si no se ven los 4 bordes rojos, la pantalla recorta (overscan) */
+  .info { position: fixed; left: calc(var(--m) + 2*var(--u)); top: calc(var(--m) + 2*var(--u)); font-size: calc(2.4*var(--u)); line-height: 1.5; background: #000c; padding: calc(1.5*var(--u)) calc(2*var(--u)); border-radius: var(--r-sm); }
+  .info b { color: var(--c-acento); font-size: calc(4*var(--u)); display: block; }
+  /* escalones de negro: en LED los primeros suelen verse igual (negro aplastado) */
+  .negros { position: fixed; right: var(--m); top: calc(var(--m) + 2*var(--u)); display: flex; gap: 2px; }
+  .negros div { width: calc(6*var(--u)); height: calc(10*var(--u)); display: grid; place-items: end center; font-size: calc(1.6*var(--u)); color: #888; padding-bottom: 4px; }
+  .paleta { position: fixed; right: var(--m); top: calc(var(--m) + 15*var(--u)); display: flex; gap: 2px; }
+  .paleta div { width: calc(9*var(--u)); height: calc(7*var(--u)); font-size: calc(1.4*var(--u)); padding: 4px; }
+  /* tamaños de texto: el mínimo recomendado para letras de canciones es 1/20 del alto */
+  .tipos { position: fixed; left: calc(var(--m) + 2*var(--u)); bottom: calc(var(--m) + 2*var(--u)); display: grid; gap: calc(1*var(--u)); }
+  .tipos p { line-height: 1; white-space: nowrap; }
+  .tipos small { font: 400 calc(1.4*var(--u)) Archivo; color: #999; margin-left: 1em; }
+  .bar { position: fixed; top: 0; bottom: 0; width: calc(1.2*var(--u)); background: var(--c-claro); opacity: .85; }
+  .hint { position: fixed; right: var(--m); bottom: calc(var(--m) + 2*var(--u)); font-size: calc(1.8*var(--u)); color: #aaa; text-align: right; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="grid"></div>
+<div class="edge"></div>
+<div class="safe"></div>
+<div class="bar" id="bar"></div>
+
+<div class="info" id="info"></div>
+
+<div class="negros" id="negros"></div>
+<div class="paleta" id="paleta"></div>
+
+<div class="tipos" id="tipos"></div>
+
+<div class="hint">F pantalla completa · M pausa la barra<br>¿Se ven los 4 bordes rojos? ¿La barra corre sin saltos?</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const ratioName = (w, h) => {
+  const r = w / h, known = [[16/9,"16:9"],[16/10,"16:10"],[4/3,"4:3"],[21/9,"21:9"],[32/9,"32:9"],[2.39,"2.39:1"],[3,"3:1"]];
+  const [, n] = known.reduce((a, b) => Math.abs(b[0]-r) < Math.abs(a[0]-r) ? b : a);
+  return `${r.toFixed(3)}:1 (≈ ${n})`;
+};
+function info() {
+  const d = devicePixelRatio, sw = Math.round(screen.width*d), sh = Math.round(screen.height*d);
+  const vw = Math.round(innerWidth*d), vh = Math.round(innerHeight*d);
+  $("info").innerHTML =
+    `<b>${sw} × ${sh}</b>` +
+    `pantalla (px físicos) · ${ratioName(sw, sh)}<br>` +
+    `ventana: ${vw} × ${vh} · escala de Windows: ${Math.round(d*100)} %<br>` +
+    `${document.fullscreenElement ? "pantalla completa ✔" : "<span style='color:#ff6b6b'>no está en pantalla completa (F)</span>"}`;
+}
+// escalones de negro 0–20 %
+$("negros").innerHTML = [0,1,2,3,4,6,8,10,15,20].map(p => {
+  const v = Math.round(p*2.55); return `<div style="background:rgb(${v},${v},${v})">${p}%</div>`;
+}).join("");
+// paleta por rol, leída de tokens.css
+const cs = getComputedStyle(document.documentElement);
+$("paleta").innerHTML = ["fondo","fondo-alt","claro","acento","sombra"].map(r =>
+  `<div style="background:var(--c-${r});color:${r==="claro"?"var(--c-sobre-claro)":"var(--c-sobre-fondo)"}">${r}<br>${cs.getPropertyValue("--c-"+r).trim()}</div>`).join("");
+// tamaños: fracción del alto de pantalla
+$("tipos").innerHTML = [
+  [10, "Archivo", "900 italic", "MI CASA, MI FAMILIA", "título · 1/10"],
+  [15, "Playfair Display", "400", "Ven y quédate", "subtítulo · 1/15"],
+  [20, "Archivo", "500", "Cuán grande es Él, cuán grande es Él", "letra de canción · 1/20 (mínimo)"],
+  [30, "Archivo", "450", "Juan 1:14 — Y el Verbo se hizo carne", "cita · 1/30"],
+  [12, "Ballet", "400", "Navidad", "caligráfica · solo grande"],
+].map(([f, fam, w, t, note]) =>
+  `<p style="font:${w.includes("italic")?"italic ":""}${parseInt(w)} calc(100vh/${f}) '${fam}';${f===10?"font-stretch:125%;":""}">${t}<small>${note}</small></p>`).join("");
+// barra en movimiento: detecta tirones (fps irregular)
+let x = 0, run = true, last = performance.now();
+(function tick(t) {
+  if (run) { x = (x + (t-last) * innerWidth / 4000) % innerWidth; $("bar").style.transform = `translateX(${x}px)`; }
+  last = t; requestAnimationFrame(tick);
+})(last);
+addEventListener("keydown", e => {
+  if (e.key.toLowerCase() === "f") document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+  if (e.key.toLowerCase() === "m") run = !run;
+});
+addEventListener("resize", info); document.addEventListener("fullscreenchange", info); info();
+</script>
+</body>
+</html>

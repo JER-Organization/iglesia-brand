@@ -1,0 +1,48 @@
+{
+  "id": "ambiente/viento-desierto",
+  "tipo": "ambiente",
+  "slug": "viento-desierto",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.wav",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Soft dry desert wind, gentle sand movement, wide open space, ancient and quiet, no music.",
+      "dur_pedida": 25,
+      "lufs": -24.7,
+      "pico": -2.0,
+      "canales": 2,
+      "dur": 24.0,
+      "ganancia_db": 8.2,
+      "costura_db": 2.7,
+      "costura_original_db": 11.0,
+      "cerrado_a_mano": true,
+      "costura_rel": 0.46,
+      "drive": {
+        "audio": "1f3CWe7wl78FN_O9bVWdUgHLXvvOy6kt5"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": true,
+  "ficha": {
+    "nombre_es": "Viento del desierto (relatos bíblicos)",
+    "animo": [
+      "misterio",
+      "solemne"
+    ],
+    "uso": [
+      "ambiente-escena"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "semana-santa"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "",
+    "calidad": null
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "musica/navidad-calida",
+  "tipo": "musica",
+  "slug": "navidad-calida",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_music",
+      "prompt": "Instrumental warm Christmas: celesta and music box melody, soft felt piano, gentle strings and a light harp, cozy fireplace feeling, 76 BPM, family, tender wonder, nativity night. No sleigh bells, no jingle bells, no vocals.",
+      "dur_pedida": 90,
+      "lufs": -16.0,
+      "pico": -3.5,
+      "canales": 2,
+      "dur": 90.144,
+      "ganancia_db": -2.3,
+      "bpm": 151.97,
+      "drive": {
+        "audio": "1FqLfX-0o1uXghYnDq2IrbAq8I-4QbYN_"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Navidad cálida (celesta y cuerdas)",
+    "animo": [
+      "calido",
+      "tierno",
+      "esperanza"
+    ],
+    "uso": [
+      "cama-predica",
+      "cama-testimonio",
+      "navidad"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.12,
+    "evitar": "",
+    "calidad": null
+  }
+}

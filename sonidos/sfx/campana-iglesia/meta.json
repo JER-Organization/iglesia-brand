@@ -1,0 +1,45 @@
+{
+  "id": "sfx/campana-iglesia",
+  "tipo": "sfx",
+  "slug": "campana-iglesia",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Single distant church bell strike with a long warm natural decay, outdoor, calm.",
+      "dur_pedida": 4.0,
+      "lufs": -20.5,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 4.032,
+      "ganancia_db": 10.1,
+      "drive": {
+        "audio": "1PpblpLuOVpd1rsEE24_JQL8bcN1GrLsv"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Campana de iglesia (una)",
+    "animo": [
+      "solemne",
+      "esperanza"
+    ],
+    "uso": [
+      "intro",
+      "cierre"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad"
+    ],
+    "energia": 2,
+    "bajo_voz": false,
+    "volumen": 0.35,
+    "evitar": "",
+    "calidad": null
+  }
+}

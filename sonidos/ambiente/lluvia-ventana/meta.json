@@ -1,0 +1,47 @@
+{
+  "id": "ambiente/lluvia-ventana",
+  "tipo": "ambiente",
+  "slug": "lluvia-ventana",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.wav",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Soft steady rain on a window pane, gentle drops, distant soft thunder rumble once, calm indoor perspective, no music.",
+      "dur_pedida": 25,
+      "lufs": -24.0,
+      "pico": -1.8,
+      "canales": 2,
+      "dur": 25.0,
+      "ganancia_db": 19.2,
+      "costura_db": 3.3,
+      "costura_rel": 1.19,
+      "drive": {
+        "audio": "1mf8dBAK24Knq2zJ8Pp06d98uCCkP-it3"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": true,
+  "ficha": {
+    "nombre_es": "Lluvia en la ventana",
+    "animo": [
+      "reflexion",
+      "paz",
+      "intimo"
+    ],
+    "uso": [
+      "ambiente-escena",
+      "oracion"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "",
+    "calidad": null
+  }
+}

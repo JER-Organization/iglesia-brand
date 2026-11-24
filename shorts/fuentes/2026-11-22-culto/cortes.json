@@ -1,0 +1,192 @@
+{
+  "fuente": "2026-11-22-culto",
+  "campana": "navidad-2026",
+  "nota": "PRUEBA con la grabación real del culto del 22-nov (prédica «La oración que cambia nuestro territorio», 1 Crónicas 4:9-10). La fuente es la descarga de YouTube a 640×360: para publicar hace falta el archivo original de la transmisión o de la cámara.",
+  "shorts": [
+    {
+      "id": "2026-11-25-tu-pasado",
+      "titulo": "Tu pasado no gobierna tu futuro",
+      "tipo": "reel",
+      "kit": "estandar",
+      "gancho": "Tu pasado no gobierna tu futuro",
+      "por_que": "La frase más reenviable de la prédica: idea completa en 28 s, con la lista de errores que cualquiera reconoce y el remate repetido.",
+      "enfasis": [
+        "pasado",
+        "futuro",
+        "pasó"
+      ],
+      "sonidos": [
+        {
+          "t": 0.0,
+          "id": "sfx/subida-luz",
+          "vol": 0.25
+        }
+      ],
+      "segmentos": [
+        {
+          "toma": "t01",
+          "in": 840.46,
+          "out": 848.2,
+          "encuadre": "auto",
+          "zoom": 1.25,
+          "texto": "tu pasado puede explicar algunas cosas de tu vida pero no tiene que gobernar tu futuro"
+        },
+        {
+          "toma": "t01",
+          "in": 854.74,
+          "out": 866.15,
+          "encuadre": "auto",
+          "zoom": 1.25,
+          "texto": "Sí, que te fue mal, tomaste malas decisiones, cometiste errores, volviste a cometer errores, pero eso ya pasó.",
+          "reubicar": [
+            "Sí,"
+          ]
+        },
+        {
+          "toma": "t01",
+          "in": 869.13,
+          "out": 875.01,
+          "encuadre": "auto",
+          "zoom": 1.25,
+          "transicion": "zoom",
+          "texto": "Tu pasado no tiene entonces que gobernar tu futuro.",
+          "reubicar": [
+            "Tu"
+          ]
+        }
+      ],
+      "portada": {
+        "toma": "t01",
+        "t": 869.5,
+        "titulo": "Tu pasado no gobierna tu futuro"
+      },
+      "personas": [
+        "predicador"
+      ],
+      "consentimiento": {
+        "predicador": "si"
+      },
+      "duracion": 25.0,
+      "avisos": [
+        "t01 00:14:14: entrada en silencio: 1.3 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)",
+        "t01 00:14:14: entrada movida +1.22 s (revisar que sea la frase pensada)",
+        "t01 00:14:29: entrada en silencio: 3.4 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)",
+        "t01 00:14:29: entrada movida +3.31 s (revisar que sea la frase pensada)"
+      ]
+    },
+    {
+      "id": "2026-11-26-el-manana-no-existe",
+      "titulo": "El mañana no existe",
+      "tipo": "reel",
+      "kit": "estandar",
+      "gancho": "El mañana no existe, existe el hoy",
+      "por_que": "Humor que la gente reconoce («quizás vuelva a llover… o mucho sol») y un remate fuerte contra la procrastinación. Planos medios del predicador en todo el tramo.",
+      "enfasis": [
+        "decidir",
+        "mañana",
+        "hoy"
+      ],
+      "segmentos": [
+        {
+          "toma": "t01",
+          "in": 989.25,
+          "out": 997.63,
+          "encuadre": "auto",
+          "texto": "oh si pastor yo estoy pensando sabe que hace 20 años en decidir dejar el alcohol y todavía no lo puedo dejar"
+        },
+        {
+          "toma": "t01",
+          "in": 1002.47,
+          "out": 1015.68,
+          "encuadre": "auto",
+          "texto": "decidir si trabajo o no trabajo a veces decido ir a la iglesia pero digo quizás vuelva a llover o mucho sol"
+        },
+        {
+          "toma": "t01",
+          "in": 1027.75,
+          "out": 1042.2,
+          "encuadre": "auto",
+          "transicion": "barrido",
+          "texto": "Hay personas que literalmente han fracasado porque todo lo han procrastinado, porque todo lo han dejado para mañana y el mañana no existe. Dígale a la persona, ayúdeme a predicar, el mañana no existe, existe el hoy.",
+          "reubicar": [
+            "Hay"
+          ]
+        }
+      ],
+      "portada": {
+        "toma": "t01",
+        "t": 1036.0,
+        "titulo": "El mañana no existe"
+      },
+      "personas": [
+        "predicador"
+      ],
+      "consentimiento": {
+        "predicador": "si"
+      },
+      "duracion": 36.0,
+      "avisos": [
+        "t01 00:17:07: entrada en silencio: 2.0 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)",
+        "t01 00:17:07: entrada movida +1.91 s (revisar que sea la frase pensada)"
+      ]
+    },
+    {
+      "id": "2026-11-28-ensanchar-territorio",
+      "titulo": "Dios desea ensanchar tu territorio",
+      "tipo": "reel",
+      "kit": "calma",
+      "gancho": "No importa de dónde vienes",
+      "por_que": "La declaración final, lenta y con promesa: cierra la serie de la semana con el título de la prédica. Abre con el plano general del salón (público de espaldas, la pantalla con el título).",
+      "enfasis": [
+        "territorio",
+        "barrio",
+        "apellido",
+        "suficiente"
+      ],
+      "musica": "musica/oracion-pad",
+      "segmentos": [
+        {
+          "toma": "t01",
+          "in": 2538.4,
+          "out": 2548.36,
+          "encuadre": "centro",
+          "texto": "bendecir Dios desea ensanchar tu territorio Él desea bendecir tu vida",
+          "ajustar": false
+        },
+        {
+          "toma": "t01",
+          "in": 2548.76,
+          "out": 2571.6,
+          "encuadre": "auto",
+          "zoom": 1.15,
+          "texto": "Mucho, muy grandemente Más allá de lo que tú soñaste o experimentaste no importa el barrio el lugar tu apellido la familia de donde tu provengas el es mas que suficiente para bendecir tu vida"
+        }
+      ],
+      "portada": {
+        "toma": "t01",
+        "t": 2559.0,
+        "titulo": "Dios desea ensanchar tu territorio"
+      },
+      "personas": [
+        "predicador",
+        "publico"
+      ],
+      "consentimiento": {
+        "predicador": "si",
+        "publico": "de_espaldas"
+      },
+      "duracion": 32.8,
+      "avisos": [],
+      "correcciones": [
+        [
+          "el es mas que",
+          "él es más que"
+        ],
+        [
+          "donde tu provengas",
+          "donde tú provengas"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "sfx/tic-texto",
+  "tipo": "sfx",
+  "slug": "tic-texto",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Very soft subtle tick, a gentle wooden click for a word appearing on screen, minimal and short.",
+      "dur_pedida": 0.5,
+      "lufs": -25.4,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 0.48,
+      "ganancia_db": 2.8,
+      "drive": {
+        "audio": "1Fz-_Y1brwEypN-HGktms6YKll14sQ3EA"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Tic de texto (palabra que aparece)",
+    "animo": [],
+    "uso": [
+      "texto"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.25,
+    "evitar": "Nunca en cada palabra del subtítulo: solo en textos que entran por partes.",
+    "calidad": null
+  }
+}

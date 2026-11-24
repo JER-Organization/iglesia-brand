@@ -1,0 +1,43 @@
+{
+  "id": "ambiente/ciudad-calle",
+  "tipo": "ambiente",
+  "slug": "ciudad-calle",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.wav",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Distant city street ambience: soft traffic, footsteps, a far bus, indistinct people, urban afternoon, not busy, no horns, no music.",
+      "dur_pedida": 25,
+      "lufs": -24.0,
+      "pico": -9.4,
+      "canales": 2,
+      "dur": 25.0,
+      "ganancia_db": 7.0,
+      "costura_db": 0.7,
+      "drive": {
+        "audio": "14iwHPMVYVOhyW6MTgO8l99vBcgYM0uGd"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": true,
+  "ficha": {
+    "nombre_es": "Calle de ciudad (evangelismo, la semana)",
+    "animo": [
+      "energia"
+    ],
+    "uso": [
+      "ambiente-escena"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.25,
+    "evitar": "",
+    "calidad": null
+  }
+}

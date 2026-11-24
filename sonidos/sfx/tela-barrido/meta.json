@@ -1,0 +1,43 @@
+{
+  "id": "sfx/tela-barrido",
+  "tipo": "sfx",
+  "slug": "tela-barrido",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Quick swish of heavy velvet fabric being pulled across, soft cloth whoosh, tactile and warm, short.",
+      "dur_pedida": 1.0,
+      "lufs": -17.7,
+      "pico": -3.1,
+      "canales": 2,
+      "dur": 0.792,
+      "ganancia_db": -3.0,
+      "drive": {
+        "audio": "1VigS3J1at1MRBFpQ3HgqP87-fb1i76Nj"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Barrido de tela (terciopelo)",
+    "animo": [
+      "calido"
+    ],
+    "uso": [
+      "transicion"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.35,
+    "evitar": "",
+    "calidad": null
+  }
+}

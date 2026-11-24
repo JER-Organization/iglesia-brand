@@ -1,0 +1,47 @@
+{
+  "id": "musica/pulso-moderno",
+  "tipo": "musica",
+  "slug": "pulso-moderno",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_music",
+      "prompt": "Instrumental modern chill indie pop beat: warm electric piano chords, soft punchy kick and snap, round bass, airy guitar textures, 96 BPM, positive, fresh, social media vlog, steady groove that sits under a voice. No vocals.",
+      "dur_pedida": 75,
+      "lufs": -16.0,
+      "pico": -2.0,
+      "canales": 2,
+      "dur": 75.12,
+      "ganancia_db": 0.5,
+      "bpm": 107.99,
+      "drive": {
+        "audio": "1LCHd79vZEy_tggEWQdSRHfGa_yk_a6M5"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Pulso moderno (cama de redes)",
+    "animo": [
+      "energia",
+      "esperanza"
+    ],
+    "uso": [
+      "cama-predica",
+      "cama-anuncio",
+      "recap"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "jovenes"
+    ],
+    "energia": 3,
+    "bajo_voz": true,
+    "volumen": 0.11,
+    "evitar": "",
+    "calidad": null
+  }
+}

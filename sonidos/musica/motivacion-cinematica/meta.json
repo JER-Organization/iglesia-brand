@@ -1,0 +1,48 @@
+{
+  "id": "musica/motivacion-cinematica",
+  "tipo": "musica",
+  "slug": "motivacion-cinematica",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_music",
+      "prompt": "Instrumental uplifting cinematic build: starts with a simple repeating piano motif, adds warm strings and soft pulses, then big but warm drums and swelling strings toward a triumphant hopeful peak at around 50 seconds, ends with a clean resolving hit. 90 BPM, inspiring, motivational, church announcement trailer. No vocals, no choir.",
+      "dur_pedida": 75,
+      "lufs": -16.0,
+      "pico": -1.5,
+      "canales": 2,
+      "dur": 75.096,
+      "ganancia_db": -0.6,
+      "bpm": 143.63,
+      "drive": {
+        "audio": "1yRPK9lWMJK4NK1p_aMiLOSVTFUJ7zTwJ"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Motivación cinematográfica (crece hasta un clímax)",
+    "animo": [
+      "epico",
+      "esperanza",
+      "energia"
+    ],
+    "uso": [
+      "intro",
+      "cama-anuncio",
+      "revelacion"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "aniversario"
+    ],
+    "energia": 4,
+    "bajo_voz": true,
+    "volumen": 0.14,
+    "evitar": "Es para presentar algo grande (lanzamiento, serie, evento). Si se usa en cada short pierde fuerza.",
+    "calidad": null
+  }
+}

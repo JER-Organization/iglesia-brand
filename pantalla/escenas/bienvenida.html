@@ -1,0 +1,47 @@
+<!doctype html>
+<!-- BIENVENIDA: el primer «hola» del culto. Título grande + frase caligráfica que se escribe. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>JER · bienvenida</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../motor/escena.css">
+<style>
+  .safe { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-left: calc(var(--u) * 6); }
+  .titulo { font-size: calc(var(--u) * 19); color: var(--c-sobre-fondo); }
+  .script { font-size: calc(var(--u) * 21); color: var(--c-acento); margin: calc(var(--u) * -6) 0 0 calc(var(--u) * 44);
+            transform: rotate(-5deg); transform-origin: left center; }
+  .pie { margin-top: calc(var(--u) * 5); color: var(--c-sobre-fondo); opacity: .85; }
+  .jer { position: absolute; right: 0; bottom: 0; width: calc(var(--u) * 13); color: var(--c-sobre-fondo); }
+</style>
+</head>
+<body>
+<div class="canvas grano" data-composition-id="escena" data-width="1920" data-height="1080">
+  <div class="capa atras"></div>
+  <div class="safe">
+    <h1 class="display titulo" data-slot="titulo"></h1>
+    <p class="script" data-slot="script"></p>
+    <p class="etiqueta pie" data-slot="pie"></p>
+    <div class="jer"></div>
+  </div>
+  <div class="capa frente"></div>
+  <div class="vineta"></div>
+</div>
+<script src="../motor/vendor/gsap-3.15.1.min.js"></script>
+<script src="../motor/escena.js"></script>
+<script>
+Escena.iniciar({
+  entrada: 4.2, ciclo: 24,
+  armar(d, E) { E.envolver(".titulo"); },
+  animar(tl, E) {
+    E.entrarFondo(tl, 0);
+    E.entrarObjetos(tl, 0.4);
+    E.lineas(tl, ".titulo", 0.8, { dur: 1.3 });
+    E.escribir(tl, ".script", 1.8, 1.6);
+    E.aparecer(tl, ".pie", 3.0);
+    E.logo(tl, 3.2);
+  },
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "id": "ambiente/salon-antes-del-culto",
+  "tipo": "ambiente",
+  "slug": "salon-antes-del-culto",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.wav",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Room tone of a church hall before the service: soft indistinct murmur of a friendly crowd, a few distant chairs moving, warm reverberant room, no clear words, calm.",
+      "dur_pedida": 25,
+      "lufs": -24.9,
+      "pico": -8.3,
+      "canales": 2,
+      "dur": 25.0,
+      "ganancia_db": 41.9,
+      "costura_db": 0.8,
+      "drive": {
+        "audio": "1DM1TQjY_7pVaE2U4uPsfRuMvi8NYvPnJ"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": true,
+  "ficha": {
+    "nombre_es": "Salón antes del culto (murmullo)",
+    "animo": [
+      "calido"
+    ],
+    "uso": [
+      "ambiente-escena",
+      "intro"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "",
+    "calidad": null
+  }
+}

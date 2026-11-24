@@ -1,0 +1,47 @@
+{
+  "id": "musica/ninos-juego",
+  "tipo": "musica",
+  "slug": "ninos-juego",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_music",
+      "prompt": "Instrumental cheerful kids music: marimba, xylophone, hand claps, bouncy bass, toy piano accents, 120 BPM, playful, curious, children's ministry, bright and innocent. No vocals.",
+      "dur_pedida": 60,
+      "lufs": -16.0,
+      "pico": -3.1,
+      "canales": 2,
+      "dur": 60.072,
+      "ganancia_db": -3.1,
+      "bpm": 99.18,
+      "drive": {
+        "audio": "1rVZ147jnWhUfNpURkWPMB0PdXZZc-2NC"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Niños: juego (marimba y xilófono)",
+    "animo": [
+      "divertido",
+      "alegria",
+      "tierno"
+    ],
+    "uso": [
+      "cama-anuncio",
+      "cama-evento",
+      "humor"
+    ],
+    "temporada": [
+      "ninos"
+    ],
+    "energia": 4,
+    "bajo_voz": true,
+    "volumen": 0.11,
+    "evitar": "Videos con menores: consentimiento del representante (/jer-foto).",
+    "calidad": null
+  }
+}

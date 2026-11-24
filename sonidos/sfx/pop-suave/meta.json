@@ -1,0 +1,43 @@
+{
+  "id": "sfx/pop-suave",
+  "tipo": "sfx",
+  "slug": "pop-suave",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Soft rounded pop, a bubble or a text label appearing, gentle and warm, very short.",
+      "dur_pedida": 0.5,
+      "lufs": -20.1,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 0.528,
+      "ganancia_db": 30.4,
+      "drive": {
+        "audio": "1ASxDcsnUp4WOV6ipgdblQK_TLk_cc4Hh"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Pop suave (aparece un texto o sticker)",
+    "animo": [
+      "alegria"
+    ],
+    "uso": [
+      "texto",
+      "boton"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.35,
+    "evitar": "",
+    "calidad": null
+  }
+}

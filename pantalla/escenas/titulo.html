@@ -1,0 +1,53 @@
+<!doctype html>
+<!-- TÍTULO DE SERIE / CAMPAÑA: el nombre de la serie, como portada. Líneas que suben desde una máscara,
+     la palabra caligráfica se escribe encima, y la fecha cierra. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>JER · título</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../motor/escena.css">
+<style>
+  .safe { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-left: calc(var(--u) * 4); }
+  .etiqueta.sup { color: var(--c-sobre-fondo); opacity: .8; margin-bottom: calc(var(--u) * 3); }
+  .titulo { color: var(--c-sobre-fondo); }
+  .titulo .linea:nth-child(1) { font-size: calc(var(--u) * 12); }
+  .titulo .linea:nth-child(2) { font-size: calc(var(--u) * 23); margin-top: calc(var(--u) * -1.5); }
+  .script { font-size: calc(var(--u) * 24); color: var(--c-acento); margin: calc(var(--u) * -10) 0 0 calc(var(--u) * 62);
+            transform: rotate(-6deg); transform-origin: left center; }
+  .fecha { margin-top: calc(var(--u) * 2); color: var(--c-sobre-fondo); font-size: calc(var(--u) * 3.4); }
+  .jer { position: absolute; right: 0; top: 0; width: calc(var(--u) * 12); color: var(--c-sobre-fondo); }
+</style>
+</head>
+<body>
+<div class="canvas grano" data-composition-id="escena" data-width="1920" data-height="1080">
+  <div class="capa atras"></div>
+  <div class="safe">
+    <p class="etiqueta sup" data-slot="etiqueta"></p>
+    <h1 class="display titulo" data-slot="titulo"></h1>
+    <p class="script" data-slot="script"></p>
+    <p class="etiqueta fecha" data-slot="fecha"></p>
+    <div class="jer"></div>
+  </div>
+  <div class="capa frente"></div>
+  <div class="vineta"></div>
+</div>
+<script src="../motor/vendor/gsap-3.15.1.min.js"></script>
+<script src="../motor/escena.js"></script>
+<script>
+Escena.iniciar({
+  entrada: 4.6, ciclo: 24,
+  armar(d, E) { if (!Array.isArray(d.texto.titulo)) E.envolver(".titulo"); },
+  animar(tl, E) {
+    E.entrarFondo(tl, 0);
+    E.aparecer(tl, ".sup", 0.5, { y: 1 });
+    E.lineas(tl, ".titulo", 0.8, { dur: 1.4, stagger: 0.22 });
+    E.entrarObjetos(tl, 1.1, 0.3);
+    E.escribir(tl, ".script", 2.3, 1.7);
+    E.aparecer(tl, ".fecha", 3.4);
+    E.logo(tl, 3.6);
+  },
+});
+</script>
+</body>
+</html>

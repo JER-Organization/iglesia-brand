@@ -1,0 +1,49 @@
+{
+  "culto": "2026-12-06-lanzamiento-plan",
+  "titulo": "Culto del 2026-12-06 — navidad-2026",
+  "tokens": "series/navidad-2026/tokens.json",
+  "reposo": "reposo",
+  "campana_plan": "navidad-2026",
+  "slides": [
+    {
+      "id": "reposo",
+      "escena": "reposo",
+      "notas": "Antes del culto y entre momentos (R).",
+      "texto": {
+        "lema": "Mi casa, mi familia"
+      },
+      "fondo": "asset:texturas/terciopelo-bordo",
+      "particulas": 30
+    },
+    {
+      "id": "bienvenida",
+      "escena": "bienvenida",
+      "notas": "[EJEMPLO] Confirmar la frase de bienvenida.",
+      "texto": {
+        "titulo": "Bienvenidos",
+        "script": "a casa",
+        "pie": "Mi casa, mi familia"
+      },
+      "fondo": "asset:texturas/terciopelo-bordo",
+      "particulas": 22
+    },
+    {
+      "id": "2026-12-06-lanzamiento",
+      "escena": "titulo",
+      "notas": "Plan: 2026-12-06-lanzamiento (lanzamiento, 2026-12-06).",
+      "desde_arte": "navidad-2026/2026-12-06-lanzamiento"
+    },
+    {
+      "id": "2026-12-06-meta-presentacion",
+      "escena": "anuncio",
+      "notas": "Plan: 2026-12-06-meta-presentacion (meta, 2026-12-06). Sin arte en artes/: texto del plan, sin objetos (/jer-arte primero). PENDIENTE: el plan tiene [POR CONFIRMAR]; no se proyecta hasta confirmarlo.",
+      "texto": {
+        "titulo": "Nuestra meta",
+        "subtitulo": "[POR CONFIRMAR: meta total] [POR CONFIRMAR: familias o canastas]",
+        "fecha": "Cada domingo te contamos el avance"
+      },
+      "fondo": "asset:texturas/terciopelo-bordo",
+      "pendiente": true
+    }
+  ]
+}

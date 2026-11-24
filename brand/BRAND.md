@@ -140,3 +140,18 @@ el texto **entre capas**.
   terciopelo bordó) es para cultos y momentos solemnes.
 - **Objetos con sentido de fe:** estrella de Belén, pesebre, vela, canasta (servicio). Están por encima
   de los adornos genéricos.
+
+## 12. Pantalla del culto (v1, 2026-11-23)
+
+La pantalla gigante del salón es un formato propio, no un post agrandado. Se produce con `/jer-pantalla`.
+
+- **Sala oscura.** Los fondos son oscuros (terciopelo, fieltro, bordó, oliva, noche) con velo. La
+  luminancia media no pasa de 0,30. Nunca un fondo crema o blanco a pantalla completa: encandila, deja
+  al escenario a contraluz y quema la cámara.
+- **Lectura desde la última fila.** Texto de lectura ≥ 5u (1/20 del alto), títulos de 12–24u, etiquetas
+  de 3u o más solo para datos cortos. Ballet solo en grande (≥ 9u). Todo dentro del margen de 7,4 %.
+- **Movimiento con propósito.** Una entrada de 3–5 s y luego un ciclo lento (24–30 s) que se repite sin
+  salto: el terciopelo deriva, lo que cuelga se mece, la vela titila, suben partículas de luz. En
+  oración y lectura, la mitad de movimiento. Nada parpadea más de 3 veces por segundo.
+- **Nunca el escritorio.** Si no hay nada que leer, está el reposo (logo + lema). Negro solo a propósito.
+- **Misma línea gráfica.** Tokens de la campaña, objetos de la librería con su física, grano y viñeta.

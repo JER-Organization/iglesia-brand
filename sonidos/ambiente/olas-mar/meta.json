@@ -1,0 +1,48 @@
+{
+  "id": "ambiente/olas-mar",
+  "tipo": "ambiente",
+  "slug": "olas-mar",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.wav",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Calm sea waves gently breaking on a sandy shore, soft wind, peaceful beach at sunrise, no music, no gulls.",
+      "dur_pedida": 25,
+      "lufs": -24.0,
+      "pico": -11.0,
+      "canales": 2,
+      "dur": 24.0,
+      "ganancia_db": -11.5,
+      "costura_db": 2.6,
+      "costura_original_db": 8.8,
+      "cerrado_a_mano": true,
+      "costura_rel": 0.43,
+      "drive": {
+        "audio": "1dx9dSj_JrwV-2ExOgtJ1ZRuFTX5An8QM"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": true,
+  "ficha": {
+    "nombre_es": "Olas del mar (bautizos, Galilea)",
+    "animo": [
+      "paz",
+      "esperanza"
+    ],
+    "uso": [
+      "ambiente-escena"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "verano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "",
+    "calidad": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "musica/jovenes-energia",
+  "tipo": "musica",
+  "slug": "jovenes-energia",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_music",
+      "prompt": "Instrumental energetic worship pop-rock: driving drums, bright electric guitars with delay, synth arpeggio, big bass, 128 BPM, youth conference, excitement, anticipation, stadium feeling. No vocals.",
+      "dur_pedida": 75,
+      "lufs": -16.0,
+      "pico": -5.2,
+      "canales": 2,
+      "dur": 75.024,
+      "ganancia_db": -4.8,
+      "bpm": 129.98,
+      "drive": {
+        "audio": "11__cEj9aZ6Zt9gDSDNoHHjH3eVSBlFxc"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Energía de jóvenes",
+    "animo": [
+      "energia",
+      "celebracion",
+      "urgencia"
+    ],
+    "uso": [
+      "intro",
+      "cama-evento",
+      "recap"
+    ],
+    "temporada": [
+      "jovenes",
+      "verano"
+    ],
+    "energia": 5,
+    "bajo_voz": false,
+    "volumen": 0.1,
+    "evitar": "Muy alta para ir con voz encima: mejor en montajes sin voz o con subtítulos.",
+    "calidad": null
+  }
+}

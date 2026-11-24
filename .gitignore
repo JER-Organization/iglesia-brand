@@ -32,6 +32,25 @@ publicar/
 # en git quedan la lámina series/<slug>/muestra.jpg, los datos de muestra y SERIE.md
 series/*/muestra/
 series/*/muestra.jpg
+# Shorts (/jer-clips, /jer-short): en git van cortes.json, transcripciones, LEEME y el proyecto HyperFrames;
+# los originales NO se copian (fuente.json guarda la ruta) y lo regenerable no se versiona: `assets/` de cada
+# proyecto (recortes, audio de la librería, fondo y objetos del cierre, fuentes, tokens) lo rehace `armar`
+shorts/fuentes/*/tomas/*/frames/
+shorts/fuentes/*/tomas/*/tmp/
+shorts/fuentes/*/hojas/
+shorts/fuentes/*/cortes.jpg
+shorts/*/assets/
+shorts/*/renders/
+shorts/*/revision/
+shorts/*/portada/*.jpg
+shorts/*/snapshots/
+shorts/*/.hyperframes/
+shorts/*/node_modules/
+# Sonidos (/jer-sonido): el audio va a Drive «JER/Sonidos» (tools/drive.sh); en git quedan meta.json (ficha,
+# prompt, niveles, ID de Drive), prompt.txt, el catálogo, escuchar.html y los lotes (onda.png se regenera)
+sonidos/*/*/v*/*.mp3
+sonidos/*/*/v*/*.wav
+sonidos/*/*/v*/*.png
 
 # candado y temporal de escritura del plan (tools/arte.py)
 plan/*.lock

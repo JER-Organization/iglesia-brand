@@ -1,0 +1,47 @@
+<!doctype html>
+<!-- VERSÍCULO: lectura. Texto de lectura ≥ 6u, palabra por palabra al ritmo de quien lee en voz alta
+     (no más rápido), la cita al final. Movimiento del ciclo a la mitad: es un momento de atención. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>JER · versículo</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../motor/escena.css">
+<style>
+  .safe { display: flex; flex-direction: column; justify-content: center; padding-left: calc(var(--u) * 4); }
+  .cita { max-width: 62%; color: var(--c-sobre-fondo); font-size: calc(var(--u) * 7); line-height: 1.16; text-wrap: balance; }
+  .ref { display: flex; align-items: center; gap: calc(var(--u) * 2); margin-top: calc(var(--u) * 5); color: var(--c-acento); font-size: calc(var(--u) * 3.4); }
+  .ref::before { content: ""; display: block; width: calc(var(--u) * 8); height: 2px; background: currentColor; }
+</style>
+</head>
+<body>
+<div class="canvas grano" data-composition-id="escena" data-width="1920" data-height="1080">
+  <div class="capa atras"></div>
+  <div class="safe">
+    <p class="lectura cita" data-slot="cita"></p>
+    <p class="etiqueta ref" data-slot="ref"></p>
+  </div>
+  <div class="capa frente"></div>
+  <div class="vineta"></div>
+</div>
+<script src="../motor/vendor/gsap-3.15.1.min.js"></script>
+<script src="../motor/escena.js"></script>
+<script>
+let palabras = [];
+Escena.iniciar({
+  ciclo: 30,
+  armar(d, E) { palabras = E.palabras(".cita"); },
+  animar(tl, E) {
+    E.entrarFondo(tl, 0);
+    E.entrarObjetos(tl, 0.3);
+    const paso = 0.11, t0 = 1.0;
+    tl.fromTo(palabras, { opacity: 0, y: 0.8 * E.u, filter: "blur(4px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.9, ease: "power2.out", stagger: paso }, t0);
+    const fin = t0 + paso * palabras.length + 0.6;
+    E.aparecer(tl, ".ref", fin, { y: 0 });
+    return fin + 1.2;                 // la entrada dura lo que dura la lectura
+  },
+});
+</script>
+</body>
+</html>

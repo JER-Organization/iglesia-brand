@@ -1,0 +1,19 @@
+{
+  "slug": "2026-11-29-prueba",
+  "tipo": "culto",
+  "analizado": "2026-11-23T23:55:36",
+  "tomas": [
+    {
+      "id": "t01",
+      "archivo": "/tmp/claude-1000/-home-eeveloza-Repositorios-iglesia-brand/4cc62cf6-6865-4b65-af2c-85e0c14ab1eb/scratchpad/muestra/culto-prueba.mp4",
+      "nombre": "culto-prueba.mp4",
+      "huella": "12642714:cdc87272f4ef8361",
+      "duracion": 65.0,
+      "ancho": 1920,
+      "alto": 1080,
+      "fps": 30.0,
+      "audio": true,
+      "creado": null
+    }
+  ]
+}

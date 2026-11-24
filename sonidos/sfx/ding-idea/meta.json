@@ -1,0 +1,43 @@
+{
+  "id": "sfx/ding-idea",
+  "tipo": "sfx",
+  "slug": "ding-idea",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Bright light bulb idea ding, single clear bell ding, short and cheerful.",
+      "dur_pedida": 1.0,
+      "lufs": -16.6,
+      "pico": -3.1,
+      "canales": 2,
+      "dur": 1.032,
+      "ganancia_db": 18.0,
+      "drive": {
+        "audio": "14Jo6dMER4N7oryfuAGuy_QxfXf_TDr5w"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Ding de idea",
+    "animo": [
+      "alegria"
+    ],
+    "uso": [
+      "texto",
+      "humor"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "",
+    "calidad": null
+  }
+}

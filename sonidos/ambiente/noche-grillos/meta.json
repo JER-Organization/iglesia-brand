@@ -1,0 +1,45 @@
+{
+  "id": "ambiente/noche-grillos",
+  "tipo": "ambiente",
+  "slug": "noche-grillos",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.wav",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Quiet warm night in the countryside: crickets, a very distant soft wind, calm and still, starry night feeling, no music.",
+      "dur_pedida": 25,
+      "lufs": -24.0,
+      "pico": -1.4,
+      "canales": 2,
+      "dur": 25.0,
+      "ganancia_db": 22.1,
+      "costura_db": 0.7,
+      "drive": {
+        "audio": "1ksNoICZh6pWjx2Qv4e2-YsMSQn9b54hW"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": true,
+  "ficha": {
+    "nombre_es": "Noche con grillos (Belén, campo)",
+    "animo": [
+      "paz",
+      "misterio"
+    ],
+    "uso": [
+      "ambiente-escena"
+    ],
+    "temporada": [
+      "navidad",
+      "todo-el-ano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "",
+    "calidad": null
+  }
+}

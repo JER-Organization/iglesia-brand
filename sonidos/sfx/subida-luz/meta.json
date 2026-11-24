@@ -1,0 +1,46 @@
+{
+  "id": "sfx/subida-luz",
+  "tipo": "sfx",
+  "slug": "subida-luz",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Warm rising shimmer riser, soft glowing swell building up over two seconds into light, airy and hopeful, ends right at the peak.",
+      "dur_pedida": 2.0,
+      "lufs": -10.2,
+      "pico": -2.8,
+      "canales": 2,
+      "dur": 1.752,
+      "ganancia_db": -3.1,
+      "drive": {
+        "audio": "1jnJhH_H4yQNQzW5mCCjwPoxgrLA_yOM9"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Subida de luz (riser cálido)",
+    "animo": [
+      "esperanza",
+      "epico"
+    ],
+    "uso": [
+      "gancho",
+      "revelacion",
+      "transicion"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad"
+    ],
+    "energia": 3,
+    "bajo_voz": true,
+    "volumen": 0.35,
+    "evitar": "Terminar justo en el corte: el pico marca el momento.",
+    "calidad": null
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "fuente": "2026-11-29-prueba",
+  "campana": "navidad-2026",
+  "nota": "PRUEBA del sistema: la voz es sintética (Kokoro, local) sobre el fondo de la pantalla. No se publica.",
+  "shorts": [
+    {
+      "id": "2026-11-29-casa-perfecta",
+      "titulo": "Dios no espera una casa perfecta",
+      "tipo": "reel",
+      "serie": "predica-60s",
+      "gancho": "La primera Navidad no fue perfecta",
+      "por_que": "Idea completa en 22 s: contraste (lo que creemos de la Navidad / lo que fue) y remate personal («tu casa»). Sirve sola, sin contexto del culto.",
+      "enfasis": [
+        "Navidad",
+        "perfecta",
+        "desorden",
+        "mesa"
+      ],
+      "segmentos": [
+        {
+          "toma": "t01",
+          "in": 17.7,
+          "out": 24.21,
+          "encuadre": "auto",
+          "texto": "Pero la primera Navidad no tuvo nada de eso. Hubo un pesebre, hubo frío, hubo una familia cansada que no encontró lugar."
+        },
+        {
+          "toma": "t01",
+          "in": 24.27,
+          "out": 32.17,
+          "texto": "Y aún así fue la noche más importante de la historia, porque Dios no esperó a que todo estuviera perfecto para llegar. Llegó en medio del desorden."
+        },
+        {
+          "toma": "t01",
+          "in": 32.08,
+          "out": 39.82,
+          "texto": "Y quiero que escuches esto, Dios tampoco está esperando a que tu casa esté perfecta. Él quiere llegar hoy a tu mesa, a tu familia, tal como está."
+        }
+      ],
+      "portada": {
+        "toma": "t01",
+        "t": 33.0,
+        "titulo": "Dios no espera una casa perfecta"
+      },
+      "personas": [],
+      "cta": "Una Navidad más · JER Iglesia",
+      "duracion": 22.2,
+      "avisos": []
+    },
+    {
+      "id": "2026-11-29-a-quien-invitas",
+      "titulo": "¿A quién vas a invitar a tu mesa?",
+      "tipo": "reel",
+      "gancho": "¿A quién vas a invitar esta Navidad?",
+      "por_que": "Llamado a la acción de la campaña en 14 s; pregunta directa al espectador, buena para comentarios.",
+      "enfasis": [
+        "mesa",
+        "Navidad",
+        "canasta"
+      ],
+      "segmentos": [
+        {
+          "toma": "t01",
+          "in": 47.19,
+          "out": 52.11,
+          "texto": "Cada canasta que armamos es una mesa que se llena. Es una familia que sabe que no está sola."
+        },
+        {
+          "toma": "t01",
+          "in": 52.02,
+          "out": 61.03,
+          "texto": "Así que te pregunto, ¿a quién vas a invitar a tu mesa esta Navidad? No tiene que ser algo grande. Una llamada, una visita, un plato más. Eso también es Navidad."
+        }
+      ],
+      "portada": {
+        "toma": "t01",
+        "t": 53.5
+      },
+      "personas": [],
+      "duracion": 13.9,
+      "avisos": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "firma/jer-navidad",
+  "tipo": "firma",
+  "slug": "jer-navidad",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Short warm Christmas sonic logo: a soft celesta phrase and a gentle chime over a felt piano chord, cozy and hopeful, resolving warmly, 2.5 seconds, no sleigh bells.",
+      "dur_pedida": 3,
+      "lufs": -12.3,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 3.048,
+      "ganancia_db": -2.8,
+      "drive": {
+        "audio": "1LYfbXwSMG87BQxVGO6MHQ-mbxe5hJ-cf"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Firma de JER — Navidad",
+    "animo": [
+      "calido",
+      "tierno"
+    ],
+    "uso": [
+      "cierre",
+      "navidad"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "energia": 2,
+    "bajo_voz": false,
+    "volumen": 0.5,
+    "evitar": "",
+    "calidad": null
+  }
+}

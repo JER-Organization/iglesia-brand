@@ -1,0 +1,44 @@
+{
+  "id": "sfx/latido",
+  "tipo": "sfx",
+  "slug": "latido",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Slow deep heartbeat, three beats, intimate and emotional, soft low thumps.",
+      "dur_pedida": 3.0,
+      "lufs": -22.9,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 3.048,
+      "ganancia_db": -1.1,
+      "drive": {
+        "audio": "1nCgDo0XtD0YZHQw7jZ_G89A_D18VBOZ3"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Latido (momento emotivo)",
+    "animo": [
+      "intimo",
+      "misterio"
+    ],
+    "uso": [
+      "gancho",
+      "cama-testimonio"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.35,
+    "evitar": "",
+    "calidad": null
+  }
+}

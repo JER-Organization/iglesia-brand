@@ -13,6 +13,8 @@ Carpetas en Drive (IDs en plan/drive.json):
     JER/Assets/<tema>/<slug>_v<N>_<cutout|original>.<ext>     (compartida: cualquiera con el enlace, lector)
     JER/Artes/<campaña>/<id>/<id>_v<N>_<formato>.png          (la campaña compartida igual)
     JER/Fotos/<evento>/<evento>_<slug>_v<N>_<original|foto|recorte>   (PRIVADA: personas reales, nunca por enlace)
+    JER/Videos/<campaña>/<short>.mp4                              (PRIVADA: personas reales; shorts/<id>/drive.json)
+    JER/Sonidos/<tipo>/<slug>_v<N>.<mp3|wav>                    (compartida por enlace, como los assets)
 
 La SUBIDA la hace Claude con el conector Google Drive (create_file con referencia «sha256:<hex>:<ruta>»).
 La BAJADA no usa el conector (devolvería base64 a la conversación): usa el enlace público con curl.
@@ -28,6 +30,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 A = ROOT / "assets"
 CACHE = ROOT / "plan" / "drive.json"
+MIME = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".mp3": "audio/mpeg", ".wav": "audio/wav",
+        ".mp4": "video/mp4"}
+FIRMAS = (b"\x89PNG", b"\xff\xd8", b"ID3", b"\xff\xfb", b"\xff\xf3", b"RIFF")   # png, jpg, mp3, wav
+ES_MP4 = b"ftyp"                                   # mp4: «ftyp» en los bytes 4–8
 DL = "https://drive.usercontent.google.com/download?id={id}&export=download&confirm=t"
 
 
@@ -65,6 +71,25 @@ def binarios():
                 yield {"tipo": "foto", "json": m, "v": v["v"], "clave": kind, "ruta": f,
                        "id": v.get("drive", {}).get(kind), "privado": True,
                        "nombre": f"{evento}_{slug}_v{v['v']}_{kind}{f.suffix}", "carpeta": f"JER/Fotos/{evento}"}
+    for m in sorted((ROOT / "sonidos").glob("*/*/meta.json")):    # librería de sonidos (/jer-sonido)
+        meta = json.loads(m.read_text())
+        tipo, slug = m.parent.parent.name, m.parent.name
+        for v in meta.get("versiones", []):
+            f = m.parent / f"v{v['v']}" / v["archivo"]
+            yield {"tipo": "sonido", "json": m, "v": v["v"], "clave": "audio", "ruta": f,
+                   "id": v.get("drive", {}).get("audio"), "nombre": f"{slug}_v{v['v']}{f.suffix}",
+                   "carpeta": f"JER/Sonidos/{tipo}"}
+    for sj in sorted((ROOT / "shorts").glob("*/short.json")):      # reels renderizados (/jer-short): PRIVADOS
+        sid = sj.parent.name
+        f = sj.parent / "renders" / f"{sid}.mp4"
+        if not f.exists() and not (sj.parent / "drive.json").exists():
+            continue
+        info = json.loads(sj.read_text())
+        camp = (info.get("short") or {}).get("campana") or info.get("campana") or "sin-campana"
+        dj = sj.parent / "drive.json"
+        ids = json.loads(dj.read_text()) if dj.exists() else {}
+        yield {"tipo": "video", "json": dj, "v": 1, "clave": "mp4", "ruta": f, "id": ids.get("mp4"),
+               "privado": True, "nombre": f.name, "carpeta": f"JER/Videos/{camp}"}
     for m in sorted((ROOT / "artes").glob("*/*/manifest.json")):
         man = json.loads(m.read_text())
         camp, ident = m.parent.parent.name, m.parent.name
@@ -84,7 +109,7 @@ def cmd_pendientes() -> int:
             continue
         out.append({"ruta": str(b["ruta"]), "nombre": b["nombre"], "carpeta": b["carpeta"],
                     "carpeta_id": c["carpetas"].get(b["carpeta"]),
-                    "mime": "image/png" if b["ruta"].suffix == ".png" else "image/jpeg",
+                    "mime": MIME.get(b["ruta"].suffix.lower(), "image/jpeg"),
                     "ref": f"sha256:{hashlib.sha256(b['ruta'].read_bytes()).hexdigest()}:{b['ruta']}"})
     print(json.dumps(out, ensure_ascii=False, indent=1))
     print(f"# {len(out)} pendientes", file=sys.stderr)
@@ -96,9 +121,12 @@ def cmd_registrar(ruta: str, fid: str) -> int:
     for b in binarios():
         if b["ruta"].resolve() != p:
             continue
+        if b["tipo"] == "video":                   # un mp4 por short: el ID va en shorts/<id>/drive.json
+            b["json"].write_text(json.dumps({"mp4": fid}, indent=2) + "\n")
+            return 0
         data = json.loads(b["json"].read_text())
         v = next(x for x in data["versiones"] if x["v"] == b["v"])
-        if b["tipo"] in ("asset", "foto"):
+        if b["tipo"] in ("asset", "foto", "sonido"):
             v.setdefault("drive", {})[b["clave"]] = fid
         else:
             v.setdefault("drive", {})[b["clave"]] = f"https://drive.google.com/file/d/{fid}/view"
@@ -124,7 +152,7 @@ def cmd_pull(dry: bool) -> int:
         tmp = b["ruta"].with_suffix(b["ruta"].suffix + ".part")
         r = subprocess.run(["curl", "-sSfL", "-o", str(tmp), DL.format(id=b["id"])])
         head = tmp.read_bytes()[:16] if tmp.exists() else b""
-        if r.returncode or not (head.startswith(b"\x89PNG") or head.startswith(b"\xff\xd8")):
+        if r.returncode or not (head.startswith(FIRMAS) or head[4:8] == ES_MP4):
             tmp.unlink(missing_ok=True)
             print(f"    ✗ no se pudo bajar (¿la carpeta de Drive sigue compartida por enlace?)")
             continue

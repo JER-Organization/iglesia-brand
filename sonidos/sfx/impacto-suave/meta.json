@@ -1,0 +1,43 @@
+{
+  "id": "sfx/impacto-suave",
+  "tipo": "sfx",
+  "slug": "impacto-suave",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Deep warm cinematic impact, soft low boom with a short warm tail, trailer title hit, not aggressive, not metallic.",
+      "dur_pedida": 1.8,
+      "lufs": -19.2,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 1.8,
+      "ganancia_db": 14.7,
+      "drive": {
+        "audio": "1alt7MErw8WJEk3F-_EGyxFmid7E5ndds"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Impacto suave (título)",
+    "animo": [
+      "epico"
+    ],
+    "uso": [
+      "titulo",
+      "revelacion"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 4,
+    "bajo_voz": false,
+    "volumen": 0.4,
+    "evitar": "Uno por video.",
+    "calidad": null
+  }
+}

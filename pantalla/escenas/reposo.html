@@ -1,0 +1,40 @@
+<!doctype html>
+<!-- REPOSO: lo que está en pantalla cuando no hay nada que leer (antes del culto, entre momentos, «R» en el deck).
+     Texto: logo + lema. Objetos: 1–2, lentos. Ciclo largo. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>JER · reposo</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../motor/escena.css">
+<style>
+  .safe { display: grid; place-content: center; justify-items: center; gap: calc(var(--u) * 3.4); text-align: center; }
+  .jer { width: calc(var(--u) * 30); color: var(--c-sobre-fondo); }
+  .lema { font-family: var(--f-script); font-size: calc(var(--u) * 9); line-height: 1; color: var(--c-acento); }
+</style>
+</head>
+<body>
+<div class="canvas grano" data-composition-id="escena" data-width="1920" data-height="1080">
+  <div class="capa atras"></div>
+  <div class="safe">
+    <div class="jer"></div>
+    <p class="lema" data-slot="lema"></p>
+  </div>
+  <div class="capa frente"></div>
+  <div class="vineta"></div>
+</div>
+<script src="../motor/vendor/gsap-3.15.1.min.js"></script>
+<script src="../motor/escena.js"></script>
+<script>
+Escena.iniciar({
+  entrada: 3.6, ciclo: 30,
+  animar(tl, E) {
+    E.entrarFondo(tl, 0);
+    E.entrarObjetos(tl, 0.5, 0.35);
+    E.logo(tl, 1.2);
+    E.escribir(tl, ".lema", 1.9, 1.7);
+  },
+});
+</script>
+</body>
+</html>

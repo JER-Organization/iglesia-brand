@@ -1,0 +1,298 @@
+{
+ "fuente": "2026-11-22-culto",
+ "campana": "navidad-2026",
+ "short": {
+  "id": "2026-11-28-ensanchar-territorio",
+  "titulo": "Dios desea ensanchar tu territorio",
+  "tipo": "reel",
+  "kit": "calma",
+  "gancho": "No importa de dónde vienes",
+  "por_que": "La declaración final, lenta y con promesa: cierra la serie de la semana con el título de la prédica. Abre con el plano general del salón (público de espaldas, la pantalla con el título).",
+  "enfasis": [
+   "territorio",
+   "barrio",
+   "apellido",
+   "suficiente"
+  ],
+  "musica": "musica/oracion-pad",
+  "segmentos": [
+   {
+    "toma": "t01",
+    "in": 2538.4,
+    "out": 2548.36,
+    "encuadre": "centro",
+    "texto": "bendecir Dios desea ensanchar tu territorio Él desea bendecir tu vida",
+    "ajustar": false
+   },
+   {
+    "toma": "t01",
+    "in": 2548.76,
+    "out": 2571.6,
+    "encuadre": "auto",
+    "zoom": 1.15,
+    "texto": "Mucho, muy grandemente Más allá de lo que tú soñaste o experimentaste no importa el barrio el lugar tu apellido la familia de donde tu provengas el es mas que suficiente para bendecir tu vida"
+   }
+  ],
+  "portada": {
+   "toma": "t01",
+   "t": 2559.0,
+   "titulo": "Dios desea ensanchar tu territorio"
+  },
+  "personas": [
+   "predicador",
+   "publico"
+  ],
+  "consentimiento": {
+   "predicador": "si",
+   "publico": "de_espaldas"
+  },
+  "duracion": 32.8,
+  "avisos": [],
+  "correcciones": [
+   [
+    "el es mas que",
+    "él es más que"
+   ],
+   [
+    "donde tu provengas",
+    "donde tú provengas"
+   ]
+  ]
+ },
+ "formato": "9x16",
+ "kit": "calma",
+ "tokens": "series/navidad-2026/tokens.json",
+ "duracion": 35.8,
+ "palabras": [
+  {
+   "w": "Dios",
+   "s": 0.08,
+   "e": 1.18
+  },
+  {
+   "w": "desea",
+   "s": 2.85,
+   "e": 3.61
+  },
+  {
+   "w": "ensanchar",
+   "s": 4.12,
+   "e": 5.66
+  },
+  {
+   "w": "tu",
+   "s": 5.66,
+   "e": 5.82
+  },
+  {
+   "w": "territorio",
+   "s": 5.82,
+   "e": 6.6
+  },
+  {
+   "w": "Él",
+   "s": 6.6,
+   "e": 7.52
+  },
+  {
+   "w": "desea",
+   "s": 8.16,
+   "e": 8.6
+  },
+  {
+   "w": "bendecir",
+   "s": 8.6,
+   "e": 9.24
+  },
+  {
+   "w": "tu",
+   "s": 9.24,
+   "e": 9.48
+  },
+  {
+   "w": "vida",
+   "s": 9.48,
+   "e": 9.74
+  },
+  {
+   "w": "Mucho,",
+   "s": 9.48,
+   "e": 11.3
+  },
+  {
+   "w": "muy",
+   "s": 11.3,
+   "e": 11.46
+  },
+  {
+   "w": "grandemente",
+   "s": 11.46,
+   "e": 12.2
+  },
+  {
+   "w": "Más",
+   "s": 12.2,
+   "e": 12.66
+  },
+  {
+   "w": "allá",
+   "s": 12.66,
+   "e": 13.0
+  },
+  {
+   "w": "de",
+   "s": 13.0,
+   "e": 13.22
+  },
+  {
+   "w": "lo",
+   "s": 13.22,
+   "e": 13.36
+  },
+  {
+   "w": "que",
+   "s": 13.36,
+   "e": 13.56
+  },
+  {
+   "w": "tú",
+   "s": 13.56,
+   "e": 13.8
+  },
+  {
+   "w": "soñaste",
+   "s": 13.8,
+   "e": 14.36
+  },
+  {
+   "w": "o",
+   "s": 14.36,
+   "e": 14.66
+  },
+  {
+   "w": "experimentaste",
+   "s": 14.66,
+   "e": 16.22
+  },
+  {
+   "w": "no",
+   "s": 16.22,
+   "e": 16.58
+  },
+  {
+   "w": "importa",
+   "s": 17.38,
+   "e": 18.86
+  },
+  {
+   "w": "el",
+   "s": 18.86,
+   "e": 19.22
+  },
+  {
+   "w": "barrio",
+   "s": 19.22,
+   "e": 19.68
+  },
+  {
+   "w": "el",
+   "s": 19.68,
+   "e": 20.7
+  },
+  {
+   "w": "lugar",
+   "s": 21.18,
+   "e": 21.52
+  },
+  {
+   "w": "tu",
+   "s": 21.52,
+   "e": 22.62
+  },
+  {
+   "w": "apellido",
+   "s": 22.87,
+   "e": 23.57
+  },
+  {
+   "w": "la",
+   "s": 23.57,
+   "e": 24.65
+  },
+  {
+   "w": "familia",
+   "s": 24.68,
+   "e": 25.1
+  },
+  {
+   "w": "de",
+   "s": 25.1,
+   "e": 25.36
+  },
+  {
+   "w": "donde",
+   "s": 25.36,
+   "e": 25.54
+  },
+  {
+   "w": "tú",
+   "s": 25.54,
+   "e": 25.78
+  },
+  {
+   "w": "provengas",
+   "s": 25.78,
+   "e": 26.34
+  },
+  {
+   "w": "él",
+   "s": 26.34,
+   "e": 27.44
+  },
+  {
+   "w": "es",
+   "s": 27.92,
+   "e": 28.04
+  },
+  {
+   "w": "más",
+   "s": 28.04,
+   "e": 28.26
+  },
+  {
+   "w": "que",
+   "s": 28.26,
+   "e": 28.44
+  },
+  {
+   "w": "suficiente",
+   "s": 28.44,
+   "e": 28.86
+  },
+  {
+   "w": "para",
+   "s": 28.86,
+   "e": 30.22
+  },
+  {
+   "w": "bendecir",
+   "s": 31.02,
+   "e": 31.54
+  },
+  {
+   "w": "tu",
+   "s": 31.54,
+   "e": 31.72
+  },
+  {
+   "w": "vida",
+   "s": 31.72,
+   "e": 31.94
+  }
+ ],
+ "sonido": {
+  "cama": "musica/oracion-pad",
+  "ambiente": null
+ },
+ "armado": "2026-11-24T08:18:43"
+}

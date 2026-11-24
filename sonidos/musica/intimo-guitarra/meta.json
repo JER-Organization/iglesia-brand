@@ -1,0 +1,46 @@
+{
+  "id": "musica/intimo-guitarra",
+  "tipo": "musica",
+  "slug": "intimo-guitarra",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_music",
+      "prompt": "Instrumental intimate fingerpicked nylon acoustic guitar with soft cello underneath, 66 BPM, tender, honest, personal story, quiet room warmth, gentle and slow. No vocals, no drums.",
+      "dur_pedida": 90,
+      "lufs": -16.0,
+      "pico": -3.4,
+      "canales": 2,
+      "dur": 90.144,
+      "ganancia_db": -2.3,
+      "bpm": 70.01,
+      "drive": {
+        "audio": "1bAulKAkgeRpMlAc0uRrAtCBpGWmrzpys"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Guitarra íntima (testimonio)",
+    "animo": [
+      "intimo",
+      "tierno",
+      "reflexion"
+    ],
+    "uso": [
+      "cama-testimonio",
+      "oracion"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.13,
+    "evitar": "",
+    "calidad": null
+  }
+}

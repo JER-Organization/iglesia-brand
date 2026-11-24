@@ -27,7 +27,7 @@
       "particulas": 22,
       "objetos": [
         { "src": "asset:navidad/esfera-terciopelo-bordo", "x": 80, "y": 15, "w": 9, "capa": "atras", "mov": "cuelga", "ajuste": { "brillo": 1.15 } },
-        { "src": "asset:navidad/estrella-tejida-dorada", "x": 88, "y": 70, "w": 17, "rot": 10, "capa": "atras", "mov": "flota", "ajuste": { "brillo": 0.9 } }
+        { "src": "asset:navidad/estrella-tejida-dorada", "x": 86, "y": 62, "w": 17, "rot": 10, "capa": "atras", "mov": "flota", "ajuste": { "brillo": 0.9 } }
       ]
     },
     {
@@ -69,7 +69,7 @@
       "fondo": "asset:texturas/terciopelo-bordo",
       "particulas": 20,
       "objetos": [
-        { "src": "asset:navidad/cascabeles-laton", "x": 64, "y": 12, "w": 9, "capa": "atras", "mov": "cuelga", "prof": 0.4 },
+        { "src": "asset:navidad/cascabeles-laton", "x": 62, "y": 16, "w": 13, "capa": "atras", "mov": "cuelga", "prof": 0.4, "ajuste": { "brillo": 1.15 } },
         { "src": "asset:navidad/canasta-mimbre", "x": 78, "y": 76, "w": 34, "capa": "frente", "mov": "base", "ajuste": { "brillo": 0.9 } }
       ]
     }

@@ -1,0 +1,44 @@
+{
+  "id": "sfx/puerta-casa",
+  "tipo": "sfx",
+  "slug": "puerta-casa",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Front wooden door of a home opening with a soft creak and a warm small bell, welcoming.",
+      "dur_pedida": 2.0,
+      "lufs": -11.8,
+      "pico": -3.1,
+      "canales": 2,
+      "dur": 2.04,
+      "ganancia_db": 3.6,
+      "drive": {
+        "audio": "1HpvUV3oOhUZm7jL7UTQBCVoHbwlRie1r"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Puerta de casa que se abre (bienvenida)",
+    "animo": [
+      "calido"
+    ],
+    "uso": [
+      "intro",
+      "transicion"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.35,
+    "evitar": "",
+    "calidad": null
+  }
+}

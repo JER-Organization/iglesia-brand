@@ -1,0 +1,44 @@
+{
+  "id": "sfx/agua-bautizo",
+  "tipo": "sfx",
+  "slug": "agua-bautizo",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "A person being lowered into water and coming up, gentle splash and water movement, baptism, close.",
+      "dur_pedida": 2.5,
+      "lufs": -20.1,
+      "pico": -2.9,
+      "canales": 2,
+      "dur": 2.52,
+      "ganancia_db": 1.9,
+      "drive": {
+        "audio": "1Ps6sC4KED9ANOU7LjnTROPLaTqoSbvyX"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Agua (bautizo)",
+    "animo": [
+      "celebracion",
+      "esperanza"
+    ],
+    "uso": [
+      "revelacion",
+      "ambiente-escena"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.35,
+    "evitar": "",
+    "calidad": null
+  }
+}

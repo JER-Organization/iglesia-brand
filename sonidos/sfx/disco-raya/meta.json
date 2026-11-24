@@ -1,0 +1,43 @@
+{
+  "id": "sfx/disco-raya",
+  "tipo": "sfx",
+  "slug": "disco-raya",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Vinyl record scratch stop, comedic sudden stop, short.",
+      "dur_pedida": 1.0,
+      "lufs": -13.1,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 1.032,
+      "ganancia_db": -3.0,
+      "drive": {
+        "audio": "1-UkHWajYVgcQaaaGbBTGRf-zYslSQDDA"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Disco que se raya (pausa cómica)",
+    "animo": [
+      "divertido"
+    ],
+    "uso": [
+      "humor"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "jovenes"
+    ],
+    "energia": 3,
+    "bajo_voz": false,
+    "volumen": 0.35,
+    "evitar": "Humor de redes: con medida.",
+    "calidad": null
+  }
+}

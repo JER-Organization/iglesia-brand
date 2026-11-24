@@ -1,0 +1,45 @@
+{
+  "id": "ambiente/amanecer-pajaros",
+  "tipo": "ambiente",
+  "slug": "amanecer-pajaros",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.wav",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Early morning in a garden: gentle bird songs, soft breeze in leaves, peaceful sunrise, no music, no traffic.",
+      "dur_pedida": 25,
+      "lufs": -24.0,
+      "pico": -7.4,
+      "canales": 2,
+      "dur": 25.0,
+      "ganancia_db": 7.3,
+      "costura_db": 0.1,
+      "drive": {
+        "audio": "1Tig098jQNFT8sue4o_alGIHcg0R-Me9g"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": true,
+  "ficha": {
+    "nombre_es": "Amanecer con pájaros (devocional)",
+    "animo": [
+      "paz",
+      "esperanza"
+    ],
+    "uso": [
+      "ambiente-escena",
+      "intro"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "",
+    "calidad": null
+  }
+}

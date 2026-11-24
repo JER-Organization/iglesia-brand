@@ -1,0 +1,46 @@
+{
+  "id": "musica/solemne-cuerdas",
+  "tipo": "musica",
+  "slug": "solemne-cuerdas",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_music",
+      "prompt": "Instrumental solemne and reverent: slow string quartet with soft organ undertone, 60 BPM, sacred, contemplative, communion, remembrance, deep respect. No vocals, no drums.",
+      "dur_pedida": 90,
+      "lufs": -16.0,
+      "pico": -6.3,
+      "canales": 2,
+      "dur": 90.144,
+      "ganancia_db": -5.2,
+      "bpm": 136.1,
+      "drive": {
+        "audio": "146DrhwH13GKENmxp7gIH6Tc_t-FIjQt0"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Cuerdas solemnes (Santa Cena, Semana Santa)",
+    "animo": [
+      "solemne",
+      "reflexion"
+    ],
+    "uso": [
+      "oracion",
+      "cama-predica"
+    ],
+    "temporada": [
+      "semana-santa",
+      "todo-el-ano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.13,
+    "evitar": "No para piezas alegres ni anuncios.",
+    "calidad": null
+  }
+}

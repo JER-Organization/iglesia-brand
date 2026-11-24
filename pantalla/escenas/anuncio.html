@@ -1,0 +1,51 @@
+<!doctype html>
+<!-- ANUNCIO: un llamado concreto (campaña, evento). Título corto + una frase + el dato. El objeto
+     protagonista ocupa la mitad derecha y sale por abajo. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>JER · anuncio</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../motor/escena.css">
+<style>
+  .safe { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-left: calc(var(--u) * 4); }
+  .sup { color: var(--c-acento); margin-bottom: calc(var(--u) * 2.5); }
+  .titulo { font-size: calc(var(--u) * 20); color: var(--c-sobre-fondo); }
+  .sub { max-width: 52%; text-wrap: balance; margin-top: calc(var(--u) * 3); color: var(--c-sobre-fondo); }
+  .dato { display: inline-block; margin-top: calc(var(--u) * 4.5); padding: calc(var(--u) * 1.6) calc(var(--u) * 3);
+          background: var(--c-claro); color: var(--c-sobre-claro); font-size: calc(var(--u) * 3.4); border-radius: var(--r-sm); }
+  .jer { position: absolute; left: calc(var(--u) * 4); bottom: 0; width: calc(var(--u) * 11); color: var(--c-sobre-fondo); opacity: .9; }
+</style>
+</head>
+<body>
+<div class="canvas grano" data-composition-id="escena" data-width="1920" data-height="1080">
+  <div class="capa atras"></div>
+  <div class="safe">
+    <p class="etiqueta sup" data-slot="etiqueta"></p>
+    <h1 class="display titulo" data-slot="titulo"></h1>
+    <p class="lectura sub" data-slot="subtitulo"></p>
+    <p class="etiqueta dato" data-slot="fecha"></p>
+    <div class="jer"></div>
+  </div>
+  <div class="capa frente"></div>
+  <div class="vineta"></div>
+</div>
+<script src="../motor/vendor/gsap-3.15.1.min.js"></script>
+<script src="../motor/escena.js"></script>
+<script>
+Escena.iniciar({
+  entrada: 4.2, ciclo: 24,
+  armar(d, E) { E.envolver(".titulo"); },
+  animar(tl, E) {
+    E.entrarFondo(tl, 0);
+    E.entrarObjetos(tl, 0.3, 0.3);
+    E.aparecer(tl, ".sup", 0.7, { y: 1 });
+    E.lineas(tl, ".titulo", 0.9, { dur: 1.3 });
+    E.aparecer(tl, ".sub", 1.9);
+    tl.fromTo(".dato", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.8, ease: "back.out(1.6)" }, 2.8);
+    E.logo(tl, 3.2);
+  },
+});
+</script>
+</body>
+</html>

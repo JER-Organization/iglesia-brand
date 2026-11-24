@@ -1,0 +1,46 @@
+{
+  "id": "musica/esperanza-piano",
+  "tipo": "musica",
+  "slug": "esperanza-piano",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_music",
+      "prompt": "Instrumental modern worship ambient: gentle felt piano melody over warm evolving pads, slow 72 BPM, hopeful and reflective, soft sub swells, subtle reverb, builds slightly in the middle and settles, leaving lots of space for a spoken voice over it. No vocals, no drums.",
+      "dur_pedida": 90,
+      "lufs": -16.0,
+      "pico": -1.7,
+      "canales": 2,
+      "dur": 90.072,
+      "ganancia_db": -0.6,
+      "bpm": 95.51,
+      "drive": {
+        "audio": "1HnmaKL1y1Et4VcwFFF4j9nD-cc2JWYh8"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Piano de esperanza",
+    "animo": [
+      "esperanza",
+      "reflexion",
+      "calido"
+    ],
+    "uso": [
+      "cama-predica",
+      "cama-testimonio"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.12,
+    "evitar": "Sin percusión: en clips muy rápidos (cortes cada 2 s) se siente lento; ahí va «pulso-moderno».",
+    "calidad": null
+  }
+}

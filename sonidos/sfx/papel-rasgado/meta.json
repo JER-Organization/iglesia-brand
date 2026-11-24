@@ -1,0 +1,41 @@
+{
+  "id": "sfx/papel-rasgado",
+  "tipo": "sfx",
+  "slug": "papel-rasgado",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Thick paper being torn in one quick rip, tactile and close, crisp fibers.",
+      "dur_pedida": 1.0,
+      "lufs": -9.9,
+      "pico": -3.1,
+      "canales": 2,
+      "dur": 0.72,
+      "ganancia_db": -2.1,
+      "drive": {
+        "audio": "18VM_erKW-8CTP-GUGF9jMYlIwAxwSAvW"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Papel rasgado",
+    "animo": [],
+    "uso": [
+      "transicion",
+      "revelacion"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 3,
+    "bajo_voz": true,
+    "volumen": 0.35,
+    "evitar": "",
+    "calidad": null
+  }
+}

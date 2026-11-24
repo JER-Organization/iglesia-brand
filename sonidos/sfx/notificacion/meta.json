@@ -1,0 +1,43 @@
+{
+  "id": "sfx/notificacion",
+  "tipo": "sfx",
+  "slug": "notificacion",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Pleasant soft phone notification chime, two warm notes, friendly reminder, clean.",
+      "dur_pedida": 1.0,
+      "lufs": -14.7,
+      "pico": -2.9,
+      "canales": 2,
+      "dur": 1.032,
+      "ganancia_db": -1.0,
+      "drive": {
+        "audio": "1sBiOwg8Nlwu_0_eOj2RteTJEPUP5BYyq"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Notificación (recordatorio de evento)",
+    "animo": [
+      "alegria"
+    ],
+    "uso": [
+      "cama-anuncio",
+      "texto"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.35,
+    "evitar": "",
+    "calidad": null
+  }
+}

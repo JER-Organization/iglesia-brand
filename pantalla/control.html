@@ -1,0 +1,163 @@
+<!doctype html>
+<!--
+  CONTROL — la ventana del operador, en la pantalla de la laptop.
+  Abrir: pantalla/control.html?culto=<AAAA-MM-DD-slug> → «Abrir pantalla» → arrastrar esa ventana a la
+  pantalla grande y pulsar F en ella. Desde aquí se avanza; el salón nunca ve esta ventana.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>JER · Control de pantalla</title>
+<style>
+  :root { --bg: #141110; --panel: #1f1a18; --linea: #3a302c; --txt: #efe7dc; --tenue: #a89a8c; --acento: #e2a33c; --vivo: #d9473f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; display: grid; grid-template-columns: 340px 1fr; grid-template-rows: auto 1fr auto;
+         background: var(--bg); color: var(--txt); font: 15px/1.4 system-ui, sans-serif; }
+  header { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; padding: 10px 16px; border-bottom: 1px solid var(--linea); }
+  header h1 { font-size: 16px; margin: 0; flex: 1; font-weight: 600; }
+  #conexion { font-size: 13px; color: var(--tenue); }
+  #conexion.ok::before { content: "● "; color: #5cb85c; }
+  #conexion.no::before { content: "● "; color: var(--vivo); }
+  aside { overflow: auto; border-right: 1px solid var(--linea); }
+  .item { padding: 10px 14px; border-bottom: 1px solid var(--linea); cursor: pointer; display: grid; grid-template-columns: 28px 1fr; gap: 4px 8px; }
+  .item:hover { background: var(--panel); }
+  .item .n { grid-row: span 2; font-weight: 700; color: var(--tenue); }
+  .item .t { font-weight: 600; }
+  .item .e { font-size: 12px; color: var(--tenue); }
+  .item.actual { background: #3a1716; box-shadow: inset 4px 0 var(--vivo); }
+  .item.actual .n { color: var(--vivo); }
+  .item.siguiente { box-shadow: inset 4px 0 var(--acento); }
+  main { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px; align-content: start; overflow: auto; }
+  .vista h2 { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 6px; color: var(--tenue); }
+  .vista.ahora h2 { color: var(--vivo); }
+  .marco { position: relative; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--linea); overflow: hidden; }
+  .marco iframe { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; border: 0; transform-origin: 0 0; pointer-events: none; }
+  .notas { grid-column: 1 / -1; background: var(--panel); border: 1px solid var(--linea); padding: 12px 14px; min-height: 64px; white-space: pre-wrap; }
+  footer { grid-column: 1 / -1; display: flex; gap: 10px; padding: 12px 16px; border-top: 1px solid var(--linea); align-items: center; }
+  button { background: var(--panel); color: var(--txt); border: 1px solid var(--linea); padding: 12px 18px; font: 600 15px system-ui; border-radius: 6px; cursor: pointer; }
+  button:hover { border-color: var(--tenue); }
+  button.grande { padding: 12px 34px; background: #3a1716; border-color: var(--vivo); }
+  button.on { background: var(--vivo); }
+  .esp { flex: 1; }
+  #reloj { font: 600 22px ui-monospace, monospace; color: var(--tenue); }
+  kbd { font: 11px ui-monospace, monospace; color: var(--tenue); border: 1px solid var(--linea); border-radius: 3px; padding: 0 4px; margin-left: 6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="titulo">Control de pantalla</h1>
+  <span id="conexion" class="no">pantalla cerrada</span>
+  <button id="abrir">Abrir pantalla</button>
+</header>
+<aside id="lista"></aside>
+<main>
+  <div class="vista ahora"><h2>En pantalla</h2><div class="marco" id="marcoAhora"></div></div>
+  <div class="vista"><h2>Siguiente</h2><div class="marco" id="marcoSig"></div></div>
+  <div class="notas" id="notas"></div>
+</main>
+<footer>
+  <button id="ant">◀ Anterior<kbd>←</kbd></button>
+  <button id="sig" class="grande">Siguiente ▶<kbd>→</kbd></button>
+  <button id="rep">Reposo<kbd>R</kbd></button>
+  <button id="neg">Negro<kbd>B</kbd></button>
+  <span class="esp"></span>
+  <span id="reloj">00:00</span>
+</footer>
+<script>
+(function () {
+  const P = new URLSearchParams(location.search);
+  const culto = P.get("culto");
+  const $ = (id) => document.getElementById(id);
+  if (!culto) { $("titulo").textContent = "Falta ?culto=AAAA-MM-DD-slug en la dirección"; return; }
+  const s = document.createElement("script");
+  s.src = `../cultos/${culto}/build/deck.js`;
+  s.onerror = () => $("titulo").textContent = `No encuentro el culto «${culto}» (¿corriste tools/pantalla.sh build?)`;
+  s.onload = () => iniciar(window.__DECK);
+  document.head.append(s);
+
+  function iniciar(deck) {
+    const slides = deck.slides;
+    $("titulo").textContent = deck.titulo || culto;
+    let win = null, actual = -1, negro = false, desde = Date.now();
+    let bc = null;
+    try { bc = new BroadcastChannel("jer-pantalla-" + culto); bc.onmessage = (e) => recibir(e.data || {}); } catch (_) {}
+    window.addEventListener("message", (e) => recibir(e.data || {}));
+
+    const resumen = (sl) => { const t = sl.texto || {}; const v = t.titulo || t.cita || t.lema || Object.values(t)[0] || ""; return Array.isArray(v) ? v.join(" ") : v; };
+    slides.forEach((sl, i) => {
+      const d = document.createElement("div");
+      d.className = "item"; d.dataset.i = i;
+      d.innerHTML = `<span class="n">${i + 1}</span><span class="t"></span><span class="e"></span>`;
+      d.querySelector(".t").textContent = resumen(sl);
+      d.querySelector(".e").textContent = `${sl.escena} · ${sl.id}`;
+      d.onclick = () => mandar({ cmd: "ir", i });
+      $("lista").append(d);
+    });
+
+    // UN solo canal por orden (si llega por dos, la pantalla avanza dos veces): la ventana que abrimos,
+    // o, si la pantalla se abrió por su cuenta, el BroadcastChannel.
+    function mandar(m) {
+      if (win && !win.closed) win.postMessage(m, "*");
+      else if (bc) bc.postMessage(m);
+    }
+    function recibir(m) {
+      if (!m.estado) return;
+      $("conexion").className = "ok"; $("conexion").textContent = "pantalla conectada";
+      if (m.actual !== actual) desde = Date.now();
+      actual = m.actual; negro = m.negro;
+      pintar();
+    }
+    // Vista previa: la escena congelada al final de su entrada, escalada al marco.
+    function previa(marco, sl) {
+      const f = marco.querySelector("iframe");
+      const src = sl ? `escenas/${sl.escena}.html?culto=${encodeURIComponent(culto)}&s=${encodeURIComponent(sl.id)}&t=fin` : "about:blank";
+      if (f && f.dataset.src === src) return;
+      marco.innerHTML = "";
+      if (!sl) return;
+      const n = document.createElement("iframe"); n.src = src; n.dataset.src = src; marco.append(n);
+      escalar();
+    }
+    function escalar() {
+      for (const m of [$("marcoAhora"), $("marcoSig")]) { const f = m.querySelector("iframe"); if (f) f.style.transform = `scale(${m.clientWidth / 1920})`; }
+    }
+    addEventListener("resize", escalar);
+    function pintar() {
+      for (const el of document.querySelectorAll(".item")) {
+        el.classList.toggle("actual", +el.dataset.i === actual);
+        el.classList.toggle("siguiente", +el.dataset.i === actual + 1);
+      }
+      previa($("marcoAhora"), slides[actual]);
+      previa($("marcoSig"), slides[actual + 1]);
+      $("notas").textContent = (slides[actual] && slides[actual].notas) || "";
+      $("neg").classList.toggle("on", negro);
+    }
+
+    $("abrir").onclick = () => {
+      // A la derecha de esta pantalla: con «Extender», ahí está la pantalla grande. Luego F en esa ventana.
+      win = window.open(`index.html?culto=${encodeURIComponent(culto)}`, "jer-pantalla",
+        `left=${screen.availWidth},top=0,width=1280,height=720`);
+      $("conexion").className = "no"; $("conexion").textContent = "abriendo… arrástrala a la pantalla grande y pulsa F";
+      setTimeout(() => mandar({ cmd: "estado" }), 1500);
+    };
+    $("ant").onclick = () => mandar({ cmd: "anterior" });
+    $("sig").onclick = () => mandar({ cmd: "siguiente" });
+    $("rep").onclick = () => mandar({ cmd: "reposo" });
+    $("neg").onclick = () => mandar({ cmd: "negro" });
+    addEventListener("keydown", (e) => {
+      const k = e.key;
+      if (["ArrowRight", "ArrowDown", " ", "PageDown"].includes(k)) mandar({ cmd: "siguiente" });
+      else if (["ArrowLeft", "ArrowUp", "PageUp"].includes(k)) mandar({ cmd: "anterior" });
+      else if (k === "r" || k === "R") mandar({ cmd: "reposo" });
+      else if (k === "b" || k === "B" || k === ".") mandar({ cmd: "negro" });
+      else if (/^[1-9]$/.test(k)) mandar({ cmd: "ir", i: +k - 1 });
+      else return;
+      e.preventDefault();
+    });
+    setInterval(() => { const s = Math.floor((Date.now() - desde) / 1000); $("reloj").textContent = `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`; }, 500);
+    mandar({ cmd: "estado" });
+    pintar();
+  }
+})();
+</script>
+</body>
+</html>

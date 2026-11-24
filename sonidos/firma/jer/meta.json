@@ -1,0 +1,43 @@
+{
+  "id": "firma/jer",
+  "tipo": "firma",
+  "slug": "jer",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Short warm sonic logo: a soft felt piano chord with a gentle rising shimmer of bells that resolves into a warm sustained note, hopeful, intimate, premium, 2.5 seconds.",
+      "dur_pedida": 3,
+      "lufs": -16.4,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 3.048,
+      "ganancia_db": -2.6,
+      "drive": {
+        "audio": "19K-XUwRiT7btaCM7TI4vPl0v14wROTsO"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Firma de JER (logo sonoro)",
+    "animo": [
+      "calido",
+      "esperanza"
+    ],
+    "uso": [
+      "cierre"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": false,
+    "volumen": 0.5,
+    "evitar": "Una sola vez por video, con el logo. Cambiarla es decisión de marca.",
+    "calidad": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "sfx/campanitas",
+  "tipo": "sfx",
+  "slug": "campanitas",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Soft delicate wind chimes tinkling gently, warm and magical, short, no sleigh bells.",
+      "dur_pedida": 2.0,
+      "lufs": -12.5,
+      "pico": -3.2,
+      "canales": 2,
+      "dur": 2.04,
+      "ganancia_db": 4.2,
+      "drive": {
+        "audio": "1F_E_RpkRxXonQ8Zh6M9QbCILumu-Vqvu"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Campanitas (carillón suave)",
+    "animo": [
+      "tierno"
+    ],
+    "uso": [
+      "transicion",
+      "navidad"
+    ],
+    "temporada": [
+      "navidad",
+      "todo-el-ano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "No son cascabeles de trineo.",
+    "calidad": null
+  }
+}

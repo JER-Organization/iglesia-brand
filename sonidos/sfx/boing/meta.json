@@ -1,0 +1,43 @@
+{
+  "id": "sfx/boing",
+  "tipo": "sfx",
+  "slug": "boing",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Cartoon boing spring bounce, playful, short.",
+      "dur_pedida": 0.8,
+      "lufs": -17.7,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 0.84,
+      "ganancia_db": 16.5,
+      "drive": {
+        "audio": "1x-V-AY0i0BeYSX6RlljwmXC7HI32Fl9-"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Boing (rebote cómico)",
+    "animo": [
+      "divertido"
+    ],
+    "uso": [
+      "humor"
+    ],
+    "temporada": [
+      "ninos",
+      "jovenes"
+    ],
+    "energia": 3,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "",
+    "calidad": null
+  }
+}

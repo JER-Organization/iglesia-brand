@@ -1,0 +1,44 @@
+{
+  "id": "sfx/reloj-tictac",
+  "tipo": "sfx",
+  "slug": "reloj-tictac",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.wav",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Steady clock ticking, one tick per second, warm wooden clock, close, regular.",
+      "dur_pedida": 4.0,
+      "lufs": -22.2,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 4.0,
+      "ganancia_db": -3.3,
+      "costura_db": 59.9,
+      "costura_rel": 1.01,
+      "drive": {
+        "audio": "1VJSQIxTPpigONijGTJ1P5r3IkkZB0rrd"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": true,
+  "ficha": {
+    "nombre_es": "Reloj tic-tac (cuenta regresiva)",
+    "animo": [
+      "urgencia"
+    ],
+    "uso": [
+      "cuenta-regresiva"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "",
+    "calidad": null
+  }
+}

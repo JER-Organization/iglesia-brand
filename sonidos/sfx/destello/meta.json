@@ -1,0 +1,46 @@
+{
+  "id": "sfx/destello",
+  "tipo": "sfx",
+  "slug": "destello",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Gentle magical sparkle shimmer, soft bell-like twinkle of light, warm and delicate, short.",
+      "dur_pedida": 1.5,
+      "lufs": -16.6,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 1.512,
+      "ganancia_db": 1.1,
+      "drive": {
+        "audio": "1jfE8JUIF3scLlLh-HXoSP9_Uis42JE8p"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Destello (brillo de luz)",
+    "animo": [
+      "tierno",
+      "esperanza"
+    ],
+    "uso": [
+      "transicion",
+      "titulo",
+      "navidad"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "navidad"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "",
+    "calidad": null
+  }
+}

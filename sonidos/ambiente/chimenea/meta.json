@@ -1,0 +1,46 @@
+{
+  "id": "ambiente/chimenea",
+  "tipo": "ambiente",
+  "slug": "chimenea",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.wav",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Close cozy fireplace crackling softly, gentle wood pops, warm and steady, no music.",
+      "dur_pedida": 25,
+      "lufs": -26.9,
+      "pico": 0.1,
+      "canales": 2,
+      "dur": 25.0,
+      "ganancia_db": 4.8,
+      "costura_db": 0.4,
+      "drive": {
+        "audio": "17JVe2UsQzhbCm1DXdHra_B65lkoxgpwC"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": true,
+  "ficha": {
+    "nombre_es": "Chimenea",
+    "animo": [
+      "calido",
+      "paz"
+    ],
+    "uso": [
+      "ambiente-escena",
+      "pantalla"
+    ],
+    "temporada": [
+      "navidad",
+      "todo-el-ano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.35,
+    "evitar": "",
+    "calidad": null
+  }
+}

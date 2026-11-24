@@ -1,0 +1,45 @@
+{
+  "id": "sfx/ta-da",
+  "tipo": "sfx",
+  "slug": "ta-da",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Short cheerful ta-da fanfare, bright brass and a little cymbal, celebratory reveal, playful.",
+      "dur_pedida": 1.5,
+      "lufs": -10.0,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 1.512,
+      "ganancia_db": -3.2,
+      "drive": {
+        "audio": "1L7ZOakFol4-zOwy9h4fCvS9YX4ETTIlL"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "¡Ta-da! (revelación alegre)",
+    "animo": [
+      "celebracion",
+      "divertido"
+    ],
+    "uso": [
+      "revelacion",
+      "humor"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "ninos"
+    ],
+    "energia": 4,
+    "bajo_voz": false,
+    "volumen": 0.35,
+    "evitar": "",
+    "calidad": null
+  }
+}

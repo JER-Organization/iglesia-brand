@@ -1,0 +1,42 @@
+{
+  "id": "sfx/risas",
+  "tipo": "sfx",
+  "slug": "risas",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Warm genuine group laughter from a small audience, friendly, short, natural.",
+      "dur_pedida": 3.0,
+      "lufs": -9.9,
+      "pico": -2.8,
+      "canales": 2,
+      "dur": 3.024,
+      "ganancia_db": -3.4,
+      "drive": {
+        "audio": "1pvWv2tXVRQu8Gpjp3JTUlhG2LeLS_m7I"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Risas del público",
+    "animo": [
+      "divertido"
+    ],
+    "uso": [
+      "humor"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 3,
+    "bajo_voz": false,
+    "volumen": 0.3,
+    "evitar": "No reírse de nadie: va después de un chiste del predicador, no sobre una persona.",
+    "calidad": null
+  }
+}

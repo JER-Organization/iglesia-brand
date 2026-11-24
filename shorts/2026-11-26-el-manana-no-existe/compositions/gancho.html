@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"></head><body>
+<template>
+  <style>
+    #gancho { position: absolute; inset: 0; pointer-events: none; }
+    #gancho .t { position: absolute; left: 0; right: 0; top: 300px; padding: 0 86px; text-align: center; }
+    #gancho .t span { display: inline; font-family: var(--f-display, "Archivo"), serif; font-weight: 700;
+                      font-size: 84px; line-height: 1.12; color: var(--c-sobre-claro, #1c1414);
+                      background: var(--c-claro, #f4ead8); padding: .08em .28em; box-decoration-break: clone;
+                      -webkit-box-decoration-break: clone; border-radius: .12em; }
+  </style>
+  <div id="gancho" data-composition-id="gancho" data-width="1080" data-height="1920" data-duration="3.2">
+    <div class="t"><span id="g-txt">El mañana no existe, existe el hoy</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    if (document.getElementById("g-txt").textContent.trim()) {
+      tl.fromTo("#gancho .t", { opacity: 0, y: -24, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, 0.15)
+        .to("#gancho .t", { opacity: 0, y: -12, duration: 0.25, ease: "power2.in" }, 2.85);
+    }
+    tl.set({}, {}, 3.2);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template></body></html>

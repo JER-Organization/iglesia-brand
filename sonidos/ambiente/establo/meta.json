@@ -1,0 +1,46 @@
+{
+  "id": "ambiente/establo",
+  "tipo": "ambiente",
+  "slug": "establo",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.wav",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Gentle stable at night: soft straw rustling, a calm donkey and sheep occasionally shifting, a quiet distant sheep bleat, warm and peaceful, no music.",
+      "dur_pedida": 25,
+      "lufs": -26.2,
+      "pico": -1.9,
+      "canales": 2,
+      "dur": 25.0,
+      "ganancia_db": 25.3,
+      "costura_db": 4.0,
+      "costura_rel": 0.92,
+      "drive": {
+        "audio": "1eWfH2IpRRNNnCK03FEBqESdJ9jt-Vnb7"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": true,
+  "ficha": {
+    "nombre_es": "Establo (pesebre)",
+    "animo": [
+      "tierno",
+      "paz"
+    ],
+    "uso": [
+      "ambiente-escena",
+      "navidad"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.25,
+    "evitar": "",
+    "calidad": null
+  }
+}

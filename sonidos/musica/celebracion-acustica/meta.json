@@ -1,0 +1,48 @@
+{
+  "id": "musica/celebracion-acustica",
+  "tipo": "musica",
+  "slug": "celebracion-acustica",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_music",
+      "prompt": "Instrumental joyful acoustic celebration: strummed acoustic guitars, hand claps, tambourine, warm bass, light kick drum, 112 BPM, happy family gathering, community, sunny and genuine, folk-pop. No vocals, no whistling.",
+      "dur_pedida": 75,
+      "lufs": -16.0,
+      "pico": -2.6,
+      "canales": 2,
+      "dur": 75.096,
+      "ganancia_db": -2.1,
+      "bpm": 112.02,
+      "drive": {
+        "audio": "1Zkm17mTsKNmvUJPnmOdHe1wPR8vAmHE8"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Celebración acústica (palmas y guitarras)",
+    "animo": [
+      "celebracion",
+      "alegria",
+      "calido"
+    ],
+    "uso": [
+      "cama-evento",
+      "recap"
+    ],
+    "temporada": [
+      "todo-el-ano",
+      "aniversario",
+      "verano"
+    ],
+    "energia": 4,
+    "bajo_voz": true,
+    "volumen": 0.12,
+    "evitar": "Debajo de la prédica distrae: es para eventos, bautizos, cumpleaños de la iglesia, resúmenes.",
+    "calidad": null
+  }
+}

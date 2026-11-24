@@ -1,0 +1,43 @@
+{
+  "id": "sfx/aplausos",
+  "tipo": "sfx",
+  "slug": "aplausos",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Warm enthusiastic applause from a medium crowd in a hall, some cheers, genuine and joyful, fades out naturally.",
+      "dur_pedida": 5.0,
+      "lufs": -15.1,
+      "pico": -2.9,
+      "canales": 2,
+      "dur": 5.04,
+      "ganancia_db": -3.3,
+      "drive": {
+        "audio": "1qfiFUAmcwzYwsar-fGDewlhdducspxZD"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Aplausos de la congregación",
+    "animo": [
+      "celebracion"
+    ],
+    "uso": [
+      "cierre",
+      "recap"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 4,
+    "bajo_voz": false,
+    "volumen": 0.35,
+    "evitar": "",
+    "calidad": null
+  }
+}

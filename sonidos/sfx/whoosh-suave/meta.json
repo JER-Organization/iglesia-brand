@@ -1,0 +1,40 @@
+{
+  "id": "sfx/whoosh-suave",
+  "tipo": "sfx",
+  "slug": "whoosh-suave",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Soft airy whoosh transition, smooth, warm, short, modern video edit swoosh, not harsh.",
+      "dur_pedida": 0.9,
+      "lufs": -21.6,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 0.72,
+      "ganancia_db": -2.8,
+      "drive": {
+        "audio": "1DWa1fazIGSBtEFZvx9204advL-w0wYr5"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Whoosh suave",
+    "animo": [],
+    "uso": [
+      "transicion"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.3,
+    "evitar": "No en cada corte: solo en cambios de idea.",
+    "calidad": null
+  }
+}

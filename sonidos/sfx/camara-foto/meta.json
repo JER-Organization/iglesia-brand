@@ -1,0 +1,41 @@
+{
+  "id": "sfx/camara-foto",
+  "tipo": "sfx",
+  "slug": "camara-foto",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Camera shutter click, single photo snapshot, crisp mechanical, short.",
+      "dur_pedida": 0.8,
+      "lufs": -21.3,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 0.84,
+      "ganancia_db": 0.0,
+      "drive": {
+        "audio": "1UixKqk7mdWpcouVIvRqc3CghjyIg1CQt"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Cámara (foto)",
+    "animo": [],
+    "uso": [
+      "foto",
+      "recap"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.35,
+    "evitar": "",
+    "calidad": null
+  }
+}

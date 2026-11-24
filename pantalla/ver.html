@@ -1,0 +1,102 @@
+<!doctype html>
+<!--
+  VISOR — para revisar un culto en el teléfono o en cualquier pantalla que no sea la del salón.
+  Cada escena se dibuja a 1920×1080 y se escala para entrar entera (bandas negras si hace falta).
+  Tocar la mitad derecha: siguiente · la mitad izquierda: anterior.
+  Abrir: pantalla/ver.html?culto=<AAAA-MM-DD-slug>
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>JER · Ver culto</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; color: #efe7dc; font: 14px system-ui, sans-serif;
+               -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+  /* El lienzo de 1920 px va dentro de un marco fijo que no lo deja ensanchar el viewport del teléfono. */
+  #marco { position: fixed; inset: 0; overflow: hidden; }
+  #escenario { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+  #escenario iframe { position: absolute; inset: 0; width: 1920px; height: 1080px; border: 0; pointer-events: none;
+                      opacity: 0; transition: opacity 1s ease-in-out; }
+  #escenario iframe.activa { opacity: 1; }
+  #zonas { position: fixed; inset: 0; display: grid; grid-template-columns: 1fr 1fr; z-index: 5; }
+  #barra { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; display: flex; gap: 10px; align-items: center;
+           padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, #000c);
+           transition: opacity .4s; }
+  #barra.oculta { opacity: 0; }
+  #info { flex: 1; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  #girar { position: fixed; top: 12px; left: 0; right: 0; text-align: center; z-index: 6; color: #a89a8c; font-size: 13px; }
+  @media (orientation: landscape) { #girar { display: none; } }
+</style>
+</head>
+<body>
+<div id="marco"><div id="escenario"></div></div>
+<div id="zonas"><div id="izq"></div><div id="der"></div></div>
+<div id="girar">Gira el teléfono para verlo más grande</div>
+<div id="barra"><span id="info">Cargando…</span><span id="pos"></span></div>
+<script>
+(function () {
+  const P = new URLSearchParams(location.search);
+  const culto = P.get("culto");
+  const $ = (id) => document.getElementById(id);
+  if (!culto) { $("info").textContent = "Falta ?culto= en la dirección"; return; }
+  const s = document.createElement("script");
+  s.src = `../cultos/${culto}/build/deck.js`;
+  s.onerror = () => $("info").textContent = `No encuentro el culto «${culto}»`;
+  s.onload = () => iniciar(window.__DECK);
+  document.head.append(s);
+
+  function iniciar(deck) {
+    const slides = deck.slides, esc = $("escenario");
+    let actual = -1, inicio = 0, previo = null, previoInicio = 0, ocultar = null;
+    // Una sola escena cargada a la vez (más la que sale): el teléfono tiene poca memoria.
+    function cargar(i) {
+      const f = document.createElement("iframe");
+      f.src = `escenas/${slides[i].escena}.html?culto=${encodeURIComponent(culto)}&s=${encodeURIComponent(slides[i].id)}`;
+      esc.append(f);
+      return f;
+    }
+    let frame = null;
+    function ir(i) {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      if (i === actual) return;
+      if (previo) previo.remove();
+      previo = frame; previoInicio = inicio;
+      if (previo) { previo.classList.remove("activa"); const p = previo; setTimeout(() => { if (previo === p) { p.remove(); previo = null; } }, 1200); }
+      actual = i; frame = cargar(i); inicio = null;
+      const f = frame;
+      f.onload = () => { inicio = performance.now(); f.classList.add("activa"); };
+      const t = slides[i].texto || {}; const v = t.titulo || t.cita || t.lema || Object.values(t)[0] || "";
+      $("info").textContent = Array.isArray(v) ? v.join(" ") : v;
+      $("pos").textContent = `${i + 1} / ${slides.length}`;
+      mostrarBarra();
+    }
+    function mostrarBarra() {
+      $("barra").classList.remove("oculta");
+      clearTimeout(ocultar); ocultar = setTimeout(() => $("barra").classList.add("oculta"), 2500);
+    }
+    function encajar() {
+      const m = $("marco"), W = m.clientWidth, H = m.clientHeight;
+      const k = Math.min(W / 1920, H / 1080);
+      esc.style.transform = `translate(${(W - 1920 * k) / 2}px, ${(H - 1080 * k) / 2}px) scale(${k})`;
+    }
+    addEventListener("resize", encajar); encajar();
+    function tick(now) {
+      if (frame && inicio != null) frame.contentWindow.postMessage({ cmd: "seek", t: (now - inicio) / 1000 }, "*");
+      if (previo) previo.contentWindow.postMessage({ cmd: "seek", t: (now - previoInicio) / 1000 }, "*");
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+    $("der").onclick = () => ir(actual + 1);
+    $("izq").onclick = () => ir(actual - 1);
+    addEventListener("keydown", (e) => {
+      if (["ArrowRight", " ", "PageDown"].includes(e.key)) ir(actual + 1);
+      if (["ArrowLeft", "PageUp"].includes(e.key)) ir(actual - 1);
+    });
+    ir(0);
+  }
+})();
+</script>
+</body>
+</html>

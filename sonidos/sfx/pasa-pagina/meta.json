@@ -1,0 +1,43 @@
+{
+  "id": "sfx/pasa-pagina",
+  "tipo": "sfx",
+  "slug": "pasa-pagina",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Single page of an old Bible being turned, thin paper, close and crisp, quiet room.",
+      "dur_pedida": 1.0,
+      "lufs": -20.4,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 1.032,
+      "ganancia_db": -2.8,
+      "drive": {
+        "audio": "18RYVUo6jKhkCo88ZlpDHWfHHEWHDjNyE"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Pasar página (Biblia)",
+    "animo": [
+      "calido"
+    ],
+    "uso": [
+      "transicion",
+      "texto"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 1,
+    "bajo_voz": true,
+    "volumen": 0.4,
+    "evitar": "",
+    "calidad": null
+  }
+}

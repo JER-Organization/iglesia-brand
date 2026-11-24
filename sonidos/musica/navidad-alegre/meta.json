@@ -1,0 +1,47 @@
+{
+  "id": "musica/navidad-alegre",
+  "tipo": "musica",
+  "slug": "navidad-alegre",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_music",
+      "prompt": "Instrumental joyful Christmas celebration: pizzicato strings, glockenspiel, acoustic guitar, warm brass hits, light hand percussion, 112 BPM, festive family gathering, joyful anticipation. No sleigh bells, no jingle bells, no vocals.",
+      "dur_pedida": 75,
+      "lufs": -16.0,
+      "pico": -1.4,
+      "canales": 2,
+      "dur": 75.096,
+      "ganancia_db": -1.0,
+      "bpm": 111.99,
+      "drive": {
+        "audio": "1cBlzgGwLTuT-nt9-zloOZjko-Ma3P4SB"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Navidad alegre (evento)",
+    "animo": [
+      "celebracion",
+      "alegria"
+    ],
+    "uso": [
+      "cama-evento",
+      "recap",
+      "cama-anuncio",
+      "navidad"
+    ],
+    "temporada": [
+      "navidad"
+    ],
+    "energia": 4,
+    "bajo_voz": true,
+    "volumen": 0.11,
+    "evitar": "",
+    "calidad": null
+  }
+}

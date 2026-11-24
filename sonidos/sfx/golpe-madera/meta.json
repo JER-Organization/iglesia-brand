@@ -1,0 +1,43 @@
+{
+  "id": "sfx/golpe-madera",
+  "tipo": "sfx",
+  "slug": "golpe-madera",
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-24",
+      "archivo": "audio.mp3",
+      "modelo": "eleven_text_to_sound_v2",
+      "prompt": "Single soft wooden knock, a small wooden object placed firmly on a wooden table, warm and close.",
+      "dur_pedida": 0.8,
+      "lufs": -22.8,
+      "pico": -3.0,
+      "canales": 2,
+      "dur": 0.84,
+      "ganancia_db": 7.8,
+      "drive": {
+        "audio": "1CDDPmlyVJNvhh7buMAXxOEsIBY7jXbHj"
+      }
+    }
+  ],
+  "actual": 1,
+  "loop": false,
+  "ficha": {
+    "nombre_es": "Golpe de madera (objeto que se apoya)",
+    "animo": [
+      "calido"
+    ],
+    "uso": [
+      "titulo",
+      "texto"
+    ],
+    "temporada": [
+      "todo-el-ano"
+    ],
+    "energia": 2,
+    "bajo_voz": true,
+    "volumen": 0.4,
+    "evitar": "",
+    "calidad": null
+  }
+}

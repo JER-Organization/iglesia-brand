@@ -39,7 +39,7 @@ cd ~/Repositorios/EVA/genai-resources && git pull && \
 | F3 | 3 direcciones visuales (marca madre JER + Navidad) sobre piezas reales del plan | ✅ 2026-11-23 — elegida B como madre + motivos de A/C en Navidad |
 | F4 | `brand/BRAND.md` + tokens en capas (madre + `series/navidad-2026`) + plantilla base `templates/jer` | ✅ 2026-11-23 — paleta anual por aprobar |
 | F5 | Plantillas (la `escena` de objetos táctiles cubre feed/story/pantalla; faltan las portadas por serie): portada de reel por serie (7), anuncio de pantalla, story de avance de meta, feed, slides de prédica, miniatura YouTube | ⏳ |
-| F6 | Video: lower third, subtítulos, intro/cierre por serie (HyperFrames, mismos tokens) | ⏳ |
+| F6 | Pantalla del culto: deck de escenas vivas + control + QA de sala oscura + MP4 (`/jer-pantalla`). Pendiente: lower third, subtítulos, intro/cierre por serie | 🔄 2026-11-23 — demo de 5 escenas (`cultos/2026-12-06-lanzamiento`) |
 | F7 | Flujo AI-driven de imágenes: `/jer-plan` → `/jer-brief` → `/jer-arte` (+ `/jer-asset`), versiones, lupa de QA, mosaico, Drive | 🔶 2026-11-23 — skills y motor listos; plan Navidad (19 filas) en `plan/`; 2 artes publicados en Drive y hoja del plan creada; faltan los datos POR CONFIRMAR |
 | F7b | Video para redes: `/jer-clips` → `/jer-short` (+ `/jer-sonido`) | 🔄 2026-11-24 — primer short de prueba renderizado y empaquetado |
 | F7c | Fotos reales, series y publicación: `/jer-foto`, `/jer-serie`, `/jer-publicar`; hoja única con una pestaña por campaña | 🔶 2026-11-24 — skills y motor listos; falta usarlas con material real |

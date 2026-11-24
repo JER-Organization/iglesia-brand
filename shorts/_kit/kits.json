@@ -1,0 +1,54 @@
+{
+  "estandar": {
+    "descripcion": "Shorts de todo el año: cortes secos con punch-in alterno (oculta el salto), barrido en los cambios de idea. Ritmo de redes.",
+    "transicion": {
+      "tipo": "corte",
+      "dur": 0
+    },
+    "punch": 1.12,
+    "deriva": 0.03,
+    "cierre": 2.2,
+    "sfx": true,
+    "sfx_vol": 0.3,
+    "cta": "Síguenos · JER Iglesia",
+    "audio": {
+      "cama": "musica/pulso-moderno",
+      "transicion": "sfx/whoosh-suave",
+      "firma": "firma/jer"
+    }
+  },
+  "navidad": {
+    "descripcion": "Campaña de Navidad: fundidos cortos con un destello de luz cálida (ámbar y rosa, como las luces de la guirnalda) y deriva lenta. Más calma, misma velocidad de lectura.",
+    "transicion": {
+      "tipo": "luz",
+      "dur": 0.45
+    },
+    "punch": 1.06,
+    "deriva": 0.04,
+    "luz": 0.5,
+    "cierre": 2.6,
+    "sfx": true,
+    "sfx_vol": 0.25,
+    "cta": "Una Navidad más · JER Iglesia",
+    "audio": {
+      "cama": "musica/navidad-calida",
+      "transicion": "sfx/destello",
+      "firma": "firma/jer-navidad"
+    }
+  },
+  "calma": {
+    "descripcion": "Oración, testimonios, momentos íntimos: fundidos de 0,6 s, sin punch-in, sin efectos de sonido.",
+    "transicion": {
+      "tipo": "fundido",
+      "dur": 0.6
+    },
+    "punch": 1.0,
+    "deriva": 0.025,
+    "cierre": 2.8,
+    "sfx": false,
+    "audio": {
+      "cama": "musica/intimo-guitarra",
+      "firma": "firma/jer"
+    }
+  }
+}

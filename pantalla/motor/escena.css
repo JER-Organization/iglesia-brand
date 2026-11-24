@@ -1,0 +1,50 @@
+/* Capas comunes de una escena de pantalla. Se carga DESPUÉS de lib/base.css.
+   Orden de capas (z): fondo 0 · particulas 1 · objetos atras 2 · texto 4 · objetos frente 5 ·
+   luz 7 · viñeta 8 · grano 9. Todo lo legible va dentro de .safe (z 4). */
+
+html, body { background: #000; }
+.canvas { background: var(--c-fondo); }
+
+/* Fondo: textura un poco más grande que el lienzo para que la deriva nunca muestre el borde. */
+.fondo { position: absolute; inset: -6%; z-index: 0; }
+.fondo .mov { position: absolute; inset: 0; background-size: cover; background-position: center; }
+/* Velo: oscurece la textura para sala oscura (la regla: la pantalla nunca encandila). */
+.fondo::after { content: ""; position: absolute; inset: 0; background: rgb(12 4 4 / var(--velo, .38)); }
+
+.particulas { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.particulas i { position: absolute; display: block; border-radius: 50%;
+  background: radial-gradient(circle, rgb(255 236 200 / .9), rgb(255 220 170 / 0) 70%); }
+
+.capa { position: absolute; inset: 0; pointer-events: none; }
+.capa.atras { z-index: 2; }
+.capa.frente { z-index: 5; }
+.safe { z-index: 4; }
+
+/* Un objeto: .obj (posición + entrada) > .mov (movimiento del ciclo) > img.
+   Así la entrada y el ciclo nunca animan la misma propiedad del mismo nodo. */
+.obj .mov { width: 100%; }
+.obj.cuelga .mov { transform-origin: 50% 0%; }
+.obj.base .mov { transform-origin: 50% 100%; }
+
+/* Luz cálida de una vela o farol: se dibuja sobre todo, en modo screen. */
+.luz { position: absolute; z-index: 7; pointer-events: none; border-radius: 50%; mix-blend-mode: screen;
+  background: radial-gradient(circle, rgb(255 190 110 / .55), rgb(255 150 70 / .18) 35%, transparent 70%); }
+
+.vineta { position: absolute; inset: 0; z-index: 8; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 46%, transparent 42%, rgb(8 2 2 / .62) 100%); }
+.canvas.grano::after { opacity: .22; }
+/* base.css pide el logo con ruta absoluta; aquí relativa para que funcione abierto como archivo. */
+/* --logo-jer lo define el build como data URI: en file:// Chrome bloquea las máscaras de otro archivo. */
+.jer { -webkit-mask-image: var(--logo-jer, none); mask-image: var(--logo-jer, none); }
+
+/* Utilidades de texto en pantalla. Medidas en --u (1 % del lado corto = 10,8 px a 1080 p).
+   Regla de sala: texto de LECTURA ≥ 5u (1/20 del alto). Etiquetas cortas ≥ 3u. */
+.linea { display: block; overflow: hidden; padding-bottom: .08em; }   /* máscara de la revelación */
+.linea > span { display: inline-block; }
+.etiqueta { font-family: var(--f-text); font-weight: 600; font-stretch: 112%; text-transform: uppercase;
+  letter-spacing: .22em; font-size: calc(var(--u) * 3); }
+.lectura { font-family: var(--f-serif, var(--f-text)); font-size: calc(var(--u) * 6); line-height: 1.18; }
+.palabra { display: inline-block; white-space: pre; }
+
+/* Depuración: ?debug=1 dibuja la zona segura y la rejilla de tercios. */
+body.debug .safe { outline: 2px dashed #ff00aa; }
