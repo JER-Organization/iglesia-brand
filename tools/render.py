@@ -31,24 +31,56 @@ FORMATS = {
 }
 
 
+def load_tokens(path: Path) -> dict:
+    """Lee tokens con herencia: `"$extends": "<ruta relativa>"` mezcla (en profundidad) sobre el padre.
+
+    Así una campaña (series/navidad-2026/tokens.json) solo declara lo que cambia de la marca madre.
+    """
+    t = json.loads(path.read_text())
+    parent = t.pop("$extends", None)
+    if not parent:
+        return t
+    base = load_tokens((path.parent / parent).resolve())
+
+    def merge(a: dict, b: dict) -> dict:
+        out = dict(a)
+        for k, v in b.items():
+            out[k] = merge(a[k], v) if isinstance(v, dict) and isinstance(a.get(k), dict) else v
+        return out
+    return merge(base, t)
+
+
 def build_tokens_css(tokens: Path, out: Path) -> None:
-    """tokens.json → CSS. Una fuente puede declarar `files` (normal + italic) y `stretch`."""
-    t = json.loads(tokens.read_text())
-    lines = []
+    """tokens.json → CSS.
+
+    - `color`: la paleta, por nombre (`--c-bordo`).
+    - `rol`: qué color cumple cada función (`--c-fondo: var(--c-bordo)`). Las plantillas usan SOLO
+      roles, por eso la misma plantilla sirve todo el año y en cada campaña.
+    - `font`: una fuente puede declarar `files` (normal + italic) y `stretch`.
+    - `campana`: nombre de la capa activa → `body[data-campana]` (lo pone runtime.js).
+    """
+    t = load_tokens(tokens)
+    lines, seen = [], set()
     for f in t["font"].values():
         files = f.get("files") or {"normal": f["file"]}
         for style, file in files.items():
+            if (f["family"], file) in seen:
+                continue
+            seen.add((f["family"], file))
             stretch = f"font-stretch: {f['stretch']}; " if f.get("stretch") else ""
             lines.append(
                 f'@font-face {{ font-family: "{f["family"]}"; src: url("/brand/{file}"); '
                 f'font-weight: {f["weight"]}; font-style: {style}; {stretch}font-display: block; }}'
             )
     v = [f"--c-{k}: {val};" for k, val in t["color"].items()]
+    for role, ref in t.get("rol", {}).items():
+        v.append(f"--c-{role}: {ref if ref.startswith(('#', 'rgb')) else f'var(--c-{ref})'};")
     v += [f'--f-{k}: "{f["family"]}";' for k, f in t["font"].items()]
     v += [f"--t-{k.replace('_', '-')}: {val};" for k, val in t["type"].items()]
     v += [f"--s-{k.replace('_', '-')}: {val};" for k, val in t["space"].items()]
-    v += [f"--r-{k}: {val};" for k, val in t["radius"].items()]
-    css = "/* GENERADO por tools/render.py desde brand/tokens.json — no editar */\n"
+    v += [f"--r-{k}: {val};" for k, val in t.get("radius", {}).items()]
+    v.append(f'--campana: "{t.get("campana", "jer")}";')
+    css = f"/* GENERADO por tools/render.py desde {tokens.name} (con herencia) — no editar */\n"
     css += "\n".join(lines) + "\n:root {\n  " + "\n  ".join(v) + "\n}\n"
     out.write_text(css)
 

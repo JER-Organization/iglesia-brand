@@ -1,3 +1,0 @@
-model=gemini-3-pro-image aspect=9:16 size=2K
-
-Cinematic photograph of a warm family Christmas evening seen from outside through a large window at dusk: soft bokeh of warm string lights inside, silhouettes of a young family and grandparents gathered around a dinner table, tropical evening sky (Ecuador, no snow), deep navy blue shadows, warm amber light. Composition: the window and the warm glow occupy the upper two thirds; the lower third is calm dark navy negative space, clean and uncluttered, reserved for typography. Shallow depth of field, 35mm lens, editorial, emotional, hopeful, not cheesy, no Santa, no cartoon.

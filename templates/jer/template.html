@@ -1,0 +1,149 @@
+<!doctype html>
+<!-- Plantilla base JER (dirección B «JER en movimiento»).
+     Solo usa ROLES de color (--c-fondo, --c-claro…): la capa de tokens decide si es marca madre o
+     campaña. Los motivos de campaña se activan con body[data-campana="navidad"].
+     Piezas (data.pieza): lanzamiento · reel · pantalla · meta.  Ángulo de marca: 9° (tan ≈ 0,158). -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../lib/tokens.css">
+<link rel="stylesheet" href="../../lib/base.css">
+<style>
+  .canvas { background: var(--c-fondo); color: var(--c-sobre-fondo); }
+  .photo, .cut, .shade { position: absolute; inset: 0; }
+  .photo { background-size: cover; background-position: var(--pos, center); filter: saturate(.92) contrast(1.04); }
+  .cut { background: var(--c-claro); }
+  .shade { pointer-events: none; }
+  .safe { display: flex; flex-direction: column; }
+
+  .title { font-size: calc(var(--u) * 11.5); text-transform: uppercase; letter-spacing: -.02em; line-height: var(--t-leading-display); }
+  .chip { display: inline-block; align-self: flex-start; background: var(--c-claro); color: var(--c-sobre-claro);
+          font-stretch: 125%; font-weight: 800; font-style: italic; font-size: calc(var(--u) * 2.2);
+          letter-spacing: .08em; text-transform: uppercase; padding: calc(var(--u) * .9) calc(var(--u) * 2.2);
+          transform: skewX(calc(var(--t-angulo) * -1)); }
+  .chip > * { display: inline-block; transform: skewX(var(--t-angulo)); }
+  .script { font-size: calc(var(--u) * 5.4); color: var(--c-sobre-fondo); }
+  /* Fuera de campaña la «frase emocional» va en la itálica de marca, no en script. */
+  body:not([data-campana="navidad"]) .script { font-family: var(--f-text); font-stretch: 100%; font-style: italic;
+          font-weight: 500; font-size: calc(var(--u) * 3.6); color: var(--c-acento); }
+  .sub { font-size: calc(var(--u) * 2.7); max-width: 32ch; opacity: .92; }
+  .foot { display: flex; align-items: flex-end; justify-content: space-between; gap: calc(var(--u) * 4);
+          font-stretch: 125%; font-weight: 700; font-style: italic; font-size: calc(var(--u) * 2.3);
+          text-transform: uppercase; letter-spacing: .02em; line-height: 1.3; }
+  .foot .jer { width: calc(var(--u) * 15); color: var(--c-sobre-fondo); flex-shrink: 0; }
+  .accent { color: var(--c-acento); }
+
+  /* ── Lanzamiento (feed 4:5) ── */
+  /* El corte se calcula desde el texto (__afterFit → --cy, en px): la foto termina 3u sobre la etiqueta,
+     subiendo a 9° hacia la derecha. Así ningún título cae sobre la foto, sea corto o largo. */
+  body[data-pieza="lanzamiento"] .photo { clip-path: polygon(0 0, 100% 0, 100% calc(var(--cy, 54%) - var(--rise, 12.7%)), 0 var(--cy, 54%)); }
+  body[data-pieza="lanzamiento"] .cut   { clip-path: polygon(0 var(--cy, 54%), 100% calc(var(--cy, 54%) - var(--rise, 12.7%)),
+                                                    100% calc(var(--cy, 54%) - var(--rise, 12.7%) + 1.4%), 0 calc(var(--cy, 54%) + 1.4%)); }
+  /* La foto se encoge a la banda visible (no se recorta): el sujeto sigue entero aunque el texto crezca. */
+  body[data-pieza="lanzamiento"] .photo { bottom: auto; height: var(--cy, 54%); }
+  body[data-pieza="lanzamiento"] .safe  { justify-content: flex-end; gap: calc(var(--u) * 2.6); }
+
+  /* ── Reel (9:16): banda inclinada en el recorte central 3:4 ── */
+  body[data-pieza="reel"] .shade { background: linear-gradient(180deg, rgb(0 0 0 / .35), transparent 22%, transparent 62%, rgb(0 0 0 / .7) 100%); }
+  body[data-pieza="reel"] .band { position: absolute; left: -15%; right: -15%; top: var(--band-top, 57%); padding: calc(var(--u) * 3) 0 calc(var(--u) * 3.6);
+        background: var(--c-fondo); transform: rotate(calc(var(--t-angulo) * -1)); text-align: center;
+        box-shadow: 0 0 0 calc(var(--u) * .9) var(--c-claro); }
+  body[data-pieza="reel"] .band .title { font-size: calc(var(--u) * 13); }
+  body[data-pieza="reel"] .band .script { margin-top: calc(var(--u) * -1); font-size: calc(var(--u) * 6.5); }
+  body:not([data-campana="navidad"])[data-pieza="reel"] .band .script { font-size: calc(var(--u) * 4); margin-top: calc(var(--u) * 1); }
+  body[data-pieza="reel"] .quote { margin: calc(var(--u) * 2.4) auto 0; font-stretch: 125%; font-weight: 800; font-style: italic;
+        font-size: calc(var(--u) * 3); line-height: 1.1; max-width: 26ch; }
+  body[data-pieza="reel"] .name { font-size: calc(var(--u) * 2.2); letter-spacing: .2em; text-transform: uppercase; margin-top: calc(var(--u) * 1.5); opacity: .85; }
+  body[data-pieza="reel"] .safe { align-items: center; }
+  body[data-pieza="reel"] .chip { align-self: center; }
+
+  /* ── Pantalla (16:9): foto a la derecha, borde a 9° del vertical ── */
+  body[data-pieza="pantalla"] .photo { clip-path: polygon(46% 0, 100% 0, 100% 100%, 37.1% 100%); }
+  body[data-pieza="pantalla"] .cut   { clip-path: polygon(45.2% 0, 46% 0, 37.1% 100%, 36.3% 100%); }
+  body[data-pieza="pantalla"] .safe  { right: 50%; justify-content: space-between; }
+  body[data-pieza="pantalla"] .title { font-size: calc(var(--u) * 9.6); }
+  body[data-pieza="pantalla"] .foot  { justify-content: flex-start; }
+
+  /* ── Meta (story) ── */
+  body[data-pieza="meta"] .safe { justify-content: flex-end; gap: calc(var(--u) * 2.4); }
+  body[data-pieza="meta"] .num { font-size: calc(var(--u) * 34); line-height: .8; letter-spacing: -.04em; }
+  body[data-pieza="meta"] .num small { font-size: .3em; letter-spacing: 0; opacity: .75; }
+  body[data-pieza="meta"] .what { font-size: calc(var(--u) * 4.4); text-transform: uppercase; line-height: .95; }
+  /* Marca madre: foto cortada a 9° + barra de bloques inclinados. */
+  body[data-pieza="meta"] .photo { clip-path: polygon(0 0, 100% 0, 100% 34%, 0 42.9%); }
+  body[data-pieza="meta"] .cut   { clip-path: polygon(0 42.9%, 100% 34%, 100% 34.8%, 0 43.7%); }
+  .blocks { display: grid; grid-template-columns: repeat(12, 1fr); gap: calc(var(--u) * 1); margin: calc(var(--u) * 1.5) 0; }
+  .blocks i { height: calc(var(--u) * 5); transform: skewX(calc(var(--t-angulo) * -1)); border: 2px solid var(--c-claro); }
+  .blocks i.on { background: var(--c-acento); border-color: var(--c-acento); }
+  /* Navidad: la ventana en arco se ilumina desde abajo con el avance (motivo de campaña «Mi casa»). */
+  body[data-campana="navidad"][data-pieza="meta"] .photo,
+  body[data-campana="navidad"][data-pieza="meta"] .cut { display: none; }
+  body[data-campana="navidad"][data-pieza="meta"] .num { font-size: calc(var(--u) * 26); }
+  .window { flex-shrink: 0; align-self: center; width: 52%; aspect-ratio: 3 / 3.3; padding: calc(var(--u) * 1.3);
+            border: 3px solid var(--c-claro); border-bottom: 0; border-radius: 999px 999px 0 0; display: flex; margin-bottom: auto; }
+  .window .arch { position: relative; flex: 1; border-radius: 999px 999px 0 0; overflow: hidden; }
+  .window .arch > div { position: absolute; inset: 0; background-size: cover; background-position: var(--pos, center); }
+  .window .dark { inset: 0 0 auto 0 !important; height: calc(100% - var(--p, 0%)); background: var(--c-sombra); opacity: .78;
+                  border-bottom: 3px solid var(--c-claro); }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="photo" data-slot-bg="foto"></div>
+  <div class="cut" data-show="lanzamiento pantalla meta"></div>
+  <div class="shade" data-show="reel"></div>
+
+  <div class="band" data-show="reel">
+    <h1 class="title display" data-slot="titulo"></h1>
+    <div class="script" data-slot="script"></div>
+    <p class="quote" data-slot="subtitulo"></p><div class="name" data-slot="nombre"></div>
+  </div>
+
+  <div class="safe">
+    <!-- Lanzamiento -->
+    <div class="chip" data-show="lanzamiento"><span data-slot="etiqueta"></span></div>
+    <h1 class="title display" data-show="lanzamiento" data-fit data-fit-min="60"><span data-slot="titulo"></span> <span class="accent" data-slot="titulo2"></span></h1>
+    <div class="script" data-show="lanzamiento" data-slot="script"></div>
+    <p class="sub" data-show="lanzamiento" data-slot="subtitulo"></p>
+    <div class="foot" data-show="lanzamiento"><span><span data-slot="fecha"></span><br><span data-slot="lugar"></span></span><div class="jer"></div></div>
+
+    <!-- Reel -->
+    <div class="chip" data-show="reel"><span data-slot="etiqueta"></span></div>
+
+    <!-- Pantalla -->
+    <div class="chip" data-show="pantalla"><span data-slot="etiqueta"></span></div>
+    <div data-show="pantalla">
+      <h1 class="title display"><span data-slot="titulo"></span><br><span class="accent" data-slot="titulo2"></span></h1>
+      <div class="script" data-slot="script"></div>
+    </div>
+    <div class="foot" data-show="pantalla"><span><span data-slot="fecha"></span><br><span data-slot="lugar"></span></span><div class="jer"></div></div>
+
+    <!-- Meta -->
+    <div class="window" data-show="meta" data-campana-only="navidad"><div class="arch"><div data-slot-bg="foto"></div><div class="dark"></div></div></div>
+    <div class="chip" data-show="meta"><span data-slot="etiqueta"></span></div>
+    <div class="num display" data-show="meta"><span data-slot="meta_actual"></span><small>/<span data-slot="meta_total"></span></small></div>
+    <div class="what display" data-show="meta" data-slot="titulo"></div>
+    <div class="blocks" data-show="meta" data-campana-hide="navidad"></div>
+    <div class="script" data-show="meta" data-campana-only="navidad" data-slot="script"></div>
+    <div class="foot" data-show="meta"><span data-slot="fecha"></span><div class="jer"></div></div>
+  </div>
+</div>
+<script>
+  window.__afterFit = ({ data, format }) => {
+    if (data.pieza === "lanzamiento") {
+      const u = Math.min(innerWidth, innerHeight) / 100;
+      const chip = document.querySelector('[data-show="lanzamiento"].chip').getBoundingClientRect();
+      const rise = innerWidth * Math.tan(9 * Math.PI / 180);              // 9° sobre todo el ancho
+      document.body.style.setProperty("--cy", (chip.top - 3 * u) + "px");
+      document.body.style.setProperty("--rise", rise + "px");
+    }
+    if (!data.meta_total) return;
+    const p = data.meta_actual / data.meta_total;
+    document.body.style.setProperty("--p", (100 * p) + "%");
+    const b = document.querySelector(".blocks");
+    if (b) b.innerHTML = Array.from({ length: 12 }, (_, i) => `<i class="${i < Math.round(12 * p) ? "on" : ""}"></i>`).join("");
+  };
+</script>
+<script src="../../lib/runtime.js"></script>
+</body>
+</html>

@@ -8,8 +8,10 @@ listos para publicar en todos los formatos.
 1. **El modelo de imagen nunca pone texto ni logo.** Gemini genera solo fondos, fotos e
    ilustraciones. Todo el texto, el logo y la composición salen de la plantilla HTML. Así no hay
    errores de ortografía ni tildes deformadas, y la tipografía es siempre la de la marca.
-2. **Los tokens se tocan solo en `brand/tokens.json`.** `lib/tokens.css` se genera en cada render.
-   Nada de colores ni fuentes escritos a mano dentro de una plantilla: siempre `var(--c-*)` / `var(--f-*)`.
+2. **Los tokens se tocan solo en `brand/tokens.json` (marca madre) y `series/<campaña>/tokens.json`**
+   (hereda con `"$extends"`). `lib/tokens.css` se genera en cada render. Las plantillas usan solo
+   **roles** de color (`--c-fondo`, `--c-claro`, `--c-acento`…), nunca nombres (`--c-bordo`), y los
+   motivos de campaña se activan con `body[data-campana="…"]` / `data-campana-only` / `data-campana-hide`.
 3. **Las medidas van en `--u`** (1% del lado corto), no en px. Así una plantilla escala entre formatos.
 4. **Un render que reporta `DESBORDA` no se publica.** Se acorta el texto o se ajusta la plantilla.
 5. **Las referencias inspiran y `brand/BRAND.md` manda.** Una referencia de Pinterest aporta
@@ -34,6 +36,7 @@ tools/        render.sh → render.py (Playwright 1.54, chromium-1181 en caché)
 ```bash
 tools/render.sh templates/<plantilla> --data posts/<post>/data.json            # los 4 formatos
 tools/render.sh templates/<plantilla> --data ... --formats feed,story --debug  # con la zona segura dibujada
+tools/render.sh templates/jer --data ... --tokens series/navidad-2026/tokens.json  # capa de campaña
 ```
 
 Formatos: `feed` 1080×1350 · `square` 1080×1080 · `story` 1080×1920 (zona segura: 260 px arriba y

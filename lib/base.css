@@ -6,8 +6,8 @@
 
 html, body { width: var(--w); height: var(--h); overflow: hidden; }
 body {
-  background: var(--c-paper);
-  color: var(--c-ink);
+  background: var(--c-fondo);
+  color: var(--c-sobre-fondo);
   font-family: var(--f-text), sans-serif;
   font-weight: var(--t-text-weight);
   -webkit-font-smoothing: antialiased;
@@ -57,7 +57,11 @@ body.debug .safe { outline: 3px dashed #ff00aa; }
 
 /* Clases tipográficas de marca (los tokens definen familia, peso, ancho e inclinación). */
 .display { font-stretch: var(--t-display-stretch, 100%); font-style: var(--t-display-style, normal); }
-.script { font-family: var(--f-script), cursive; font-weight: 400; line-height: 1; }
+.script { font-family: var(--f-script, var(--f-display)), cursive; font-weight: 400; line-height: 1; }
+.serif { font-family: var(--f-serif, var(--f-display)), serif; font-weight: 400; font-style: normal; font-stretch: 100%; }
+/* Lo que solo existe en una campaña: data-campana-only="navidad". */
+body:not([data-campana="navidad"]) [data-campana-only~="navidad"] { display: none !important; }
+body[data-campana="navidad"] [data-campana-hide~="navidad"] { display: none !important; }
 .wide { font-family: var(--f-text); font-stretch: 125%; font-weight: 800; }
 
 /* data-show="lanzamiento reel": el elemento solo existe en esas piezas (data.pieza). */
