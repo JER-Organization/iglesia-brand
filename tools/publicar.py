@@ -258,6 +258,10 @@ def revisar_fila(camp: str, r: dict) -> list[tuple[str, str]]:
     if r["dia"] == "domingo" and r["pieza"] in ("invitacion", "anuncio") and "este domingo" in r["texto_arte"].lower():
         av("invita a «este domingo» y se publica el mismo domingo: considerar adelantarla (con /jer-plan; el id no cambia)")
 
+    if r["pieza"] == "short":
+        revisar_short(r, ok, av, mal)
+        return res
+
     # Arte vigente, formatos, Drive y texto de la imagen
     v = vigente(camp, r["id"])
     fmts = lista(r["formatos"])
@@ -306,6 +310,42 @@ def revisar_fila(camp: str, r: dict) -> list[tuple[str, str]]:
         else:
             ok(f"{f}: el texto de la imagen coincide con titulo_arte/texto_arte")
     return res
+
+
+SIN_RIESGO = {"predicador", "pastor", "pastores", "alabanza"}   # equipo en el escenario: consentimiento institucional
+
+
+def revisar_short(r: dict, ok, av, mal) -> None:
+    """Fila pieza=short: MP4 de /jer-short, portada de /jer-arte y consentimiento de cortes.json (/jer-clips)."""
+    sid = r["id"]
+    mp4 = ROOT / "shorts" / sid / "renders" / f"{sid}.mp4"
+    ok(f"video: {mp4.relative_to(ROOT)}") if mp4.exists() else mal(f"falta el video {mp4.relative_to(ROOT)} (/jer-short)")
+    fuentes = [ROOT / "shorts" / "fuentes" / r["fuente"] / "cortes.json"] if r.get("fuente") else \
+        sorted((ROOT / "shorts" / "fuentes").glob("*/cortes.json"))
+    corte = None
+    for f in fuentes:
+        if f.exists():
+            corte = next((x for x in json.loads(f.read_text()).get("shorts", []) if x.get("id") == sid), None)
+            if corte:
+                break
+    if not corte:
+        mal(f"no encuentro «{sid}» en ningún cortes.json (columna `fuente`: {r.get('fuente') or 'vacía'})")
+        return
+    personas = [p.lower() for p in corte.get("personas", [])]
+    cons = (corte.get("consentimiento") or "").lower()
+    sin = [p for p in personas if p not in SIN_RIESGO
+           and not any(f"{p}: {x}" in cons for x in ("sí", "si"))
+           and not (p == "publico" and "de espaldas" in cons)]
+    if sin:
+        mal(f"personas sin consentimiento en cortes.json: {', '.join(sin)} — el short no se publica "
+            f"(«{corte.get('consentimiento') or 'sin dato'}»)")
+    else:
+        ok(f"consentimiento: {corte.get('consentimiento') or 'solo equipo en escenario'}")
+    portada = list((ROOT / "artes").glob(f"*/{sid}/manifest.json"))
+    if portada and json.loads(portada[0].read_text()).get("vigente"):
+        ok("portada: vigente en /jer-arte")
+    else:
+        av("sin portada de /jer-arte (frame de shorts/<id>/portada/ → /jer-foto → /jer-arte)")
 
 
 def imprimir(ref: str, res: list[tuple[str, str]]) -> None:
@@ -464,6 +504,27 @@ def cmd_paquete(a) -> int:
         v = vigente(camp, r["id"])
         res = revisar_fila(camp, r)
         malos = [m for x, m in res if x == "✗"]
+        mp4 = ROOT / "shorts" / r["id"] / "renders" / f"{r['id']}.mp4"
+        if r["pieza"] == "short" and mp4.exists() and not (a.solo_listos and (malos or r["estado"] != "aprobado")):
+            d = base / r["fecha"] / r["id"]
+            if d.exists():
+                shutil.rmtree(d)
+            d.mkdir(parents=True)
+            shutil.copy(mp4, d / "01_reel.mp4")
+            hechos = [("01_reel.mp4", "reel", "instagram", (d / "01_reel.mp4").stat().st_size)]
+            if v:                                  # portada de /jer-arte
+                for f in ("story", "screen"):
+                    if f in v["archivos"] and (ROOT / v["archivos"][f]).exists():
+                        n = "02_portada_reel.png" if f == "story" else "03_miniatura_youtube.png"
+                        shutil.copy(ROOT / v["archivos"][f], d / n)
+                        hechos.append((n, f, "instagram" if f == "story" else "youtube", (d / n).stat().st_size))
+            for campo, nombre in (("caption", "caption.txt"), ("alt", "alt.txt")):
+                if r[campo].strip():
+                    (d / nombre).write_text(r[campo].strip() + "\n")
+            (d / "revision.txt").write_text("\n".join(f"{x} {m}" for x, m in res) + "\n")
+            print(f"[publicar] {r['id']}: short → {d.relative_to(ROOT)}")
+            items.append((r, v, hechos, res))
+            continue
         if not v:
             print(f"[publicar] {r['id']}: sin arte vigente, queda fuera del paquete")
             items.append((r, None, [], res))
@@ -539,10 +600,10 @@ def guia_md(camp: str, desde: str, items: list) -> str:
             L += ["", "> **✗ NO PUBLICAR TODAVÍA.** Falta resolver:"] + [f"> - {m}" for m in malos]
         if avisos:
             L += ["", "Avisos:"] + [f"- ⚠ {m}" for m in avisos]
-        if not v:
+        if not v and not hechos:
             continue
         L += ["", f"Archivos en `publicar/{camp}/{r['fecha']}/{r['id']}/`:", ""]
-        drive = v.get("drive", {})
+        drive = (v or {}).get("drive", {})
         for canal in [c for c in ("instagram", "facebook", "whatsapp", "pantalla") if c in lista(r["canales"])]:
             pas = [(n, f) for n, f, c, _ in hechos if c == canal]
             if canal == "facebook" and "instagram" in lista(r["canales"]):

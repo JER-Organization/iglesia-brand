@@ -38,8 +38,8 @@ ROOT = Path(__file__).resolve().parent.parent
 FORMATS = {"feed": (1080, 1350), "square": (1080, 1080), "story": (1080, 1920), "screen": (1920, 1080)}
 COLS = ["id", "fecha", "dia", "semana", "campana", "serie", "tematica", "pieza", "formatos", "canales",
         "objetivo", "titulo_arte", "texto_arte", "caption", "cta", "idea_visual", "estado", "version",
-        "url_arte", "url_carpeta", "actualizado", "notas", "alt", "publicado_el", "url_post"]
-# alt / publicado_el / url_post: /jer-publicar (texto alternativo, fecha real de publicación, enlace del post por canal)
+        "url_arte", "url_carpeta", "actualizado", "notas", "alt", "publicado_el", "url_post", "fuente"]
+# fuente: culto/evento de origen de un short (/jer-clips) · alt / publicado_el / url_post: /jer-publicar (texto alternativo, fecha real de publicación, enlace del post por canal)
 
 
 def now() -> str:
