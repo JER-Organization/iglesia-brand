@@ -8,8 +8,8 @@ Qué skill usar y para qué sirve cada carpeta: [`CLAUDE.md`](CLAUDE.md). Motor:
 | Dónde | Qué |
 |---|---|
 | **git** (este repo) | Marca, tokens, fuentes, plantillas, motor (`tools/`), plan, briefs, `data.json` de cada arte, `meta.json` de cada asset (con su ficha) y los **IDs de Drive** de cada binario |
-| **Google Drive** (cuenta de EVA) | Los binarios: `JER/Assets/<tema>/` (recortes, originales, texturas) y `JER/Artes/<campaña>/<id>/` (PNG de cada versión), más la hoja del plan |
-| **genai-resources** (EVA-Organization) | Las skills `/jer-plan`, `/jer-brief`, `/jer-arte`, `/jer-asset`, `/jer-pinterest` |
+| **Google Drive** (carpeta `JER/`) | Los binarios: `Assets/`, `Sonidos/`, `Artes/<campaña>/<id>/`, `Fotos/` (privada), `Videos/`, `Grabaciones/`, y en `Plan/` la hoja «JER · Plan de contenido» y las guías |
+| **genai-resources** (EVA-Organization) | Las 12 skills `jer-*` (`skills/jer/`): plan, brief, arte, asset, foto, serie, publicar, pantalla, clips, short, sonido, pinterest |
 
 ## Trabajar desde otra máquina
 
@@ -21,13 +21,13 @@ uvx playwright@1.54.0 install chromium  # navegador del render (una vez)
 
 # skills de Claude Code (repo genai-resources de EVA)
 cd ~/Repositorios/EVA/genai-resources && git pull && \
-  for s in jer-pinterest jer-plan jer-brief jer-arte jer-asset; do ./install.sh --install $s --global; done
+  ./install.sh --install jer-plan,jer-brief,jer-arte,jer-asset,jer-foto,jer-serie,jer-publicar,jer-pantalla,jer-clips,jer-short,jer-sonido,jer-pinterest --global
 ```
 
 - Requiere `uv`, `curl` y, para generar assets, la clave de Gemini en el llavero (`secret check iglesia/gemini/api-key`).
 - `tools/drive.sh pull` usa el enlace de lectura de las carpetas de Drive: «JER/Assets» y la carpeta de cada
   campaña tienen que estar compartidas como «cualquiera con el enlace: lector».
-- En Claude Code, conectar el conector **Google Drive** (cuenta de EVA) para publicar artes y assets nuevos.
+- En Claude Code (claude.ai), conectar **Google Drive** y **Google Sheets** con la cuenta dueña de `JER/`: suben binarios y leen/escriben la hoja.
 - Después de generar assets o artes, subirlos (ver «Binarios en Drive» en `docs/motor.md`) y commitear los IDs.
 
 ## Construcción
@@ -40,8 +40,9 @@ cd ~/Repositorios/EVA/genai-resources && git pull && \
 | F4 | `brand/BRAND.md` + tokens en capas (madre + `series/navidad-2026`) + plantilla base `templates/jer` | ✅ 2026-11-23 — paleta anual por aprobar |
 | F5 | Plantillas (la `escena` de objetos táctiles cubre feed/story/pantalla; faltan las portadas por serie): portada de reel por serie (7), anuncio de pantalla, story de avance de meta, feed, slides de prédica, miniatura YouTube | ⏳ |
 | F6 | Video: lower third, subtítulos, intro/cierre por serie (HyperFrames, mismos tokens) | ⏳ |
-| F7 | Flujo AI-driven de imágenes: `/jer-plan` → `/jer-brief` → `/jer-arte` (+ `/jer-asset`), versiones, lupa de QA, mosaico, Drive | 🔶 2026-11-23 — skills y motor listos; plan Navidad (18 artes) en `plan/`; 2 artes publicados en Drive y hoja del plan creada; faltan los datos POR CONFIRMAR |
-| F7b | `/jer-video` | ⏳ |
+| F7 | Flujo AI-driven de imágenes: `/jer-plan` → `/jer-brief` → `/jer-arte` (+ `/jer-asset`), versiones, lupa de QA, mosaico, Drive | 🔶 2026-11-23 — skills y motor listos; plan Navidad (19 filas) en `plan/`; 2 artes publicados en Drive y hoja del plan creada; faltan los datos POR CONFIRMAR |
+| F7b | Video para redes: `/jer-clips` → `/jer-short` (+ `/jer-sonido`) | 🔄 2026-11-24 — primer short de prueba renderizado y empaquetado |
+| F7c | Fotos reales, series y publicación: `/jer-foto`, `/jer-serie`, `/jer-publicar`; hoja única con una pestaña por campaña | 🔶 2026-11-24 — skills y motor listos; falta usarlas con material real |
 | F8 | Capacitación al equipo de redes | ⏳ |
 
 Marca: `brand/BRAND.md`. Comparativa de capas: `specimens/capas/comparativa.jpg`.

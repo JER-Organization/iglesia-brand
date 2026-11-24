@@ -1,10 +1,12 @@
 # Planificación de artes
 
-Una fila por arte, con el esquema de `genai-resources/skills/jer/jer-plan/references/esquema-plan.md`.
+Una fila por pieza (arte, short o diapositiva de pantalla), con el esquema de
+`genai-resources/skills/jer/jer-plan/references/esquema-plan.md`. Cada CSV es una pestaña de la hoja
+«JER · Plan de contenido» (Drive, `JER/Plan`), que mantiene `/jer-publicar`.
 
-| Archivo | Campaña | Periodo | Artes |
+| Archivo | Campaña | Periodo | Filas |
 |---|---|---|---|
-| `navidad-2026.csv` | Navidad «Una Navidad más» | 6–27 dic 2026 | 18 |
+| `navidad-2026.csv` | Navidad «Una Navidad más» | 6–27 dic 2026 (+ la invitación del 29 nov, S0) | 19 |
 
 ## Fuente
 
@@ -23,8 +25,8 @@ Se eligieron **4–7 artes por semana, 18 en total** (S1: 6 · S2: 4 · S3: 7 ·
 - **Domingos:** meta (presentación el 6, avance el 13 y el 20, resultado en el cierre del 27),
   porque el plan pide avance cada domingo; van también a pantalla.
 - **Lanzamiento** el domingo 6; **cierre** el domingo 27.
-- **Prédica en 60 s:** una portada por semana (el plan pide 2 clips por semana; el segundo reusa
-  la plantilla de la serie y no lleva fila propia).
+- **Prédica en 60 s:** una portada por semana. Los clips de video (el plan pide 2 por semana) llevan cada
+  uno su fila `pieza=short` cuando `/jer-clips` los saca del culto; su portada usa la plantilla de la serie.
 - **Anuncios JER:** uno por semana, el viernes (el flujo semanal deja el anuncio listo el viernes
   para la pantalla del domingo). El de S2 es el del culto o evento especial de Navidad.
 - **Historias Vida y Familia:** una cada 2 semanas (10 y 22 dic); la segunda es el testimonio con

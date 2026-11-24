@@ -10,7 +10,7 @@
     tools/arte.sh pendientes <campaña>[/<id>] [--todas]       # JSON: qué falta subir (ruta, sha256, carpeta)
     tools/arte.sh carpeta "JER/Artes/<c>/<id>" <folderId>     # recuerda el ID de una carpeta creada
     tools/arte.sh registrar <campaña>/<id> <v> <formato> <url> [--carpeta <url>]   # enlace → manifest + plan
-    tools/arte.sh hoja <campaña> · hoja-id <campaña> <id>      # CSV del plan ↔ su hoja en Drive
+    tools/arte.sh hoja-id <campaña> <id>                       # ID de la hoja (la escribe tools/publicar.sh hoja)
 
 Estructura (nunca se borra trabajo: cada render es una versión nueva):
 
@@ -26,9 +26,12 @@ Estructura (nunca se borra trabajo: cada render es una versión nueva):
 from __future__ import annotations
 
 import argparse
+import contextlib
 import csv
 import datetime as dt
+import fcntl
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -59,21 +62,38 @@ def plan_read(camp: str) -> list[dict]:
         return [{c: r.get(c, "") or "" for c in COLS} for r in csv.DictReader(f)]
 
 
+@contextlib.contextmanager
+def plan_lock(camp: str):
+    """Candado del CSV: varios procesos (subagentes de un lote) leen-modifican-escriben el mismo plan."""
+    lk = plan_path(camp).with_suffix(".lock")
+    with lk.open("w") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(f, fcntl.LOCK_UN)
+
+
 def plan_write(camp: str, rows: list[dict]) -> None:
-    with plan_path(camp).open("w", newline="", encoding="utf-8") as f:
+    """Escritura atómica (archivo temporal + rename): un proceso que lee a la vez nunca ve medio CSV."""
+    p = plan_path(camp)
+    tmp = p.with_suffix(".csv.tmp")
+    with tmp.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLS)
         w.writeheader()
         w.writerows(rows)
+    os.replace(tmp, p)
 
 
 def plan_update(camp: str, ident: str, **kv) -> None:
-    rows = plan_read(camp)
-    for r in rows:
-        if r["id"] == ident:
-            r.update({k: str(v) for k, v in kv.items()})
-            r["actualizado"] = now()
-            plan_write(camp, rows)
-            return
+    with plan_lock(camp):
+        rows = plan_read(camp)
+        for r in rows:
+            if r["id"] == ident:
+                r.update({k: str(v) for k, v in kv.items()})
+                r["actualizado"] = now()
+                plan_write(camp, rows)
+                return
     print(f"[arte] aviso: «{ident}» no está en plan/{camp}.csv (arte aislado)")
 
 
@@ -157,7 +177,16 @@ def cmd_render(a) -> int:
         m["vigente"] = n
     save_manifest(d, m)
     if ok and not a.no_vigente:
-        plan_update(camp, ident, estado="generado", version=f"v{n}", url_arte="", notas=a.nota or row.get("notas", ""))
+        # `notas` es del equipo: la nota del render queda solo en manifest.json. Un arte ya publicado no
+        # vuelve a «generado» (el post ya salió); uno aprobado sí, porque la versión nueva hay que aprobarla.
+        est = row.get("estado", "")
+        if est == "publicado":
+            print(f"[arte] ⚠ {ident} ya está publicado: v{n} queda vigente pero el estado no cambia")
+            plan_update(camp, ident, version=f"v{n}", url_arte="")
+        else:
+            if est == "aprobado":
+                print(f"[arte] ⚠ {ident} estaba aprobado (v anterior): v{n} vuelve a «generado» y necesita aprobación")
+            plan_update(camp, ident, estado="generado", version=f"v{n}", url_arte="")
     print(f"[arte] {camp}/{ident} → v{n} {'OK' if ok else 'CON PROBLEMAS (no queda vigente)'}")
     for f, p in archivos.items():
         print(f"        {f:7s} {p}")
@@ -365,13 +394,6 @@ def cmd_registrar(a) -> int:
     return 0
 
 
-def cmd_hoja_csv(a) -> int:
-    """Imprime la ruta del CSV del plan y el ID de su hoja en Drive (si ya existe) para sincronizarla."""
-    c = drive_cache()
-    print(json.dumps({"csv": str(plan_path(a.camp)), "hoja_id": c["hojas"].get(a.camp)}, ensure_ascii=False))
-    return 0
-
-
 def cmd_hoja_id(a) -> int:
     c = drive_cache()
     c["hojas"][a.camp] = a.id
@@ -393,13 +415,12 @@ def main() -> int:
     p = sub.add_parser("carpeta"); p.add_argument("ruta"); p.add_argument("id")
     p = sub.add_parser("registrar"); p.add_argument("ref"); p.add_argument("v", type=int); p.add_argument("formato")
     p.add_argument("url"); p.add_argument("--carpeta")
-    p = sub.add_parser("hoja"); p.add_argument("camp")
     p = sub.add_parser("hoja-id"); p.add_argument("camp"); p.add_argument("id")
     a = ap.parse_args()
     sys.path.insert(0, str(Path(__file__).parent))
     return {"render": cmd_render, "vigente": cmd_vigente, "estado": cmd_estado, "inspeccionar": cmd_inspeccionar, "mosaico": cmd_mosaico,
             "pendientes": cmd_pendientes, "carpeta": cmd_carpeta,
-            "registrar": cmd_registrar, "hoja": cmd_hoja_csv, "hoja-id": cmd_hoja_id}[a.cmd](a)
+            "registrar": cmd_registrar, "hoja-id": cmd_hoja_id}[a.cmd](a)
 
 
 if __name__ == "__main__":

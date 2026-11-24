@@ -16,7 +16,8 @@ Aquí NO se publica nada: no hay API de Meta. El script prepara (revisión, paqu
 Opciones comunes: --plan <ruta.csv> (o JER_PLAN=<ruta>) trabaja sobre otra copia del plan; JER_HOY=AAAA-MM-DD
 fija «hoy» (pruebas).
 
-<archivo> de la hoja = lo que devuelve `read_file_content` del conector Google Drive, guardado tal cual
+<archivo> de la hoja = lo que devuelve `get_values` del conector Google Sheets (rango «<campaña>!A1:Z»),
+o `read_file_content` del conector Google Drive (formato viejo, solo una muestra), guardado tal cual
 (el JSON {fileContent, title, viewUrl} o solo el texto de fileContent). Formato en parse_hoja().
 
 Salidas (gitignored, se regeneran): publicar/<campaña>/<fecha>/<id>/ · publicar/<campaña>/guia-<desde>.md ·
@@ -394,7 +395,8 @@ def cmd_fijar(a) -> int:
         sys.exit("[publicar] nada que fijar (--caption / --alt / --cta)")
     r.update(kv)
     r["actualizado"] = now()
-    arte.plan_write(camp, rows)
+    with arte.plan_lock(camp):
+        arte.plan_write(camp, rows)
     print(f"[publicar] {a.ref}: {', '.join(kv)} guardado")
     return 0
 
@@ -584,7 +586,7 @@ def cmd_paquete(a) -> int:
     guia = base / f"guia-{desde}.md"
     guia.write_text(guia_md(camp, desde, items))
     sha = hashlib.sha256(guia.read_bytes()).hexdigest()
-    carpeta = "JER/Artes/Guías de publicación"
+    carpeta = "JER/Plan/Guías de publicación"
     print(f"[publicar] guía → {guia.relative_to(ROOT)}")
     print(json.dumps({"guia": str(guia), "sha256": sha, "base64Content": f"sha256:{sha}:{guia}",
                       "titulo": f"JER · Guía de publicación · {camp} · semana del {desde}",
@@ -599,7 +601,7 @@ def guia_md(camp: str, desde: str, items: list) -> str:
          "no se comparte fuera del equipo de redes.", "",
          "**Cómo se usa:** cada día, sube las imágenes en el orden indicado, pega el caption tal cual y pon el texto",
          "alternativo (en Instagram, en *Accesibilidad* / *Texto alternativo* antes de compartir). Después,",
-         "en la hoja «JER · Plan de artes» marca la fila: `estado` = `publicado`, `publicado_el` = fecha y hora",
+         "en la hoja «JER · Plan de contenido» (pestaña de la campaña) marca la fila: `estado` = `publicado`, `publicado_el` = fecha y hora",
          "(`AAAA-MM-DD HH:MM`) y en `url_post` el enlace de cada post (`instagram: … · facebook: …`).", "",
          "Las horas son **sugeridas**; si la iglesia ya sabe a qué hora responde mejor su comunidad, manda eso.", "",
          "## Resumen", "", "| Fecha | Hora | Pieza | Canales | ¿Listo? |", "|---|---|---|---|---|"]
@@ -677,8 +679,8 @@ def cmd_marcar(a) -> int:
             if not re.match(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$", f):
                 sys.exit("[publicar] --fecha: AAAA-MM-DD HH:MM")
             r["publicado_el"] = f
-        elif not r["publicado_el"]:
-            r["publicado_el"] = now()
+        elif not r["publicado_el"]:          # la hora no se inventa: la pone el equipo en la hoja o --fecha
+            print(f"[publicar] ⚠ {ident}: publicado sin hora (--fecha \"AAAA-MM-DD HH:MM\" o el equipo la pone en la hoja)")
     else:
         if r["estado"] == "publicado" and not a.forzar:
             sys.exit(f"[publicar] {ident} ya está publicado; volver a «{a.estado}» necesita --forzar")
@@ -690,7 +692,8 @@ def cmd_marcar(a) -> int:
             r["notas"] = f"{a.nota} · {r['notas']}" if r["notas"] else a.nota
         r["estado"] = a.estado
     r["actualizado"] = now()
-    arte.plan_write(camp, rows)
+    with arte.plan_lock(camp):
+        arte.plan_write(camp, rows)
     for c in COLS:
         if antes[c] != r[c]:
             print(f"[publicar] {ident}.{c}: «{antes[c]}» → «{r[c]}»")
@@ -713,6 +716,9 @@ def parse_hoja(path: Path) -> dict:
     raw = path.read_text(encoding="utf-8")
     try:
         j = json.loads(raw)
+        v = (j.get("content", j) if isinstance(j, dict) else {}).get("values") if isinstance(j, dict) else None
+        if isinstance(v, list):                    # conector Google Sheets: get_values → {"range", "values"}
+            return hoja_de_valores(v, (j.get("content", j)).get("range", ""))
         txt = j.get("fileContent", "") if isinstance(j, dict) else raw
         meta = {"titulo": j.get("title"), "url": j.get("viewUrl")} if isinstance(j, dict) else {}
     except json.JSONDecodeError:
@@ -737,6 +743,18 @@ def parse_hoja(path: Path) -> dict:
     filas_hoja = int(rng.group(4)) - int(rng.group(2)) if rng else None    # sin la fila de cabeceras
     return {"cabecera": head, "filas": filas, "filas_hoja": filas_hoja, "fila_cabecera": int(rng.group(2)) if rng else 1,
             "rango": rng.group(0).split(":", 1)[1].strip() if rng else None, **meta}
+
+
+def hoja_de_valores(values: list[list], rango: str) -> dict:
+    """Lectura del conector Google Sheets (`get_values` con rango «<pestaña>!A1:Z»): completa y sin escapes.
+    Las filas vacías al final no vienen; las celdas vacías al final de una fila tampoco."""
+    hi = next((i for i, c in enumerate(values) if "id" in c and "estado" in c), None)
+    if hi is None:
+        sys.exit("[publicar] no encuentro la fila de cabeceras (id, estado…) en la lectura de la hoja")
+    head = [str(c) for c in values[hi]]
+    filas = [dict(zip(head, [str(x) for x in c] + [""] * (len(head) - len(c)))) for c in values[hi + 1:] if any(c)]
+    return {"cabecera": head, "filas": filas, "filas_hoja": len(filas), "fila_cabecera": hi + 1,
+            "rango": rango, "titulo": rango.split("!", 1)[0].strip("'")}
 
 
 def diferencias(rows: list[dict], hoja: dict) -> dict:
@@ -858,7 +876,8 @@ def cmd_sincronizar(a) -> int:
         for ident, kv in d["cambios"]:
             idx[ident].update({c: v for c, (_, v) in kv.items()})
             idx[ident]["actualizado"] = now()
-        arte.plan_write(a.camp, rows)
+        with arte.plan_lock(a.camp):
+            arte.plan_write(a.camp, rows)
     print(f"\n[publicar] aplicado: {sum(len(kv) for _, kv in d['cambios'])} celda(s) en {arte.plan_path(a.camp)}")
     return 0
 
@@ -884,7 +903,7 @@ def cmd_hoja(a) -> int:
     sha = hashlib.sha256(out.read_bytes()).hexdigest()
     hoja_id = drive_cache()["hojas"].get(a.camp)
     info = {"csv": str(out), "sha256": sha, "base64Content": f"sha256:{sha}:{out}", "hoja_id": hoja_id,
-            "titulo": f"JER · Plan de artes · {a.camp}", "columnas": ORDEN_HOJA}
+            "titulo": "JER · Plan de contenido", "pestaña": a.camp, "rango": f"{a.camp}!A1:Z", "columnas": ORDEN_HOJA}
     if a.contra:
         hoja = parse_hoja(Path(a.contra))
         completa(hoja, False)
@@ -922,7 +941,7 @@ def cmd_hoja(a) -> int:
         info["resumen"] = f"{len(celdas)} celdas a escribir en la hoja {hoja_id}"
     print(json.dumps(info, ensure_ascii=False, indent=2))
     if not a.contra:
-        print("[publicar] ⚠ sin --contra: antes de recrear la hoja, léela con read_file_content y corre "
+        print("[publicar] ⚠ sin --contra: antes de escribir la hoja, léela con get_values (<campaña>!A1:Z) y corre "
               "`sincronizar --aplicar`; recrearla CAMBIA EL ENLACE que tiene el equipo", file=sys.stderr)
     return 0
 

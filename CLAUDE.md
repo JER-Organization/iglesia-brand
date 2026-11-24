@@ -15,7 +15,7 @@ usar, cómo se pasan el trabajo y qué guarda cada carpeta. El detalle de cada u
 | Un objeto o textura nueva, una versión de uno, fichar la librería | `/jer-asset` | `assets/<tema>/<slug>/vN/` |
 | Llegaron fotos de un culto/evento; elegir, mejorar, recortar o fichar fotos de personas | `/jer-foto` | `fotos/<evento>/<slug>/vN/` |
 | Crear o revisar una serie (de contenido o de prédicas), su portada o miniatura | `/jer-serie` | `series/<slug>/`, `templates/serie-<slug>/` |
-| Qué toca publicar, revisar un caption, el paquete/guía de la semana, marcar publicado, traer lo que el equipo marcó en la hoja | `/jer-publicar` | `publicar/…`, columnas de publicación del plan |
+| Qué toca publicar, revisar un caption, el paquete/guía de la semana, aprobar, pedir cambios o marcar publicado, leer o actualizar la hoja | `/jer-publicar` (la **única** que toca la hoja) | `publicar/…`, columnas de publicación del plan, la hoja |
 | Las diapositivas, la pantalla, el proyector, fondos animados, loop de alabanza, exportar un video para la pantalla | `/jer-pantalla` | `cultos/<culto>/deck.json` |
 | Shorts, reels, clips de la prédica, «qué se puede publicar del culto», video rápido con tomas del celular | `/jer-clips` (elige y corta) → `/jer-short` (monta y renderiza) | `shorts/fuentes/<slug>/cortes.json` → `shorts/<id>/renders/<id>.mp4` |
 | Música, efectos, ambientes o la firma sonora para un video; elegir o calificar un sonido | `/jer-sonido` | `sonidos/<tipo>/<slug>/` |
@@ -60,11 +60,17 @@ Después del culto: `/jer-clips` sobre la grabación → `/jer-short` → se pub
 | `idea` | `/jer-plan` | Existe la fila; puede tener `[POR CONFIRMAR]` (entonces no se produce) |
 | `brief` | `/jer-brief` | Hay `brief.md` |
 | `generado` | `/jer-arte` | Hay versión vigente que pasó QA, subida a Drive |
-| `aprobado` / `cambios` | el equipo (hoja) o `/jer-publicar marcar` | Visto bueno / pedido en `notas` → `/jer-arte` hace `vN+1` |
+| `aprobado` / `cambios` | el equipo (hoja) o `tools/publicar.sh marcar` (también cuando lo pide `/jer-arte` o `/jer-plan`) | Visto bueno de la versión vigente / pedido en `notas` → `/jer-arte` hace `vN+1` (vuelve a `generado`) |
 | `publicado` | `/jer-publicar` | Salió (fecha real y enlace del post); en pantalla = el culto ocurrió |
 
-El `id` de una fila es permanente (es la carpeta del arte). La hoja de Drive es espejo del CSV: el equipo
-es dueño de `estado` (aprobado/cambios/publicado), `notas`, `url_post`, `publicado_el`; Claude del resto.
+El `id` de una fila es permanente (es la carpeta del arte y del short) y único entre **todas** las campañas.
+Campaña = temporada con año (`navidad-2026`) o, fuera de temporada, el mes (`jer-2027-01`).
+
+**La hoja** «JER · Plan de contenido» (Drive `JER/Plan`, privada) tiene **una pestaña por campaña** y una
+«LEEME». El CSV de git es la fuente de Claude; la hoja, donde marca el equipo. El equipo es dueño de `estado`
+(aprobado/cambios/publicado), `notas`, `url_post` y `publicado_el` (columnas ámbar); Claude, del resto (avisan
+al editarlas). La lee y la escribe **solo** `/jer-publicar` (`sincronizar` → `hoja --contra` → conector Sheets);
+nunca se recrea.
 
 ## Qué guarda cada carpeta
 
@@ -76,9 +82,9 @@ es dueño de `estado` (aprobado/cambios/publicado), `notas`, `url_post`, `public
 | `lib/` | `base.css`, `runtime.js` (slots, ajuste de texto, QA), `tokens.css` (generado) | a mano | git |
 | `assets/` | Objetos táctiles y texturas con versiones y ficha; `CATALOG.md`, `catalog.jsonl` | `/jer-asset` | meta en git · imágenes en Drive «JER/Assets» |
 | `fotos/` | Fotos reales con versiones y ficha (consentimiento, menores, uso) | `/jer-foto` | meta en git · imágenes en Drive «JER/Fotos» (**privada**) |
-| `plan/` | `<campaña>.csv` (la planificación), `drive.json` (IDs de carpetas y hojas), `README.md` (cadencia, datos por confirmar) | `/jer-plan`, `/jer-arte`, `/jer-publicar` | git |
+| `plan/` | `<campaña>.csv` (la planificación), `drive.json` (IDs de carpetas y de la hoja), `README.md` (cadencia, datos por confirmar) | filas: `/jer-plan` · estado `brief`: `/jer-brief` · versión y enlaces: `/jer-arte` · publicación y hoja: `/jer-publicar` | git · espejo en la hoja (`JER/Plan`) |
 | `artes/` | `<campaña>/<id>/`: `brief.md`, `data.json`, `manifest.json`, `vN/` (PNG, lupa, QA); `mosaicos/` | `/jer-brief`, `/jer-arte` | texto en git · PNG en Drive «JER/Artes» |
-| `publicar/` | Paquetes por día/canal y guías de la semana | `/jer-publicar` | ninguno (se regenera) |
+| `publicar/` | Paquetes por día/canal y guías de la semana | `/jer-publicar` | local (se regenera) · guías en Drive «JER/Plan/Guías de publicación» |
 | `pantalla/` | Deck vivo del culto: `index.html` (pantalla grande) · `control.html` (operador) · `ver.html` (teléfono) · `prueba.html` (carta de prueba) · `motor/` · `escenas/` | `/jer-pantalla` | git |
 | `cultos/` | `<AAAA-MM-DD-slug>/deck.json` (lo único por culto) → `build/ revision/ videos/` (generados) | `/jer-pantalla` | `deck.json` en git · generados en `.gitignore` |
 | `shorts/` | `fuentes/<slug>/`: análisis de una grabación (LEEME, transcripción, `cortes.json` con consentimiento por persona; los originales **no** se copian) · `<id>/`: proyecto HyperFrames del short → `renders/<id>.mp4`, `portada/` · `_kit/kits.json` (transiciones) | `/jer-clips`, `/jer-short` | texto y proyecto en git · fotogramas, hojas y MP4 no (se regeneran) |
@@ -102,7 +108,10 @@ es dueño de `estado` (aprobado/cambios/publicado), `notas`, `url_post`, `public
 6. **Se mira antes de entregar:** la lupa (`/jer-arte`) o la hoja de revisión (`/jer-pantalla`), no solo el PNG.
    Un render con `DESBORDA` o texto tapado no se publica.
 7. **Binarios en Drive, sus IDs en git.** Todo vive bajo la carpeta `JER/` de Drive, que **nunca** se comparte
-   (el permiso baja a todo lo de adentro): se comparten por enlace solo `JER/Assets`, `JER/Sonidos` y cada `JER/Artes/<campaña>`.
+   (el permiso baja a todo lo de adentro): se comparten por enlace solo `JER/Assets`, `JER/Sonidos` y cada
+   `JER/Artes/<campaña>`. Privadas, compartidas por persona según su rol: `JER/Plan` (hoja y guías),
+   `JER/Fotos` (con `Entrada/`, donde fotografía sube lo crudo), `JER/Grabaciones` (originales de cámaras) y
+   `JER/Videos` (MP4 de los shorts).
    `tools/drive.sh estado` antes de commitear assets, fotos o artes nuevos.
 8. **Un solo recorte (BiRefNet) a la vez:** llega a ~9,6 GB de RAM; dos en paralelo matan la sesión.
 9. **Prohibido:** Papá Noel y su iconografía, versículos sueltos como pieza en redes (la escena `versiculo` de la pantalla es lectura en vivo y sí va), más de 2 familias tipográficas.
@@ -117,8 +126,8 @@ es dueño de `estado` (aprobado/cambios/publicado), `notas`, `url_post`, `public
 Ver «Trabajar desde otra máquina» en `README.md` (clone, `tools/drive.sh pull`, Playwright, skills de
 `genai-resources`). Además:
 
-- **Conector Google Drive** (claude.ai, cuenta de EVA): subir assets, fotos y artes, leer la hoja.
-- **Conector Google Sheets**: escribir la hoja sin cambiarle el enlace (pendiente de autorizar).
+- **Conector Google Drive** (claude.ai): subir assets, fotos, artes y guías; mover y crear carpetas.
+- **Conector Google Sheets**: leer (`get_values`) y escribir (`update_values`) la hoja sin cambiarle el enlace.
 - **Clave de Gemini** en el llavero (`secret check iglesia/gemini/api-key`): generar assets (≈ US$ 0,13 c/u).
 
 ## Estado
