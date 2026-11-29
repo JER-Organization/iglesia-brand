@@ -70,7 +70,7 @@ hasta que la diferencia de `YAVG`, `YHIGH`, `SATAVG`, `UAVG`, `VAVG` sea ≤ 3.
 
 | Valor | Qué hace | Cuándo |
 |---|---|---|
-| `plano`: `medio` · `cerrado` · `conjunto` | El motor calcula zoom y altura (cara en el tercio superior) | Siempre en vez de `zoom` a ojo |
+| `plano`: `medio` · `cerrado` · `conjunto` | El motor calcula zoom y altura (cara en el tercio superior), con tope según la resolución de la fuente | Siempre en vez de `zoom` a ojo. Con proxies de 720p en 16:9 el medio queda abierto (toma de sala) y el cerrado es el único acercamiento: reservarlo para el anuncio o la idea |
 | `camara`: `deriva` | Movimiento casi imperceptible | Contexto, explicación |
 | `camara`: `fijo` | Plano quieto (punch-in si es `cerrado`) | La idea central, el dato |
 | `camara`: `empuje` (+ `empuje` 0,06–0,10) | Acercamiento lento toda la frase | Lo íntimo, lo que pesa, el cierre |

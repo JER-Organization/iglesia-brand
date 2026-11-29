@@ -836,6 +836,9 @@ def hablante(per: dict, a: float, b: float) -> int | None:
 PLANOS = {"vertical": {"medio": 0.27, "cerrado": 0.36}, "horizontal": {"medio": 0.10, "cerrado": 0.13}}
 ZOOM_MAX = 1.8                     # sobre un proxy de 720p, más que esto se ve blando (pedir los originales)
 ZOOM_MAX_H = 2.0                   # en 16:9 el plano abierto de sala obliga a cerrar más (con originales 4K, nítido)
+# Cuánto se puede AMPLIAR la fuente (alto del cuadro final / alto del recorte en px de origen) antes de verse blando.
+# Un proxy de 720p a 16:9 ya va a 1,5× con zoom 1: el tope deja zoom ≤ 1,33; en 9:16 (siempre ampliado) ≤ 1,5.
+ESCALA_MAX = {"horizontal": 2.0, "vertical": 4.0}
 
 
 def encuadre_plano(d: Path, seg: dict, toma: dict, W: int, H: int) -> tuple[float, float, float | None, str]:
@@ -852,6 +855,11 @@ def encuadre_plano(d: Path, seg: dict, toma: dict, W: int, H: int) -> tuple[floa
     sw, sh = toma["ancho"], toma["alto"]
     cw1 = min(1.0, (W / H) * sh / sw)              # ancho del cuadro final a zoom 1, en fracción del original
     orient = "vertical" if H > W else "horizontal"
+    alto1 = sh if cw1 < 1.0 else sw * H / W        # alto del recorte a zoom 1, en px de origen
+    z_fuente = max(1.0, ESCALA_MAX[orient] * alto1 / H)
+    z_base = ZOOM_MAX_H if orient == "horizontal" else ZOOM_MAX
+    ZTOPE = min(z_base, z_fuente)
+    nota = f" · zoom limitado a {ZTOPE:.2f} por la fuente de {sh}p (pedir el original)" if z_fuente < z_base else ""
     quien = seg.get("quien", "hablante")
     if quien == "hablante":
         i = hablante(per, seg["in"], seg["out"])
@@ -862,8 +870,8 @@ def encuadre_plano(d: Path, seg: dict, toma: dict, W: int, H: int) -> tuple[floa
         i = int(quien)
     yo = gente[i]
     if plano == "conjunto" and len(gente) == 1:     # una sola persona: «conjunto» = plano medio abierto
-        zoom = max(1.0, min(ZOOM_MAX, PLANOS[orient]["medio"] * 0.8 * cw1 / yo["ancho"]))
-        return yo["x"], round(zoom, 2), yo["y"], "medio abierto"
+        zoom = max(1.0, min(ZTOPE, PLANOS[orient]["medio"] * 0.8 * cw1 / yo["ancho"]))
+        return yo["x"], round(zoom, 2), yo["y"], "medio abierto" + nota
     if plano == "conjunto":
         sel = gente
         span = lambda g: (max(p["x"] + p["ancho"] for p in g) - min(p["x"] - p["ancho"] for p in g))
@@ -871,9 +879,9 @@ def encuadre_plano(d: Path, seg: dict, toma: dict, W: int, H: int) -> tuple[floa
             vec = sorted(gente, key=lambda p: abs(p["x"] - yo["x"]))[:2]
             sel = vec
         cx = (max(p["x"] + p["ancho"] for p in sel) + min(p["x"] - p["ancho"] for p in sel)) / 2
-        zoom = max(1.0, min(ZOOM_MAX, cw1 / max(span(sel) * 1.15, 1e-3)))
+        zoom = max(1.0, min(ZTOPE, cw1 / max(span(sel) * 1.15, 1e-3)))
         fy = statistics.median(p["y"] for p in sel)
-        return round(cx, 3), round(zoom, 2), fy, f"conjunto de {len(sel)}"
+        return round(cx, 3), round(zoom, 2), fy, f"conjunto de {len(sel)}" + nota
     tam = "cerrado" if plano == "cerrado" else "medio"
     zoom = PLANOS[orient][tam] * cw1 / yo["ancho"]
     otros = [p for k, p in enumerate(gente) if k != i]
@@ -881,8 +889,12 @@ def encuadre_plano(d: Path, seg: dict, toma: dict, W: int, H: int) -> tuple[floa
         dx = min(abs(p["x"] - yo["x"]) - p["ancho"] * 0.9 for p in otros)
         if dx > 0:
             zoom = max(zoom, cw1 / (2 * dx))
-    zoom = max(1.0, min(ZOOM_MAX_H if orient == "horizontal" else ZOOM_MAX, zoom))
-    return yo["x"], round(zoom, 2), yo["y"], f"{tam} de la persona {i} (x={yo['x']})"
+    pedido = zoom
+    tope = ZTOPE
+    if tam == "medio" and z_fuente < z_base:        # la fuente limita: el medio se abre en proporción, así el cerrado
+        tope = max(1.0, ZTOPE * PLANOS[orient]["medio"] / PLANOS[orient]["cerrado"])   # (al tope) sigue siendo más cerrado
+    zoom = max(1.0, min(tope, zoom))
+    return yo["x"], round(zoom, 2), yo["y"], f"{tam} de la persona {i} (x={yo['x']})" + (nota if pedido > tope else "")
 
 
 def seguir(src: Path, a: float, b: float, ratio_crop: float, fps: int = 5, rot: str = "") -> list[tuple[float, float]]:

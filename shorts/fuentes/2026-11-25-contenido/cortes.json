@@ -244,89 +244,40 @@
       "titulo": "Comunicado a líderes y voluntarios",
       "tipo": "video",
       "campana": "mas-cerca-2026",
-      "kit": "calma",
-      "musica": "musica/esperanza-piano",
+      "kit": "conversacion",
       "musica_vol": 0.06,
       "segmentos": [
         {
           "toma": "t03",
           "in": 5.3,
-          "out": 12.85,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Queridos líderes y voluntarios de Jerez, sabemos cuánto aman al Señor y durante largo tiempo sus acciones lo han demostrado.",
-          "por_que": "plano medio: contexto",
-          "habla": 0
-        },
-        {
-          "toma": "t03",
-          "in": 12.85,
           "out": 18.65,
           "plano": "medio",
-          "camara": "empuje",
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Con el objetivo de seguir construyendo el reino de Dios en la tierra,",
-          "por_que": "empuje: construir el reino",
-          "empuje": 0.06,
-          "habla": 0
+          "por_que": "saludo y propósito, toma continua"
         },
         {
           "toma": "t03",
           "in": 18.65,
-          "out": 24.44,
+          "out": 27.26,
           "plano": "cerrado",
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "quiero contarles que pronto vamos a migrar a una plataforma llamada Impulso Plus,",
-          "por_que": "punch-in: el anuncio (Impulso Plus)",
-          "habla": 0
-        },
-        {
-          "toma": "t03",
-          "in": 24.44,
-          "out": 27.26,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "donde podremos estar más cerca de ti",
-          "por_que": "plano medio: contexto",
-          "habla": 0
+          "por_que": "el anuncio: Impulso Plus, más cerca de ti"
         },
         {
           "toma": "t03",
           "in": 27.26,
-          "out": 33.34,
+          "out": 36.6,
           "plano": "medio",
           "camara": "empuje",
+          "empuje": 0.05,
           "transicion": "corte",
           "ajustar": false,
-          "texto": "y poder tener una mayor conexión y cuidado espiritual los unos con los otros.",
-          "por_que": "empuje: conexión y cuidado",
-          "empuje": 0.06,
-          "habla": 0
-        },
-        {
-          "toma": "t03",
-          "in": 33.34,
-          "out": 36.6,
-          "plano": "cerrado",
-          "camara": "fijo",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Así que próximamente estaremos enviando más información.",
-          "por_que": "punch-in: lo que viene",
-          "habla": 0
+          "por_que": "para qué y cierre; empuje lento"
         }
-      ],
-      "enfasis": [
-        "Impulso",
-        "Plus",
-        "cerca"
       ],
       "personas": [
         "Melissa"
@@ -341,14 +292,23 @@
           "JER"
         ]
       ],
+      "cierre": {
+        "objetos": [],
+        "dato": true
+      },
+      "notas_edicion": "Tres planos contiguos (sin saltos): el cambio a cerrado marca el anuncio. El movimiento lo pone el texto revelado; dos frases grandes: el nombre nuevo y para qué sirve.",
+      "subtitulos": true,
+      "gancho": null,
+      "enfasis": [],
+      "enfasis_grande": [
+        "Impulso Plus",
+        "cuidado espiritual"
+      ],
+      "por_que": "Comunicado interno a líderes: saludo → anuncio (Impulso Plus) → para qué (cuidado) → más información pronto.",
       "duracion": 31.3,
       "avisos": [
         "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
-      "cierre": {
-        "objetos": []
-      },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+      ]
     },
     {
       "id": "2026-12-01-mas-cerca-01-hace-cuanto",

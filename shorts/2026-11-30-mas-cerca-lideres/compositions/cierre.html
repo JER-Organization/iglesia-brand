@@ -26,7 +26,7 @@
     <div id="c-centro">
       <div id="c-logo"></div>
       <div id="c-lema">Mi casa,<br>mi <span class="res"><span class="caja"></span><span class="txt">familia</span></span></div>
-      
+      <div id="c-dato">Más cerca · JER Iglesia</div>
     </div>
   </div>
   <script>
@@ -43,7 +43,7 @@
       .to("#c-logo", { y: 0, duration: 0.6, ease: "power3.inOut" }, 1.05)
       .fromTo("#c-lema", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.3)
       .fromTo("#c-lema .caja", { scaleX: 0 }, { scaleX: 1, duration: 0.52, ease: "expo.out" }, 1.55);
-    
+    tl.fromTo("#c-dato", { opacity: 0, y: 10 }, { opacity: 0.85, y: 0, duration: 0.5, ease: "power2.out" }, 2.0);
     O.forEach((o) => {
       tl.fromTo(o.id, { y: 0.05 * H, opacity: 0, rotation: o.rot }, { y: 0, opacity: 1, rotation: o.rot, duration: 1.4, ease: "power3.out" }, 0.5);
     });

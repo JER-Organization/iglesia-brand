@@ -96,7 +96,7 @@ la pide. Cada recorte entra con 30 ms y sale con 80 ms de fundido de volumen.
 | **Tamaño de plano** | Ancho de la cara / ancho del cuadro: vertical medio 0,27 · cerrado 0,36; horizontal medio 0,10 · cerrado 0,13 (`PLANOS`) |
 | **Nadie cortado en el borde** | En el plano de una persona el zoom sube hasta dejar al vecino fuera; en el conjunto, todas con aire |
 | **Sin paneo en cámara fija** | En `--tipo tomas` el cuadro no se mueve dentro del segmento: el cambio de encuadre es el corte |
-| **Tope de zoom 1,8 (vertical) · 2,0 (horizontal)** | Más se ve blando, sobre todo con proxies de 720p |
+| **Tope de zoom según la fuente** | 1,8 (vertical) · 2,0 (horizontal), y además la fuente no se amplía más de 4× (9:16) o 2× (16:9) (`ESCALA_MAX`). Un proxy de 720p en 16:9 queda en zoom ≤ 1,33: el cerrado va al tope y el medio se abre en proporción (sigue habiendo contraste). El recorte lo anota: «zoom limitado … (pedir el original)» |
 | **Zona de subtítulos** | Borde inferior a 540 px del fondo en 9:16 (sobre los botones de las apps), ≈ 24 % del alto en 16:9 |
 
 ## Color y tiempo de render

@@ -4,9 +4,9 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 
 ## 2026-11-28-elecciones-unico-servicio — Domingo de elecciones: un solo servicio (27 s)
 
-**Gancho:** Domingo de elecciones: un solo servicio  
+**Gancho:** Este domingo, un solo servicio  
 **Por qué:** Anuncio a cámara de Melissa: invitación + dato (9:30, servicio único). Estilo de la referencia de la editora (kit conversacion).  
-**Portada:** Domingo de elecciones: un solo servicio
+**Portada:** Este domingo, un solo servicio
 
 1. `t28` 00:00:02.30 → 00:00:16.40 (14.1 s): «(sin voz)»
 2. `t28` 00:00:16.60 → 00:00:21.90 (5.3 s): «(sin voz)»
@@ -34,16 +34,13 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 
 ## 2026-11-30-mas-cerca-lideres — Comunicado a líderes y voluntarios (31 s)
 
-**Gancho:** —  
-**Por qué:** —  
+**Gancho:** None  
+**Por qué:** Comunicado interno a líderes: saludo → anuncio (Impulso Plus) → para qué (cuidado) → más información pronto.  
 **Portada:** —
 
-1. `t03` 00:00:05.30 → 00:00:12.85 (7.5 s): «Queridos líderes y voluntarios de Jerez, sabemos cuánto aman al Señor y durante largo tiempo sus acciones lo han demostrado.»
-2. `t03` 00:00:12.85 → 00:00:18.65 (5.8 s): «Con el objetivo de seguir construyendo el reino de Dios en la tierra,»
-3. `t03` 00:00:18.65 → 00:00:24.44 (5.8 s): «quiero contarles que pronto vamos a migrar a una plataforma llamada Impulso Plus,»
-4. `t03` 00:00:24.44 → 00:00:27.26 (2.8 s): «donde podremos estar más cerca de ti»
-5. `t03` 00:00:27.26 → 00:00:33.34 (6.1 s): «y poder tener una mayor conexión y cuidado espiritual los unos con los otros.»
-6. `t03` 00:00:33.34 → 00:00:36.60 (3.3 s): «Así que próximamente estaremos enviando más información.»
+1. `t03` 00:00:05.30 → 00:00:18.65 (13.3 s): «(sin voz)»
+2. `t03` 00:00:18.65 → 00:00:27.26 (8.6 s): «(sin voz)»
+3. `t03` 00:00:27.26 → 00:00:36.60 (9.3 s): «(sin voz)»
 
 - ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
