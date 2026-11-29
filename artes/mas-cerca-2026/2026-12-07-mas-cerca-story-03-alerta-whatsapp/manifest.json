@@ -46,7 +46,10 @@
       "qa": {
         "story": "OK"
       },
-      "drive": {}
+      "drive": {
+        "story": "https://drive.google.com/file/d/17FsBr3GjJKpxFhTN9R4x00A7koPtaodz/view",
+        "carpeta": "https://drive.google.com/drive/folders/13Jtppx6CtSHePNMouImD59psS8cX4bQH"
+      }
     }
   ],
   "vigente": 3,

@@ -30,7 +30,10 @@
       "qa": {
         "story": "OK"
       },
-      "drive": {}
+      "drive": {
+        "story": "https://drive.google.com/file/d/1OcIHHxGEKRWd3zaLmQw74j-Sete9p9NT/view",
+        "carpeta": "https://drive.google.com/drive/folders/1h3rAzRdzIavrwDl4m0U67We53mB8AMNz"
+      }
     }
   ],
   "vigente": 2,

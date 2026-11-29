@@ -5,6 +5,8 @@ git guarda el «qué» (meta.json con fichas, manifest.json, briefs, data.json, 
 (recortes, originales, texturas, PNG de artes) viven en Google Drive y se referencian por su ID.
 
     tools/drive.sh pendientes            # JSON: binarios locales sin ID de Drive (para subirlos con el conector)
+    tools/drive.sh sobrantes                     # versiones viejas que siguen en Drive → papelera
+    tools/drive.sh olvidar <fileId>              # quita el ID tras mandarlo a la papelera
     tools/drive.sh registrar <ruta-local> <fileId>   # anota el ID en el meta.json / manifest.json que corresponde
     tools/drive.sh pull [--dry]          # otra máquina: baja todo lo que falta por enlace público (curl)
     tools/drive.sh estado                # cuántos binarios hay, cuántos con ID, cuántos faltan en local
@@ -42,7 +44,17 @@ def cache() -> dict:
 
 
 def binarios():
-    """(ruta, json_path, setter-key) de cada binario conocido por un meta.json o manifest.json."""
+    """Cada binario conocido por un meta.json o manifest.json, con `vigente` (¿es la versión en uso?)."""
+    for b in _binarios():
+        if b["tipo"] == "video":
+            b["vigente"] = True
+        else:
+            data = json.loads(b["json"].read_text())
+            b["vigente"] = b["v"] == (data.get("vigente") or max((x["v"] for x in data.get("versiones", [])), default=b["v"]))
+        yield b
+
+
+def _binarios():
     for m in sorted(A.glob("*/*/meta.json")):
         meta = json.loads(m.read_text())
         tema, slug = m.parent.parent.name, m.parent.name
@@ -105,7 +117,7 @@ def cmd_pendientes() -> int:
     c = cache()
     out = []
     for b in binarios():
-        if b["id"] or not b["ruta"].exists():
+        if b["id"] or not b["ruta"].exists() or not b["vigente"]:   # a Drive va solo la versión vigente
             continue
         out.append({"ruta": str(b["ruta"]), "nombre": b["nombre"], "carpeta": b["carpeta"],
                     "carpeta_id": c["carpetas"].get(b["carpeta"]),
@@ -114,6 +126,31 @@ def cmd_pendientes() -> int:
     print(json.dumps(out, ensure_ascii=False, indent=1))
     print(f"# {len(out)} pendientes", file=sys.stderr)
     return 0
+
+
+def cmd_sobrantes() -> int:
+    """Versiones que ya no son la vigente pero siguen en Drive: van a la papelera (`olvidar` quita su ID)."""
+    out = [{"id": b["id"], "nombre": b["nombre"], "ruta": str(b["ruta"].relative_to(ROOT))}
+           for b in binarios() if b["id"] and not b["vigente"]]
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+    print(f"# {len(out)} sobrantes en Drive", file=sys.stderr)
+    return 0
+
+
+def cmd_olvidar(fid: str) -> int:
+    """Quita un ID de Drive de su meta.json/manifest.json (después de mandarlo a la papelera)."""
+    for b in binarios():
+        if b["id"] != fid:
+            continue
+        if b["tipo"] == "video":
+            b["json"].unlink(missing_ok=True)
+            return 0
+        data = json.loads(b["json"].read_text())
+        v = next(x for x in data["versiones"] if x["v"] == b["v"])
+        v.get("drive", {}).pop(b["clave"], None)
+        b["json"].write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+        return 0
+    sys.exit(f"[drive] {fid} no está registrado")
 
 
 def cmd_registrar(ruta: str, fid: str) -> int:
@@ -141,7 +178,7 @@ def cmd_pull(dry: bool) -> int:
     if privadas:
         print(f"[drive] {len(privadas)} fotos de personas son PRIVADAS (no tienen enlace público): bajar la carpeta "
               f"«JER/Fotos» desde Drive con la cuenta de EVA y copiarla a fotos/ (misma estructura), o con el conector.")
-    falta = [b for b in todos if b["id"] and not b["ruta"].exists() and not b.get("privado")]
+    falta = [b for b in todos if b["id"] and not b["ruta"].exists() and not b.get("privado")]  # Drive = solo vigentes
     sin_id = [b for b in binarios() if not b["id"] and not b["ruta"].exists()]
     print(f"[drive] {len(falta)} por bajar" + (f" · {len(sin_id)} sin ID en Drive (no se pueden bajar)" if sin_id else ""))
     for b in falta:
@@ -164,7 +201,10 @@ def cmd_estado() -> int:
     bs = list(binarios())
     con = sum(1 for b in bs if b["id"])
     loc = sum(1 for b in bs if b["ruta"].exists())
-    print(f"[drive] {len(bs)} binarios · {con} con ID en Drive · {loc} en esta máquina")
+    pend = sum(1 for b in bs if b["vigente"] and not b["id"] and b["ruta"].exists())
+    sob = sum(1 for b in bs if b["id"] and not b["vigente"])
+    print(f"[drive] {len(bs)} binarios · {con} con ID en Drive · {loc} en esta máquina · "
+          f"{pend} vigentes por subir · {sob} versiones viejas en Drive (sobrantes)")
     return 0
 
 
@@ -179,6 +219,10 @@ def main() -> int:
         return cmd_registrar(a[1], a[2])
     if a[0] == "pull":
         return cmd_pull("--dry" in a)
+    if a[0] == "sobrantes":
+        return cmd_sobrantes()
+    if a[0] == "olvidar" and len(a) == 2:
+        return cmd_olvidar(a[1])
     if a[0] == "estado":
         return cmd_estado()
     print(__doc__)

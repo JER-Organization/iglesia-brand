@@ -173,10 +173,10 @@ Los IDs de carpetas y de la hoja se guardan en `plan/drive.json` (no son secreto
 ```
 JER/Artes/                         ← privada (la hoja vive aparte, en JER/Plan)
 └── <campaña>/                     ← compartida «cualquiera con el enlace: lector» → todo lo de adentro es público
-    └── <id>/<id>_v<N>_<formato>.png   (una por versión publicada; ninguna se borra)
+    └── <id>/<id>_v<N>_<formato>.png   (solo la versión VIGENTE; las anteriores quedan en local y git)
 ```
 
-1. `$A pendientes <campaña>[/<id>]` (o `tools/drive.sh pendientes`, que incluye todas las versiones y los assets) → JSON con lo que falta subir: ruta, `sha256`, nombre y carpeta (con su ID
+1. `$A pendientes <campaña>[/<id>]` (o `tools/drive.sh pendientes`: solo versiones vigentes, también assets, sonidos y videos) → JSON con lo que falta subir: ruta, `sha256`, nombre y carpeta (con su ID
    si ya existe). `--todas` incluye versiones no vigentes.
 2. Carpeta que falta → `create_file` con `contentMimeType: application/vnd.google-apps.folder` y `parentId`
    de la carpeta de la campaña; después `$A carpeta "JER/Artes/<c>/<id>" <folderId>`. Una campaña nueva:
@@ -187,5 +187,7 @@ JER/Artes/                         ← privada (la hoja vive aparte, en JER/Plan
    archivo: el contenido no pasa por la conversación). Se pueden subir varios en paralelo.
 4. `$A registrar <campaña>/<id> <v> <formato> https://drive.google.com/file/d/<id>/view --carpeta <url carpeta>`
    → manifest (con la carpeta) + `url_arte` del plan.
-5. Verificar uno con `get_file_permissions`: tiene que aparecer `anyoneWithLink · reader`.
-6. Hoja: la escribe solo `/jer-publicar hoja <campaña>`.
+5. Al cambiar la vigente: `tools/drive.sh sobrantes` → `trash_file` de cada ID → `tools/drive.sh olvidar <id>`.
+   En Drive vive solo la última versión de cada cosa (decisión 2026-11-28).
+6. Verificar uno con `get_file_permissions`: tiene que aparecer `anyoneWithLink · reader`.
+7. Hoja: la escribe solo `/jer-publicar hoja <campaña>`.

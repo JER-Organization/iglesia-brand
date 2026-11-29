@@ -136,7 +136,8 @@ arte, Caption, Arte; lo interno va plegado). Esquema: `jer-plan/references/esque
    `JER/Artes/<campaña>`. Privadas, compartidas por persona según su rol: `JER/Plan` (hoja y guías),
    `JER/Fotos` (con `Entrada/`, donde fotografía sube lo crudo), `JER/Grabaciones` (originales de cámaras) y
    `JER/Videos` (MP4 de los shorts).
-   `tools/drive.sh estado` antes de commitear assets, fotos o artes nuevos.
+   En Drive va **solo la versión vigente** de cada cosa (las anteriores quedan en local y git):
+   `tools/drive.sh estado` antes de commitear; `sobrantes` → papelera → `olvidar` al cambiar una vigente.
 8. **Un solo recorte (BiRefNet) a la vez:** llega a ~9,6 GB de RAM; dos en paralelo matan la sesión.
 9. **Prohibido:** Papá Noel y su iconografía, versículos sueltos como pieza en redes (la escena `versiculo` de la pantalla es lectura en vivo y sí va), más de 2 familias tipográficas.
 10. **Pantalla = sala oscura** (BRAND §12): luminancia media ≤ 0,30, lectura ≥ 5u, Ballet ≥ 9u, ciclo lento

@@ -17,10 +17,7 @@
         "feed": "OK",
         "story": "OK"
       },
-      "drive": {
-        "feed": "https://drive.google.com/file/d/1PyduKlPDwiHGuPw3dq7KQfvWNfc8eNsx/view",
-        "story": "https://drive.google.com/file/d/1rmozaeGeC70F8ZbPBmNr4-gOLcPk8ilc/view"
-      }
+      "drive": {}
     },
     {
       "v": 2,

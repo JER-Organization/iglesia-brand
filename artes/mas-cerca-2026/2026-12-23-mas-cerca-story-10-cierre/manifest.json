@@ -55,7 +55,11 @@
         "feed": "OK",
         "story": "OK"
       },
-      "drive": {}
+      "drive": {
+        "feed": "https://drive.google.com/file/d/13_4r3jr9WRu0sYYoUdTc7zI_U0giccfe/view",
+        "carpeta": "https://drive.google.com/drive/folders/1gtRp1ZybEvauSO8G9-ID8A9ypk0ZUzXH",
+        "story": "https://drive.google.com/file/d/1ebcLuCQmqvRFydSE0e_p2LrpqR2Pn2t7/view"
+      }
     }
   ],
   "vigente": 3,
