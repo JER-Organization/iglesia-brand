@@ -59,8 +59,9 @@ pide lo que falta a la dueña; no genera audio, no monta ni renderiza.
    UN remate claro? ¿alguien queda mal? Un «no» = reescribir.
 6. **Sonido:** cada efecto con su id de la librería y el beat donde cae. Lo que no existe → pedirlo a `/jer-sonido`
    con el uso exacto («golpe de puerta cómico, 0,4 s»), no se inventa un id.
-7. **Plan:** en la fila, `estado=brief` (como `/jer-brief`: el guion es el brief del video) y en `notas` la ruta del guion.
-8. **Entregar** el guion y la hoja de rodaje lista para mandar al elenco (`rodaje <id>` la imprime sola, en texto
+7. **Tendencia:** si la idea vino de `/jer-tendencias`, marcarla `usada` con el id del guion (`tendencias/registro.jsonl`).
+8. **Plan:** en la fila, `estado=brief` (como `/jer-brief`: el guion es el brief del video) y en `notas` la ruta del guion.
+9. **Entregar** el guion y la hoja de rodaje lista para mandar al elenco (`rodaje <id>` la imprime sola, en texto
    plano para WhatsApp: plano, quién, línea, utilería).
 
 ## `guion.md`

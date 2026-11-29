@@ -48,7 +48,7 @@ Falta la etapa **antes de grabar**: ideas de contenido con humor y su guion plan
 Recomendación: **una skill nueva**, no inflar `/jer-brief` (que es de artes estáticos) ni `/jer-clips`
 (que dirige material ya grabado). Encaja en el patrón: es **dirección** de video que pide a las librerías.
 
-### P1 — `/jer-tendencias` (nueva): qué se está usando esta semana
+### P1 — `/jer-tendencias`: qué se está usando esta semana — ✅ hecho 2026-11-29 (primera corrida: `tendencias/2026-S49.md`)
 
 - Búsqueda web semanal (formatos, audios en tendencia en Reels/TikTok, fechas y temas del momento en Ecuador),
   filtrada por BRAND (sin Papá Noel, sin burla) y por lo que el elenco puede grabar.

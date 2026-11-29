@@ -9,7 +9,7 @@ Qué skill usar y para qué sirve cada carpeta: [`CLAUDE.md`](CLAUDE.md). Motor:
 |---|---|
 | **git** (este repo) | Marca, tokens, fuentes, plantillas, motor (`tools/`), plan, briefs, `data.json` de cada arte, `meta.json` de cada asset (con su ficha) y los **IDs de Drive** de cada binario |
 | **Google Drive** (carpeta `JER/`) | Los binarios: `Assets/`, `Sonidos/`, `Artes/<campaña>/<id>/`, `Fotos/` (privada), `Videos/`, `Grabaciones/`, y en `Plan/` la hoja «JER · Plan de contenido» y las guías |
-| **`.claude/skills/`** (este repo) | Las 15 skills `jer-*`: plan, brief, arte, asset, foto, serie, publicar, pantalla, directo, guion, clips, short, edicion, sonido, pinterest. Son skills de proyecto: Claude Code las carga solas cuando se trabaja en este repo |
+| **`.claude/skills/`** (este repo) | Las 16 skills `jer-*`: plan, brief, arte, asset, foto, serie, publicar, pantalla, directo, tendencias, guion, clips, short, edicion, sonido, pinterest. Son skills de proyecto: Claude Code las carga solas cuando se trabaja en este repo |
 
 ## Trabajar desde otra máquina
 

@@ -18,6 +18,7 @@ usar, cómo se pasan el trabajo y qué guarda cada carpeta. El detalle de cada u
 | Qué toca publicar, revisar un caption, el paquete/guía de la semana, aprobar, pedir cambios o marcar publicado, leer o actualizar la hoja | `/jer-publicar` (la **única** que toca la hoja) | `publicar/…`, columnas de publicación del plan, la hoja |
 | Las diapositivas, la pantalla, el proyector, fondos animados, loop de alabanza, exportar un video para la pantalla | `/jer-pantalla` | `cultos/<culto>/deck.json` |
 | Claquetas (lower thirds), gráficas del en vivo, «en breve comenzamos», ofrenda/fin de la transmisión, miniatura de YouTube del culto, nombres y cargos de quienes predican | `/jer-directo` | `directo/kits/<kit>/vN/` (PNG/MOV/WebM con alfa) + Drive «JER/Directo» |
+| Qué está de moda, trends o audios de la semana, qué fechas vienen para contenido | `/jer-tendencias` (sugiere; no crea filas) | `tendencias/<AAAA>-S<WW>.md`, `registro.jsonl`, `calendario.md` |
 | Ideas o guion de un video que se graba a propósito: humor, sketch, POV, «algo gracioso», adaptar una tendencia, qué graba el elenco esta semana | `/jer-guion` (antes de grabar) | `shorts/guiones/<id>/guion.md` + hoja de rodaje |
 | Shorts, reels, clips de la prédica, «qué se puede publicar del culto», video horizontal (comunicados, YouTube/Facebook), video rápido con tomas del celular | `/jer-clips` (dirige: elige, ordena, decide estilo) → `/jer-short` (monta y renderiza, 9:16 o 16:9) | `shorts/fuentes/<slug>/cortes.json` → `shorts/<id>/renders/<id>.mp4` + `.srt` |
 | «Así quiero que se vea» (un video de referencia), cambiar la forma de editar, un kit, look, estilo de subtítulos o componente nuevo | `/jer-edicion` | `shorts/_kit/` (kits, `CATALOG.md`, `referencias/`) + motor |
@@ -39,8 +40,8 @@ sola en la campaña que corresponda. Video para la pantalla del culto: `/jer-pan
      └──── hoja central (el equipo marca) ◄─────────┼──── sincronizar ────────┘
                                                     └── canal «pantalla» ──► /jer-pantalla (desde_arte) ──► domingo
 
- /jer-guion ──guion.md──► el elenco graba ─┐
- grabación / tomas ◄────────────────────────┘
+ /jer-tendencias ──idea elegida──► /jer-guion ──guion.md──► el elenco graba ─┐
+ grabación / tomas ◄───────────────────────────────────────────────────────────┘
  grabación / tomas ──► /jer-clips ──cortes.json──► /jer-short ──MP4──► /jer-publicar (pieza=short|video)
                           ▲  (fila del plan: id = id de la pieza)   portada: /jer-foto (fotograma) → /jer-arte
       /jer-edicion ───────┘  paleta (kits, looks, subtítulos, componentes) + oficio; aprende de referencias
@@ -119,6 +120,7 @@ arte, Caption, Arte; lo interno va plegado). Esquema: `jer-plan/references/esque
 | `cultos/` | `<AAAA-MM-DD-slug>/deck.json` (lo único por culto) → `build/ revision/ videos/` (generados) | `/jer-pantalla` | `deck.json` en git · generados en `.gitignore` |
 | `shorts/` | `guiones/<id>/guion.md` (`/jer-guion`) · `fuentes/<slug>/`: análisis de una grabación (LEEME, transcripción, `cortes.json` con consentimiento por persona; los originales **no** se copian) · `<id>/`: proyecto HyperFrames de la pieza → `renders/<id>.mp4`, `portada/` · `_kit/`: paleta de edición (`kits.json`, `CATALOG.md`, `referencias/<slug>/` con ficha y medidas) | `/jer-guion` (`guiones/`), `/jer-clips`, `/jer-short`, `/jer-edicion` (`_kit/`) | texto y proyecto en git · fotogramas, hojas y MP4 no (se regeneran) |
 | `sonidos/` | Librería de sonidos (camas, ambientes en loop, efectos, firma) con versiones y ficha; `CATALOG.md`, `escuchar.html` | `/jer-sonido` | meta en git · audio en Drive «JER/Sonidos» |
+| `tendencias/` | Radar semanal: `<AAAA>-S<WW>.md` (ideas con fuente y caducidad), `registro.jsonl` (sugerida/usada/descartada), `calendario.md` (fechas de Ecuador y de JER) | `/jer-tendencias` | git |
 | `refs/` | Referencias de Pinterest traducidas (material de terceros: no se redistribuye) | `/jer-pinterest` | texto en git · imágenes no |
 | `tools/` | Motores: `render`, `arte`, `asset`, `cutout`, `foto`, `publicar`, `pantalla`, `directo`, `video` (también `referencia`: mide un video de referencia), `sonido`, `drive`, `gen_image` | — | git |
 | `docs/` | `motor.md` (render, contrato de plantilla, QA, Drive) · `aprendizajes.md` | — | git |
