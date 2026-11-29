@@ -55,6 +55,9 @@ Si la paleta no tiene lo que la pieza pide, no se inventa en el `cortes.json`: s
    - `--vocab` con nombres propios (predicador, serie, lugares, libros de la Biblia que se citan). Un culto de 2 h ≈
      10 min en la GPU. Se puede repetir: no rehace lo analizado.
 2. **Leer, en este orden** (el «antes de soñar» del director):
+   0. si la pieza tiene guion (`shorts/guiones/<id>/guion.md`, de `/jer-guion`): es el storyboard. Se siguen sus beats,
+      su gancho y su intención de edición (remate, punch-in, efectos); se elige la mejor toma de cada plano. Si una
+      toma improvisada es más graciosa o más clara, gana la toma y se anota en `por_que`;
    1. la fila del plan si existe (`plan/<campaña>.csv`: `id`, `tematica`, `formatos`, `fuente`, `notas`): el plan
       dice qué pieza y para qué; las filas de video de la semana se cubren primero;
    2. `jer-edicion/references/oficio.md` (las secciones del tipo de pieza) y `shorts/_kit/CATALOG.md`;

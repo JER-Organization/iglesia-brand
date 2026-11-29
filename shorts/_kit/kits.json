@@ -67,5 +67,21 @@
       "cama": "musica/esperanza-piano",
       "firma": "firma/jer"
     }
+  },
+  "comedia": {
+    "descripcion": "Humor guionado (/jer-guion): sketches, POV, «cosas que pasan en la iglesia». Cortes secos, punch-in fuerte a la reacción, sin efecto en cada corte (los efectos van anclados al remate, en cortes.json), cama alegre que se va en el remate.",
+    "transicion": {
+      "tipo": "corte",
+      "dur": 0
+    },
+    "punch": 1.18,
+    "deriva": 0.0,
+    "cierre": 2.0,
+    "sfx": false,
+    "cta": "Síguenos · JER Iglesia",
+    "audio": {
+      "cama": "musica/alegre-divertido",
+      "firma": "firma/jer"
+    }
   }
 }

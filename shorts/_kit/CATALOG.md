@@ -20,6 +20,7 @@ primera decisión de estilo; lo demás se ajusta encima solo si la pieza lo pide
 | `navidad` | Campaña de Navidad (sale solo si la campaña lo es) | fundido 0,45 s con destello cálido | deriva 4 % | `jer` | `jer` | `navidad-calida` + destello | campaña 2026 |
 | `calma` | Oración, momentos íntimos, alabanza | fundido 0,6 s, sin punch-in | deriva 2,5 % | `jer` | `jer` | `intimo-guitarra`, sin sfx | base |
 | `conversacion` | Alguien hablando a cámara en interiores: anuncios, invitaciones, devocionales, testimonios | corte seco sin punch-in (o toma continua) | ninguno | `mate` | `revelado` | `esperanza-piano`, sin sfx | [editora, nov. 2026](referencias/2026-11-elecciones-editora/ficha.md) |
+| `comedia` | Humor guionado (`/jer-guion`): sketch, POV, «cosas que pasan en la iglesia», expectativa vs. realidad | corte seco; punch-in 1,18 a la reacción (`cerrado fijo`) | ninguno | `jer` | `jer` (o `revelado` para el pensamiento del personaje) | `alegre-divertido`; sin efecto de transición — los efectos van anclados al remate (`sonidos`, uno por beat) | oficio §11, 2026-11-29 (sin referencia medida todavía) |
 
 ## Looks (acabado de color)
 

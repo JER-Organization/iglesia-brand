@@ -192,3 +192,21 @@ personas, 15 s → `conjunto` → `cerrado` de 1 → `conjunto` → `medio` de 0
 - «Música a −20 dB bajo la voz»: sin fuente; lo medido es 10–15 dB.
 - Zonas seguras «oficiales» en px: salen de guías de anuncios y discrepan hasta 300 px.
 - Estadísticas de «clips que rinden» de vendedores (Opus): sin metodología; orientan, no mandan.
+
+## §11 Humor (piezas guionadas)
+
+El criterio de escritura vive en `jer-guion/references/humor.md`; aquí, lo que toca a la edición. [oficio: práctica
+habitual de edición de comedia; validar con la primera pieza de JER y medirla con `aprender`]
+
+- **El remate decide el corte.** Pausa de 0,4–0,8 s antes del remate (no se recorta aunque «sobre»); después, corte en
+  seco en ≤ 0,5 s **o** la reacción sostenida ~1 s. Nunca un fundido después de un chiste.
+- **Reacción > acción**: el plano de quien escucha es tan importante como el de quien habla. Punch-in (`cerrado fijo`)
+  a la cara que reacciona.
+- **Efectos de sonido**: uno por beat como máximo, anclado a la palabra (`sonidos: [{seg, en, id}]`), nunca encima de
+  una línea que hay que entender. La cama baja o se va en el remate: el silencio es parte del chiste.
+- **Sin risas grabadas** salvo ironía explícita.
+- **Cortar 2–4 cuadros antes** de lo que parece «correcto» en los cambios de plano dentro de un beat: el humor vive
+  del ritmo apretado (no en el remate: ahí va la pausa).
+- El guion es el storyboard, pero **si una toma improvisada es más graciosa, gana la toma** (anotarlo en `por_que`).
+- Kit: `comedia`. Recursos que el humor pide y el motor todavía no tiene: congelar imagen con texto, rampa de
+  velocidad, zoom dramático rápido → `componente`.
