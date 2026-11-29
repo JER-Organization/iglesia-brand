@@ -5,19 +5,29 @@
         Analiza la fuente SIN copiar el original: transcripción con tiempos por palabra (Whisper large-v3
         local), 1 fotograma por segundo, hojas de contacto con su tiempo, silencios, cortes de escena,
         rostros, nitidez, movimiento y volumen por segundo → shorts/fuentes/<slug>/
+    tools/video.sh rotar <slug> t33,t34 90
+        Tomas grabadas con la cámara girada sin metadato (se ven acostadas): 90 = girar antihorario. Después,
+        `ingerir` otra vez rehace solo esas, ya derechas; armar y portada las enderezan solas
     tools/video.sh cortes <slug>
         Valida shorts/fuentes/<slug>/cortes.json (lo escribe /jer-clips): ajusta cada entrada y salida a
         la palabra (no corta una sílaba ni deja aire), completa el texto, mide y arma la lámina cortes.jpg
     tools/video.sh armar <slug> <short> [--formato 9x16|4x5|1x1|16x9] [--kit estandar|navidad|…] [--musica <id>]
+                         [--sin-subtitulos]
         Proyecto HyperFrames editable en shorts/<short>/ (recortes con encuadre, transiciones del kit,
-        subtítulos palabra por palabra, gancho, insertos, cierre con logo). El sonido sale de la librería
-        sonidos/ (/jer-sonido): cama, efecto de transición y firma del kit, o los que pida cortes.json
+        subtítulos palabra por palabra —opcionales: `"subtitulos": false`—, gancho, rótulos, insertos, cierre
+        con logo) + subtitulos.srt siempre. El sonido sale de la librería sonidos/ (/jer-sonido): cama, efecto
+        de transición y firma del kit, o los que pida cortes.json. `"tipo": "video"` = pieza horizontal y
+        larga (16:9 por defecto, hasta 15 min, sin gancho obligatorio)
     tools/video.sh render <short> [--borrador]
-        Render HyperFrames → acabado fijo de JER (grano leve + color) y sonido a −14 LUFS → renders/<short>.mp4
+        Render HyperFrames → acabado JER (look del short o del kit + grano) y sonido a −14 LUFS → renders/<short>.mp4
+        (+ renders/<short>.srt, para subir aparte a YouTube o Facebook)
     tools/video.sh revisar <short>
         Lámina de revisión (un cuadro cada 1,5 s) + QA: duración, volumen, picos, subtítulos en zona segura
     tools/video.sh portada <short>
         Mejores fotogramas (nítidos, con rostro) cerca de portada.t → shorts/<short>/portada/ para /jer-arte
+    tools/video.sh referencia <archivo> --slug <slug> [--contra <mp4>] [--texto]
+        Mide un video de REFERENCIA (lo editó alguien bien): cortes y ritmo, color (signalstats), audio (LUFS,
+        pico), gráficos que entran y salen por zona, hojas a 4 fps → shorts/_kit/referencias/<slug>/ (/jer-edicion)
 
 Los originales (horas de culto) no se copian ni van a git: fuente.json guarda su ruta y su huella.
 """
@@ -57,8 +67,58 @@ LOOK = ("eq=contrast=1.04:saturation=1.06:gamma=0.98,"
         "colorbalance=rm=0.015:bm=-0.015,"
         "noise=c0s=7:c0f=t+u:allf=t,"
         "format=yuv420p")
+# Look MATE: el de la editora de JER (referencia «Servicio Dominical – ELECCIONES», 2026-11): exposición −⅓ de paso,
+# altas comprimidas (el blanco de la pared no pasa de ~0,80), negros apenas levantados, saturación −16 % y un tono
+# rosado-beige en medios y altas (en vez del crema amarillento). Calibrado contra ese video con signalstats
+# (Y media 124 vs 125, saturación 12,5 vs 12,1). Para hablar a cámara en interiores: anuncios, testimonios, devocionales.
+# Se aplica SOLO a las tomas (en la pasada del recorte): subtítulos, ventanas y cierre quedan con su blanco puro,
+# como en la referencia. Al final solo va el grano.
+LOOK_MATE = ("eq=contrast=0.86:brightness=-0.035:saturation=0.84:gamma=0.97,"
+             "curves=all='0/0.02 0.25/0.24 0.75/0.67 1/0.80',"
+             "colorbalance=rs=0.02:gs=-0.01:bs=0.015:rm=0.04:gm=-0.03:bm=0.01:rh=0.03:gh=-0.025:bh=0.01")
+# Por look: `tomas` = grado en el recorte (solo el video de cámara) · `final` = filtro sobre el render entero.
+LOOKS = {"jer": {"tomas": "", "final": LOOK},
+         "mate": {"tomas": LOOK_MATE, "final": "noise=c0s=6:c0f=t+u:allf=t,format=yuv420p"}}
 LUFS = -14.0
-DUR_MAX = {"reel": 90, "short": 60, "story": 60}
+# Color de ORIGEN por perfil de cámara (se aplica una vez, en la pasada del recorte, antes de escalar). Las Sony de
+# JER graban HLG (BT.2020 + ARIB STD-B67): es un perfil HDR plano; usado tal cual se ve gris y obliga a HyperFrames a
+# un render HDR de 10 bits (lento). Se lleva a Rec.709 (lo que esperan Instagram, WhatsApp y YouTube) y se neutraliza
+# el tono cálido de la sala; el contraste y la saturación finales los pone LOOK. `ingerir` guarda el perfil en
+# fuente.json (`color`); una toma sin entrada aquí (ya Rec.709, celular) pasa sin tocar.
+COLOR = {
+    "arib-std-b67": ("zscale=tin=arib-std-b67:min=bt2020nc:pin=bt2020:rin=tv:t=bt709:m=bt709:p=bt709:r=tv,"
+                     "format=yuv420p,colortemperature=temperature=7200:mix=0.5,eq=contrast=1.02:saturation=1.04:gamma=0.98"),
+    "smpte2084": ("zscale=tin=smpte2084:min=bt2020nc:pin=bt2020:rin=tv:t=linear:npl=100,format=gbrpf32le,"
+                  "zscale=p=bt709,tonemap=mobius:param=0.3:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p"),
+}
+TAGS_709 = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
+
+
+def perfil_color(p: Path) -> str | None:
+    """Transferencia del video (arib-std-b67 = HLG, smpte2084 = PQ, None = SDR)."""
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=color_transfer",
+                        "-of", "default=nw=1:nk=1", str(p)], capture_output=True, text=True).stdout.strip()
+    return r if r in COLOR else None
+
+
+def color_vf(toma: dict) -> str:
+    """Filtro de color de origen de la toma ('' si ya es Rec.709), para poner después del crop."""
+    if "color" not in toma:
+        toma["color"] = perfil_color(Path(toma["archivo"]))
+    return COLOR[toma["color"]] + "," if toma.get("color") in COLOR else ""
+DUR_MAX = {"reel": 90, "short": 60, "story": 60, "video": 900}
+# Formato propio de cada tipo: una pieza `video` nace horizontal; el resto, vertical. Otro formato → proyecto hermano.
+FORMATO_TIPO = {"video": "16x9"}
+
+
+def formato_nativo(sh: dict) -> str:
+    return sh.get("formato") or FORMATO_TIPO.get(sh.get("tipo", "reel"), "9x16")
+
+
+def con_subtitulos(sh: dict, forzar_sin: bool = False) -> bool:
+    """Subtítulos quemados en el video: sí por defecto (en Reels casi todos ven sin sonido). `"subtitulos": false`
+    en el short (o --sin-subtitulos) los apaga: tomas sin voz, una pieza con rótulos, o un video que lleva el .srt."""
+    return not forzar_sin and sh.get("subtitulos", True) is not False
 
 
 def log(m: str) -> None:
@@ -99,6 +159,24 @@ def huella(p: Path) -> str:
 def hms(t: float) -> str:
     t = max(0.0, t)
     return f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
+
+
+# Cámara girada sin metadato de rotación (una toma pensada en vertical que el archivo guarda acostada):
+# `"rotar"` en la toma de fuente.json (lo pone `tools/video.sh rotar`). 90 = antihorario, -90 = horario.
+ROT_VF = {90: "transpose=2", -90: "transpose=1", 180: "hflip,vflip"}
+
+
+def rot_vf(toma: dict) -> str:
+    """Filtro de ffmpeg que endereza la toma ('' si no hace falta), para anteponer a cualquier -vf."""
+    r = ROT_VF.get(int(toma.get("rotar") or 0), "")
+    return r + "," if r else ""
+
+
+def enderezar(toma: dict) -> dict:
+    """La toma con el ancho y el alto ya girados (lo que ven el encuadre y el recorte)."""
+    if int(toma.get("rotar") or 0) in (90, -90):
+        return {**toma, "ancho": toma["alto"], "alto": toma["ancho"]}
+    return toma
 
 
 def fuente_dir(slug: str) -> Path:
@@ -281,7 +359,9 @@ def ingerir(entradas: list[str], slug: str, tipo: str, vocab: str | None, modelo
         hu = huella(f)
         hecho = any(t["huella"] == hu and t["id"] == tid for t in previo.get("tomas", [])) and \
             (td / "analisis.json").exists() and not forzar
-        toma = {"id": tid, "archivo": str(f), "nombre": f.name, "huella": hu, **meta}
+        rot = next((t.get("rotar") for t in previo.get("tomas", []) if t["id"] == tid and t["huella"] == hu), None)
+        toma = {"id": tid, "archivo": str(f), "nombre": f.name, "huella": hu, **meta, "color": perfil_color(f),
+                **({"rotar": rot} if rot else {})}
         tomas.append(toma)
         if hecho:
             log(f"{tid} {f.name}: ya analizada (--forzar para repetir)")
@@ -294,7 +374,7 @@ def ingerir(entradas: list[str], slug: str, tipo: str, vocab: str | None, modelo
         if fr.exists():
             shutil.rmtree(fr)
         fr.mkdir()
-        run(["ffmpeg", "-v", "error", "-y", "-i", str(f), "-map", "0:v:0", "-vf", "fps=1,scale=480:-2",
+        run(["ffmpeg", "-v", "error", "-y", "-i", str(f), "-map", "0:v:0", "-vf", rot_vf(toma) + "fps=1,scale=480:-2",
              "-q:v", "4", "-start_number", "0", str(fr / "%05d.jpg")])
         frames = sorted(fr.glob("*.jpg"))
         tr = {"modelo": None, "dispositivo": None, "segmentos": []}
@@ -320,12 +400,33 @@ def ingerir(entradas: list[str], slug: str, tipo: str, vocab: str | None, modelo
         (td / "transcripcion.md").write_text(transcripcion_md(tr, f"{slug} · {tid} ({f.name})"))
         (td / "analisis.json").write_text(json.dumps(
             {"silencios": sil, "escenas": escenas, "por_segundo": por_seg}, ensure_ascii=False))
+        if tipo == "tomas":                       # cámara fija con gente hablando: quién está y quién habla
+            personas(d, enderezar(toma))
         hojas(frames, d / "hojas", tid)
         shutil.rmtree(tmp, ignore_errors=True)
     fuente = {"slug": slug, "tipo": tipo, "analizado": dt.datetime.now().isoformat(timespec="seconds"),
               "tomas": tomas}
     (d / "fuente.json").write_text(json.dumps(fuente, ensure_ascii=False, indent=2) + "\n")
     resumen(d, fuente)
+
+
+def rotar(slug: str, ids: list[str], grados: int) -> None:
+    """Marca tomas grabadas con la cámara girada. Borra su análisis: `ingerir` las vuelve a mirar ya derechas."""
+    d = fuente_dir(slug)
+    f = d / "fuente.json"
+    fuente = json.loads(f.read_text())
+    for t in fuente["tomas"]:
+        if t["id"] in ids:
+            if grados:
+                t["rotar"] = grados
+            else:
+                t.pop("rotar", None)
+            (d / "tomas" / t["id"] / "analisis.json").unlink(missing_ok=True)
+            for h in (d / "hojas").glob(f"{t['id']}_*.jpg"):
+                h.unlink()
+            log(f"{t['id']} {t['nombre']}: rotar {grados}°")
+    f.write_text(json.dumps(fuente, ensure_ascii=False, indent=2) + "\n")
+    log(f"ahora: tools/video.sh ingerir <la misma carpeta> --slug {slug} --tipo {fuente['tipo']} (rehace solo esas)")
 
 
 def resumen(d: Path, fuente: dict) -> None:
@@ -481,12 +582,21 @@ def cortes(slug: str) -> None:
                 sys.exit(f"[video] {sh['id']}: la toma «{tid}» no existe en la fuente")
             av += [f"{tid} {hms(seg['in'])[:8]}: {a}" for a in ajustar(seg, palabras_toma(d, tid), tomas[tid]["duracion"],
                                                                      Path(tomas[tid]["archivo"]))]
+            if fuente.get("tipo") == "tomas" and seg.get("texto"):
+                # ¿La voz es de alguien en cuadro? Si nadie mueve los labios, es voz fuera de cámara (indicaciones,
+                # risas, la persona que dirige): ese tramo no abre un video ni va como plano de quien habla.
+                per = personas(d, enderezar(tomas[tid]))
+                pt = puntajes(per, seg["in"], seg["out"])
+                if pt and max(pt) < 1.5:
+                    av.append(f"{tid} {hms(seg['in'])[:8]}: nadie en cuadro mueve los labios (¿voz fuera de cámara?)")
+                q = hablante(per, seg["in"], seg["out"])
+                seg["habla"] = q if q is not None else "?"
             dur += seg["out"] - seg["in"]
         sh["duracion"] = round(dur, 1)
         tope = DUR_MAX.get(sh.get("tipo", "reel"), 90)
         if dur > tope:
             av.append(f"dura {dur:.0f} s (> {tope} s para {sh.get('tipo', 'reel')})")
-        if not sh.get("gancho"):
+        if not sh.get("gancho") and sh.get("tipo") != "video":
             av.append("sin gancho (la frase de los primeros 2 s)")
         con = sh.get("consentimiento") or {}
         if not isinstance(con, dict):
@@ -606,7 +716,176 @@ def encuadre_x(d: Path, seg: dict, ratio_dst: float, ratio_src: float) -> float:
     return round(statistics.median(xs), 3) if len(xs) >= 2 else 0.5
 
 
-def seguir(src: Path, a: float, b: float, ratio_crop: float, fps: int = 5) -> list[tuple[float, float]]:
+def cara_media_y(d: Path, seg: dict) -> float | None:
+    """Altura media de la cara (0–1 del original) en el segmento, del análisis de la toma."""
+    an = json.loads((d / "tomas" / seg.get("toma", "t01") / "analisis.json").read_text())["por_segundo"]
+    ys = [s["rostros"][0][1] for s in an[int(seg["in"]):int(seg["out"]) + 1] if s["rostros"]]
+    return round(statistics.median(ys), 3) if len(ys) >= 2 else None
+
+
+def personas(d: Path, toma: dict) -> dict:
+    """Quién está en cuadro y quién habla, para tomas de cámara fija (tomas de campaña, entrevistas).
+
+    Personas: caras (Haar) cada 1 s agrupadas por posición → x, y (centro de la cara) y ancho, en 0–1 del original.
+    Habla: por persona, la apertura de los labios (MediaPipe FaceMesh sobre un recorte de su cara, 10 fps) y cuánto
+    cambia cada medio segundo. Quien habla mueve los labios al ritmo de las sílabas; quien escucha sonríe o asiente
+    con la boca quieta. Se guarda en tomas/<t>/personas.json (cálculo único por toma)."""
+    out = d / "tomas" / toma["id"] / "personas.json"
+    if out.exists() and (prev := json.loads(out.read_text())).get("huella") == toma["huella"]:
+        if "voz" not in prev:
+            prev["voz"] = voz_por_paso(Path(toma["archivo"]), prev.get("habla_paso", 0.5))
+            out.write_text(json.dumps(prev, ensure_ascii=False))
+        return prev
+    import cv2
+    import numpy as np
+    import mediapipe as mp
+    src, fps = Path(toma["archivo"]), 10
+    sw, sh = toma["ancho"], toma["alto"]
+    esc = min(1.0, 1280 / max(sw, sh))
+    w, h = int(sw * esc) // 2 * 2, int(sh * esc) // 2 * 2
+    log(f"{toma['id']}: personas y quién habla (una vez por toma)…")
+    proc = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(src), "-vf", f"{rot_vf(toma)}fps={fps},scale={w}:{h}",
+                             "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    frames = []
+    while (buf := proc.stdout.read(w * h * 3)) and len(buf) == w * h * 3:
+        frames.append(np.frombuffer(buf, np.uint8).reshape(h, w, 3))
+    proc.wait()
+    det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    caras = []
+    for f in frames[::fps]:
+        g = cv2.cvtColor(f, cv2.COLOR_RGB2GRAY)
+        caras += [(x + cw / 2, y + ch / 2, cw) for x, y, cw, ch in
+                  det.detectMultiScale(g, 1.1, 5, minSize=(max(14, w // 40),) * 2)]
+    caras.sort()
+    grupos: list[list] = []
+    for c in caras:
+        if grupos and abs(c[0] - statistics.median(g[0] for g in grupos[-1])) < c[2] * 0.8:
+            grupos[-1].append(c)
+        else:
+            grupos.append([c])
+    n_seg = max(1, len(frames) // fps)
+    gente = [(statistics.median(g[0] for g in G), statistics.median(g[1] for g in G), statistics.median(g[2] for g in G))
+             for G in grupos if len(G) >= max(2, 0.25 * n_seg)]
+    fm = mp.solutions.face_mesh.FaceMesh(static_image_mode=True, max_num_faces=1, min_detection_confidence=0.3)
+    series, lista = [], []
+    for cx, cy, fw in gente:
+        r = fw * 1.6
+        x0, y0, x1, y1 = int(max(0, cx - r)), int(max(0, cy - r)), int(min(w, cx + r)), int(min(h, cy + r))
+        ap = np.full(len(frames), np.nan)
+        for i, f in enumerate(frames):
+            res = fm.process(cv2.resize(np.ascontiguousarray(f[y0:y1, x0:x1]), (384, 384)))
+            if res.multi_face_landmarks:
+                q = res.multi_face_landmarks[0].landmark
+                ap[i] = abs(q[13].y - q[14].y) / max(1e-4, abs(q[10].y - q[152].y))
+        ok = ~np.isnan(ap)
+        if ok.sum() < 0.2 * len(frames):          # no es una cara (lámpara, cuadro) o casi nunca de frente
+            continue
+        dd = np.abs(np.diff(np.where(ok, ap, np.nanmedian(ap)), prepend=np.nanmedian(ap)))
+        series.append([round(float(dd[k:k + fps // 2].mean()) * 100, 2) for k in range(0, len(dd), fps // 2)])
+        lista.append({"x": round(cx / w, 3), "y": round(cy / h, 3), "ancho": round(fw / w, 3)})
+    if len(lista) > 1:                            # falsos rostros (manos, tela): fuera de la línea de caras
+        ym = statistics.median(q["y"] for q in lista)
+        keep = [k for k, q in enumerate(lista) if abs(q["y"] - ym) <= 1.0 * q["ancho"] * w / h]
+        lista, series = [lista[k] for k in keep], [series[k] for k in keep]
+    res = {"huella": toma["huella"], "personas": lista, "habla_paso": 0.5,
+           "habla": [list(v) for v in zip(*series)] if series else [], "voz": voz_por_paso(src, 0.5)}
+    out.write_text(json.dumps(res, ensure_ascii=False))
+    return res
+
+
+def voz_por_paso(src: Path, paso: float) -> list[float]:
+    """Volumen (dB) de la toma cada `paso` segundos: separa los momentos con voz de los silencios."""
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(src), "-vn", "-ac", "1", "-ar", "8000", "-f", "s16le", "-"],
+                         capture_output=True).stdout
+    x = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+    k = int(8000 * paso)
+    n = len(x) // k
+    return [round(float(20 * np.log10(np.sqrt((x[i * k:(i + 1) * k] ** 2).mean()) + 1e-9)), 1) for i in range(n)]
+
+
+def puntajes(per: dict, a: float, b: float) -> list[float]:
+    """Cuánto mueve los labios cada persona en [a, b] frente a lo que los mueve cuando NO hay voz en la toma (sonreír,
+    tocarse la cara, asentir). ~1 = como cuando calla; ≥ 1,5 = está hablando. Si la toma no tiene silencios, la
+    referencia es su cuartil bajo."""
+    hb, paso = per.get("habla") or [], per.get("habla_paso", 0.5)
+    n = len(per.get("personas") or [])
+    filas = hb[int(a / paso):max(int(a / paso) + 1, int(b / paso))]
+    if not filas or not n:
+        return []
+    voz = per.get("voz") or []
+    tope = max(voz) if voz else 0
+    quietas = [r for k, r in enumerate(hb) if k < len(voz) and voz[k] < tope - 22]
+    base = []
+    for i in range(n):
+        ref = [r[i] for r in quietas] if len(quietas) >= 4 else sorted(r[i] for r in hb)[:max(1, len(hb) // 4)]
+        base.append(max(0.08, statistics.median(ref)))
+    return [sum(f[i] for f in filas) / len(filas) / base[i] for i in range(n)]
+
+
+def hablante(per: dict, a: float, b: float) -> int | None:
+    """Índice de la persona que habla en [a, b] (con margen sobre la segunda), o None si no se sabe."""
+    pt = puntajes(per, a, b)
+    if len(pt) < 2:
+        return 0 if pt else None
+    orden = sorted(range(len(pt)), key=lambda i: -pt[i])
+    return orden[0] if pt[orden[0]] > 1.3 * pt[orden[1]] and pt[orden[0]] >= 1.5 else None
+
+
+# Tamaño de plano = ancho de la cara / ancho del cuadro final. «medio» (pecho arriba) y «cerrado» (hombros arriba).
+PLANOS = {"vertical": {"medio": 0.27, "cerrado": 0.36}, "horizontal": {"medio": 0.10, "cerrado": 0.13}}
+ZOOM_MAX = 1.8                     # sobre un proxy de 720p, más que esto se ve blando (pedir los originales)
+ZOOM_MAX_H = 2.0                   # en 16:9 el plano abierto de sala obliga a cerrar más (con originales 4K, nítido)
+
+
+def encuadre_plano(d: Path, seg: dict, toma: dict, W: int, H: int) -> tuple[float, float, float | None, str]:
+    """(cx, zoom, fy, explicación) del recorte para un `plano` del storyboard, con reglas de encuadre:
+    - individual/medio/cerrado: la persona (la que habla, o `quien`) centrada, cara en el tercio superior, tamaño
+      de plano por PLANOS y, si hay alguien al lado, zoom suficiente para no dejarle media cara en el borde.
+    - conjunto: todas las personas (o las dos más cercanas a quien habla, si no caben) con aire a los lados.
+    Cámara fija dentro del segmento: no hay paneo."""
+    per = personas(d, toma)
+    gente = per.get("personas") or []
+    plano = seg.get("plano", "medio")
+    if not gente:
+        return 0.5, float(seg.get("zoom", 1.0)), None, "sin rostro: centro"
+    sw, sh = toma["ancho"], toma["alto"]
+    cw1 = min(1.0, (W / H) * sh / sw)              # ancho del cuadro final a zoom 1, en fracción del original
+    orient = "vertical" if H > W else "horizontal"
+    quien = seg.get("quien", "hablante")
+    if quien == "hablante":
+        i = hablante(per, seg["in"], seg["out"])
+        if i is None and len(gente) > 1:
+            plano = "conjunto"                      # no se sabe quién habla: plano de todos, nunca a la persona equivocada
+        i = i if i is not None else max(range(len(gente)), key=lambda k: gente[k]["ancho"])
+    else:
+        i = int(quien)
+    yo = gente[i]
+    if plano == "conjunto" and len(gente) == 1:     # una sola persona: «conjunto» = plano medio abierto
+        zoom = max(1.0, min(ZOOM_MAX, PLANOS[orient]["medio"] * 0.8 * cw1 / yo["ancho"]))
+        return yo["x"], round(zoom, 2), yo["y"], "medio abierto"
+    if plano == "conjunto":
+        sel = gente
+        span = lambda g: (max(p["x"] + p["ancho"] for p in g) - min(p["x"] - p["ancho"] for p in g))
+        if span(sel) > cw1 and len(gente) > 2:
+            vec = sorted(gente, key=lambda p: abs(p["x"] - yo["x"]))[:2]
+            sel = vec
+        cx = (max(p["x"] + p["ancho"] for p in sel) + min(p["x"] - p["ancho"] for p in sel)) / 2
+        zoom = max(1.0, min(ZOOM_MAX, cw1 / max(span(sel) * 1.15, 1e-3)))
+        fy = statistics.median(p["y"] for p in sel)
+        return round(cx, 3), round(zoom, 2), fy, f"conjunto de {len(sel)}"
+    tam = "cerrado" if plano == "cerrado" else "medio"
+    zoom = PLANOS[orient][tam] * cw1 / yo["ancho"]
+    otros = [p for k, p in enumerate(gente) if k != i]
+    if otros:                                       # que el vecino quede fuera (no media cara en el borde)
+        dx = min(abs(p["x"] - yo["x"]) - p["ancho"] * 0.9 for p in otros)
+        if dx > 0:
+            zoom = max(zoom, cw1 / (2 * dx))
+    zoom = max(1.0, min(ZOOM_MAX_H if orient == "horizontal" else ZOOM_MAX, zoom))
+    return yo["x"], round(zoom, 2), yo["y"], f"{tam} de la persona {i} (x={yo['x']})"
+
+
+def seguir(src: Path, a: float, b: float, ratio_crop: float, fps: int = 5, rot: str = "") -> list[tuple[float, float]]:
     """Cámara virtual que sigue al predicador dentro del tramo [a, b] del original: (t desde a, centro x 0–1).
 
     Las grabaciones de culto son en vivo y con varias cámaras: el plano cambia DENTRO de un segmento. Por eso:
@@ -616,11 +895,11 @@ def seguir(src: Path, a: float, b: float, ratio_crop: float, fps: int = 5) -> li
     import cv2
     import numpy as np
     pr = probe(src)
-    sw, sh = pr["ancho"], pr["alto"]
+    sw, sh = (pr["alto"], pr["ancho"]) if rot.startswith("transpose") else (pr["ancho"], pr["alto"])
     escala = min(1.0, 960 / max(1, sw))
     w, h = int(sw * escala) // 2 * 2, int(sh * escala) // 2 * 2
     raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-i", str(src), "-vf",
-                          f"fps={fps},scale={w}:{h}", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],
+                          rot + f"fps={fps},scale={w}:{h}", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],
                          capture_output=True, check=True).stdout
     n = len(raw) // (w * h * 3)
     frames = np.frombuffer(raw[: n * w * h * 3], np.uint8).reshape(n, h, w, 3)
@@ -698,7 +977,8 @@ def recorta_picos(src: Path, a: float, b: float) -> bool:
 
 
 def recortar(src: Path, meta: dict, a: float, b: float, cx: float, zoom: float, W: int, H: int, out: Path,
-             voz: str = "limpia", tray: list[tuple[float, float]] | None = None) -> None:
+             voz: str = "limpia", tray: list[tuple[float, float]] | None = None,
+             fy: float | None = None, cara_y: float = 0.36, grado: str = "") -> None:
     sw, sh = meta["ancho"], meta["alto"]
     r = W / H
     if sw / sh > r:
@@ -708,8 +988,11 @@ def recortar(src: Path, meta: dict, a: float, b: float, cx: float, zoom: float, 
         cw = sw / zoom
         ch = cw / r
     x = min(max(cx * sw - cw / 2, 0), sw - cw)
-    y = (sh - ch) / 2
-    vf = f"crop={int(cw) // 2 * 2}:{int(ch) // 2 * 2}:{int(x)}:{int(y)},scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1"
+    # Con zoom hay aire arriba y abajo: la cara (fy, 0–1 del original) queda a `cara_y` del alto del cuadro final
+    # (tercio superior: deja el pecho libre para los subtítulos). Sin cara detectada, centrado.
+    y = min(max(fy * sh - cara_y * ch, 0), sh - ch) if fy is not None else (sh - ch) / 2
+    vf = (rot_vf(meta) + f"crop={int(cw) // 2 * 2}:{int(ch) // 2 * 2}:{int(x)}:{int(y)},{color_vf(meta)}"
+          + (f"{grado}," if grado else "") + f"scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1")
     if tray:                                      # cámara virtual: un comando de crop por cuadro (sendcmd)
         cmds = out.with_suffix(".encuadre.txt")
         lineas, k = [], 0
@@ -723,9 +1006,9 @@ def recortar(src: Path, meta: dict, a: float, b: float, cx: float, zoom: float, 
             px = int(min(max(xc * sw - cw / 2, 0), sw - cw))
             lineas.append(f"{t:.4f} crop x {px};")
         cmds.write_text("\n".join(lineas) + "\n")
-        vf = f"sendcmd=f='{cmds}',{vf}"
+        vf = f"{rot_vf(meta)}sendcmd=f='{cmds}',{vf.removeprefix(rot_vf(meta))}"
     cmd = ["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-i", str(src), "-vf", vf,
-           "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p", "-g", "15"]
+           "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p", "-g", "15", *TAGS_709]
     if meta["audio"]:
         af = VOZ[voz]
         if voz != "natural" and recorta_picos(src, a, b):
@@ -796,21 +1079,37 @@ def esc(t: str) -> str:
     return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
 
 
-def armar(slug: str, sid: str, formato: str, kit_nombre: str | None, musica: str | None) -> Path:
+def armar(slug: str, sid: str, formato: str | None, kit_nombre: str | None, musica: str | None,
+          sin_subtitulos: bool = False) -> Path:
     d = fuente_dir(slug)
     fuente = json.loads((d / "fuente.json").read_text())
-    tomas = {t["id"]: t for t in fuente["tomas"]}
+    tomas = {t["id"]: enderezar(t) for t in fuente["tomas"]}
+    for t in tomas.values():
+        color_vf(t)                              # perfil de color (fuentes ingeridas antes de que existiera)
     c = leer_cortes(d)
     sh = next((s for s in c["shorts"] if s["id"] == sid), None)
     if not sh:
         sys.exit(f"[video] no hay un short «{sid}» en cortes.json ({', '.join(s['id'] for s in c['shorts'])})")
     if "duracion" not in sh:
         sys.exit("[video] cortes.json sin validar: corre primero tools/video.sh cortes " + slug)
+    nativo = formato_nativo(sh)
+    formato = formato or nativo
     W, H = FORMATOS[formato]
+    subs = con_subtitulos(sh, sin_subtitulos)
     campana = sh.get("campana") or c.get("campana")
     tokp, tok = tokens_de(sh.get("tokens") or campana)
     kit = kit_de(kit_nombre or sh.get("kit"), campana, tok)
-    p = SHORTS / (sid if formato == "9x16" else f"{sid}-{formato}")
+    look = sh.get("look") or kit.get("look") or "jer"
+    if look not in LOOKS:
+        sys.exit(f"[video] look «{look}» no existe ({', '.join(LOOKS)})")
+    estilo = sh.get("subtitulos_estilo") or kit.get("subtitulos") or "jer"
+    if estilo not in ("jer", "revelado"):
+        sys.exit(f"[video] subtitulos_estilo «{estilo}» no existe (jer, revelado)")
+    if (g := sh.get("gancho")) and len(g) > 30:
+        log(f"⚠ gancho de {len(g)} caracteres: en 9:16 pasa de 2 líneas y baja sobre la cabeza (≤ 30)")
+    if sh.get("enfasis_grande") and estilo != "revelado":
+        log("⚠ enfasis_grande solo se dibuja con \"subtitulos_estilo\": \"revelado\"; se ignora")
+    p = SHORTS / (sid if formato == nativo else f"{sid}-{formato}")
     for sub in ("assets/clips", "assets/fonts", "assets/audio", "compositions", "renders"):
         (p / sub).mkdir(parents=True, exist_ok=True)
 
@@ -824,20 +1123,32 @@ def armar(slug: str, sid: str, formato: str, kit_nombre: str | None, musica: str
             sys.exit(f"[video] el original de {toma['id']} ya no está en {src} (¿se movió?)")
         a, b = seg["in"], seg["out"]
         pa, pb = min(PAD, a), min(PAD, toma["duracion"] - b)
-        cx = encuadre_x(d, seg, W / H, toma["ancho"] / max(1, toma["alto"]))
-        zoom = float(seg.get("zoom", 1.0))
-        seguir_ok = seg.get("encuadre", "auto") == "auto" and W / H < toma["ancho"] / max(1, toma["alto"])
+        cara_y = float(seg.get("cara_y", sh.get("cara_y", 0.36 if H > W else 0.34)))
+        if seg.get("plano"):                     # storyboard por planos: el encuadre sale de las personas y quién habla
+            cx, zoom, fy, porque_enc = encuadre_plano(d, seg, toma, W, H)
+            zoom = float(seg.get("zoom", zoom))
+            seg["_encuadre"] = porque_enc
+        else:
+            cx = encuadre_x(d, seg, W / H, toma["ancho"] / max(1, toma["alto"]))
+            zoom = float(seg.get("zoom", sh.get("zoom", 1.0)))
+            fy = cara_media_y(d, seg) if zoom > 1.0 else None
+        # La cámara virtual que sigue al rostro es para grabaciones en vivo (culto, evento). En tomas de cámara fija
+        # mueve el cuadro entre personas: ahí el encuadre es fijo por segmento.
+        seguir_ok = (not seg.get("plano") and fuente.get("tipo") != "tomas" and seg.get("encuadre", "auto") == "auto"
+                     and W / H < toma["ancho"] / max(1, toma["alto"]))
         f = p / "assets/clips" / f"s{k:02d}.mp4"
         voz = seg.get("voz") or sh.get("voz") or "limpia"
         if voz not in VOZ:
             sys.exit(f"[video] voz «{voz}» (válidas: {', '.join(VOZ)})")
-        firma = f"{toma['huella']}|{a - pa:.3f}|{b + pb:.3f}|{cx}|{zoom}|{W}x{H}|{VOZ[voz]}|seguir={seguir_ok}|v2"
+        firma = (f"{toma['huella']}|{a - pa:.3f}|{b + pb:.3f}|{cx}|{zoom}|{W}x{H}|{VOZ[voz]}|seguir={seguir_ok}"
+                 f"|rot={toma.get('rotar') or 0}|fy={fy}|cy={cara_y}|col={toma.get('color')}|look={look}|v4")
         marca = f.with_suffix(".firma")
         if not (f.exists() and marca.exists() and marca.read_text() == firma):
-            tray = seguir(src, a - pa, b + pb, (W / H) / zoom) if seguir_ok else None
-            mov = f"sigue al rostro {min(x for _, x in tray):.2f}–{max(x for _, x in tray):.2f}" if tray else f"x={cx}"
+            tray = seguir(src, a - pa, b + pb, (W / H) / zoom, rot=rot_vf(toma)) if seguir_ok else None
+            mov = (f"sigue al rostro {min(x for _, x in tray):.2f}–{max(x for _, x in tray):.2f}" if tray
+                   else seg.get("_encuadre") or f"x={cx}")
             log(f"recorte s{k:02d}: {toma['id']} {hms(a)} → {hms(b)} · encuadre {mov} · zoom {zoom}")
-            recortar(src, toma, a - pa, b + pb, cx, zoom, W, H, f, voz, tray)
+            recortar(src, toma, a - pa, b + pb, cx, zoom, W, H, f, voz, tray, fy, cara_y, LOOKS[look]["tomas"])
             marca.write_text(firma)
         dur = b - a
         solape = 0.0 if k == 1 else float(seg.get("transicion_dur", trans.get("dur", 0)))
@@ -847,7 +1158,8 @@ def armar(slug: str, sid: str, formato: str, kit_nombre: str | None, musica: str
         clips.append({"id": f"s{k:02d}", "src": f"assets/clips/s{k:02d}.mp4", "start": round(t0, 3),
                       "dur": round(dur, 3), "media_start": round(pa, 3), "audio": toma["audio"],
                       "transicion": "entrada" if k == 1 else seg.get("transicion", trans["tipo"]),
-                      "solape": solape, "punch": seg.get("punch")})
+                      "solape": solape, "punch": seg.get("punch"),
+                      "camara": seg.get("camara") or sh.get("camara"), "empuje": seg.get("empuje")})
         pal_seg = []
         for w in palabras_toma(d, toma["id"]):
             # Whisper corre los bordes: entra toda palabra que se pise con el tramo (recortada a él).
@@ -875,7 +1187,8 @@ def armar(slug: str, sid: str, formato: str, kit_nombre: str | None, musica: str
     fin_video = round(t, 3)
     # El cierre es de la campaña: tokens → video.cierre (lema, fondo, objetos, firma). Sin campaña, el de la marca.
     vtok = tok.get("video") or {}
-    cfg_cierre = {"lema": "Mi casa, mi familia", **(vtok.get("cierre") or {})}
+    cfg_cierre = {"lema": "Mi casa, mi familia", "resaltado": "familia", **(vtok.get("cierre") or {}),
+                  **(sh.get("cierre") or {})}
     cierre = float(cfg_cierre.get("dur") or kit.get("cierre", 2.4))
     total = round(fin_video + cierre, 3)
 
@@ -889,13 +1202,16 @@ def armar(slug: str, sid: str, formato: str, kit_nombre: str | None, musica: str
     shutil.copy2(ROOT / "brand/logo/jer.svg", p / "assets/jer.svg")
 
     # 3. Sonido (librería sonidos/): cama, ambiente, efecto de transición, firma del cierre y efectos sueltos.
-    #    Orden: --musica > cortes.json (musica/ambiente/sonidos; null = sin) > kit.audio.
+    #    Orden: --musica > cortes.json (musica/ambiente/sonidos; null = sin) > kit elegido > campaña > kit.audio.
     ka = kit.get("audio", {})
     adir = p / "assets/audio"
     for viejo in adir.glob("*"):
         viejo.unlink()
     audio = {"cama": None, "ambiente": None, "transicion": None, "firma": None, "sueltos": []}
-    ref_cama = musica or (sh["musica"] if "musica" in sh else vtok.get("cama") or ka.get("cama"))
+    # Si el director eligió el kit (cortes.json o --kit), su cama manda sobre la de la campaña (kit > campaña).
+    elegido = bool(kit_nombre or sh.get("kit"))
+    ref_cama = musica or (sh["musica"] if "musica" in sh else
+                          (ka.get("cama") if elegido else None) or vtok.get("cama") or ka.get("cama"))
     if s_cama := sonido(ref_cama):
         audio["cama"] = {"src": copiar_sonido(s_cama, adir, total), "vol": float(
             sh.get("musica_vol") or kit.get("cama_vol") or s_cama[1].get("volumen") or 0.12), "id": s_cama[1]["id"]}
@@ -904,7 +1220,7 @@ def armar(slug: str, sid: str, formato: str, kit_nombre: str | None, musica: str
             sh.get("ambiente_vol") or s_amb[1].get("volumen") or 0.3), "id": s_amb[1]["id"]}
     if kit.get("sfx", True) and (s_tr := sonido(ka.get("transicion"))):
         audio["transicion"] = {"src": copiar_sonido(s_tr, adir), "vol": float(kit.get("sfx_vol", 0.3))}
-    if s_fi := sonido(sh.get("firma", cfg_cierre.get("firma") or ka.get("firma"))):
+    if s_fi := sonido(sh.get("firma")):          # el cierre entra sin efecto; firma solo si el short la pide
         audio["firma"] = {"src": copiar_sonido(s_fi, adir), "vol": float(s_fi[1].get("volumen") or 0.5)}
     for k, x in enumerate(sh.get("sonidos", []), 1):
         if s_x := sonido(x.get("id")):
@@ -915,7 +1231,10 @@ def armar(slug: str, sid: str, formato: str, kit_nombre: str | None, musica: str
     cdir = p / "assets/cierre"
     shutil.rmtree(cdir, ignore_errors=True)
     cdir.mkdir(parents=True)
-    cierre_d = {"lema": cfg_cierre.get("lema") or "", "fondo": None, "objetos": []}
+    cierre_d = {"lema": cfg_cierre.get("lema") or "", "resaltado": cfg_cierre.get("resaltado") or "",
+                "dato": bool(cfg_cierre.get("dato", False)),
+                "fondo": None, "objetos": []}
+    shutil.copy2(ROOT / "brand/fonts/GeistMono.woff2", p / "assets/fonts/GeistMono.woff2")   # el dato del cierre
     if str(cfg_cierre.get("fondo", "")).startswith("asset:"):
         f, _ = asset_path(cfg_cierre["fondo"])
         shutil.copy2(f, cdir / f"fondo{f.suffix}")
@@ -926,12 +1245,42 @@ def armar(slug: str, sid: str, formato: str, kit_nombre: str | None, musica: str
         cierre_d["objetos"].append({**ob, "src": f"assets/cierre/o{k}{f.suffix}",
                                     "mov": ob.get("mov") or ficha.get("anclaje") or "flota"})
 
+    # Insertos: «ventana» = tarjeta tipo ventana de macOS con un texto (versículo, dato) o una captura; se genera
+    # aquí. Los demás traen su propia composición en `src`.
+    insertos = []
+    idir = p / "assets/insertos"
+    shutil.rmtree(idir, ignore_errors=True)
+    for k, ins in enumerate(sh.get("insertos", []), 1):
+        ins = dict(ins)
+        if ins.get("tipo") == "ventana":
+            if ins.get("imagen"):
+                src = Path(ins["imagen"]).expanduser()
+                src = src if src.is_absolute() else ROOT / src
+                if not src.exists():
+                    sys.exit(f"[video] inserto {k}: no existe la imagen {src}")
+                idir.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src, idir / f"ins{k}{src.suffix.lower()}")
+                ins["_img"] = f"assets/insertos/ins{k}{src.suffix.lower()}"
+            (p / f"compositions/ins{k}.html").write_text(html_ventana(ins, k, W, H))
+            ins["src"] = f"compositions/ins{k}.html"
+        insertos.append(ins)
+
     # 4. Composiciones.
     datos = {"short": sid, "formato": formato, "W": W, "H": H, "total": total, "fin_video": fin_video,
              "kit": kit, "clips": clips, "gancho": sh.get("gancho"), "cta": sh.get("cta") or kit.get("cta"),
-             "enfasis": [e.lower() for e in sh.get("enfasis", [])], "insertos": sh.get("insertos", []),
-             "campana": tok.get("campana", "jer"), "cierre": cierre_d}
-    (p / "compositions/subtitulos.html").write_text(html_subtitulos(pal_short, datos))
+             "enfasis": [e.lower() for e in sh.get("enfasis", [])], "insertos": insertos,
+             "estilo": estilo, "grande": sh.get("enfasis_grande", []) if estilo == "revelado" else [],
+             "campana": tok.get("campana", "jer"), "cierre": cierre_d, "subs": subs,
+             "cara_y": float(sh.get("cara_y", 0.36)),
+             "rotulos": sh.get("rotulos", [])}
+    (p / "compositions/subtitulos.html").unlink(missing_ok=True)
+    if subs:
+        (p / "compositions/subtitulos.html").write_text(
+            html_subtitulos_revelado(pal_short, datos) if estilo == "revelado" else html_subtitulos(pal_short, datos))
+    (p / "subtitulos.srt").write_text(srt(pal_short))
+    (p / "compositions/rotulos.html").unlink(missing_ok=True)
+    if datos["rotulos"]:
+        (p / "compositions/rotulos.html").write_text(html_rotulos(datos))
     (p / "compositions/gancho.html").write_text(html_gancho(datos))
     (p / "compositions/cierre.html").write_text(html_cierre(datos, cierre))
     (p / "index.html").write_text(html_index(datos, audio, cierre))
@@ -943,6 +1292,7 @@ def armar(slug: str, sid: str, formato: str, kit_nombre: str | None, musica: str
         "paths": {"blocks": "compositions", "components": "compositions/components", "assets": "assets"},
         "media": {"autoProxy": True}}, indent=2) + "\n")
     (p / "short.json").write_text(json.dumps({"fuente": slug, "campana": campana, "short": sh, "formato": formato,
+                                              "subtitulos": subs, "subtitulos_estilo": estilo, "look": look,
                                               "kit": kit["nombre"], "tokens": str(tokp.relative_to(ROOT)),
                                               "duracion": total, "palabras": pal_short,
                                               "sonido": {k: (v["id"] if isinstance(v, dict) and "id" in v else v)
@@ -950,7 +1300,8 @@ def armar(slug: str, sid: str, formato: str, kit_nombre: str | None, musica: str
                                               "armado": dt.datetime.now().isoformat(timespec="seconds")},
                                              ensure_ascii=False, indent=1) + "\n")
     log(f"{p.relative_to(ROOT)}: {len(clips)} recortes · {total:.1f} s · kit {kit['nombre']} · "
-        f"{len(pal_short)} palabras en subtítulos · "
+        + (f"{len(pal_short)} palabras en subtítulos · " if subs else "SIN subtítulos (srt aparte) · ")
+        + (f"{len(datos['rotulos'])} rótulos · " if datos["rotulos"] else "")
         + (f"cama {audio['cama']['id']}" if audio["cama"] else "SIN cama musical")
         + (f" · ambiente {audio['ambiente']['id']}" if audio["ambiente"] else "")
         + (f" · {len(audio['sueltos'])} efectos" if audio["sueltos"] else ""))
@@ -1007,26 +1358,33 @@ def html_index(D: dict, audio: dict, cierre: float) -> str:
                             f'data-start="{ins["t"]}" data-duration="{ins["dur"]}" data-track-index="4" '
                             f'data-width="{W}" data-height="{H}"></div>')
     js = json.dumps({"clips": D["clips"], "kit": kit, "fin": D["fin_video"], "W": W, "H": H})
+    subs_host = (f'      <div id="el-subs" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" '
+                 f'data-track-kind="captions" data-start="0" data-duration="{D["fin_video"]}" data-track-index="5" '
+                 f'data-width="{W}" data-height="{H}"></div>\n') if D["subs"] else ""
+    rot_host = (f'      <div id="el-rot" data-composition-id="rotulos" data-composition-src="compositions/rotulos.html" '
+                f'data-start="0" data-duration="{D["fin_video"]}" data-track-index="9" '
+                f'data-width="{W}" data-height="{H}"></div>\n') if D["rotulos"] else ""
+    gancho_host = (f'      <div id="el-gancho" data-composition-id="gancho" data-composition-src="compositions/gancho.html" '
+                   f'data-start="0" data-duration="{min(3.2, D["fin_video"])}" data-track-index="6" '
+                   f'data-width="{W}" data-height="{H}"></div>\n') if D.get("gancho") else ""
     return HEAD + f"""<style>
   html, body {{ margin: 0; background: #000; overflow: hidden; }}
   #root {{ position: relative; width: {W}px; height: {H}px; overflow: hidden; background: var(--c-fondo, #000); }}
-  .toma {{ position: absolute; inset: 0; will-change: transform, opacity; }}
+  .toma {{ position: absolute; inset: 0; will-change: transform, opacity; transform-origin: 50% {D.get("cara_y", 0.36) * 100:.0f}%; }}
   .toma video {{ position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }}
   [data-composition-id="main"] > div[data-composition-src] {{ position: absolute; inset: 0; }}
   #luz {{ position: absolute; inset: -20%; pointer-events: none; mix-blend-mode: screen; opacity: 0; z-index: 3;
           background: radial-gradient(40% 55% at 30% 45%, rgb(255 190 110 / .85), transparent 70%),
                       radial-gradient(35% 45% at 70% 60%, rgb(255 120 90 / .55), transparent 70%); }}
   #destello {{ position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; z-index: 3; }}
-  #el-subs {{ z-index: 6; }} #el-gancho {{ z-index: 7; }} #el-cierre {{ z-index: 8; }}
+  #el-subs {{ z-index: 6; }} #el-rot {{ z-index: 6; }} #el-gancho {{ z-index: 7; }} #el-cierre {{ z-index: 8; }}
 </style></head>
 <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="{W}" data-height="{H}">
 {chr(10).join(vids)}
       <div id="luz"></div><div id="destello"></div>
 {chr(10).join(insertos)}
-      <div id="el-subs" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-track-kind="captions" data-start="0" data-duration="{D['fin_video']}" data-track-index="5" data-width="{W}" data-height="{H}"></div>
-      <div id="el-gancho" data-composition-id="gancho" data-composition-src="compositions/gancho.html" data-start="0" data-duration="{min(3.2, D['fin_video'])}" data-track-index="6" data-width="{W}" data-height="{H}"></div>
-      <div id="el-cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="{D['fin_video'] - 0.4:.3f}" data-duration="{cierre + 0.4:.3f}" data-track-index="7" data-width="{W}" data-height="{H}"></div>
+{subs_host}{rot_host}{gancho_host}      <div id="el-cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="{D['fin_video'] - 0.4:.3f}" data-duration="{cierre + 0.4:.3f}" data-track-index="7" data-width="{W}" data-height="{H}"></div>
 {chr(10).join(auds)}
     </div>
 <script>
@@ -1037,8 +1395,16 @@ def html_index(D: dict, audio: dict, cierre: float) -> str:
   D.clips.forEach((c, i) => {{
     const w = "#w-" + c.id, t = c.start, fin = c.start + c.dur;
     // Movimiento de cámara leve dentro de cada toma (oculta los saltos de corte).
-    const z0 = c.punch ? c.punch : (i % 2 ? (K.punch || 1.0) : 1.0);
-    tl.fromTo(w, {{ scale: z0 }}, {{ scale: z0 * (1 + (K.deriva || 0)), duration: c.dur, ease: "none" }}, t);
+    const z0 = c.punch ? c.punch : (c.camara ? 1.0 : (i % 2 ? (K.punch || 1.0) : 1.0));
+    // camara: «fijo» = plano quieto (el zoom lo da el recorte) · «empuje» = acercamiento lento y continuo, para lo
+    // íntimo o lo que pesa · «deriva» (por defecto) = deriva leve del kit, casi imperceptible.
+    if (c.camara === "fijo") {{
+      tl.set(w, {{ scale: z0 }}, t);
+    }} else if (c.camara === "empuje") {{
+      tl.fromTo(w, {{ scale: z0 }}, {{ scale: z0 * (1 + (c.empuje || 0.08)), duration: c.dur, ease: "sine.inOut" }}, t);
+    }} else {{
+      tl.fromTo(w, {{ scale: z0 }}, {{ scale: z0 * (1 + (K.deriva || 0)), duration: c.dur, ease: "none" }}, t);
+    }}
     if (i === 0) {{ tl.fromTo(w, {{ opacity: 0 }}, {{ opacity: 1, duration: 0.35, ease: "power1.out" }}, 0); return; }}
     const s = c.solape || 0.001;
     if (c.transicion === "fundido" || c.transicion === "luz") {{
@@ -1072,7 +1438,8 @@ def html_subtitulos(pal: list[dict], D: dict) -> str:
     """Subtítulos estándar de JER: 2–4 palabras, Archivo 800, la palabra dicha se enciende en el acento."""
     W, H = D["W"], D["H"]
     portrait = H > W
-    bottom = 672 if portrait else 110            # 9:16: el borde inferior a 672 px (la zona segura de todas las apps)
+    bottom = 540 if portrait else 110            # 9:16: borde inferior a 540 px: sobre la franja de botones y texto
+                                                  # de las apps (abajo 360–480 px), bajo la cara (tercio superior)
     if H == 1350:
         bottom = 300
     size = 74 if portrait else 64
@@ -1124,11 +1491,267 @@ def html_subtitulos(pal: list[dict], D: dict) -> str:
 """
 
 
+def _nw(w: str) -> str:
+    return re.sub(r"\W", "", w.lower())
+
+
+def marcar_grande(pal: list[dict], frases: list[str]) -> list[int | None]:
+    """Por palabra, el índice de la frase de `enfasis_grande` a la que pertenece (cada aparición, sin solaparse)."""
+    marca: list[int | None] = [None] * len(pal)
+    toks = [_nw(w["w"]) for w in pal]
+    n = 0
+    for f in frases:
+        ft = [x for x in (_nw(y) for y in f.split()) if x]
+        hallada, i = False, 0
+        while ft and i + len(ft) <= len(toks):
+            if toks[i:i + len(ft)] == ft and all(m is None for m in marca[i:i + len(ft)]):
+                for j in range(i, i + len(ft)):
+                    marca[j] = n
+                n, i, hallada = n + 1, i + len(ft), True
+            else:
+                i += 1
+        if not hallada:
+            log(f"⚠ enfasis_grande «{f}»: no aparece en lo que se dice (¿corrección de Whisper pendiente?)")
+    return marca
+
+
+def agrupar_revelado(pal: list[dict], marca: list[int | None], maxp: int = 7) -> list[tuple[list[dict], bool]]:
+    """Frases de hasta 7 palabras / 34 caracteres (corta en pausa ≥ 0,3 s o puntuación); cada frase de
+    `enfasis_grande` es un grupo propio."""
+    grupos: list[tuple[list[dict], bool]] = []
+    g: list[dict] = []
+    gm: int | None = None
+    for i, w in enumerate(pal):
+        m = marca[i]
+        if g and m != gm:
+            grupos.append((g, gm is not None))
+            g = []
+        gm = m
+        g.append(w)
+        if m is None:
+            fin = re.search(r"[.,;:!?…]$", w["w"])
+            pausa = i + 1 < len(pal) and pal[i + 1]["s"] - w["e"] >= 0.3
+            if len(g) >= maxp or fin or pausa or len(" ".join(x["w"] for x in g)) >= 34:
+                grupos.append((g, False))
+                g = []
+    if g:
+        grupos.append((g, gm is not None))
+    return grupos
+
+
+def html_subtitulos_revelado(pal: list[dict], D: dict) -> str:
+    """Subtítulos «revelado» (estilo de la editora de JER): frase entera maquetada y cada palabra aparece cuando se
+    dice (fundido corto, sin fondo, sin color); la frase se va completa al empezar la siguiente. Las frases de
+    `enfasis_grande` (2–3 palabras que cargan la idea) van solas, en mayúsculas, 3× más grandes y letra por letra."""
+    W, H = D["W"], D["H"]
+    portrait = H > W
+    bottom = 540 if portrait else round(H * 0.24)
+    if H == 1350:
+        bottom = 300
+    elif H == W:
+        bottom = 190
+    size = 62 if portrait else round(H * 0.054)
+    maxw = W * (0.74 if portrait else 0.62)        # 9:16: ≥ 140 px a cada lado (íconos de las apps a la derecha)
+    base_g = round(min(W, H) * 0.16)
+    marca = marcar_grande(pal, D.get("grande") or [])
+    grupos = agrupar_revelado(pal, marca)
+    divs, G = [], []
+    for gi, (g, big) in enumerate(grupos):
+        if big:
+            txt = " ".join(w["w"] for w in g).upper()
+            txt = re.sub(r"[.,;:!?¿¡…«»\"]", "", txt)
+            fs = min(base_g, round(maxw / (max(1, len(txt)) * 0.80)))
+            ws = [re.sub(r"[.,;:!?¿¡…«»\"]", "", w["w"]).upper() for w in g]
+            spans = " ".join(f'<span class="w" id="g{gi}w{wi}">' + "".join(f'<span class="l">{esc(ch)}</span>' for ch in x)
+                             + "</span>" for wi, x in enumerate(ws))
+            divs.append(f'        <div class="g big" id="g{gi}" style="font-size:{fs}px">{spans}</div>')
+            G.append({"big": True, "w": [{"s": w["s"], "e": w["e"], "n": len(x)} for w, x in zip(g, ws)]})
+        else:
+            spans = " ".join(f'<span class="w{" x" if _nw(w["w"]) in D["enfasis"] else ""}" id="g{gi}w{wi}">{esc(w["w"])}</span>'
+                             for wi, w in enumerate(g))
+            divs.append(f'        <div class="g" id="g{gi}">{spans}</div>')
+            G.append({"big": False, "w": [{"s": w["s"], "e": w["e"]} for w in g]})
+    return f"""<!DOCTYPE html>
+<html><head><meta charset="UTF-8"></head><body>
+<template>
+  <style>
+    #subs {{ position: absolute; inset: 0; pointer-events: none; }}
+    #subs .g {{ position: absolute; left: 0; right: 0; bottom: {bottom}px; padding: 0 {round((W - maxw) / 2)}px; text-align: center;
+               font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 600; font-size: {size}px; line-height: 1.12;
+               letter-spacing: -0.02em; color: #fff; visibility: hidden; text-wrap: balance;
+               text-shadow: 0 1px 2px rgb(0 0 0 / .38), 0 2px 18px rgb(0 0 0 / .40); }}
+    #subs .g.big {{ font-weight: 800; line-height: 0.95; letter-spacing: -0.045em; white-space: nowrap;
+                   text-shadow: 0 2px 4px rgb(0 0 0 / .22), 0 4px 30px rgb(0 0 0 / .28); }}
+    #subs .w {{ display: inline-block; opacity: 0; }}
+    #subs .big .w {{ opacity: 1; }}
+    #subs .l {{ display: inline-block; opacity: 0; }}
+    #subs .w.x {{ color: var(--c-acento, #e2a33c); }}
+  </style>
+  <div id="subs" data-composition-id="subtitulos" data-width="{W}" data-height="{H}" data-duration="{D['fin_video']}">
+{chr(10).join(divs)}
+  </div>
+  <script>
+    const G = {json.dumps(G)};
+    const tl = gsap.timeline({{ paused: true }});
+    G.forEach((g, gi) => {{
+      const el = "#g" + gi, w0 = g.w[0], wN = g.w[g.w.length - 1];
+      const a = Math.max(0.05, w0.s - 0.08);
+      const sig = G[gi + 1] ? Math.max(0.05, G[gi + 1].w[0].s - 0.08) - 0.02 : wN.e + 0.6;
+      const b = Math.max(a + 0.35, Math.min(wN.e + (g.big ? 0.9 : 0.6), sig));
+      tl.set(el, {{ visibility: "visible", opacity: 1 }}, a);
+      g.w.forEach((w, wi) => {{
+        const id = "#g" + gi + "w" + wi;
+        if (g.big) {{
+          // Letra por letra a lo largo de la palabra dicha (máx. 70 ms por letra).
+          const cada = Math.min(0.07, Math.max(0.2, w.e - w.s) / Math.max(1, w.n));
+          tl.fromTo(id + " .l", {{ opacity: 0, y: 8 }}, {{ opacity: 1, y: 0, duration: 0.16, ease: "power2.out", stagger: cada }}, w.s - 0.04);
+        }} else {{
+          tl.fromTo(id, {{ opacity: 0, y: 6 }}, {{ opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }}, w.s - 0.04);
+        }}
+      }});
+      tl.to(el, {{ opacity: 0, duration: 0.14, ease: "power1.in" }}, b - 0.14).set(el, {{ visibility: "hidden" }}, b);
+    }});
+    window.__timelines["subtitulos"] = tl;
+  </script>
+</template></body></html>
+"""
+
+
+def html_ventana(ins: dict, k: int, W: int, H: int) -> str:
+    """Inserto «ventana»: tarjeta con barra de ventana de macOS (tres puntos y título) con un texto —versículo con su
+    referencia, un dato— o una captura (`imagen`). El texto `resaltado` se marca como selección del acento."""
+    portrait = H > W
+    cid, dur = f"ins{k}", float(ins["dur"])
+    ww = round(W * (0.86 if portrait else 0.38))
+    m = round(min(W, H) * 0.06)
+    pos = ins.get("pos") or ("arriba" if portrait else "arriba-derecha")
+    lugares = {"arriba-derecha": f"top:{m}px; right:{m}px;", "arriba-izquierda": f"top:{m}px; left:{m}px;",
+               "abajo-derecha": f"bottom:{round(H * 0.30)}px; right:{m}px;",
+               "abajo-izquierda": f"bottom:{round(H * 0.30)}px; left:{m}px;",
+               "arriba": f"top:{round(H * (0.07 if portrait else 0.06))}px; left:{(W - ww) // 2}px;",
+               "centro": f"top:{H // 2}px; left:{(W - ww) // 2}px;"}
+    if pos not in lugares:
+        sys.exit(f"[video] inserto {k}: pos «{pos}» no existe ({', '.join(lugares)})")
+    fs = 44 if portrait else round(H * 0.028)
+    if ins.get("_img"):
+        cuerpo = f'<img src="{ins["_img"]}" alt="">'
+    else:
+        texto = esc(ins.get("texto") or "")
+        if r := ins.get("resaltado"):
+            texto = texto.replace(esc(r), f"<mark>{esc(r)}</mark>", 1)
+        ref = f'<div class="ref">{esc(ins["referencia"])}</div>' if ins.get("referencia") else ""
+        cuerpo = f'{ref}<div class="txt">{texto}</div>'
+    suave = (ins.get("entrada") or "suave") == "suave"
+    sel = ins.get("resaltado_color") or "rgb(250 226 140 / .78)"   # selección de texto cálida (como el iPhone)
+    return f"""<!DOCTYPE html>
+<html><head><meta charset="UTF-8"></head><body>
+<template>
+  <style>
+    #{cid} {{ position: absolute; inset: 0; pointer-events: none; }}
+    #{cid} .v {{ position: absolute; {lugares[pos]} width: {ww}px; border-radius: {round(fs * 0.55)}px; overflow: hidden;
+               background: #fbfaf8; opacity: 0;
+               box-shadow: 0 {round(fs * 0.9)}px {round(fs * 2.2)}px rgb(0 0 0 / .26), 0 2px 6px rgb(0 0 0 / .12); }}
+    #{cid} .bar {{ position: relative; height: {round(fs * 1.25)}px; background: #eeebe7; border-bottom: 1px solid #dcd8d3;
+                 display: flex; align-items: center; padding: 0 {round(fs * 0.5)}px; gap: {round(fs * 0.22)}px; }}
+    #{cid} .bar i {{ width: {round(fs * 0.36)}px; height: {round(fs * 0.36)}px; border-radius: 50%; display: block; }}
+    #{cid} .bar .tt {{ position: absolute; left: 0; right: 0; text-align: center; font-family: var(--f-text, "Archivo"), sans-serif;
+                     font-weight: 600; font-size: {round(fs * 0.58)}px; color: #8a827c; }}
+    #{cid} .body {{ padding: {round(fs * 0.75)}px {round(fs * 0.85)}px {round(fs * 0.9)}px; font-family: var(--f-text, "Archivo"), sans-serif;
+                  color: #2a2422; font-size: {fs}px; line-height: 1.42; }}
+    #{cid} .body .ref {{ font-weight: 700; margin-bottom: {round(fs * 0.45)}px; }}
+    #{cid} .body .txt {{ font-weight: 500; }}
+    #{cid} .body img {{ display: block; width: 100%; height: auto; border-radius: {round(fs * 0.2)}px; }}
+    #{cid} .body:has(img) {{ padding: {round(fs * 0.3)}px; }}
+    #{cid} mark {{ color: inherit; padding: 0 .06em; background-repeat: no-repeat; background-size: 100% 100%;
+                 background-color: transparent; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+                 background-image: linear-gradient({sel}, {sel}); }}
+  </style>
+  <div id="{cid}" data-composition-id="{cid}" data-width="{W}" data-height="{H}" data-duration="{dur}">
+    <div class="v"><div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i>
+      <div class="tt">{esc(ins.get("titulo") or "")}</div></div>
+      <div class="body">{cuerpo}</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({{ paused: true }});
+    const v = "#{cid} .v";
+    {'tl.set(v, { yPercent: -50 }, 0);' if pos == "centro" else ''}
+    {f'''tl.fromTo(v, {{ opacity: 0, y: 26, scale: 0.96 }}, {{ opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "power3.out" }}, 0)
+      .fromTo("#{cid} mark", {{ backgroundSize: "0% 100%" }}, {{ backgroundSize: "100% 100%", duration: 0.9, ease: "power1.inOut" }}, 0.45)
+      .to(v, {{ opacity: 0, y: -10, duration: 0.25, ease: "power2.in" }}, {max(0.5, dur - 0.25):.3f});''' if suave else
+      f'tl.set(v, {{ opacity: 1 }}, 0).set(v, {{ opacity: 0 }}, {max(0.1, dur - 0.04):.3f});'}
+    tl.set({{}}, {{}}, {dur});
+    window.__timelines["{cid}"] = tl;
+  </script>
+</template></body></html>
+"""
+
+
+def srt(pal: list[dict]) -> str:
+    """Subtítulos como archivo aparte (YouTube, Facebook, accesibilidad): líneas de hasta 7 palabras."""
+    def ts(t: float) -> str:
+        ms = int(round(max(0.0, t) * 1000))
+        return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+    out = []
+    for i, g in enumerate(agrupar(pal, maxp=7), 1):
+        out += [str(i), f"{ts(g[0]['s'])} --> {ts(g[-1]['e'])}", " ".join(w["w"] for w in g), ""]
+    return "\n".join(out)
+
+
+def html_rotulos(D: dict) -> str:
+    """Rótulos (lower thirds): quién habla. Chip a 9° (el ángulo de JER), nombre en Archivo expandida y su papel
+    debajo. En 16:9 abajo a la izquierda; en vertical, encima de la zona de subtítulos."""
+    W, H = D["W"], D["H"]
+    portrait = H > W
+    m = round(W * 0.074)
+    bottom = 980 if portrait else (270 if D["subs"] else m)
+    size = 54 if portrait else 46
+    items, js = [], []
+    for k, r in enumerate(D["rotulos"]):
+        items.append(f'    <div class="r" id="r{k}"><div class="n">{esc(r.get("nombre", ""))}</div>'
+                     + (f'<div class="c">{esc(r["cargo"])}</div>' if r.get("cargo") else "") + "</div>")
+        js.append({"t": float(r.get("t", 0.5)), "dur": float(r.get("dur", 4.0))})
+    return f"""<!DOCTYPE html>
+<html><head><meta charset="UTF-8"></head><body>
+<template>
+  <style>
+    #rot {{ position: absolute; inset: 0; pointer-events: none; }}
+    #rot .r {{ position: absolute; left: {m}px; bottom: {bottom}px; opacity: 0; visibility: hidden;
+              transform: skewX(calc(-1 * var(--t-angulo, 9deg))); }}
+    #rot .n {{ display: inline-block; background: var(--c-claro, #f4ead8); color: var(--c-sobre-claro, #1c1414);
+              font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 800; font-style: italic;
+              font-stretch: 125%; text-transform: uppercase; letter-spacing: .02em; font-size: {size}px;
+              line-height: 1; padding: .22em .45em .2em; border-left: .22em solid var(--c-acento, #8c1e1f); }}
+    #rot .c {{ display: block; width: fit-content; margin-top: .3em; background: var(--c-fondo, #16233f);
+              color: var(--c-sobre-fondo, #fff); font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 600;
+              font-size: {round(size * 0.52)}px; letter-spacing: .06em; text-transform: uppercase;
+              padding: .35em .8em; }}
+  </style>
+  <div id="rot" data-composition-id="rotulos" data-width="{W}" data-height="{H}" data-duration="{D['fin_video']}">
+{chr(10).join(items)}
+  </div>
+  <script>
+    const R = {json.dumps(js)};
+    const tl = gsap.timeline({{ paused: true }});
+    R.forEach((r, k) => {{
+      const el = "#r" + k;
+      tl.set(el, {{ visibility: "visible" }}, r.t)
+        .fromTo(el, {{ opacity: 0, x: -60 }}, {{ opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }}, r.t)
+        .fromTo(el + " .c", {{ opacity: 0, y: 10 }}, {{ opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }}, r.t + 0.18)
+        .to(el, {{ opacity: 0, x: -30, duration: 0.3, ease: "power2.in" }}, r.t + r.dur - 0.3)
+        .set(el, {{ visibility: "hidden" }}, r.t + r.dur);
+    }});
+    tl.set({{}}, {{}}, {D['fin_video']});
+    window.__timelines["rotulos"] = tl;
+  </script>
+</template></body></html>
+"""
+
+
 def html_gancho(D: dict) -> str:
     W, H = D["W"], D["H"]
     g = D.get("gancho") or ""
     portrait = H > W
-    top = 300 if portrait else 90
+    top = 270 if portrait else 90   # 9:16: bajo el 14 % superior (interfaz de Reels) y sobre la cabeza con ≤ 2 líneas
     return f"""<!DOCTYPE html>
 <html><head><meta charset="UTF-8"></head><body>
 <template>
@@ -1136,7 +1759,7 @@ def html_gancho(D: dict) -> str:
     #gancho {{ position: absolute; inset: 0; pointer-events: none; }}
     #gancho .t {{ position: absolute; left: 0; right: 0; top: {top}px; padding: 0 {round(W * 0.08)}px; text-align: center; }}
     #gancho .t span {{ display: inline; font-family: var(--f-display, "Archivo"), serif; font-weight: 700;
-                      font-size: {84 if portrait else 72}px; line-height: 1.12; color: var(--c-sobre-claro, #1c1414);
+                      font-size: {76 if portrait else 72}px; line-height: 1.12; color: var(--c-sobre-claro, #1c1414);
                       background: var(--c-claro, #f4ead8); padding: .08em .28em; box-decoration-break: clone;
                       -webkit-box-decoration-break: clone; border-radius: .12em; }}
   </style>
@@ -1157,71 +1780,86 @@ def html_gancho(D: dict) -> str:
 
 
 def html_cierre(D: dict, dur: float) -> str:
-    """Cierre de la campaña: su fondo (textura) y sus objetos táctiles entrando según su física, el lema
-    «Mi casa, mi familia» escribiéndose en la caligráfica de la campaña, el logo y el CTA. Sin campaña: fondo
-    liso de la marca. Lo define `video.cierre` en los tokens (`series/<campaña>/tokens.json`)."""
+    """Cierre de JER, minimalista: fondo de la campaña (textura) con viñeta, a lo sumo un objeto neutro que asoma
+    por un borde, y en este orden: el logo JER → el lema «Mi casa, *mi familia.*» con la palabra resaltada en una
+    caja recta (el resaltado del sistema de diseño, sin trazo) → el dato debajo, en mono (el CTA del short).
+    Colores por rol de la capa de tokens; sin efecto de sonido. Config: `video.cierre` de los tokens, pisada por
+    `"cierre": {…}` del short (lema, resaltado, fondo, objetos, dur)."""
     W, H = D["W"], D["H"]
     C = D.get("cierre") or {}
-    cta = D.get("cta") or ""
-    lw = round(min(W, H) * 0.22)
-    lema_px = round(min(W, H) * 0.15)
-    fondo = (f'background: var(--c-fondo, #2a0f12) url({C["fondo"]}) center / cover no-repeat;' if C.get("fondo")
-             else "background: var(--c-fondo, #2a0f12);")
+    cta = (D.get("cta") or "") if C.get("dato") else ""     # el dato debajo del lema: solo si se pide
+    m = min(W, H)
+    portrait = H > W
+    lw = round(m * (0.34 if portrait else 0.22))
+    lema_px = round(m * (0.105 if portrait else 0.075))
+    dato_px = round(m * (0.032 if portrait else 0.026))
+    fondo = (f'background: var(--c-fondo, #4a1420) url({C["fondo"]}) center / cover no-repeat;' if C.get("fondo")
+             else "background: var(--c-fondo, #4a1420);")
+    lema = C.get("lema") or ""
+    res = C.get("resaltado") or ""
+    if res and res in lema:
+        a, b = lema.split(res, 1)
+        lema_html = (f'{esc(a)}<span class="res"><span class="caja"></span><span class="txt">{esc(res)}</span>'
+                     f'</span>{esc(b)}')
+    else:
+        lema_html = esc(lema)
+    # «Mi casa, mi familia» en dos líneas: corta después de la coma.
+    lema_html = lema_html.replace(", ", ",<br>", 1)
     objs, js_objs = [], []
-    for k, ob in enumerate(C.get("objetos", []), 1):
+    for k, ob in enumerate(C.get("objetos", [])[:1], 1):          # minimalismo: un objeto como máximo
         pos = f"left: {ob.get('x', 50)}%; width: {ob.get('w', 20)}%;"
         pos += f" top: {ob['top']}%;" if "top" in ob else f" bottom: {ob.get('bottom', 0)}%;"
-        objs.append(f'    <img class="ob {ob["mov"]}" id="c-o{k}" src="{ob["src"]}" style="{pos}" alt="">')
-        js_objs.append({"id": f"#c-o{k}", "mov": ob["mov"], "rot": ob.get("rot", 0)})
+        objs.append(f'    <img class="ob" id="c-o{k}" src="{ob["src"]}" style="{pos}" alt="">')
+        js_objs.append({"id": f"#c-o{k}", "rot": ob.get("rot", 0)})
     return f"""<!DOCTYPE html>
 <html><head><meta charset="UTF-8"></head><body>
 <template>
   <style>
+    @font-face {{ font-family: "Geist Mono"; src: url("assets/fonts/GeistMono.woff2"); font-weight: 100 900; font-display: block; }}
     #cierre {{ position: absolute; inset: 0; opacity: 0; overflow: hidden; }}
     #c-fondo {{ position: absolute; inset: 0; {fondo} }}
-    #c-vineta {{ position: absolute; inset: 0; background: radial-gradient(75% 60% at 50% 46%, transparent 40%, rgb(0 0 0 / .55)); }}
-    #cierre .ob {{ position: absolute; transform: translateX(-50%); filter: drop-shadow(0 {round(H * 0.008)}px {round(H * 0.012)}px rgb(0 0 0 / .45)); }}
-    #cierre .ob.cuelga {{ transform-origin: 50% 0; }}
-    #c-centro {{ position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); display: flex;
-                flex-direction: column; align-items: center; gap: {round(H * 0.022)}px; text-align: center; }}
-    #c-lema {{ font-family: var(--f-script, var(--f-display)), cursive; font-size: {lema_px}px; line-height: 1.05;
-              color: var(--c-sobre-fondo, #f4ead8); padding: 0 .3em; text-shadow: 0 4px 24px rgb(0 0 0 / .45); }}
-    #c-logo {{ width: {lw}px; height: {round(lw * 0.62)}px; background: var(--c-sobre-fondo, #f4ead8);
+    #c-vineta {{ position: absolute; inset: 0; background: radial-gradient(80% 62% at 50% 45%, transparent 35%, rgb(0 0 0 / .5)); }}
+    #cierre .ob {{ position: absolute; transform: translateX(-50%); filter: drop-shadow(0 {round(H * 0.008)}px {round(H * 0.014)}px rgb(0 0 0 / .45)); }}
+    #c-centro {{ position: absolute; left: 0; right: 0; top: {46 if portrait else 50}%; transform: translateY(-50%); display: flex;
+                flex-direction: column; align-items: center; text-align: center; }}
+    #c-logo {{ width: {lw}px; height: {round(lw * 0.37)}px; background: var(--c-sobre-fondo, #f3e8dc);
               -webkit-mask: url(assets/jer.svg) center / contain no-repeat; mask: url(assets/jer.svg) center / contain no-repeat; }}
-    #c-cta {{ font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 600; font-size: {round(min(W, H) * 0.036)}px;
-             letter-spacing: .14em; text-transform: uppercase; color: var(--c-sobre-fondo, #f4ead8); opacity: .9; max-width: 80%; }}
+    #c-lema {{ margin-top: {round(m * 0.075)}px; font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 600;
+              font-size: {lema_px}px; line-height: 1.02; letter-spacing: -0.035em; color: var(--c-sobre-fondo, #f3e8dc); }}
+    #c-lema .res {{ position: relative; display: inline-block; padding: 0 .16em; margin-left: .04em; }}
+    #c-lema .caja {{ position: absolute; inset: .06em 0 .02em 0; background: var(--c-claro, #f3e8dc); transform-origin: 0 50%; }}
+    #c-lema .txt {{ position: relative; font-style: italic; font-weight: 800; color: var(--c-sobre-claro, #6e1a2a); }}
+    #c-dato {{ margin-top: {round(m * 0.06)}px; font-family: "Geist Mono", monospace; font-weight: 500; font-size: {dato_px}px;
+              letter-spacing: .08em; text-transform: uppercase; color: var(--c-sobre-fondo, #f3e8dc); opacity: .85; max-width: 82%; }}
   </style>
   <div id="cierre" data-composition-id="cierre" data-width="{W}" data-height="{H}" data-duration="{dur + 0.4:.3f}">
     <div id="c-fondo"></div>
 {chr(10).join(objs)}
     <div id="c-vineta"></div>
     <div id="c-centro">
-      <div id="c-lema">{esc(C.get("lema") or "")}</div>
       <div id="c-logo"></div>
-      <div id="c-cta">{esc(cta)}</div>
+      <div id="c-lema">{lema_html}</div>
+      {f'<div id="c-dato">{esc(cta)}</div>' if cta else ""}
     </div>
   </div>
   <script>
     const O = {json.dumps(js_objs)}, T = {dur + 0.4:.3f}, H = {H};
     const tl = gsap.timeline({{ paused: true }});
-    tl.to("#cierre", {{ opacity: 1, duration: 0.45, ease: "power1.inOut" }}, 0)
-      .fromTo("#c-fondo", {{ scale: 1.08 }}, {{ scale: 1, duration: T, ease: "power1.out" }}, 0);
-    // Los objetos llegan según su física: lo que cuelga baja y se mece, lo apoyado sube, lo que flota aparece.
-    O.forEach((o, i) => {{
-      const t = 0.15 + i * 0.12;
-      if (o.mov === "cuelga") {{
-        tl.fromTo(o.id, {{ y: -0.16 * H, opacity: 0, rotation: o.rot - 4 }}, {{ y: 0, opacity: 1, rotation: o.rot, duration: 1.4, ease: "back.out(1.2)" }}, t)
-          .to(o.id, {{ rotation: o.rot + 1.5, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: Math.max(0, Math.floor((T - t - 1.4) / 1.1) - 1) }}, t + 1.4);
-      }} else if (o.mov === "base") {{
-        tl.fromTo(o.id, {{ y: 0.06 * H, opacity: 0, rotation: o.rot }}, {{ y: 0, opacity: 1, rotation: o.rot, duration: 1.1, ease: "power3.out" }}, t);
-      }} else {{
-        tl.fromTo(o.id, {{ scale: 0.94, opacity: 0 }}, {{ scale: 1, opacity: 1, duration: 1.1, ease: "power2.out" }}, t);
-      }}
+    // 1. Fondo. 2. JER solo, al centro del bloque. 3. El logo sube a su sitio y entra el lema; el resaltado crece
+    // de izquierda a derecha. 4. El dato.
+    const centro = document.querySelector("#c-centro"), logo = document.querySelector("#c-logo");
+    const baja = centro.offsetHeight / 2 - logo.offsetHeight / 2;
+    tl.to("#cierre", {{ opacity: 1, duration: 0.4, ease: "power1.inOut" }}, 0)
+      .fromTo("#c-fondo", {{ scale: 1.06 }}, {{ scale: 1, duration: T, ease: "power1.out" }}, 0)
+      .set("#c-lema", {{ opacity: 0 }}, 0)
+      .fromTo("#c-logo", {{ opacity: 0, y: baja + 18, scale: 0.96 }}, {{ opacity: 1, y: baja, scale: 1, duration: 0.6, ease: "power3.out" }}, 0.25)
+      .to("#c-logo", {{ y: 0, duration: 0.6, ease: "power3.inOut" }}, 1.05)
+      .fromTo("#c-lema", {{ opacity: 0, y: 16 }}, {{ opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }}, 1.3)
+      .fromTo("#c-lema .caja", {{ scaleX: 0 }}, {{ scaleX: 1, duration: 0.52, ease: "expo.out" }}, 1.55);
+    {'tl.fromTo("#c-dato", { opacity: 0, y: 10 }, { opacity: 0.85, y: 0, duration: 0.5, ease: "power2.out" }, 2.0);' if cta else ""}
+    O.forEach((o) => {{
+      tl.fromTo(o.id, {{ y: 0.05 * H, opacity: 0, rotation: o.rot }}, {{ y: 0, opacity: 1, rotation: o.rot, duration: 1.4, ease: "power3.out" }}, 0.5);
     }});
-    // El lema se escribe de izquierda a derecha; después el logo y el CTA.
-    tl.fromTo("#c-lema", {{ clipPath: "inset(-40% 105% -40% -5%)" }}, {{ clipPath: "inset(-40% -5% -40% -5%)", duration: 1.3, ease: "power1.inOut" }}, 0.45)
-      .fromTo("#c-logo", {{ opacity: 0, y: 12 }}, {{ opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }}, 1.45)
-      .fromTo("#c-cta", {{ opacity: 0, y: 12 }}, {{ opacity: 0.9, y: 0, duration: 0.5, ease: "power2.out" }}, 1.75);
     tl.set({{}}, {{}}, T);
     window.__timelines["cierre"] = tl;
   </script>
@@ -1264,12 +1902,15 @@ def render(sid: str, borrador: bool) -> Path:
         print(r.stdout[-3000:], r.stderr[-3000:])
         sys.exit("[video] falló el render")
     final = p / "renders" / f"{sid}{'-borrador' if borrador else ''}.mp4"
-    log("acabado JER (grano + color) y sonido a −14 LUFS…")
-    run(["ffmpeg", "-v", "error", "-y", "-i", str(crudo), "-vf", LOOK,
-         "-af", f"loudnorm=I={LUFS}:TP=-1.5:LRA=11", "-c:v", "libx264", "-crf", "22" if borrador else "18",
+    look = json.loads((p / "short.json").read_text()).get("look") or "jer"
+    log(f"acabado JER (look «{look}» + grano) y sonido a −14 LUFS (loudnorm en dos pasadas)…")
+    run(["ffmpeg", "-v", "error", "-y", "-i", str(crudo), "-vf", LOOKS[look]["final"],
+         "-af", loudnorm_2p(crudo), "-c:v", "libx264", "-crf", "22" if borrador else "18",
          "-maxrate", "16M", "-bufsize", "32M", "-preset", "slow", "-profile:v", "high", "-tune", "grain", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
          "-movflags", "+faststart", str(final)])
     crudo.unlink(missing_ok=True)
+    if (p / "subtitulos.srt").exists():
+        shutil.copy2(p / "subtitulos.srt", final.with_suffix(".srt"))
     m = probe(final)
     log(f"→ {final.relative_to(ROOT)} · {m['duracion']} s · {m['ancho']}×{m['alto']} · "
         f"{final.stat().st_size / 1e6:.1f} MB")
@@ -1305,6 +1946,151 @@ def lufs(f: Path) -> tuple[float | None, float | None]:
     return (float(i[-1]) if i else None, float(pk[-1]) if pk else None)
 
 
+REFS = ROOT / "shorts/_kit/referencias"
+ZONAS = [["arriba-izquierda", "arriba", "arriba-derecha"], ["izquierda", "centro", "derecha"],
+         ["abajo-izquierda", "abajo", "abajo-derecha"]]
+CLAVES_COLOR = ("YLOW", "YAVG", "YHIGH", "UAVG", "VAVG", "SATAVG")
+
+
+def color_medido(src: Path, tmp: Path) -> dict:
+    """Mediana por clave de signalstats (1 cuadro por segundo): Y = luminancia (YLOW/YHIGH = percentiles 10/90),
+    U/V = tinte (U < 128 amarillo, V > 128 rojo/rosado), SATAVG = saturación media."""
+    run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-an", "-vf",
+         f"fps=1,scale=480:-2,signalstats,metadata=print:file={tmp}", "-f", "null", "-"])
+    vals: dict[str, list[float]] = {k: [] for k in CLAVES_COLOR}
+    for line in tmp.read_text().splitlines():
+        if m := re.match(r"lavfi\.signalstats\.(\w+)=(-?[\d.]+)", line):
+            if m.group(1) in vals:
+                vals[m.group(1)].append(float(m.group(2)))
+    tmp.unlink(missing_ok=True)
+    return {k: round(statistics.median(v), 1) for k, v in vals.items() if v}
+
+
+def apariciones(src: Path, cortes_t: list[float], fps: int = 10) -> list[dict]:
+    """Gráficos que entran y salen sin cambio de plano (tarjetas, capturas, títulos grandes): saltos de brillo en
+    una zona de una grilla 3×3 sin que cambie el resto del cuadro. Devuelve {zona, entra, sale, delta}."""
+    import numpy as np
+    W_, H_ = 96, 54
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(src), "-an", "-vf", f"fps={fps},scale={W_}:{H_},format=gray",
+                          "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    fr = np.frombuffer(raw, np.uint8).reshape(-1, H_, W_).astype(np.float32)
+    celdas = fr.reshape(len(fr), 3, H_ // 3, 3, W_ // 3).mean(axis=(2, 4))       # (n, 3, 3)
+    abiertos: dict[tuple[int, int], tuple[float, float]] = {}
+    out = []
+    for i in range(1, len(fr)):
+        t = round(i / fps, 2)
+        if any(abs(t - c) < 0.25 for c in cortes_t):
+            continue
+        dif = celdas[i] - celdas[i - 1]
+        for r in range(3):
+            for c in range(3):
+                otras = np.abs(np.delete(dif.flatten(), r * 3 + c))
+                if abs(dif[r, c]) >= 10 and otras.mean() < 4:
+                    if (r, c) in abiertos and np.sign(dif[r, c]) != np.sign(abiertos[(r, c)][1]):
+                        t0, d0 = abiertos.pop((r, c))
+                        out.append({"zona": ZONAS[r][c], "entra": t0, "sale": t, "dur": round(t - t0, 2),
+                                    "delta": round(float(d0), 1)})
+                    elif (r, c) not in abiertos:
+                        abiertos[(r, c)] = (t, float(dif[r, c]))
+    for (r, c), (t0, d0) in abiertos.items():
+        out.append({"zona": ZONAS[r][c], "entra": t0, "sale": None, "dur": None, "delta": round(d0, 1)})
+    return sorted(out, key=lambda x: x["entra"])
+
+
+FICHA_REF = """# Referencia: {slug}
+
+> Ficha de una referencia de edición (la escribe /jer-edicion mirando las hojas y `medidas.json`).
+> Origen: {origen} · {dur} s · {res} · {fps} fps
+
+## Qué es y por qué importa
+<!-- quién lo hizo, para qué pieza, qué lo hace bueno en una frase -->
+
+## Lo medido
+<!-- números de medidas.json traducidos: ritmo (planos/min), color, audio, apariciones de gráficos -->
+
+## Lo observado (hojas)
+| Recurso | Qué hace | Tiempos | Cómo lo hace (tamaño, posición, animación) |
+|---|---|---|---|
+
+## Qué adoptamos y dónde quedó
+| Aprendizaje | Destino (kit / opción del motor / oficio.md / nada) | Estado |
+|---|---|---|
+
+## Lo que NO se copia
+"""
+
+
+def referencia(entrada: str, slug: str, contra: str | None, con_texto: bool) -> None:
+    """Mide una referencia de edición (un video que alguien editó bien) para traducirla a kits y reglas."""
+    if con_texto:
+        _cuda_reexec()
+    src = Path(entrada).expanduser().resolve()
+    if not src.exists():
+        sys.exit(f"[video] no existe {src}")
+    d = REFS / slug
+    (d / "hojas").mkdir(parents=True, exist_ok=True)
+    m = probe(src)
+    tags = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                                      "stream=codec_name,color_transfer,color_primaries,pix_fmt,bit_rate", "-of", "json",
+                                      str(src)], capture_output=True, text=True).stdout)["streams"][0]
+    log("cortes de escena, color, audio y gráficos…")
+    cortes_t = cortes_escena(src)
+    color = color_medido(src, d / "hojas/.stats.txt")
+    i_lufs, pico = lufs(src) if m["audio"] else (None, None)
+    sil = silencios(src) if m["audio"] else []
+    graf = apariciones(src, cortes_t)
+    planos = len(cortes_t) + 1
+    medidas = {"origen": src.name, "duracion": m["duracion"], "resolucion": f"{m['ancho']}x{m['alto']}", "fps": m["fps"],
+               "video": tags, "cortes": cortes_t, "planos": planos,
+               "plano_medio_s": round(m["duracion"] / planos, 2), "planos_por_min": round(planos * 60 / m["duracion"], 1),
+               "color": color, "audio": {"lufs": i_lufs, "pico_dbtp": pico, "silencios": sil},
+               "apariciones": graf, "medido": dt.datetime.now().isoformat(timespec="seconds")}
+    # Hojas densas: 4 cuadros por segundo, 28 por hoja (7 s), con el tiempo de cada cuadro.
+    for f in (d / "hojas").glob("hoja_*.jpg"):
+        f.unlink()
+    run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-an", "-vf",
+         "fps=4,scale=480:-2,drawtext=text='%{pts\\:hms}':x=8:y=8:fontsize=18:fontcolor=white:box=1:boxcolor=black@0.5,"
+         "tile=4x7", str(d / "hojas/hoja_%02d.jpg")])
+    if con_texto and m["audio"]:
+        wav = d / "hojas/audio.wav"
+        run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vn", "-ac", "1", "-ar", "16000", str(wav)])
+        tr = transcribir(wav, None, "large-v3")
+        wav.unlink(missing_ok=True)
+        (d / "palabras.json").write_text(json.dumps(tr, ensure_ascii=False, indent=1) + "\n")
+        medidas["palabras_por_s"] = round(sum(len(s["palabras"]) for s in tr["segmentos"]) / m["duracion"], 2)
+    if contra:
+        c = color_medido(Path(contra).expanduser(), d / "hojas/.stats2.txt")
+        medidas["contra"] = {"archivo": Path(contra).name, "color": c,
+                             "diferencia": {k: round(c[k] - color[k], 1) for k in color if k in c}}
+    (d / "medidas.json").write_text(json.dumps(medidas, ensure_ascii=False, indent=1) + "\n")
+    if not (d / "ficha.md").exists():
+        (d / "ficha.md").write_text(FICHA_REF.format(slug=slug, origen=src.name, dur=m["duracion"],
+                                                     res=medidas["resolucion"], fps=m["fps"]))
+    log(f"{d.relative_to(ROOT)}: {m['duracion']} s · {planos} planos ({medidas['planos_por_min']}/min) · "
+        f"color Y {color.get('YLOW')}/{color.get('YAVG')}/{color.get('YHIGH')} sat {color.get('SATAVG')} "
+        f"U {color.get('UAVG')} V {color.get('VAVG')} · audio {i_lufs} LUFS pico {pico} · {len(graf)} apariciones")
+    for g in graf:
+        log(f"  gráfico {g['zona']}: {g['entra']} → {g['sale']} s")
+    if contra:
+        log(f"  contra {Path(contra).name}: {medidas['contra']['diferencia']}")
+    log(f"mirar {len(list((d / 'hojas').glob('hoja_*.jpg')))} hojas en {(d / 'hojas').relative_to(ROOT)}/ y llenar ficha.md")
+
+
+def loudnorm_2p(src: Path) -> str:
+    """Filtro loudnorm con la medición de una primera pasada (modo lineal): llega a −14 LUFS sin bombear.
+    La pasada única se queda corta (−15,5 en un reel de voz) porque estima sobre la marcha."""
+    base = f"loudnorm=I={LUFS}:TP=-1.5:LRA=11"
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(src), "-vn", "-af",
+                        base + ":print_format=json", "-f", "null", "-"], capture_output=True, text=True)
+    try:
+        m = json.loads(r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1])
+        return (base + f":measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
+                f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,"
+                "aresample=48000,alimiter=limit=0.79:attack=3:release=60:level=disabled")  # techo −2 dB: AAC sube ~0,5
+    except (ValueError, KeyError):
+        return base
+
+
 def revisar(sid: str) -> None:
     from PIL import Image, ImageDraw, ImageFont
     p = short_dir(sid)
@@ -1336,12 +2122,12 @@ def revisar(sid: str) -> None:
     av = []
     if m["duracion"] > DUR_MAX.get(tipo, 90) + 3:
         av.append(f"dura {m['duracion']:.0f} s (> {DUR_MAX.get(tipo, 90)} s)")
-    if i is not None and abs(i - LUFS) > 1.5:
+    if i is not None and abs(i - LUFS) > 1.0:
         av.append(f"volumen integrado {i} LUFS (meta {LUFS})")
-    if pk is not None and pk > -1.0:
-        av.append(f"pico {pk} dBFS (> −1)")
+    if pk is not None and pk > -1.4:
+        av.append(f"pico {pk} dBFS (> −1,5)")
     largos = [w for w in info["palabras"] if len(w["w"]) > 16]
-    if largos:
+    if largos and info.get("subtitulos", True):
         av.append("palabras muy largas en subtítulos: " + ", ".join(w["w"] for w in largos[:5]))
     log(f"{f.name}: {m['duracion']} s · {m['ancho']}×{m['alto']} · {i} LUFS · pico {pk} dBFS")
     for a in av:
@@ -1356,7 +2142,7 @@ def portada(sid: str) -> None:
     info = json.loads((p / "short.json").read_text())
     sh = info["short"]
     d = FUENTES / info["fuente"]
-    tomas = {t["id"]: t for t in json.loads((d / "fuente.json").read_text())["tomas"]}
+    tomas = {t["id"]: enderezar(t) for t in json.loads((d / "fuente.json").read_text())["tomas"]}
     po = sh.get("portada") or {}
     seg0 = sh["segmentos"][0]
     tid = po.get("toma", seg0.get("toma", "t01"))
@@ -1367,7 +2153,7 @@ def portada(sid: str) -> None:
     for k in range(-6, 7):
         tt = max(0.0, t + k * 0.25)
         f = out / f"cand_{k + 6:02d}.jpg"
-        run(["ffmpeg", "-v", "error", "-y", "-ss", f"{tt:.3f}", "-i", tomas[tid]["archivo"], "-frames:v", "1",
+        run(["ffmpeg", "-v", "error", "-y", "-ss", f"{tt:.3f}", "-i", tomas[tid]["archivo"], "-vf", rot_vf(tomas[tid]) + "null", "-frames:v", "1",
              "-q:v", "2", str(f)])
         g = cv2.imread(str(f), cv2.IMREAD_GRAYSCALE)
         cand.append((float(cv2.Laplacian(g, cv2.CV_64F).var()), tt, f))
@@ -1398,14 +2184,19 @@ def main() -> int:
     i.add_argument("--vocab", default="JER, Jesús, Navidad, iglesia, pastor, Dios, Una Navidad más")
     i.add_argument("--modelo", default="large-v3")
     i.add_argument("--forzar", action="store_true")
+    ro = sub.add_parser("rotar", help="tomas con la cámara girada (sin metadato): 90 antihorario, -90 horario, 0 quita")
+    ro.add_argument("slug")
+    ro.add_argument("tomas", help="t33,t34,…")
+    ro.add_argument("grados", type=int, choices=[90, -90, 180, 0])
     c = sub.add_parser("cortes")
     c.add_argument("slug")
     a = sub.add_parser("armar")
     a.add_argument("slug")
     a.add_argument("short")
-    a.add_argument("--formato", default="9x16", choices=list(FORMATOS))
+    a.add_argument("--formato", choices=list(FORMATOS), help="por defecto el del tipo: video → 16x9, el resto → 9x16")
     a.add_argument("--kit")
     a.add_argument("--musica")
+    a.add_argument("--sin-subtitulos", action="store_true", help="no quemarlos (el .srt sale igual)")
     r = sub.add_parser("render")
     r.add_argument("short")
     r.add_argument("--borrador", action="store_true")
@@ -1413,19 +2204,28 @@ def main() -> int:
     v.add_argument("short")
     po = sub.add_parser("portada")
     po.add_argument("short")
+    rf = sub.add_parser("referencia", help="mide un video de referencia → shorts/_kit/referencias/<slug>/")
+    rf.add_argument("archivo")
+    rf.add_argument("--slug", required=True)
+    rf.add_argument("--contra", help="otro video (p. ej. nuestro render) para comparar el color")
+    rf.add_argument("--texto", action="store_true", help="transcribir (Whisper) para medir el ritmo del habla")
     x = ap.parse_args()
     if x.cmd == "ingerir":
         ingerir(x.entradas, x.slug, x.tipo, x.vocab, x.modelo, x.forzar)
+    elif x.cmd == "rotar":
+        rotar(x.slug, x.tomas.split(","), x.grados)
     elif x.cmd == "cortes":
         cortes(x.slug)
     elif x.cmd == "armar":
-        armar(x.slug, x.short, x.formato, x.kit, x.musica)
+        armar(x.slug, x.short, x.formato, x.kit, x.musica, x.sin_subtitulos)
     elif x.cmd == "render":
         render(x.short, x.borrador)
     elif x.cmd == "revisar":
         revisar(x.short)
     elif x.cmd == "portada":
         portada(x.short)
+    elif x.cmd == "referencia":
+        referencia(x.archivo, x.slug, x.contra, x.texto)
     return 0
 
 

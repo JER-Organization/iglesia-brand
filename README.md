@@ -21,7 +21,7 @@ uvx playwright@1.54.0 install chromium  # navegador del render (una vez)
 
 # skills de Claude Code (repo genai-resources de EVA)
 cd ~/Repositorios/EVA/genai-resources && git pull && \
-  ./install.sh --install jer-plan,jer-brief,jer-arte,jer-asset,jer-foto,jer-serie,jer-publicar,jer-pantalla,jer-clips,jer-short,jer-sonido,jer-pinterest --global
+  ./install.sh --install jer-plan,jer-brief,jer-arte,jer-asset,jer-foto,jer-serie,jer-publicar,jer-pantalla,jer-clips,jer-short,jer-edicion,jer-sonido,jer-pinterest --global
 ```
 
 - Requiere `uv`, `curl` y, para generar assets, la clave de Gemini en el llavero (`secret check iglesia/gemini/api-key`).
@@ -41,7 +41,7 @@ cd ~/Repositorios/EVA/genai-resources && git pull && \
 | F5 | Plantillas (la `escena` de objetos táctiles cubre feed/story/pantalla; faltan las portadas por serie): portada de reel por serie (7), anuncio de pantalla, story de avance de meta, feed, slides de prédica, miniatura YouTube | ⏳ |
 | F6 | Pantalla del culto: deck de escenas vivas + control + QA de sala oscura + MP4 (`/jer-pantalla`). Pendiente: lower third, subtítulos, intro/cierre por serie | 🔄 2026-11-23 — demo de 5 escenas (`cultos/2026-12-06-lanzamiento`) |
 | F7 | Flujo AI-driven de imágenes: `/jer-plan` → `/jer-brief` → `/jer-arte` (+ `/jer-asset`), versiones, lupa de QA, mosaico, Drive | 🔶 2026-11-23 — skills y motor listos; plan Navidad (19 filas) en `plan/`; 2 artes publicados en Drive y hoja del plan creada; faltan los datos POR CONFIRMAR |
-| F7b | Video para redes: `/jer-clips` → `/jer-short` (+ `/jer-sonido`) | 🔄 2026-11-24 — primer short de prueba renderizado y empaquetado |
+| F7b | Video para redes: `/jer-clips` (dirige) → `/jer-short` (monta) (+ `/jer-sonido`, `/jer-edicion`) | 🔄 2026-11-24 — primer short de prueba renderizado y empaquetado |
 | F7c | Fotos reales, series y publicación: `/jer-foto`, `/jer-serie`, `/jer-publicar`; hoja única con una pestaña por campaña | 🔶 2026-11-24 — skills y motor listos; falta usarlas con material real |
 | F8 | Capacitación al equipo de redes | ⏳ |
 

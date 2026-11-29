@@ -1,0 +1,33 @@
+{
+ "modelo": "large-v3",
+ "dispositivo": "cuda",
+ "idioma": "es",
+ "segmentos": [
+  {
+   "s": 0.88,
+   "e": 1.38,
+   "texto": "Comenzamos de nuevo.",
+   "palabras": [
+    {
+     "w": "Comenzamos",
+     "s": 0.88,
+     "e": 1.16,
+     "p": 0.85
+    },
+    {
+     "w": "de",
+     "s": 1.16,
+     "e": 1.2,
+     "p": 0.81
+    },
+    {
+     "w": "nuevo.",
+     "s": 1.2,
+     "e": 1.38,
+     "p": 1.0
+    }
+   ],
+   "no_voz": 0.02
+  }
+ ]
+}

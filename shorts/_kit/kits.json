@@ -50,5 +50,22 @@
       "cama": "musica/intimo-guitarra",
       "firma": "firma/jer"
     }
+  },
+  "conversacion": {
+    "descripcion": "A cámara en interiores (anuncios, invitaciones, devocionales, testimonios), al estilo de la editora de JER: toma continua o cortes secos sin punch-in, look mate (rosado-beige, altas suaves), subtítulos «revelado» con 2–4 frases en grande, versículo en ventana.",
+    "transicion": {
+      "tipo": "corte",
+      "dur": 0
+    },
+    "punch": 1.0,
+    "deriva": 0.0,
+    "cierre": 2.6,
+    "sfx": false,
+    "look": "mate",
+    "subtitulos": "revelado",
+    "audio": {
+      "cama": "musica/esperanza-piano",
+      "firma": "firma/jer"
+    }
   }
 }

@@ -1,0 +1,27 @@
+{
+ "modelo": "large-v3",
+ "dispositivo": "cuda",
+ "idioma": "es",
+ "segmentos": [
+  {
+   "s": 2.77,
+   "e": 3.73,
+   "texto": "Vídeo 5",
+   "palabras": [
+    {
+     "w": "Vídeo",
+     "s": 2.77,
+     "e": 3.51,
+     "p": 0.79
+    },
+    {
+     "w": "5",
+     "s": 3.51,
+     "e": 3.73,
+     "p": 0.68
+    }
+   ],
+   "no_voz": 0.0
+  }
+ ]
+}

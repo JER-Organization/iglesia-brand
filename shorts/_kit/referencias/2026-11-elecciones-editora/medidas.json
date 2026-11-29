@@ -1,0 +1,74 @@
+{
+ "origen": "Servicio Dominical - ELECCIONES .MOV",
+ "duracion": 27.236,
+ "resolucion": "1920x1080",
+ "fps": 30.0,
+ "video": {
+  "codec_name": "hevc",
+  "pix_fmt": "yuv420p",
+  "color_transfer": "bt709",
+  "color_primaries": "bt709",
+  "bit_rate": "2939675"
+ },
+ "cortes": [],
+ "planos": 1,
+ "plano_medio_s": 27.24,
+ "planos_por_min": 2.2,
+ "color": {
+  "YLOW": 90.0,
+  "YAVG": 129.8,
+  "YHIGH": 164.0,
+  "UAVG": 121.7,
+  "VAVG": 137.4,
+  "SATAVG": 11.1
+ },
+ "audio": {
+  "lufs": -11.7,
+  "pico_dbtp": 1.3,
+  "silencios": []
+ },
+ "apariciones": [
+  {
+   "zona": "abajo",
+   "entra": 3.0,
+   "sale": null,
+   "dur": null,
+   "delta": -12.0
+  },
+  {
+   "zona": "arriba-derecha",
+   "entra": 5.8,
+   "sale": 10.5,
+   "dur": 4.7,
+   "delta": 44.0
+  },
+  {
+   "zona": "centro",
+   "entra": 12.6,
+   "sale": null,
+   "dur": null,
+   "delta": -11.0
+  }
+ ],
+ "medido": "2026-11-28T14:15:02",
+ "palabras_por_s": 2.86,
+ "contra": {
+  "archivo": "2026-11-28-elecciones-unico-servicio.mp4",
+  "color": {
+   "YLOW": 44.0,
+   "YAVG": 147.2,
+   "YHIGH": 212.0,
+   "UAVG": 116.7,
+   "VAVG": 141.2,
+   "SATAVG": 17.0
+  },
+  "diferencia": {
+   "YLOW": -46.0,
+   "YAVG": 17.4,
+   "YHIGH": 48.0,
+   "UAVG": -5.0,
+   "VAVG": 3.8,
+   "SATAVG": 5.9
+  }
+ }
+}

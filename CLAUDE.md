@@ -17,13 +17,14 @@ usar, cómo se pasan el trabajo y qué guarda cada carpeta. El detalle de cada u
 | Crear o revisar una serie (de contenido o de prédicas), su portada o miniatura | `/jer-serie` | `series/<slug>/`, `templates/serie-<slug>/` |
 | Qué toca publicar, revisar un caption, el paquete/guía de la semana, aprobar, pedir cambios o marcar publicado, leer o actualizar la hoja | `/jer-publicar` (la **única** que toca la hoja) | `publicar/…`, columnas de publicación del plan, la hoja |
 | Las diapositivas, la pantalla, el proyector, fondos animados, loop de alabanza, exportar un video para la pantalla | `/jer-pantalla` | `cultos/<culto>/deck.json` |
-| Shorts, reels, clips de la prédica, «qué se puede publicar del culto», video rápido con tomas del celular | `/jer-clips` (elige y corta) → `/jer-short` (monta y renderiza) | `shorts/fuentes/<slug>/cortes.json` → `shorts/<id>/renders/<id>.mp4` |
+| Shorts, reels, clips de la prédica, «qué se puede publicar del culto», video horizontal (comunicados, YouTube/Facebook), video rápido con tomas del celular | `/jer-clips` (dirige: elige, ordena, decide estilo) → `/jer-short` (monta y renderiza, 9:16 o 16:9) | `shorts/fuentes/<slug>/cortes.json` → `shorts/<id>/renders/<id>.mp4` + `.srt` |
+| «Así quiero que se vea» (un video de referencia), cambiar la forma de editar, un kit, look, estilo de subtítulos o componente nuevo | `/jer-edicion` | `shorts/_kit/` (kits, `CATALOG.md`, `referencias/`) + motor |
 | Música, efectos, ambientes o la firma sonora para un video; elegir o calificar un sonido | `/jer-sonido` | `sonidos/<tipo>/<slug>/` |
 | Bajar o traducir referencias de Pinterest, armar un moodboard | `/jer-pinterest` | `refs/<pin>/` |
 
 Pedido suelto («una invitación al culto del domingo»): `/jer-brief` → `/jer-arte`; la fila del plan se crea
-sola en la campaña que corresponda. Video para la pantalla del culto: `/jer-pantalla`; video para redes:
-`/jer-clips` → `/jer-short`.
+sola en la campaña que corresponda. Video para la pantalla del culto: `/jer-pantalla`; video para redes
+(vertical u horizontal): `/jer-clips` → `/jer-short`.
 
 ## El ciclo
 
@@ -36,8 +37,9 @@ sola en la campaña que corresponda. Video para la pantalla del culto: `/jer-pan
      └──── hoja central (el equipo marca) ◄─────────┼──── sincronizar ────────┘
                                                     └── canal «pantalla» ──► /jer-pantalla (desde_arte) ──► domingo
 
- grabación del culto ──► /jer-clips ──cortes.json──► /jer-short ──MP4──► /jer-publicar (pieza=short)
-                          (fila del plan con id = id del short)   portada: /jer-foto (fotograma) → /jer-arte
+ grabación / tomas ──► /jer-clips ──cortes.json──► /jer-short ──MP4──► /jer-publicar (pieza=short|video)
+                          ▲  (fila del plan: id = id de la pieza)   portada: /jer-foto (fotograma) → /jer-arte
+      /jer-edicion ───────┘  paleta (kits, looks, subtítulos, componentes) + oficio; aprende de referencias
 ```
 
 Orden: `/jer-plan` → `/jer-brief` → `/jer-arte` → `/jer-pantalla` (filas con canal «pantalla») → `/jer-publicar`.
@@ -53,6 +55,24 @@ en la hoja → `/jer-publicar sincronizar` → el sábado, `/jer-pantalla plan <
 Después del culto: `/jer-clips` sobre la grabación → `/jer-short` → se publican durante la semana con
 `/jer-publicar` (cubren primero las filas `pieza=short` del plan; su `fuente` es el slug de la grabación).
 
+## El patrón: dirección, producción y librerías con dueño
+
+Todo el sistema (artes y video) sigue la misma forma, para que cada skill haga una sola cosa y lo aprendido no se
+pierda ni se repita:
+
+| Capa | Artes | Video | Regla |
+|---|---|---|---|
+| **Librerías** (recursos reutilizables: versión, ficha, catálogo) | `assets/` (`/jer-asset`), `fotos/` (`/jer-foto`), `refs/` (`/jer-pinterest`), series (`/jer-serie`) | `sonidos/` (`/jer-sonido`), paleta de edición `shorts/_kit/` (`/jer-edicion`) | Solo la skill dueña crea, versiona y ficha. Nada se borra (`vN+1`; kits viejos se marcan `obsoleto`) |
+| **Criterio** (cuándo usar qué) | `brand/BRAND.md`, `SERIE.md` | `jer-edicion/references/oficio.md` + `shorts/_kit/CATALOG.md` | Vive en un solo lugar; las demás skills lo enlazan, no lo copian |
+| **Dirección** (qué se hace en esta pieza) | `/jer-brief` → `brief.md` | `/jer-clips` → `cortes.json` | Elige de las librerías por su ficha; lo que falta lo **pide** a la dueña (no lo genera) |
+| **Producción** (ejecuta y revisa la técnica) | `/jer-arte` | `/jer-short` | No decide estilo; si algo no funciona, vuelve a la dirección |
+
+**Aprender (retroactivo):** cuando llega una forma mejor de hacer algo (una referencia de la editora, un video que
+funcionó, una prueba), se lleva a su lugar —un valor de kit, una capacidad del motor, una regla del oficio, un
+recurso de la librería— con su ficha y su fuente (`/jer-edicion aprender` en video; `/jer-pinterest` y `BRAND.md` en
+artes). Desde ese día lo usan todas las piezas nuevas; las ya armadas guardan su estado (`short.json`, snapshot del
+arte) y se actualizan solo si se re-arman. Lo que se descubre probando y aún no es regla va a `docs/aprendizajes.md`.
+
 ## Estados de una fila del plan
 
 | Estado | Lo pone | Significa |
@@ -66,11 +86,15 @@ Después del culto: `/jer-clips` sobre la grabación → `/jer-short` → se pub
 El `id` de una fila es permanente (es la carpeta del arte y del short) y único entre **todas** las campañas.
 Campaña = temporada con año (`navidad-2026`) o, fuera de temporada, el mes (`jer-2027-01`).
 
+**Solo lo planificado:** una fila existe porque alguien la decidió (documento de la campaña, guion, video grabado
+o pedido). No se rellena con una cadencia propia: lo no decidido se sugiere en el chat.
+
 **La hoja** «JER · Plan de contenido» (Drive `JER/Plan`, privada) tiene **una pestaña por campaña** y una
-«LEEME». El CSV de git es la fuente de Claude; la hoja, donde marca el equipo. El equipo es dueño de `estado`
-(aprobado/cambios/publicado), `notas`, `url_post` y `publicado_el` (columnas ámbar); Claude, del resto (avisan
-al editarlas). La lee y la escribe **solo** `/jer-publicar` (`sincronizar` → `hoja --contra` → conector Sheets);
-nunca se recrea.
+«LEEME». El CSV de git es la fuente de Claude; la hoja, donde la gente pide y marca. Columnas en castellano:
+**quien planifica** llena 5 (azul: Fecha, Tipo, Qué se dice, Dónde, Material; una fila sin id = pieza nueva),
+**el equipo** marca 3 (ámbar: Estado, Enlace del post, Notas), **Claude** escribe el resto (Título y Texto del
+arte, Caption, Arte; lo interno va plegado). Esquema: `jer-plan/references/esquema-plan.md`. La lee y la escribe
+**solo** `/jer-publicar` (`sincronizar` → `hoja --contra` → conector Sheets); nunca se recrea.
 
 ## Qué guarda cada carpeta
 
@@ -87,10 +111,10 @@ nunca se recrea.
 | `publicar/` | Paquetes por día/canal y guías de la semana | `/jer-publicar` | local (se regenera) · guías en Drive «JER/Plan/Guías de publicación» |
 | `pantalla/` | Deck vivo del culto: `index.html` (pantalla grande) · `control.html` (operador) · `ver.html` (teléfono) · `prueba.html` (carta de prueba) · `motor/` · `escenas/` | `/jer-pantalla` | git |
 | `cultos/` | `<AAAA-MM-DD-slug>/deck.json` (lo único por culto) → `build/ revision/ videos/` (generados) | `/jer-pantalla` | `deck.json` en git · generados en `.gitignore` |
-| `shorts/` | `fuentes/<slug>/`: análisis de una grabación (LEEME, transcripción, `cortes.json` con consentimiento por persona; los originales **no** se copian) · `<id>/`: proyecto HyperFrames del short → `renders/<id>.mp4`, `portada/` · `_kit/kits.json` (transiciones) | `/jer-clips`, `/jer-short` | texto y proyecto en git · fotogramas, hojas y MP4 no (se regeneran) |
+| `shorts/` | `fuentes/<slug>/`: análisis de una grabación (LEEME, transcripción, `cortes.json` con consentimiento por persona; los originales **no** se copian) · `<id>/`: proyecto HyperFrames de la pieza → `renders/<id>.mp4`, `portada/` · `_kit/`: paleta de edición (`kits.json`, `CATALOG.md`, `referencias/<slug>/` con ficha y medidas) | `/jer-clips`, `/jer-short`, `/jer-edicion` (`_kit/`) | texto y proyecto en git · fotogramas, hojas y MP4 no (se regeneran) |
 | `sonidos/` | Librería de sonidos (camas, ambientes en loop, efectos, firma) con versiones y ficha; `CATALOG.md`, `escuchar.html` | `/jer-sonido` | meta en git · audio en Drive «JER/Sonidos» |
 | `refs/` | Referencias de Pinterest traducidas (material de terceros: no se redistribuye) | `/jer-pinterest` | texto en git · imágenes no |
-| `tools/` | Motores: `render`, `arte`, `asset`, `cutout`, `foto`, `publicar`, `pantalla`, `video`, `sonido`, `drive`, `gen_image` | — | git |
+| `tools/` | Motores: `render`, `arte`, `asset`, `cutout`, `foto`, `publicar`, `pantalla`, `video` (también `referencia`: mide un video de referencia), `sonido`, `drive`, `gen_image` | — | git |
 | `docs/` | `motor.md` (render, contrato de plantilla, QA, Drive) · `aprendizajes.md` | — | git |
 | `posts/`, `specimens/` | Pilotos y láminas de la etapa de diseño (históricos) | — | git (binarios no) |
 
@@ -133,7 +157,7 @@ Lo que se comparte entre máquinas: el repo (texto), Drive (binarios) y la hoja 
   publicado) van en la hoja, no en el chat.
 - **Permisos de Drive por rol:** la cuenta de medios es la dueña de `JER/` y la que usan Claude y sus conectores.
   Cada persona entra a Drive con su propia cuenta, con acceso solo a su carpeta: fotografía → editor de
-  `Fotos/Entrada`; cámaras → editor de `Grabaciones`; redes → editor de la hoja (columnas ámbar) y lector de
+  `Fotos/Entrada`; cámaras → editor de `Grabaciones`; redes y quien planifica → editor de la hoja (columnas azules y ámbar) y lector de
   `Artes`/`Videos`/`Plan`. Una cuenta compartida no puede tener permisos distintos por persona.
 
 ## Máquina nueva y conexiones

@@ -1,0 +1,41 @@
+{
+ "modelo": "large-v3",
+ "dispositivo": "cuda",
+ "idioma": "es",
+ "segmentos": [
+  {
+   "s": 0.02,
+   "e": 0.82,
+   "texto": "RIP 2",
+   "palabras": [
+    {
+     "w": "RIP",
+     "s": 0.02,
+     "e": 0.56,
+     "p": 0.22
+    },
+    {
+     "w": "2",
+     "s": 0.56,
+     "e": 0.82,
+     "p": 0.65
+    }
+   ],
+   "no_voz": 0.01
+  },
+  {
+   "s": 0.82,
+   "e": 2.24,
+   "texto": "Hola",
+   "palabras": [
+    {
+     "w": "Hola",
+     "s": 0.82,
+     "e": 2.24,
+     "p": 0.34
+    }
+   ],
+   "no_voz": 0.01
+  }
+ ]
+}

@@ -55,3 +55,4 @@ sonidos/*/*/v*/*.png
 # candado y temporal de escritura del plan (tools/arte.py)
 plan/*.lock
 plan/*.csv.tmp
+shorts/_kit/referencias/*/hojas/
