@@ -17,51 +17,91 @@
    {
     "toma": "t12",
     "in": 0.18,
-    "out": 3.1,
-    "encuadre": "centro",
-    "texto": "Me olvidé de mi nombre. ¿Cómo me llamo?",
-    "habla": 0
+    "out": 3.0,
+    "plano": "conjunto",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "se olvida de su nombre",
+    "_encuadre": "conjunto de 2 · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t14",
-    "in": 10.87,
-    "out": 18.5,
-    "encuadre": 0.5,
-    "texto": "Te me he traburado. Detrás de cada persona. Graba los bloopers después para reírnos.",
-    "habla": 0
+    "in": 10.9,
+    "out": 14.6,
+    "plano": "conjunto",
+    "camara": "fijo",
+    "transicion": "barrido",
+    "ajustar": false,
+    "por_que": "se traba: «detrás de cada persona» ×2",
+    "_encuadre": "conjunto de 2 · zoom limitado a 1.50 por la fuente de 720p"
+   },
+   {
+    "toma": "t14",
+    "in": 16.2,
+    "out": 18.55,
+    "plano": "conjunto",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "«graba los bloopers para reírnos»",
+    "_encuadre": "conjunto de 2 · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t16",
-    "in": 17.28,
-    "out": 20.92,
-    "encuadre": 0.5,
-    "texto": "Esa me tocaba a mí. No, era a mí. Usted es la última.",
-    "habla": "?"
+    "in": 17.3,
+    "out": 20.95,
+    "plano": "conjunto",
+    "camara": "fijo",
+    "transicion": "barrido",
+    "ajustar": false,
+    "por_que": "¿a quién le tocaba?",
+    "_encuadre": "conjunto de 2 · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t01",
-    "in": 37.77,
-    "out": 48.92,
-    "encuadre": "auto",
-    "texto": "Ah, ya, siguen que hasta yo me confundo Y eso que lo estoy viendo aquí Ya, ya sabemos cuánto me voy a tirar Sí, un teleprompter",
-    "habla": 0
+    "in": 37.7,
+    "out": 44.2,
+    "plano": "medio",
+    "camara": "fijo",
+    "transicion": "barrido",
+    "ajustar": false,
+    "por_que": "«hasta yo me confundo»",
+    "_encuadre": "medio de la persona 0 (x=0.463) · zoom limitado a 1.50 por la fuente de 720p"
+   },
+   {
+    "toma": "t01",
+    "in": 47.7,
+    "out": 48.9,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "remate: «un teleprompter» (sin la pausa)",
+    "_encuadre": "cerrado de la persona 0 (x=0.463) · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t32",
-    "in": 96.27,
-    "out": 101.28,
-    "encuadre": 0.5,
-    "texto": "Creo que estaba mirando abajo Vamos otra vez Tres, dos, uno Nos vemos pronto Y",
-    "habla": 0
+    "in": 96.2,
+    "out": 103.62,
+    "plano": "conjunto",
+    "camara": "empuje",
+    "transicion": "barrido",
+    "ajustar": false,
+    "por_que": "«vamos otra vez»: la toma buena cierra",
+    "empuje": 0.05,
+    "_encuadre": "conjunto de 2 · zoom limitado a 1.50 por la fuente de 720p"
    }
   ],
   "sonidos": [
    {
-    "t": 2.4,
+    "seg": 1,
+    "en": 2.8,
     "id": "sfx/disco-raya"
    },
    {
-    "t": 9.9,
+    "seg": 6,
+    "en": 48.7,
     "id": "sfx/boing"
    }
   ],
@@ -71,412 +111,519 @@
    "Melissa"
   ],
   "consentimiento": {
-   "Roxana": "pendiente",
-   "Rosita": "pendiente",
-   "Melissa": "pendiente"
+   "Roxana": "si",
+   "Rosita": "si",
+   "Melissa": "si"
   },
   "cta": "Pronto te contamos · Más Cerca",
-  "duracion": 30.4,
-  "avisos": [
-   "t01 00:00:37: nadie en cuadro mueve los labios (¿voz fuera de cámara?)",
-   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-   "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-  ],
+  "duracion": 27.6,
+  "avisos": [],
   "cierre": {
-   "objetos": []
-  }
+   "objetos": [],
+   "dato": false
+  },
+  "por_que": "Los tropiezos de la grabación humanizan al equipo antes de que escriban a la gente; cierra con la toma buena.",
+  "notas_edicion": "Un blooper por plano, barrido entre bloopers; dentro de uno, corte seco sin la pausa muerta. Remate del teleprompter en cerrado. Cierra con «Vamos otra vez… estamos más cerca de ti» (la toma que sí salió). Efectos anclados.",
+  "subtitulos": true
  },
  "formato": "9x16",
  "subtitulos": true,
+ "subtitulos_estilo": "jer",
+ "look": "jer",
  "kit": "estandar",
  "tokens": "series/mas-cerca-2026/tokens.json",
- "duracion": 33.55,
+ "duracion": 31.52,
  "palabras": [
   {
    "w": "Me",
    "s": 0.12,
-   "e": 0.54
+   "e": 0.54,
+   "seg": 1
   },
   {
    "w": "olvidé",
    "s": 0.54,
-   "e": 0.96
+   "e": 0.96,
+   "seg": 1
   },
   {
    "w": "de",
    "s": 0.96,
-   "e": 1.06
+   "e": 1.06,
+   "seg": 1
   },
   {
    "w": "mi",
    "s": 1.06,
-   "e": 1.18
+   "e": 1.18,
+   "seg": 1
   },
   {
    "w": "nombre.",
    "s": 1.18,
-   "e": 1.46
+   "e": 1.46,
+   "seg": 1
   },
   {
    "w": "¿Cómo",
    "s": 1.86,
-   "e": 2.26
+   "e": 2.26,
+   "seg": 1
   },
   {
    "w": "me",
    "s": 2.26,
-   "e": 2.34
+   "e": 2.34,
+   "seg": 1
   },
   {
    "w": "llamo?",
    "s": 2.34,
-   "e": 2.56
+   "e": 2.56,
+   "seg": 1
   },
   {
    "w": "Te",
-   "s": 3.04,
-   "e": 3.56
+   "s": 2.91,
+   "e": 3.43,
+   "seg": 2
   },
   {
    "w": "me",
-   "s": 3.56,
-   "e": 3.7
+   "s": 3.43,
+   "e": 3.57,
+   "seg": 2
   },
   {
    "w": "he",
-   "s": 3.7,
-   "e": 3.82
+   "s": 3.57,
+   "e": 3.69,
+   "seg": 2
   },
   {
    "w": "traburado.",
-   "s": 3.82,
-   "e": 4.34
+   "s": 3.69,
+   "e": 4.21,
+   "seg": 2
   },
   {
    "w": "Detrás",
-   "s": 4.84,
-   "e": 5.36
+   "s": 4.71,
+   "e": 5.23,
+   "seg": 2
   },
   {
    "w": "de",
-   "s": 5.36,
-   "e": 5.56
+   "s": 5.23,
+   "e": 5.43,
+   "seg": 2
   },
   {
    "w": "cada",
-   "s": 5.56,
-   "e": 5.58
+   "s": 5.43,
+   "e": 5.45,
+   "seg": 2
   },
   {
    "w": "persona.",
-   "s": 5.58,
-   "e": 5.66
+   "s": 5.45,
+   "e": 5.53,
+   "seg": 2
   },
   {
    "w": "Graba",
-   "s": 8.33,
-   "e": 8.85
+   "s": 6.6,
+   "e": 7.12,
+   "seg": 3
   },
   {
    "w": "los",
-   "s": 8.85,
-   "e": 8.95
+   "s": 7.12,
+   "e": 7.22,
+   "seg": 3
   },
   {
    "w": "bloopers",
-   "s": 8.95,
-   "e": 9.35
+   "s": 7.22,
+   "e": 7.62,
+   "seg": 3
   },
   {
    "w": "después",
-   "s": 9.35,
-   "e": 9.63
+   "s": 7.62,
+   "e": 7.9,
+   "seg": 3
   },
   {
    "w": "para",
-   "s": 9.63,
-   "e": 9.83
+   "s": 7.9,
+   "e": 8.1,
+   "seg": 3
   },
   {
    "w": "reírnos.",
-   "s": 9.83,
-   "e": 10.45
+   "s": 8.1,
+   "e": 8.72,
+   "seg": 3
   },
   {
    "w": "Esa",
-   "s": 10.67,
-   "e": 11.15
+   "s": 8.97,
+   "e": 9.45,
+   "seg": 4
   },
   {
    "w": "me",
-   "s": 11.15,
-   "e": 11.31
+   "s": 9.45,
+   "e": 9.61,
+   "seg": 4
   },
   {
    "w": "tocaba",
-   "s": 11.31,
-   "e": 11.77
+   "s": 9.61,
+   "e": 10.07,
+   "seg": 4
   },
   {
    "w": "a",
-   "s": 11.77,
-   "e": 11.85
+   "s": 10.07,
+   "e": 10.15,
+   "seg": 4
   },
   {
    "w": "mí.",
-   "s": 11.85,
-   "e": 11.99
+   "s": 10.15,
+   "e": 10.29,
+   "seg": 4
   },
   {
    "w": "No,",
-   "s": 12.01,
-   "e": 12.29
+   "s": 10.31,
+   "e": 10.59,
+   "seg": 4
   },
   {
    "w": "era",
-   "s": 12.29,
-   "e": 12.61
+   "s": 10.59,
+   "e": 10.91,
+   "seg": 4
   },
   {
    "w": "a",
-   "s": 12.61,
-   "e": 12.69
+   "s": 10.91,
+   "e": 10.99,
+   "seg": 4
   },
   {
    "w": "mí.",
-   "s": 12.69,
-   "e": 12.87
+   "s": 10.99,
+   "e": 11.17,
+   "seg": 4
   },
   {
    "w": "Usted",
-   "s": 13.01,
-   "e": 13.43
+   "s": 11.31,
+   "e": 11.73,
+   "seg": 4
   },
   {
    "w": "es",
-   "s": 13.43,
-   "e": 13.53
+   "s": 11.73,
+   "e": 11.83,
+   "seg": 4
   },
   {
    "w": "la",
-   "s": 13.53,
-   "e": 13.55
+   "s": 11.83,
+   "e": 11.85,
+   "seg": 4
   },
   {
    "w": "última.",
-   "s": 13.55,
-   "e": 14.07
+   "s": 11.85,
+   "e": 12.37,
+   "seg": 4
   },
   {
    "w": "Ah,",
-   "s": 14.19,
-   "e": 14.62
+   "s": 12.56,
+   "e": 13.02,
+   "seg": 5
   },
   {
    "w": "ya,",
-   "s": 14.76,
-   "e": 15.62
+   "s": 13.16,
+   "e": 14.02,
+   "seg": 5
   },
   {
    "w": "siguen",
-   "s": 15.96,
-   "e": 16.42
+   "s": 14.36,
+   "e": 14.82,
+   "seg": 5
   },
   {
    "w": "que",
-   "s": 16.42,
-   "e": 16.52
+   "s": 14.82,
+   "e": 14.92,
+   "seg": 5
   },
   {
    "w": "hasta",
-   "s": 16.52,
-   "e": 16.62
+   "s": 14.92,
+   "e": 15.02,
+   "seg": 5
   },
   {
    "w": "yo",
-   "s": 16.62,
-   "e": 16.76
+   "s": 15.02,
+   "e": 15.16,
+   "seg": 5
   },
   {
    "w": "me",
-   "s": 16.76,
-   "e": 16.86
+   "s": 15.16,
+   "e": 15.26,
+   "seg": 5
   },
   {
    "w": "confundo",
-   "s": 16.86,
-   "e": 17.26
+   "s": 15.26,
+   "e": 15.66,
+   "seg": 5
   },
   {
-   "w": "Y",
-   "s": 17.26,
-   "e": 17.38
+   "w": "y",
+   "s": 15.66,
+   "e": 15.78,
+   "seg": 5
   },
   {
    "w": "eso",
-   "s": 17.38,
-   "e": 17.52
+   "s": 15.78,
+   "e": 15.92,
+   "seg": 5
   },
   {
    "w": "que",
-   "s": 17.52,
-   "e": 17.64
+   "s": 15.92,
+   "e": 16.04,
+   "seg": 5
   },
   {
    "w": "lo",
-   "s": 17.64,
-   "e": 17.72
+   "s": 16.04,
+   "e": 16.12,
+   "seg": 5
   },
   {
    "w": "estoy",
-   "s": 17.72,
-   "e": 17.92
+   "s": 16.12,
+   "e": 16.32,
+   "seg": 5
   },
   {
    "w": "viendo",
-   "s": 17.92,
-   "e": 18.1
+   "s": 16.32,
+   "e": 16.5,
+   "seg": 5
   },
   {
    "w": "aquí",
-   "s": 18.1,
-   "e": 18.32
+   "s": 16.5,
+   "e": 16.72,
+   "seg": 5
   },
   {
-   "w": "Ya,",
-   "s": 18.84,
-   "e": 19.12
+   "w": "ya,",
+   "s": 17.24,
+   "e": 17.52,
+   "seg": 5
   },
   {
    "w": "ya",
-   "s": 19.14,
-   "e": 19.2
+   "s": 17.54,
+   "e": 17.6,
+   "seg": 5
   },
   {
    "w": "sabemos",
-   "s": 19.2,
-   "e": 19.42
+   "s": 17.6,
+   "e": 17.82,
+   "seg": 5
   },
   {
    "w": "cuánto",
-   "s": 19.42,
-   "e": 19.74
+   "s": 17.82,
+   "e": 18.14,
+   "seg": 5
   },
   {
    "w": "me",
-   "s": 19.74,
-   "e": 19.82
+   "s": 18.14,
+   "e": 18.22,
+   "seg": 5
   },
   {
    "w": "voy",
-   "s": 19.82,
-   "e": 19.86
+   "s": 18.22,
+   "e": 18.26,
+   "seg": 5
   },
   {
    "w": "a",
-   "s": 19.86,
-   "e": 19.98
+   "s": 18.26,
+   "e": 18.38,
+   "seg": 5
   },
   {
    "w": "tirar",
-   "s": 20.34,
-   "e": 20.46
-  },
-  {
-   "w": "Sí,",
-   "s": 21.52,
-   "e": 21.8
+   "s": 18.74,
+   "e": 18.86,
+   "seg": 5
   },
   {
    "w": "un",
-   "s": 24.25,
-   "e": 24.37
+   "s": 19.15,
+   "e": 19.27,
+   "seg": 6
   },
   {
-   "w": "teleprompter",
-   "s": 24.37,
-   "e": 25.05
+   "w": "teleprompter.",
+   "s": 19.27,
+   "e": 19.95,
+   "seg": 6
   },
   {
    "w": "Creo",
-   "s": 25.34,
-   "e": 25.53
+   "s": 20.26,
+   "e": 20.48,
+   "seg": 7
   },
   {
    "w": "que",
-   "s": 25.53,
-   "e": 25.65
+   "s": 20.48,
+   "e": 20.6,
+   "seg": 7
   },
   {
    "w": "estaba",
-   "s": 25.65,
-   "e": 25.79
+   "s": 20.6,
+   "e": 20.74,
+   "seg": 7
   },
   {
    "w": "mirando",
-   "s": 25.79,
-   "e": 26.11
+   "s": 20.74,
+   "e": 21.06,
+   "seg": 7
   },
   {
    "w": "abajo",
-   "s": 26.11,
-   "e": 26.33
+   "s": 21.06,
+   "e": 21.28,
+   "seg": 7
   },
   {
-   "w": "Vamos",
-   "s": 26.33,
-   "e": 26.85
+   "w": "vamos",
+   "s": 21.28,
+   "e": 21.8,
+   "seg": 7
   },
   {
    "w": "otra",
-   "s": 26.85,
-   "e": 27.19
+   "s": 21.8,
+   "e": 22.14,
+   "seg": 7
   },
   {
    "w": "vez",
-   "s": 27.19,
-   "e": 27.43
+   "s": 22.14,
+   "e": 22.38,
+   "seg": 7
   },
   {
    "w": "Tres,",
-   "s": 27.43,
-   "e": 27.91
+   "s": 22.38,
+   "e": 22.86,
+   "seg": 7
   },
   {
    "w": "dos,",
-   "s": 27.93,
-   "e": 28.21
+   "s": 22.88,
+   "e": 23.16,
+   "seg": 7
   },
   {
    "w": "uno",
-   "s": 28.25,
-   "e": 28.47
+   "s": 23.2,
+   "e": 23.42,
+   "seg": 7
   },
   {
-   "w": "Nos",
-   "s": 28.47,
-   "e": 29.31
+   "w": "nos",
+   "s": 23.42,
+   "e": 24.26,
+   "seg": 7
   },
   {
    "w": "vemos",
-   "s": 29.31,
-   "e": 29.57
+   "s": 24.26,
+   "e": 24.52,
+   "seg": 7
   },
   {
    "w": "pronto",
-   "s": 29.57,
-   "e": 29.89
+   "s": 24.52,
+   "e": 24.84,
+   "seg": 7
   },
   {
-   "w": "Y",
-   "s": 29.89,
-   "e": 30.33
+   "w": "y",
+   "s": 24.84,
+   "e": 25.28,
+   "seg": 7
+  },
+  {
+   "w": "recuerda,",
+   "s": 25.28,
+   "e": 25.98,
+   "seg": 7
+  },
+  {
+   "w": "estamos",
+   "s": 25.98,
+   "e": 26.4,
+   "seg": 7
+  },
+  {
+   "w": "más",
+   "s": 26.4,
+   "e": 26.82,
+   "seg": 7
+  },
+  {
+   "w": "cerca",
+   "s": 26.82,
+   "e": 27.18,
+   "seg": 7
+  },
+  {
+   "w": "de",
+   "s": 27.18,
+   "e": 27.44,
+   "seg": 7
+  },
+  {
+   "w": "ti",
+   "s": 27.44,
+   "e": 27.64,
+   "seg": 7
   }
  ],
  "sonido": {
   "cama": "musica/alegre-divertido",
   "ambiente": null
  },
- "armado": "2026-11-27T08:45:43"
+ "armado": "2026-11-28T22:32:19"
 }

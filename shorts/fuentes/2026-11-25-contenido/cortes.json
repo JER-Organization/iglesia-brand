@@ -407,7 +407,7 @@
           "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "por_que": "la del centro cierra: tú eres importante",
+          "por_que": "Melissa (centro) cierra: tú eres importante",
           "empuje": 0.05
         }
       ],
@@ -415,12 +415,12 @@
       "personas": [
         "Roxana",
         "Rosita",
-        "persona-centro"
+        "Melissa"
       ],
       "consentimiento": {
         "Roxana": "si",
         "Rosita": "si",
-        "persona-centro": "si"
+        "Melissa": "si"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
       "cierre": {
@@ -1497,51 +1497,84 @@
         {
           "toma": "t12",
           "in": 0.18,
-          "out": 3.1,
-          "encuadre": "centro",
-          "texto": "Me olvidé de mi nombre. ¿Cómo me llamo?",
-          "habla": 0
+          "out": 3.0,
+          "plano": "conjunto",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "se olvida de su nombre"
         },
         {
           "toma": "t14",
-          "in": 10.87,
-          "out": 18.5,
-          "encuadre": 0.5,
-          "texto": "Te me he traburado. Detrás de cada persona. Graba los bloopers después para reírnos.",
-          "habla": 0
+          "in": 10.9,
+          "out": 14.6,
+          "plano": "conjunto",
+          "camara": "fijo",
+          "transicion": "barrido",
+          "ajustar": false,
+          "por_que": "se traba: «detrás de cada persona» ×2"
+        },
+        {
+          "toma": "t14",
+          "in": 16.2,
+          "out": 18.55,
+          "plano": "conjunto",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "«graba los bloopers para reírnos»"
         },
         {
           "toma": "t16",
-          "in": 17.28,
-          "out": 20.92,
-          "encuadre": 0.5,
-          "texto": "Esa me tocaba a mí. No, era a mí. Usted es la última.",
-          "habla": "?"
+          "in": 17.3,
+          "out": 20.95,
+          "plano": "conjunto",
+          "camara": "fijo",
+          "transicion": "barrido",
+          "ajustar": false,
+          "por_que": "¿a quién le tocaba?"
         },
         {
           "toma": "t01",
-          "in": 37.77,
-          "out": 48.92,
-          "encuadre": "auto",
-          "texto": "Ah, ya, siguen que hasta yo me confundo Y eso que lo estoy viendo aquí Ya, ya sabemos cuánto me voy a tirar Sí, un teleprompter",
-          "habla": 0
+          "in": 37.7,
+          "out": 44.2,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "barrido",
+          "ajustar": false,
+          "por_que": "«hasta yo me confundo»"
+        },
+        {
+          "toma": "t01",
+          "in": 47.7,
+          "out": 48.9,
+          "plano": "cerrado",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "remate: «un teleprompter» (sin la pausa)"
         },
         {
           "toma": "t32",
-          "in": 96.27,
-          "out": 101.28,
-          "encuadre": 0.5,
-          "texto": "Creo que estaba mirando abajo Vamos otra vez Tres, dos, uno Nos vemos pronto Y",
-          "habla": 0
+          "in": 96.2,
+          "out": 103.62,
+          "plano": "conjunto",
+          "camara": "empuje",
+          "transicion": "barrido",
+          "ajustar": false,
+          "por_que": "«vamos otra vez»: la toma buena cierra",
+          "empuje": 0.05
         }
       ],
       "sonidos": [
         {
-          "t": 2.4,
+          "seg": 1,
+          "en": 2.8,
           "id": "sfx/disco-raya"
         },
         {
-          "t": 9.9,
+          "seg": 6,
+          "en": 48.7,
           "id": "sfx/boing"
         }
       ],
@@ -1556,13 +1589,15 @@
         "Melissa": "si"
       },
       "cta": "Pronto te contamos · Más Cerca",
-      "duracion": 30.4,
-      "avisos": [
-        "t01 00:00:37: nadie en cuadro mueve los labios (¿voz fuera de cámara?)"
-      ],
+      "duracion": 27.6,
+      "avisos": [],
       "cierre": {
-        "objetos": []
-      }
+        "objetos": [],
+        "dato": false
+      },
+      "por_que": "Los tropiezos de la grabación humanizan al equipo antes de que escriban a la gente; cierra con la toma buena.",
+      "notas_edicion": "Un blooper por plano, barrido entre bloopers; dentro de uno, corte seco sin la pausa muerta. Remate del teleprompter en cerrado. Cierra con «Vamos otra vez… estamos más cerca de ti» (la toma que sí salió). Efectos anclados.",
+      "subtitulos": true
     },
     {
       "id": "2026-12-03-navidad-invita-diciembre",

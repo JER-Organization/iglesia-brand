@@ -12,7 +12,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 2. `t28` 00:00:16.60 → 00:00:21.90 (5.3 s): «(sin voz)»
 3. `t28` 00:00:21.90 → 00:00:29.14 (7.2 s): «(sin voz)»
 
-- ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-11-30-mas-cerca-pastores — Comunicado a los pastores: Impulso Plus (54 s)
 
@@ -24,7 +23,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 2. `t02` 00:00:23.62 → 00:00:37.80 (14.2 s): «(sin voz)»
 3. `t02` 00:00:38.20 → 00:01:00.10 (21.9 s): «(sin voz)»
 
-- ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-11-30-mas-cerca-lideres — Comunicado a líderes y voluntarios (31 s)
 
@@ -36,7 +34,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 2. `t03` 00:00:18.65 → 00:00:27.26 (8.6 s): «(sin voz)»
 3. `t03` 00:00:27.26 → 00:00:36.60 (9.3 s): «(sin voz)»
 
-- ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-01-mas-cerca-01-hace-cuanto — ¿Hace cuánto no hablamos? (22 s)
 
@@ -53,8 +50,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 7. `t07` 00:00:20.42 → 00:00:25.48 (5.1 s): «(sin voz)»
 8. `t07` 00:00:25.48 → 00:00:27.30 (1.8 s): «(sin voz)»
 
-- ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-03-mas-cerca-03-no-eres-un-numero — No eres un número más (19 s)
 
@@ -68,9 +63,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 4. `t18` 00:00:41.14 → 00:00:43.60 (2.5 s): «(sin voz)»
 5. `t18` 00:00:43.85 → 00:00:47.24 (3.4 s): «(sin voz)»
 
-- ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «persona-centro»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-08-mas-cerca-02-ojo-whatsapp — ¡Ojo con tu WhatsApp! (15 s)
 
@@ -84,8 +76,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 4. `t13` 00:00:14.38 → 00:00:16.04 (1.7 s): «y conocerte un poquito más.»
 5. `t13` 00:00:16.04 → 00:00:17.85 (1.8 s): «Queremos estar más cerca de ti.»
 
-- ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-10-mas-cerca-04-cambie-numero — ¿Y si cambié de número? (15 s)
 
@@ -100,8 +90,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 5. `t20` 00:00:34.75 → 00:00:37.00 (2.2 s): «por lo tanto queremos actualizar tus datos.»
 6. `t20` 00:00:37.10 → 00:00:39.50 (2.4 s): «Por eso queremos estar más cerca de ti.»
 
-- ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-12-mas-cerca-06-quien-te-escribe — ¿Quién te va a escribir? (18 s)
 
@@ -114,8 +102,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 3. `t24` 00:00:13.11 → 00:00:20.41 (7.3 s): «Vamos a estar contactando a las personas en nuestra iglesia para conocerlas, actualizar datos y mantenernos conectados.»
 4. `t24` 00:00:20.41 → 00:00:24.25 (3.8 s): «Así que ya sabes, si recibes un mensaje, somos nosotras.»
 
-- ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-15-mas-cerca-05-crecer-acompanado — Crecer también es caminar acompañado (20 s)
 
@@ -129,8 +115,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 4. `t19` 00:00:13.29 → 00:00:18.85 (5.6 s): «por eso queremos que los líderes estén más cerca de ti acompañándote en este caminar espiritual»
 5. `t19` 00:00:34.25 → 00:00:39.10 (4.9 s): «No tenemos que hacerlo solos, por eso queremos estar más cerca de ti.»
 
-- ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-17-mas-cerca-07-una-llamada — Una llamada puede hacer la diferencia (33 s)
 
@@ -147,8 +131,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 7. `t29` 00:00:31.85 → 00:00:36.80 (4.9 s): «Por eso ser parte de una iglesia es también ser parte de una comunidad que se cuida.»
 8. `t29` 00:00:36.95 → 00:00:39.95 (3.0 s): «Por eso queremos estar más cerca de ti.»
 
-- ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-19-mas-cerca-08-no-solo-datos — Esto no es solamente actualizar datos (19 s)
 
@@ -163,8 +145,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 5. `t30` 00:00:14.81 → 00:00:21.61 (6.8 s): «Porque queremos facilitar a los líderes de cada red para que puedan conocerte y mantenerse en contacto contigo»
 6. `t30` 00:00:21.61 → 00:00:25.00 (3.4 s): «Por eso queremos estar más cerca de ti»
 
-- ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-21-mas-cerca-09-si-eres-nuevo — Si eres nuevo, esto también es para ti (22 s)
 
@@ -180,9 +160,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 6. `t25` 00:00:47.50 → 00:00:51.00 (3.5 s): «así que si recibes un mensaje nuestro será un gusto saludarte y conversar contigo»
 7. `t25` 00:01:37.95 → 00:01:40.30 (2.3 s): «queremos estar más cerca de ti»
 
-- ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-22-mas-cerca-10-estamos-aqui — Estamos aquí para caminar contigo (23 s)
 
@@ -202,25 +179,21 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 10. `t32` 00:01:39.40 → 00:01:40.82 (1.4 s): «Nos vemos pronto»
 11. `t32` 00:01:40.82 → 00:01:43.80 (3.0 s): «Y recuerda, estamos más cerca de ti»
 
-- ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
-## 2026-12-05-mas-cerca-detras-de-camaras — Detrás de cámaras: Más Cerca (30 s)
+## 2026-12-05-mas-cerca-detras-de-camaras — Detrás de cámaras: Más Cerca (28 s)
 
 **Gancho:** Grabando Más Cerca…  
-**Por qué:** —  
+**Por qué:** Los tropiezos de la grabación humanizan al equipo antes de que escriban a la gente; cierra con la toma buena.  
 **Portada:** —
 
-1. `t12` 00:00:00.18 → 00:00:03.10 (2.9 s): «Me olvidé de mi nombre. ¿Cómo me llamo?»
-2. `t14` 00:00:10.87 → 00:00:18.50 (7.6 s): «Te me he traburado. Detrás de cada persona. Graba los bloopers después para reírnos.»
-3. `t16` 00:00:17.28 → 00:00:20.92 (3.6 s): «Esa me tocaba a mí. No, era a mí. Usted es la última.»
-4. `t01` 00:00:37.77 → 00:00:48.92 (11.1 s): «Ah, ya, siguen que hasta yo me confundo Y eso que lo estoy viendo aquí Ya, ya sabemos cuánto me voy a tirar Sí, un teleprompter»
-5. `t32` 00:01:36.27 → 00:01:41.28 (5.0 s): «Creo que estaba mirando abajo Vamos otra vez Tres, dos, uno Nos vemos pronto Y»
+1. `t12` 00:00:00.18 → 00:00:03.00 (2.8 s): «(sin voz)»
+2. `t14` 00:00:10.90 → 00:00:14.60 (3.7 s): «(sin voz)»
+3. `t14` 00:00:16.20 → 00:00:18.55 (2.4 s): «(sin voz)»
+4. `t16` 00:00:17.30 → 00:00:20.95 (3.6 s): «(sin voz)»
+5. `t01` 00:00:37.70 → 00:00:44.20 (6.5 s): «(sin voz)»
+6. `t01` 00:00:47.70 → 00:00:48.90 (1.2 s): «(sin voz)»
+7. `t32` 00:01:36.20 → 00:01:43.62 (7.4 s): «(sin voz)»
 
-- ⚠ t01 00:00:37: nadie en cuadro mueve los labios (¿voz fuera de cámara?)
-- ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-03-navidad-invita-diciembre — Diciembre: trae a tu familia (22 s)
 
@@ -232,7 +205,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 2. `t37` 00:00:10.37 → 00:00:18.60 (8.2 s): «(sin voz)»
 3. `t37` 00:00:18.60 → 00:00:23.98 (5.4 s): «(sin voz)»
 
-- ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-18-navidad-es-jesus — Navidad es Jesús (39 s)
 
@@ -251,7 +223,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 9. `t33` 00:00:42.62 → 00:00:43.60 (1.0 s): «Te esperamos.»
 
 - ⚠ t33 00:00:35: nadie en cuadro mueve los labios (¿voz fuera de cámara?)
-- ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-28-ayuno-2027-expectativa — 21 días de ayuno 2027 (26 s)
 
@@ -268,7 +239,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 7. `t35` 00:01:15.45 → 00:01:17.55 (2.1 s): «2027 comienza buscando a Dios»
 8. `t35` 00:01:17.55 → 00:01:19.70 (2.2 s): «Haz que este año sea un año diferente»
 
-- ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-05-normas-del-templo — Cuidemos nuestra casa: normas del templo (49 s)
 
@@ -289,7 +259,6 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 11. `t40` 00:01:05.00 → 00:01:08.35 (3.3 s): «Recuerda, GER es mi casa, mi familia.»
 
 - ⚠ t40 00:00:04: segmento de menos de 0,8 s
-- ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-04-comedia-cosas-de-iglesia — Cosas que pasan en la iglesia (30 s)
 
@@ -304,6 +273,3 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 5. `t49` 00:00:01.50 → 00:00:06.30 (4.8 s): «(sin voz)»
 6. `t49` 00:00:06.30 → 00:00:11.10 (4.8 s): «(sin voz)»
 
-- ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
-- ⚠ «elenco»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
