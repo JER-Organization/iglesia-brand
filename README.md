@@ -9,7 +9,7 @@ Qué skill usar y para qué sirve cada carpeta: [`CLAUDE.md`](CLAUDE.md). Motor:
 |---|---|
 | **git** (este repo) | Marca, tokens, fuentes, plantillas, motor (`tools/`), plan, briefs, `data.json` de cada arte, `meta.json` de cada asset (con su ficha) y los **IDs de Drive** de cada binario |
 | **Google Drive** (carpeta `JER/`) | Los binarios: `Assets/`, `Sonidos/`, `Artes/<campaña>/<id>/`, `Fotos/` (privada), `Videos/`, `Grabaciones/`, y en `Plan/` la hoja «JER · Plan de contenido» y las guías |
-| **genai-resources** (EVA-Organization) | Las 12 skills `jer-*` (`skills/jer/`): plan, brief, arte, asset, foto, serie, publicar, pantalla, clips, short, sonido, pinterest |
+| **`.claude/skills/`** (este repo) | Las 13 skills `jer-*`: plan, brief, arte, asset, foto, serie, publicar, pantalla, clips, short, edicion, sonido, pinterest. Son skills de proyecto: Claude Code las carga solas cuando se trabaja en este repo |
 
 ## Trabajar desde otra máquina
 
@@ -19,12 +19,13 @@ cd ~/Repositorios/iglesia-brand
 tools/drive.sh pull                     # baja de Drive todos los recortes, texturas y artes que falten
 uvx playwright@1.54.0 install chromium  # navegador del render (una vez)
 
-# skills de Claude Code (repo genai-resources de EVA)
-cd ~/Repositorios/EVA/genai-resources && git pull && \
-  ./install.sh --install jer-plan,jer-brief,jer-arte,jer-asset,jer-foto,jer-serie,jer-publicar,jer-pantalla,jer-clips,jer-short,jer-edicion,jer-sonido,jer-pinterest --global
+# las skills jer-* vienen con el repo (.claude/skills/): no hay nada que instalar
 ```
 
-- Requiere `uv`, `curl` y, para generar assets, la clave de Gemini en el llavero (`secret check iglesia/gemini/api-key`).
+- Requiere `uv`, `curl`, `ffmpeg`/`ffprobe`, `gallery-dl` (`uv tool install gallery-dl`, para `/jer-pinterest`), Node ≥ 22.12
+  (HyperFrames, para video y pantalla) y, en el llavero (`secret check …`): `iglesia/gemini/api-key` (assets) y
+  `eva/elevenlabs/api-key` (sonidos). GPU NVIDIA opcional (Whisper de `/jer-clips` ~6× más rápido).
+- Skills externas que usan las de video: `/hyperframes*` (de HyperFrames) y `/eva-voz` (repo `genai-resources`).
 - `tools/drive.sh pull` usa el enlace de lectura de las carpetas de Drive: «JER/Assets» y la carpeta de cada
   campaña tienen que estar compartidas como «cualquiera con el enlace: lector».
 - En Claude Code (claude.ai), conectar **Google Drive** y **Google Sheets** con la cuenta dueña de `JER/`: suben binarios y leen/escriben la hoja.

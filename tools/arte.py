@@ -39,7 +39,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FORMATS = {"feed": (1080, 1350), "square": (1080, 1080), "story": (1080, 1920), "screen": (1920, 1080)}
-# Esquema del plan (genai-resources/skills/jer/jer-plan/references/esquema-plan.md). Las 5 primeras después
+# Esquema del plan (.claude/skills/jer-plan/references/esquema-plan.md). Las 5 primeras después
 # del id son las que llena quien planifica (a mano en la hoja o por Claude); luego las del equipo; luego las de Claude.
 COLS = ["id", "fecha", "tipo", "tematica", "canales", "fuente",          # quien planifica
         "estado", "url_post", "notas",                                    # el equipo (estado desde aprobado)

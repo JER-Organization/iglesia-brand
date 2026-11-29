@@ -56,3 +56,6 @@ sonidos/*/*/v*/*.png
 plan/*.lock
 plan/*.csv.tmp
 shorts/_kit/referencias/*/hojas/
+
+# Claude Code: permisos locales de cada máquina
+.claude/settings.local.json

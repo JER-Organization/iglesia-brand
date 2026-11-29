@@ -1,7 +1,7 @@
 # Planificación de artes
 
 Una fila por pieza (imagen, reel, video o diapositiva de pantalla), con el esquema de
-`genai-resources/skills/jer/jer-plan/references/esquema-plan.md` (20 columnas; para pedir una pieza bastan
+`.claude/skills/jer-plan/references/esquema-plan.md` (20 columnas; para pedir una pieza bastan
 Fecha, Tipo, Qué se dice, Dónde y Material). Cada CSV es una pestaña de la hoja
 «JER · Plan de contenido» (Drive, `JER/Plan`), que mantiene `/jer-publicar`.
 

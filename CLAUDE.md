@@ -3,7 +3,7 @@
 Identidad visual de **JER Iglesia** («Mi casa, mi familia») y el sistema que la produce: planificación →
 artes para redes → shorts y reels → publicación, y la pantalla del culto. **Todo se hace por skills**: este archivo dice cuál
 usar, cómo se pasan el trabajo y qué guarda cada carpeta. El detalle de cada una vive en su `SKILL.md`
-(repo `genai-resources`, `skills/jer/`); no se repite aquí.
+(en este repo, `.claude/skills/jer-*/`: Claude Code las carga solas al trabajar aquí); no se repite aquí.
 
 ## Qué skill para qué pedido
 
@@ -162,8 +162,8 @@ Lo que se comparte entre máquinas: el repo (texto), Drive (binarios) y la hoja 
 
 ## Máquina nueva y conexiones
 
-Ver «Trabajar desde otra máquina» en `README.md` (clone, `tools/drive.sh pull`, Playwright, skills de
-`genai-resources`). Además:
+Ver «Trabajar desde otra máquina» en `README.md` (clone, `tools/drive.sh pull`, Playwright; las skills vienen
+con el repo). Además:
 
 - **Conector Google Drive** (claude.ai): subir assets, fotos, artes y guías; mover y crear carpetas.
 - **Conector Google Sheets**: leer (`get_values`) y escribir (`update_values`) la hoja sin cambiarle el enlace.
