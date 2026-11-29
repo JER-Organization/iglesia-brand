@@ -18,6 +18,7 @@ Investigación base: 2026-11-29 (fuentes al final de cada línea). Una regla nue
   viene (presagio). Forma: gancho rápido → desarrollo medio → pico → resolución → final rápido. [opinión: Hoyos]
 - **Terminar justo cuando el punto aterriza.** No anunciar el cierre («para terminar…»): se pierde gente. [consenso:
   documento de producción de MrBeast, REACHRIGHT]
+- **Pero la última palabra entera, y que respire.** Terminar rápido es no agregar nada después del punto, no cortar la palabra: entre que la voz se apaga y entra el logo van ~0,5–0,7 s de la persona en cuadro (el remate se asienta; un corte sobre la sílaba se siente apurado y amateur). Lo aplica el motor (`COLA_FINAL`). [JER: pedido del equipo, nov. 2026]
 - El título y la portada prometen algo; la pieza lo cumple en los primeros segundos o la gente se va. [MrBeast]
 - En horizontal: el tema claro **antes de 10 s**; cada bloque de ~30 s debe sostenerse solo; un re-enganche (pregunta,
   giro, cambio visual) hacia el minuto 3 y el 6 en piezas largas. [opinión: editores en descript.com; MrBeast]

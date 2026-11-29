@@ -475,6 +475,25 @@ def nivel_voz(src: Path, a: float, b: float) -> list[float]:
     return [float(v) for v in 20 * np.log10(rms)]
 
 
+COLA_FINAL = 0.6   # s de imagen y sala después de que la voz se apaga, antes del cierre: la última palabra respira
+
+
+def cola_final(d: Path, toma: dict, src: Path, a: float, b: float) -> float:
+    """Salida del ÚLTIMO segmento: donde la voz se apaga de verdad (medida en el audio, no el final de Whisper, que
+    corta la última sílaba) + COLA_FINAL, sin llegar a lo que se dice después en la toma. Sin esto el cierre
+    entra encima de la última palabra y el final se siente apurado."""
+    ult = [w for w in palabras_toma(d, toma["id"]) if a < w["s"] < b]
+    t_w = ult[-1]["e"] if ult else b
+    tope = min(toma["duracion"], t_w + 2.0)
+    r = borde_voz(src, t_w, tope)
+    fin_voz = max(t_w, r[0]) if r else t_w
+    limite = (r[1] - 0.12) if r and r[1] else tope
+    nb = round(min(max(b, fin_voz + COLA_FINAL), limite, toma["duracion"] - 0.05), 3)
+    if nb > b + 0.05:
+        log(f"cola final: la voz se apaga en {fin_voz:.2f} s → salida {b:.2f} → {nb:.2f} s")
+    return nb
+
+
 def borde_voz(src: Path, t: float, tope: float) -> tuple[float, float | None] | None:
     """Dónde termina de verdad la voz cerca del final `t` que da Whisper, y dónde vuelve después.
 
@@ -1178,6 +1197,8 @@ def armar(slug: str, sid: str, formato: str | None, kit_nombre: str | None, musi
         if not src.exists():
             sys.exit(f"[video] el original de {toma['id']} ya no está en {src} (¿se movió?)")
         a, b = seg["in"], seg["out"]
+        if k == len(sh["segmentos"]) and not seg.get("sin_cola"):
+            b = cola_final(d, toma, src, a, b)
         pa, pb = min(PAD, a), min(PAD, toma["duracion"] - b)
         cara_y = float(seg.get("cara_y", sh.get("cara_y", 0.36 if H > W else 0.34)))
         if seg.get("plano"):                     # storyboard por planos: el encuadre sale de las personas y quién habla
@@ -1381,8 +1402,9 @@ def html_index(D: dict, audio: dict, cierre: float) -> str:
             # Volumen de la toma: entra en el solape del kit (o en 30 ms) y sale en 80 ms; un corte seco de
             # audio golpea aunque caiga en una pausa.
             ent = c["solape"] if c["solape"] > 0 else (0.03 if i else 0.0)
+            sal = 0.4 if i == len(D["clips"]) - 1 else 0.08     # el último se apaga con la sala, no de golpe
             pts = [{"t": 0, "v": 0 if ent else 1}, {"t": round(ent, 3), "v": 1},
-                   {"t": round(c["dur"] - 0.08, 3), "v": 1}, {"t": round(c["dur"], 3), "v": 0}]
+                   {"t": round(c["dur"] - sal, 3), "v": 1}, {"t": round(c["dur"], 3), "v": 0}]
             if ent == 0:
                 pts = pts[1:]
             aut = f" data-automation='{json.dumps({'version': 1, 'lanes': [{'target': 'volume', 'points': pts}]})}'"
@@ -1441,7 +1463,7 @@ def html_index(D: dict, audio: dict, cierre: float) -> str:
 {chr(10).join(vids)}
       <div id="luz"></div><div id="destello"></div>
 {chr(10).join(insertos)}
-{subs_host}{rot_host}{gancho_host}      <div id="el-cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="{D['fin_video'] - 0.4:.3f}" data-duration="{cierre + 0.4:.3f}" data-track-index="7" data-width="{W}" data-height="{H}"></div>
+{subs_host}{rot_host}{gancho_host}      <div id="el-cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="{D['fin_video'] - 0.25:.3f}" data-duration="{cierre + 0.25:.3f}" data-track-index="7" data-width="{W}" data-height="{H}"></div>
 {chr(10).join(auds)}
     </div>
 <script>

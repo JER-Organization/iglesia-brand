@@ -70,7 +70,7 @@ Si la paleta no tiene lo que la pieza pide, no se inventa en el `cortes.json`: s
    |---|---|---|---|
    | 1 | Destino, tipo y formato | `tipo` (`reel`·`short`·`story`·`video`), `subtitulos` | El plan. Tabla «Destino» abajo |
    | 2 | Estilo base | `kit` (`null` = el de la campaña) | `CATALOG.md` → Kits |
-   | 3 | Estructura: gancho → idea → remate | orden de `segmentos` | oficio §1. Escribir primero el gancho y la última línea; la frase más fuerte puede ir primero si el sentido no cambia; terminar justo cuando el punto aterriza |
+   | 3 | Estructura: gancho → idea → remate | orden de `segmentos` | oficio §1. Escribir primero el gancho y la última línea; la frase más fuerte puede ir primero si el sentido no cambia; terminar justo cuando el punto aterriza (la última palabra entera: el motor le deja 0,6 s de cola antes del cierre) |
    | 4 | Storyboard plano por plano | `plano`, `quien`, `camara`, `empuje`, `transicion` por segmento + `por_que` | oficio §2 (talking head, dos personas, ritmo) |
    | 5 | Texto en pantalla | `gancho`, `enfasis`, `subtitulos_estilo`, `enfasis_grande`, `rotulos` | oficio §3–4; `CATALOG.md` |
    | 6 | Insertos | `insertos` (ventana con versículo o captura; inserto libre) | `CATALOG.md` → Componentes. Entra en la palabra que sostiene |

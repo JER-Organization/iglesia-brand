@@ -18,7 +18,7 @@
     "transicion": "corte",
     "ajustar": false,
     "por_que": "saludo, reconocimiento y la dificultad",
-    "_encuadre": "medio de la persona 0 (x=0.441) · zoom limitado a 1.33 por la fuente de 720p (pedir el original)"
+    "_encuadre": "medio de la persona 0 (x=0.441) · zoom limitado a 1.33 por la fuente de 720p"
    },
    {
     "toma": "t02",
@@ -29,7 +29,7 @@
     "transicion": "corte",
     "ajustar": false,
     "por_que": "la visión y el anuncio: Impulso Plus",
-    "_encuadre": "cerrado de la persona 0 (x=0.441) · zoom limitado a 1.33 por la fuente de 720p (pedir el original)"
+    "_encuadre": "cerrado de la persona 0 (x=0.441) · zoom limitado a 1.33 por la fuente de 720p"
    },
    {
     "toma": "t02",
@@ -41,7 +41,7 @@
     "transicion": "corte",
     "ajustar": false,
     "por_que": "para qué les sirve; el cambio de plano esconde el salto de 0,4 s",
-    "_encuadre": "medio de la persona 0 (x=0.441) · zoom limitado a 1.33 por la fuente de 720p (pedir el original)"
+    "_encuadre": "medio de la persona 0 (x=0.441) · zoom limitado a 1.33 por la fuente de 720p"
    }
   ],
   "enfasis": [],
@@ -90,7 +90,7 @@
  "look": "mate",
  "kit": "conversacion",
  "tokens": "series/mas-cerca-2026/tokens.json",
- "duracion": 56.8,
+ "duracion": 57.35,
  "palabras": [
   {
    "w": "Queridos",
@@ -817,5 +817,5 @@
   "cama": "musica/esperanza-piano",
   "ambiente": null
  },
- "armado": "2026-11-28T20:24:24"
+ "armado": "2026-11-28T21:43:19"
 }

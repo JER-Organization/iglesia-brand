@@ -137,7 +137,7 @@
  "look": "mate",
  "kit": "conversacion",
  "tokens": "series/mas-cerca-2026/tokens.json",
- "duracion": 25.65,
+ "duracion": 26.3,
  "palabras": [
   {
    "w": "Hola,",
@@ -454,5 +454,5 @@
   "cama": "musica/esperanza-piano",
   "ambiente": null
  },
- "armado": "2026-11-28T21:00:45"
+ "armado": "2026-11-28T21:39:12"
 }
