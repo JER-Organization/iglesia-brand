@@ -48,13 +48,11 @@
    "Melissa"
   ],
   "consentimiento": {
-   "Melissa": "pendiente"
+   "Melissa": "si"
   },
   "cta": "Domingos 9:00 y 11:00 · JER Iglesia",
   "duracion": 21.9,
-  "avisos": [
-   "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-  ],
+  "avisos": [],
   "cierre": {
    "objetos": [],
    "dato": true
@@ -484,5 +482,5 @@
   "cama": "musica/navidad-calida",
   "ambiente": null
  },
- "armado": "2026-11-28T22:02:57"
+ "armado": "2026-11-28T22:58:18"
 }

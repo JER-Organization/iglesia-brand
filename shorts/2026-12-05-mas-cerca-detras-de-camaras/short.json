@@ -117,7 +117,10 @@
   },
   "cta": "Pronto te contamos · Más Cerca",
   "duracion": 27.6,
-  "avisos": [],
+  "avisos": [
+   "t14 00:00:10: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)",
+   "t32 00:01:36: palabra estirada «vemos» 97.9–100.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)"
+  ],
   "cierre": {
    "objetos": [],
    "dato": false
@@ -228,6 +231,30 @@
    "w": "persona.",
    "s": 5.45,
    "e": 5.53,
+   "seg": 2
+  },
+  {
+   "w": "Detrás",
+   "s": 5.53,
+   "e": 5.85,
+   "seg": 2
+  },
+  {
+   "w": "de",
+   "s": 5.85,
+   "e": 6.05,
+   "seg": 2
+  },
+  {
+   "w": "cada",
+   "s": 6.05,
+   "e": 6.17,
+   "seg": 2
+  },
+  {
+   "w": "persona.",
+   "s": 6.17,
+   "e": 6.43,
    "seg": 2
   },
   {
@@ -489,14 +516,14 @@
    "seg": 6
   },
   {
-   "w": "teleprompter.",
+   "w": "teleprompter",
    "s": 19.27,
    "e": 19.95,
    "seg": 6
   },
   {
-   "w": "Creo",
-   "s": 20.26,
+   "w": "creo",
+   "s": 20.32,
    "e": 20.48,
    "seg": 7
   },
@@ -515,18 +542,18 @@
   {
    "w": "mirando",
    "s": 20.74,
-   "e": 21.06,
+   "e": 21.1,
    "seg": 7
   },
   {
    "w": "abajo",
-   "s": 21.06,
-   "e": 21.28,
+   "s": 21.1,
+   "e": 21.3,
    "seg": 7
   },
   {
    "w": "vamos",
-   "s": 21.28,
+   "s": 21.3,
    "e": 21.8,
    "seg": 7
   },
@@ -537,56 +564,50 @@
    "seg": 7
   },
   {
-   "w": "vez",
+   "w": "vez,",
    "s": 22.14,
    "e": 22.38,
    "seg": 7
   },
   {
-   "w": "Tres,",
-   "s": 22.38,
-   "e": 22.86,
+   "w": "3,",
+   "s": 22.5,
+   "e": 22.78,
    "seg": 7
   },
   {
-   "w": "dos,",
-   "s": 22.88,
+   "w": "2,",
+   "s": 22.9,
    "e": 23.16,
    "seg": 7
   },
   {
-   "w": "uno",
-   "s": 23.2,
-   "e": 23.42,
-   "seg": 7
-  },
-  {
    "w": "nos",
-   "s": 23.42,
-   "e": 24.26,
+   "s": 23.02,
+   "e": 24.18,
    "seg": 7
   },
   {
    "w": "vemos",
-   "s": 24.26,
-   "e": 24.52,
+   "s": 24.18,
+   "e": 24.5,
    "seg": 7
   },
   {
    "w": "pronto",
-   "s": 24.52,
-   "e": 24.84,
+   "s": 24.5,
+   "e": 24.86,
    "seg": 7
   },
   {
    "w": "y",
-   "s": 24.84,
-   "e": 25.28,
+   "s": 24.86,
+   "e": 25.34,
    "seg": 7
   },
   {
    "w": "recuerda,",
-   "s": 25.28,
+   "s": 25.34,
    "e": 25.98,
    "seg": 7
   },
@@ -615,9 +636,9 @@
    "seg": 7
   },
   {
-   "w": "ti",
+   "w": "ti.",
    "s": 27.44,
-   "e": 27.64,
+   "e": 27.62,
    "seg": 7
   }
  ],
@@ -625,5 +646,5 @@
   "cama": "musica/alegre-divertido",
   "ambiente": null
  },
- "armado": "2026-11-28T22:32:19"
+ "armado": "2026-11-28T22:59:25"
 }
