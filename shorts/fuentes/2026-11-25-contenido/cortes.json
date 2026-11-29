@@ -47,7 +47,7 @@
         "Melissa"
       ],
       "consentimiento": {
-        "Melissa": "pendiente"
+        "Melissa": "si"
       },
       "cta": "Dom 29 nov · 9:30 · Un solo servicio",
       "cierre": {
@@ -79,9 +79,7 @@
         "titulo": "Este domingo, un solo servicio"
       },
       "duracion": 26.6,
-      "avisos": [
-        "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ]
+      "avisos": []
     },
     {
       "id": "2026-11-30-mas-cerca-pastores",
@@ -128,7 +126,7 @@
         "Melissa"
       ],
       "consentimiento": {
-        "Melissa": "pendiente"
+        "Melissa": "si"
       },
       "cta": "Más cerca · JER Iglesia",
       "correcciones": [
@@ -159,9 +157,7 @@
       ],
       "por_que": "Comunicado interno a pastores: reconocimiento → la dificultad del cuidado pastoral → Impulso Plus → qué van a poder ver de su gente.",
       "duracion": 53.6,
-      "avisos": [
-        "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ]
+      "avisos": []
     },
     {
       "id": "2026-11-30-mas-cerca-lideres",
@@ -207,7 +203,7 @@
         "Melissa"
       ],
       "consentimiento": {
-        "Melissa": "pendiente"
+        "Melissa": "si"
       },
       "cta": "Más cerca · JER Iglesia",
       "correcciones": [
@@ -230,9 +226,7 @@
       ],
       "por_que": "Comunicado interno a líderes: saludo → anuncio (Impulso Plus) → para qué (cuidado) → más información pronto.",
       "duracion": 31.3,
-      "avisos": [
-        "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ]
+      "avisos": []
     },
     {
       "id": "2026-12-01-mas-cerca-01-hace-cuanto",
@@ -334,8 +328,8 @@
         "Rosita"
       ],
       "consentimiento": {
-        "Roxana": "pendiente",
-        "Rosita": "pendiente"
+        "Roxana": "si",
+        "Rosita": "si"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
       "cierre": {
@@ -351,10 +345,7 @@
       ],
       "por_que": "Abre la serie Más Cerca: se presentan quienes van a escribir y despiertan la expectativa.",
       "duracion": 22.4,
-      "avisos": [
-        "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ]
+      "avisos": []
     },
     {
       "id": "2026-12-03-mas-cerca-03-no-eres-un-numero",
@@ -427,9 +418,9 @@
         "persona-centro"
       ],
       "consentimiento": {
-        "Roxana": "pendiente",
-        "Rosita": "pendiente",
-        "persona-centro": "pendiente"
+        "Roxana": "si",
+        "Rosita": "si",
+        "persona-centro": "si"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
       "cierre": {
@@ -445,11 +436,7 @@
       ],
       "por_que": "La escena que todos conocen (venir, saludar e irse) → detrás hay una historia → por eso alguien te va a acompañar → tú importas.",
       "duracion": 19.4,
-      "avisos": [
-        "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«persona-centro»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ]
+      "avisos": []
     },
     {
       "id": "2026-12-08-mas-cerca-02-ojo-whatsapp",
@@ -534,8 +521,8 @@
         "Rosita"
       ],
       "consentimiento": {
-        "Roxana": "pendiente",
-        "Rosita": "pendiente"
+        "Roxana": "si",
+        "Rosita": "si"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
       "correcciones": [
@@ -549,10 +536,7 @@
         ]
       ],
       "duracion": 15.5,
-      "avisos": [
-        "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
+      "avisos": [],
       "cierre": {
         "objetos": []
       },
@@ -653,8 +637,8 @@
         "Rosita"
       ],
       "consentimiento": {
-        "Roxana": "pendiente",
-        "Rosita": "pendiente"
+        "Roxana": "si",
+        "Rosita": "si"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
       "correcciones": [
@@ -676,10 +660,7 @@
         }
       ],
       "duracion": 15.3,
-      "avisos": [
-        "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
+      "avisos": [],
       "cierre": {
         "objetos": []
       },
@@ -756,8 +737,8 @@
         "Rosita"
       ],
       "consentimiento": {
-        "Roxana": "pendiente",
-        "Rosita": "pendiente"
+        "Roxana": "si",
+        "Rosita": "si"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
       "correcciones": [
@@ -779,10 +760,7 @@
         }
       ],
       "duracion": 17.7,
-      "avisos": [
-        "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
+      "avisos": [],
       "cierre": {
         "objetos": []
       },
@@ -873,8 +851,8 @@
         "Rosita"
       ],
       "consentimiento": {
-        "Roxana": "pendiente",
-        "Rosita": "pendiente"
+        "Roxana": "si",
+        "Rosita": "si"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
       "correcciones": [
@@ -888,10 +866,7 @@
         ]
       ],
       "duracion": 20.3,
-      "avisos": [
-        "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
+      "avisos": [],
       "cierre": {
         "objetos": []
       },
@@ -1019,8 +994,8 @@
         "Rosita"
       ],
       "consentimiento": {
-        "Roxana": "pendiente",
-        "Rosita": "pendiente"
+        "Roxana": "si",
+        "Rosita": "si"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
       "correcciones": [
@@ -1046,10 +1021,7 @@
         }
       ],
       "duracion": 33.1,
-      "avisos": [
-        "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
+      "avisos": [],
       "cierre": {
         "objetos": []
       },
@@ -1150,8 +1122,8 @@
         "Rosita"
       ],
       "consentimiento": {
-        "Roxana": "pendiente",
-        "Rosita": "pendiente"
+        "Roxana": "si",
+        "Rosita": "si"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
       "correcciones": [
@@ -1173,10 +1145,7 @@
         }
       ],
       "duracion": 19.5,
-      "avisos": [
-        "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
+      "avisos": [],
       "cierre": {
         "objetos": []
       },
@@ -1294,9 +1263,9 @@
         "Melissa"
       ],
       "consentimiento": {
-        "Roxana": "pendiente",
-        "Rosita": "pendiente",
-        "Melissa": "pendiente"
+        "Roxana": "si",
+        "Rosita": "si",
+        "Melissa": "si"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
       "correcciones": [
@@ -1322,11 +1291,7 @@
         }
       ],
       "duracion": 21.9,
-      "avisos": [
-        "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
+      "avisos": [],
       "cierre": {
         "objetos": []
       },
@@ -1491,8 +1456,8 @@
         "Rosita"
       ],
       "consentimiento": {
-        "Roxana": "pendiente",
-        "Rosita": "pendiente"
+        "Roxana": "si",
+        "Rosita": "si"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
       "correcciones": [
@@ -1510,10 +1475,7 @@
         ]
       ],
       "duracion": 23.4,
-      "avisos": [
-        "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
+      "avisos": [],
       "cierre": {
         "objetos": []
       },
@@ -1589,17 +1551,14 @@
         "Melissa"
       ],
       "consentimiento": {
-        "Roxana": "pendiente",
-        "Rosita": "pendiente",
-        "Melissa": "pendiente"
+        "Roxana": "si",
+        "Rosita": "si",
+        "Melissa": "si"
       },
       "cta": "Pronto te contamos · Más Cerca",
       "duracion": 30.4,
       "avisos": [
-        "t01 00:00:37: nadie en cuadro mueve los labios (¿voz fuera de cámara?)",
-        "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+        "t01 00:00:37: nadie en cuadro mueve los labios (¿voz fuera de cámara?)"
       ],
       "cierre": {
         "objetos": []
@@ -1649,13 +1608,11 @@
         "Melissa"
       ],
       "consentimiento": {
-        "Melissa": "pendiente"
+        "Melissa": "si"
       },
       "cta": "Domingos 9:00 y 11:00 · JER Iglesia",
       "duracion": 21.9,
-      "avisos": [
-        "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
+      "avisos": [],
       "cierre": {
         "objetos": [],
         "dato": true
@@ -1803,13 +1760,12 @@
         "Melissa"
       ],
       "consentimiento": {
-        "Melissa": "pendiente"
+        "Melissa": "si"
       },
       "cta": "Domingos 9:00 y 11:00 · JER Iglesia",
       "duracion": 38.9,
       "avisos": [
-        "t33 00:00:35: nadie en cuadro mueve los labios (¿voz fuera de cámara?)",
-        "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+        "t33 00:00:35: nadie en cuadro mueve los labios (¿voz fuera de cámara?)"
       ],
       "cierre": {
         "objetos": []
@@ -1950,13 +1906,11 @@
         "Melissa"
       ],
       "consentimiento": {
-        "Melissa": "pendiente"
+        "Melissa": "si"
       },
       "cta": "21 días de ayuno · JER Iglesia",
       "duracion": 26.0,
-      "avisos": [
-        "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
+      "avisos": [],
       "cierre": {
         "objetos": []
       },
@@ -2155,13 +2109,12 @@
         "Melissa"
       ],
       "consentimiento": {
-        "Melissa": "pendiente"
+        "Melissa": "si"
       },
       "cta": "Mi casa, mi familia · JER Iglesia",
       "duracion": 48.8,
       "avisos": [
-        "t40 00:00:04: segmento de menos de 0,8 s",
-        "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+        "t40 00:00:04: segmento de menos de 0,8 s"
       ],
       "cierre": {
         "objetos": []
@@ -2269,17 +2222,13 @@
         "elenco"
       ],
       "consentimiento": {
-        "Melissa": "pendiente",
-        "Rosita": "pendiente",
-        "elenco": "pendiente"
+        "Melissa": "si",
+        "Rosita": "si",
+        "elenco": "si"
       },
       "cta": "Mi casa, mi familia · JER Iglesia",
       "duracion": 30.5,
-      "avisos": [
-        "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«elenco»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
+      "avisos": [],
       "cierre": {
         "objetos": [],
         "dato": false
