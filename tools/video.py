@@ -859,7 +859,7 @@ def encuadre_plano(d: Path, seg: dict, toma: dict, W: int, H: int) -> tuple[floa
     z_fuente = max(1.0, ESCALA_MAX[orient] * alto1 / H)
     z_base = ZOOM_MAX_H if orient == "horizontal" else ZOOM_MAX
     ZTOPE = min(z_base, z_fuente)
-    nota = f" · zoom limitado a {ZTOPE:.2f} por la fuente de {sh}p (pedir el original)" if z_fuente < z_base else ""
+    nota = f" · zoom limitado a {ZTOPE:.2f} por la fuente de {sh}p" if z_fuente < z_base else ""
     quien = seg.get("quien", "hablante")
     if quien == "hablante":
         i = hablante(per, seg["in"], seg["out"])
@@ -988,6 +988,15 @@ def recorta_picos(src: Path, a: float, b: float) -> bool:
     return bool(m) and float(m[-1]) > -0.3
 
 
+def realce(escala: float) -> str:
+    """Al ampliar un proxy (720p → 1080 o 1920) lanczos deja la imagen blanda: un unsharp suave en luma, que crece con
+    la ampliación (sin halos en los bordes de la cara ni realce del ruido de color). Sin ampliar, nada."""
+    if escala <= 1.15:
+        return ""
+    k = round(min(0.35 + 0.15 * (escala - 1.0), 0.8), 2)
+    return f"unsharp=lx=5:ly=5:la={k}:cx=3:cy=3:ca=0,"
+
+
 def recortar(src: Path, meta: dict, a: float, b: float, cx: float, zoom: float, W: int, H: int, out: Path,
              voz: str = "limpia", tray: list[tuple[float, float]] | None = None,
              fy: float | None = None, cara_y: float = 0.36, grado: str = "") -> None:
@@ -1004,7 +1013,7 @@ def recortar(src: Path, meta: dict, a: float, b: float, cx: float, zoom: float, 
     # (tercio superior: deja el pecho libre para los subtítulos). Sin cara detectada, centrado.
     y = min(max(fy * sh - cara_y * ch, 0), sh - ch) if fy is not None else (sh - ch) / 2
     vf = (rot_vf(meta) + f"crop={int(cw) // 2 * 2}:{int(ch) // 2 * 2}:{int(x)}:{int(y)},{color_vf(meta)}"
-          + (f"{grado}," if grado else "") + f"scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1")
+          + (f"{grado}," if grado else "") + f"scale={W}:{H}:flags=lanczos,{realce(H / ch)}fps={FPS},setsar=1")
     if tray:                                      # cámara virtual: un comando de crop por cuadro (sendcmd)
         cmds = out.with_suffix(".encuadre.txt")
         lineas, k = [], 0
@@ -1188,7 +1197,7 @@ def armar(slug: str, sid: str, formato: str | None, kit_nombre: str | None, musi
         if voz not in VOZ:
             sys.exit(f"[video] voz «{voz}» (válidas: {', '.join(VOZ)})")
         firma = (f"{toma['huella']}|{a - pa:.3f}|{b + pb:.3f}|{cx}|{zoom}|{W}x{H}|{VOZ[voz]}|seguir={seguir_ok}"
-                 f"|rot={toma.get('rotar') or 0}|fy={fy}|cy={cara_y}|col={toma.get('color')}|look={look}|v4")
+                 f"|rot={toma.get('rotar') or 0}|fy={fy}|cy={cara_y}|col={toma.get('color')}|look={look}|v5")
         marca = f.with_suffix(".firma")
         if not (f.exists() and marca.exists() and marca.read_text() == firma):
             tray = seguir(src, a - pa, b + pb, (W / H) / zoom, rot=rot_vf(toma)) if seguir_ok else None
@@ -1629,9 +1638,18 @@ def html_subtitulos_revelado(pal: list[dict], D: dict) -> str:
             txt = re.sub(r"[.,;:!?¿¡…«»\"]", "", txt)
             fs = min(base_g, round(maxw / (max(1, len(txt)) * 0.80)))
             ws = [re.sub(r"[.,;:!?¿¡…«»\"]", "", w["w"]).upper() for w in g]
-            spans = " ".join(f'<span class="w" id="g{gi}w{wi}">' + "".join(f'<span class="l">{esc(ch)}</span>' for ch in x)
-                             + "</span>" for wi, x in enumerate(ws))
-            divs.append(f'        <div class="g big" id="g{gi}" style="font-size:{fs}px">{spans}</div>')
+            corte = None                            # en una línea quedaría chica (< 75 %): dos líneas parejas
+            if fs < base_g * 0.75 and len(ws) >= 2:
+                corte = min(range(1, len(ws)), key=lambda k: max(len(" ".join(ws[:k])), len(" ".join(ws[k:]))))
+                largo = max(len(" ".join(ws[:corte])), len(" ".join(ws[corte:])))
+                fs = min(base_g, round(maxw / (largo * 0.80)))
+            spans = "".join((("<br>" if wi == corte else " ") if wi else "")
+                            + f'<span class="w" id="g{gi}w{wi}">' + "".join(f'<span class="l">{esc(ch)}</span>' for ch in x)
+                            + "</span>" for wi, x in enumerate(ws))
+            # Dos líneas: la primera queda donde van los subtítulos y la segunda baja (si creciera hacia arriba,
+            # en un plano abierto con las caras bajas tapa la barbilla). Nunca bajo el 20 % inferior (botones).
+            baja = f";bottom:{max(round(H * 0.2), bottom - round(fs * 0.95))}px" if corte else ""
+            divs.append(f'        <div class="g big" id="g{gi}" style="font-size:{fs}px{baja}">{spans}</div>')
             G.append({"big": True, "w": [{"s": w["s"], "e": w["e"], "n": len(x)} for w, x in zip(g, ws)]})
         else:
             spans = " ".join(f'<span class="w{" x" if _nw(w["w"]) in D["enfasis"] else ""}" id="g{gi}w{wi}">{esc(w["w"])}</span>'
@@ -1897,7 +1915,8 @@ def html_cierre(D: dict, dur: float) -> str:
     #c-lema .caja {{ position: absolute; inset: .06em 0 .02em 0; background: var(--c-claro, #f3e8dc); transform-origin: 0 50%; }}
     #c-lema .txt {{ position: relative; font-style: italic; font-weight: 800; color: var(--c-sobre-claro, #6e1a2a); }}
     #c-dato {{ margin-top: {round(m * 0.06)}px; font-family: "Geist Mono", monospace; font-weight: 500; font-size: {dato_px}px;
-              letter-spacing: .08em; text-transform: uppercase; color: var(--c-sobre-fondo, #f3e8dc); opacity: .85; max-width: 82%; }}
+              letter-spacing: .08em; text-transform: uppercase; color: var(--c-sobre-fondo, #f3e8dc); opacity: .85; max-width: 82%;
+              text-wrap: balance; }}
   </style>
   <div id="cierre" data-composition-id="cierre" data-width="{W}" data-height="{H}" data-duration="{dur + 0.4:.3f}">
     <div id="c-fondo"></div>
@@ -1970,11 +1989,15 @@ def render(sid: str, borrador: bool) -> Path:
         sys.exit("[video] falló el render")
     final = p / "renders" / f"{sid}{'-borrador' if borrador else ''}.mp4"
     look = json.loads((p / "short.json").read_text()).get("look") or "jer"
-    log(f"acabado JER (look «{look}» + grano) y sonido a −14 LUFS (loudnorm en dos pasadas)…")
-    run(["ffmpeg", "-v", "error", "-y", "-i", str(crudo), "-vf", LOOKS[look]["final"],
-         "-af", loudnorm_2p(crudo), "-c:v", "libx264", "-crf", "22" if borrador else "18",
-         "-maxrate", "16M", "-bufsize", "32M", "-preset", "slow", "-profile:v", "high", "-tune", "grain", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+    log(f"acabado JER (look «{look}» + grano) y sonido masterizado a −14 LUFS…")
+    aud = p / "renders" / "audio.m4a"
+    a_i, a_pk = audio_master(crudo, aud)
+    log(f"audio: {a_i} LUFS · pico {a_pk} dBFS")
+    run(["ffmpeg", "-v", "error", "-y", "-i", str(crudo), "-i", str(aud), "-map", "0:v:0", "-map", "1:a:0",
+         "-vf", LOOKS[look]["final"], "-c:v", "libx264", "-crf", "22" if borrador else "18",
+         "-maxrate", "16M", "-bufsize", "32M", "-preset", "slow", "-profile:v", "high", "-tune", "grain", "-c:a", "copy",
          "-movflags", "+faststart", str(final)])
+    aud.unlink(missing_ok=True)
     crudo.unlink(missing_ok=True)
     if (p / "subtitulos.srt").exists():
         shutil.copy2(p / "subtitulos.srt", final.with_suffix(".srt"))
@@ -2143,20 +2166,38 @@ def referencia(entrada: str, slug: str, contra: str | None, con_texto: bool) -> 
     log(f"mirar {len(list((d / 'hojas').glob('hoja_*.jpg')))} hojas en {(d / 'hojas').relative_to(ROOT)}/ y llenar ficha.md")
 
 
-def loudnorm_2p(src: Path) -> str:
-    """Filtro loudnorm con la medición de una primera pasada (modo lineal): llega a −14 LUFS sin bombear.
-    La pasada única se queda corta (−15,5 en un reel de voz) porque estima sobre la marcha."""
-    base = f"loudnorm=I={LUFS}:TP=-1.5:LRA=11"
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(src), "-vn", "-af",
-                        base + ":print_format=json", "-f", "null", "-"], capture_output=True, text=True)
-    try:
-        m = json.loads(r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1])
-        return (base + f":measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
-                f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,"
-                "aresample=192000,alimiter=limit=0.79:attack=2:release=60:level=disabled,aresample=48000")
-        # techo −2 dB sobremuestreado ×4: limita también el pico real entre muestras (el AAC lo sube ~0,5 dB)
-    except (ValueError, KeyError):
-        return base
+def audio_master(src: Path, dst: Path) -> tuple[float, float]:
+    """Masteriza el audio del render como lo haría un ingeniero: ganancia + limitador sobremuestreado ×4 (pico real),
+    codifica AAC, MIDE el resultado y corrige ganancia y techo hasta −14 ± 0,5 LUFS con pico ≤ −1,5 dBFS (≤ 6 vueltas,
+    solo audio: segundos). Ninguna receta fija acierta: el limitador se come 0,5–1 dB en voces con mucho pico y el
+    AAC sube el pico real 0,5–1,5 dB. Devuelve (LUFS, pico) finales."""
+    i0, _ = lufs(src)
+    gan = LUFS - (i0 if i0 is not None else LUFS)
+    techo = -3.0                                   # el AAC nativo de ffmpeg sube el pico real 1–1,7 dB
+    mejor: tuple[float, float, float, float] | None = None
+    res = (i0, None)
+    for _ in range(6):
+        af = (f"volume={gan:.2f}dB,aresample=192000,alimiter=limit={10 ** (techo / 20):.4f}:attack=2:release=60:"
+              "level=disabled,aresample=48000")
+        run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vn", "-af", af, "-c:a", "aac", "-b:a", "192k",
+             "-ar", "48000", str(dst)])
+        i, pk = lufs(dst)
+        if i is None or pk is None:
+            break
+        error = abs(i - LUFS) + max(0.0, pk + 1.5) * 2
+        if mejor is None or error < mejor[0]:
+            mejor = (error, gan, techo, 0.0)
+            shutil.copy2(dst, dst.with_suffix(".mejor.m4a"))
+            res = (i, pk)
+        if abs(i - LUFS) <= 0.5 and pk <= -1.5:
+            break
+        gan += LUFS - i
+        if pk > -1.5:
+            techo -= pk + 1.6
+    mejor_f = dst.with_suffix(".mejor.m4a")
+    if mejor_f.exists():
+        mejor_f.replace(dst)
+    return res
 
 
 def revisar(sid: str) -> None:

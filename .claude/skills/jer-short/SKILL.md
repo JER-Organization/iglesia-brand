@@ -42,7 +42,7 @@ Vale igual para 9:16 y para 16:9: el formato sale del `tipo` (`video` → 16:9, 
 | **Rótulo sobre la cara** | En un plano con dos personas el rótulo de la izquierda pisa a la de la izquierda | Mover `t` del rótulo a un plano con aire, en `cortes.json` |
 | **Cierre que no es de la campaña** | El logo solo sobre fondo liso en plena Navidad | `"campana"` en `cortes.json`: el cierre sale de `video.cierre` en los tokens. Sin campaña, el de la marca |
 | **Sin cama musical** | `armar` avisa «SIN cama musical» | Si el director no la quitó a propósito (`"musica": null`), avisarle |
-| **Volumen o picos** | Un reel suena fuerte y el siguiente bajo | `render` normaliza a −14 LUFS en dos pasadas (lineal) con limitador a −2 dB sobremuestreado ×4 (pico real) → pico ≤ −1,5 dBFS tras el AAC. `revisar` avisa si se aleja > 1 LU o el pico pasa −1,4 |
+| **Volumen o picos** | Un reel suena fuerte y el siguiente bajo; el AAC sube el pico real 1–1,7 dB | `render` masteriza el audio aparte (`audio_master`): ganancia + limitador sobremuestreado ×4, codifica AAC, **mide** y corrige ganancia y techo hasta −14 ± 0,5 LUFS con pico ≤ −1,5 dBFS. `revisar` avisa si se aleja > 1 LU o el pico pasa −1,4 |
 | **Disco lleno** | HyperFrames se niega con < ~1 GB libre (`Low disk space`) | `df -h /`. Liberar espacio es decisión del usuario: decirlo, no borrar cachés por cuenta propia |
 | **Publicar con gente sin permiso** | El short sale con público reconocible | Si `personas` tiene a alguien sin `consentimiento`, decirlo en la entrega; `/jer-publicar` no lo publica |
 
@@ -96,7 +96,7 @@ la pide. Cada recorte entra con 30 ms y sale con 80 ms de fundido de volumen.
 | **Tamaño de plano** | Ancho de la cara / ancho del cuadro: vertical medio 0,27 · cerrado 0,36; horizontal medio 0,10 · cerrado 0,13 (`PLANOS`) |
 | **Nadie cortado en el borde** | En el plano de una persona el zoom sube hasta dejar al vecino fuera; en el conjunto, todas con aire |
 | **Sin paneo en cámara fija** | En `--tipo tomas` el cuadro no se mueve dentro del segmento: el cambio de encuadre es el corte |
-| **Tope de zoom según la fuente** | 1,8 (vertical) · 2,0 (horizontal), y además la fuente no se amplía más de 4× (9:16) o 2× (16:9) (`ESCALA_MAX`). Un proxy de 720p en 16:9 queda en zoom ≤ 1,33: el cerrado va al tope y el medio se abre en proporción (sigue habiendo contraste). El recorte lo anota: «zoom limitado … (pedir el original)» |
+| **Tope de zoom según la fuente** | 1,8 (vertical) · 2,0 (horizontal), y además la fuente no se amplía más de 4× (9:16) o 2× (16:9) (`ESCALA_MAX`). Un proxy de 720p en 16:9 queda en zoom ≤ 1,33: el cerrado va al tope y el medio se abre en proporción (sigue habiendo contraste). El recorte lo anota («zoom limitado …»). Al ampliar, después de lanczos va un `unsharp` suave en luma que crece con la ampliación (`realce`) |
 | **Zona de subtítulos** | Borde inferior a 540 px del fondo en 9:16 (sobre los botones de las apps), ≈ 24 % del alto en 16:9 |
 
 ## Color y tiempo de render

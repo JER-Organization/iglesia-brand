@@ -239,71 +239,60 @@
       "titulo": "¿Hace cuánto no hablamos?",
       "tipo": "reel",
       "campana": "mas-cerca-2026",
-      "gancho": "Tenemos algo que contarte",
+      "gancho": "¿Hace cuánto no hablamos?",
       "segmentos": [
         {
           "toma": "t07",
-          "in": 3.5,
-          "out": 4.1,
+          "in": 3.45,
+          "out": 4.3,
           "plano": "conjunto",
-          "camara": "deriva",
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Hola,",
-          "por_que": "conjunto: presenta a quienes hablan",
-          "habla": 1
+          "por_que": "el saludo de las dos"
         },
         {
           "toma": "t07",
           "in": 5.7,
           "out": 6.54,
           "plano": "cerrado",
+          "quien": 0,
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "soy Rosita.",
-          "por_que": "plano de quien habla (persona 0) · presentación",
-          "quien": 0,
-          "habla": 0
+          "por_que": "Rosita se presenta; el cambio de plano esconde su pausa"
         },
         {
           "toma": "t07",
           "in": 6.54,
           "out": 9.05,
           "plano": "cerrado",
+          "quien": 1,
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Hola, soy Roxana y tenemos algo que contarte.",
-          "por_que": "plano de quien habla (persona 1) — corte a quien toma la palabra · presentación",
-          "quien": 1,
-          "habla": 1
+          "por_que": "Roxana se presenta: corte a quien toma la palabra"
         },
         {
           "toma": "t07",
           "in": 9.05,
           "out": 12.77,
           "plano": "conjunto",
-          "camara": "deriva",
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "¿Sabías que para nosotros no es solamente compartir cada domingo?",
-          "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-          "habla": 1
+          "por_que": "la pregunta: las dos, para que se vea quién habla con quién"
         },
         {
           "toma": "t07",
           "in": 12.77,
           "out": 17.87,
           "plano": "medio",
-          "camara": "empuje",
+          "quien": 1,
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "También nos gustaría saber cómo estás, cómo te encuentras y cómo es tu caminar con Dios,",
-          "por_que": "plano de quien habla (persona 1) · empuje: cómo es tu caminar con Dios",
-          "empuje": 0.06,
-          "quien": 1,
-          "habla": 1
+          "por_que": "lo personal: cómo estás, tu caminar con Dios"
         },
         {
           "toma": "t07",
@@ -313,22 +302,19 @@
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "porque la fe también se vive acompañada.",
-          "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-          "habla": 1
+          "por_que": "«se vive acompañada»: la imagen dice lo mismo"
         },
         {
           "toma": "t07",
           "in": 20.42,
           "out": 25.48,
           "plano": "medio",
-          "camara": "deriva",
+          "quien": 1,
+          "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Por eso estamos preparando algo muy especial para ti y queremos compartirlo contigo.",
-          "por_que": "plano de quien habla (persona 1) · plano medio: contexto",
-          "quien": 1,
-          "habla": 1
+          "por_que": "la expectativa: algo muy especial",
+          "empuje": 0.05
         },
         {
           "toma": "t07",
@@ -338,19 +324,11 @@
           "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Queremos estar cerca de ti.",
-          "por_que": "conjunto al cierre: la frase es de todas",
-          "empuje": 0.06,
-          "habla": 0
+          "por_que": "Rosita cierra; las dos en cuadro",
+          "empuje": 0.05
         }
       ],
-      "enfasis": [
-        "cerca",
-        "contigo",
-        "acompañe",
-        "importante",
-        "WhatsApp"
-      ],
+      "enfasis": [],
       "personas": [
         "Roxana",
         "Rosita"
@@ -360,34 +338,23 @@
         "Rosita": "pendiente"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
-      "correcciones": [
-        [
-          "GER",
-          "JER"
-        ],
-        [
-          "Jerez",
-          "JER"
-        ]
+      "cierre": {
+        "objetos": [],
+        "dato": true
+      },
+      "notas_edicion": "Dos personas: corte a quien habla (cerrado/medio) y conjunto para respirar y para «acompañada». Primer reel de la serie: fija el estilo de las 10 piezas (kit conversacion).",
+      "kit": "conversacion",
+      "subtitulos": true,
+      "enfasis_grande": [
+        "se vive acompañada",
+        "cerca de ti"
       ],
-      "rotulos": [
-        {
-          "t": 0.7000000000000001,
-          "dur": 3.4,
-          "nombre": "Rosita y Roxana",
-          "cargo": "Equipo Más Cerca"
-        }
-      ],
-      "duracion": 22.2,
+      "por_que": "Abre la serie Más Cerca: se presentan quienes van a escribir y despiertan la expectativa.",
+      "duracion": 22.4,
       "avisos": [
-        "t07 00:00:03: segmento de menos de 0,8 s",
         "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
         "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
-      "cierre": {
-        "objetos": []
-      },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+      ]
     },
     {
       "id": "2026-12-03-mas-cerca-03-no-eres-un-numero",

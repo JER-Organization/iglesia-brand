@@ -40,20 +40,19 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 
 ## 2026-12-01-mas-cerca-01-hace-cuanto — ¿Hace cuánto no hablamos? (22 s)
 
-**Gancho:** Tenemos algo que contarte  
-**Por qué:** —  
+**Gancho:** ¿Hace cuánto no hablamos?  
+**Por qué:** Abre la serie Más Cerca: se presentan quienes van a escribir y despiertan la expectativa.  
 **Portada:** —
 
-1. `t07` 00:00:03.50 → 00:00:04.10 (0.6 s): «Hola,»
-2. `t07` 00:00:05.70 → 00:00:06.54 (0.8 s): «soy Rosita.»
-3. `t07` 00:00:06.54 → 00:00:09.05 (2.5 s): «Hola, soy Roxana y tenemos algo que contarte.»
-4. `t07` 00:00:09.05 → 00:00:12.77 (3.7 s): «¿Sabías que para nosotros no es solamente compartir cada domingo?»
-5. `t07` 00:00:12.77 → 00:00:17.87 (5.1 s): «También nos gustaría saber cómo estás, cómo te encuentras y cómo es tu caminar con Dios,»
-6. `t07` 00:00:17.87 → 00:00:20.42 (2.6 s): «porque la fe también se vive acompañada.»
-7. `t07` 00:00:20.42 → 00:00:25.48 (5.1 s): «Por eso estamos preparando algo muy especial para ti y queremos compartirlo contigo.»
-8. `t07` 00:00:25.48 → 00:00:27.30 (1.8 s): «Queremos estar cerca de ti.»
+1. `t07` 00:00:03.45 → 00:00:04.30 (0.8 s): «(sin voz)»
+2. `t07` 00:00:05.70 → 00:00:06.54 (0.8 s): «(sin voz)»
+3. `t07` 00:00:06.54 → 00:00:09.05 (2.5 s): «(sin voz)»
+4. `t07` 00:00:09.05 → 00:00:12.77 (3.7 s): «(sin voz)»
+5. `t07` 00:00:12.77 → 00:00:17.87 (5.1 s): «(sin voz)»
+6. `t07` 00:00:17.87 → 00:00:20.42 (2.6 s): «(sin voz)»
+7. `t07` 00:00:20.42 → 00:00:25.48 (5.1 s): «(sin voz)»
+8. `t07` 00:00:25.48 → 00:00:27.30 (1.8 s): «(sin voz)»
 
-- ⚠ t07 00:00:03: segmento de menos de 0,8 s
 - ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 - ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 

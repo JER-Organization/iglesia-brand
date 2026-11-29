@@ -1,47 +1,47 @@
 1
-00:00:00,100 --> 00:00:00,600
+00:00:00,150 --> 00:00:00,710
 Hola,
 
 2
-00:00:00,740 --> 00:00:01,840
+00:00:00,990 --> 00:00:02,090
 soy Rosita. Hola,
 
 3
-00:00:01,900 --> 00:00:03,860
+00:00:02,150 --> 00:00:04,110
 soy Roxana y tenemos algo que contarte.
 
 4
-00:00:04,040 --> 00:00:06,020
+00:00:04,290 --> 00:00:06,270
 ¿Sabías que para nosotros no es solamente
 
 5
-00:00:06,020 --> 00:00:07,640
+00:00:06,270 --> 00:00:07,890
 compartir cada domingo?
 
 6
-00:00:07,700 --> 00:00:09,820
+00:00:07,950 --> 00:00:10,070
 También nos gustaría saber cómo estás,
 
 7
-00:00:10,060 --> 00:00:11,740
-cómo te encuentras y cómo es tu
+00:00:10,310 --> 00:00:11,870
+cómo te encuentras y cómo es
 
 8
-00:00:11,740 --> 00:00:12,720
-caminar con Dios,
+00:00:11,870 --> 00:00:12,970
+tu caminar con Dios,
 
 9
-00:00:12,820 --> 00:00:15,300
+00:00:13,070 --> 00:00:15,550
 porque la fe también se vive acompañada.
 
 10
-00:00:15,340 --> 00:00:17,920
+00:00:15,590 --> 00:00:18,170
 Por eso estamos preparando algo muy especial
 
 11
-00:00:17,920 --> 00:00:20,280
+00:00:18,170 --> 00:00:20,530
 para ti y queremos compartirlo contigo.
 
 12
-00:00:20,480 --> 00:00:22,120
+00:00:20,730 --> 00:00:22,370
 Queremos estar cerca de ti.

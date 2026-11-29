@@ -19,7 +19,7 @@
     "transicion": "corte",
     "ajustar": false,
     "por_que": "contexto e invitación en toma continua, como la referencia",
-    "_encuadre": "medio de la persona 0 (x=0.528) · zoom limitado a 1.50 por la fuente de 720p (pedir el original)"
+    "_encuadre": "medio de la persona 0 (x=0.528) · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t28",
@@ -30,7 +30,7 @@
     "transicion": "corte",
     "ajustar": false,
     "por_que": "el dato (9:30, un solo servicio); el cambio a cerrado esconde el salto de 0,2 s",
-    "_encuadre": "cerrado de la persona 0 (x=0.528) · zoom limitado a 1.50 por la fuente de 720p (pedir el original)"
+    "_encuadre": "cerrado de la persona 0 (x=0.528) · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t28",
@@ -42,7 +42,7 @@
     "transicion": "corte",
     "ajustar": false,
     "por_que": "la reflexión que cierra; empuje lento en lo que pesa",
-    "_encuadre": "medio de la persona 0 (x=0.528) · zoom limitado a 1.50 por la fuente de 720p (pedir el original)"
+    "_encuadre": "medio de la persona 0 (x=0.528) · zoom limitado a 1.50 por la fuente de 720p"
    }
   ],
   "personas": [
@@ -488,5 +488,5 @@
   "cama": "musica/esperanza-piano",
   "ambiente": null
  },
- "armado": "2026-11-28T20:28:31"
+ "armado": "2026-11-28T20:46:42"
 }
