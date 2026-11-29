@@ -16,19 +16,13 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 
 ## 2026-11-30-mas-cerca-pastores — Comunicado a los pastores: Impulso Plus (54 s)
 
-**Gancho:** —  
-**Por qué:** —  
+**Gancho:** None  
+**Por qué:** Comunicado interno a pastores: reconocimiento → la dificultad del cuidado pastoral → Impulso Plus → qué van a poder ver de su gente.  
 **Portada:** —
 
-1. `t02` 00:00:06.10 → 00:00:12.74 (6.6 s): «Queridos pastores Jerez, sabemos cuánto aman al Señor y durante años sus acciones lo han demostrado.»
-2. `t02` 00:00:12.74 → 00:00:18.12 (5.4 s): «Sin embargo, sabemos que el cuidado pastoral no siempre es sencillo»
-3. `t02` 00:00:18.12 → 00:00:23.62 (5.5 s): «y a veces al no tener los recursos correctos, esa tarea se vuelve un poco compleja.»
-4. `t02` 00:00:23.62 → 00:00:28.28 (4.7 s): «Así que con el fin de poder cumplir con la visión que Dios nos ha dado como iglesia»
-5. `t02` 00:00:28.28 → 00:00:33.56 (5.3 s): «Quiero contarles que vamos a contar con una plataforma que se llama Impulso Plus»
-6. `t02` 00:00:33.56 → 00:00:37.80 (4.2 s): «Que es una plataforma que sirve a muchas iglesias en Latinoamérica»
-7. `t02` 00:00:38.20 → 00:00:47.76 (9.6 s): «Entonces con el objetivo de que ustedes conozcan el estado actual de los líderes Y de los asistentes a los grupos Amistad»
-8. `t02` 00:00:47.76 → 00:00:52.82 (5.1 s): «Cómo están ellos en su vida espiritual, si han ido a encuentros, si se han bautizado»
-9. `t02` 00:00:52.82 → 00:01:00.10 (7.3 s): «Y mucho más van a poder conocerlo a través de esta plataforma que vamos a estar manejando en GER.»
+1. `t02` 00:00:06.10 → 00:00:23.62 (17.5 s): «(sin voz)»
+2. `t02` 00:00:23.62 → 00:00:37.80 (14.2 s): «(sin voz)»
+3. `t02` 00:00:38.20 → 00:01:00.10 (21.9 s): «(sin voz)»
 
 - ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 

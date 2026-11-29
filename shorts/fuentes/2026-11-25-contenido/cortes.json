@@ -88,127 +88,42 @@
       "titulo": "Comunicado a los pastores: Impulso Plus",
       "tipo": "video",
       "campana": "mas-cerca-2026",
-      "kit": "calma",
-      "musica": "musica/esperanza-piano",
+      "kit": "conversacion",
       "musica_vol": 0.06,
       "segmentos": [
         {
           "toma": "t02",
           "in": 6.1,
-          "out": 12.74,
+          "out": 23.62,
           "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Queridos pastores Jerez, sabemos cuánto aman al Señor y durante años sus acciones lo han demostrado.",
-          "por_que": "plano medio: contexto",
-          "habla": 0
-        },
-        {
-          "toma": "t02",
-          "in": 12.74,
-          "out": 18.12,
-          "plano": "cerrado",
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Sin embargo, sabemos que el cuidado pastoral no siempre es sencillo",
-          "por_que": "punch-in: «sin embargo», el problema",
-          "habla": 0
-        },
-        {
-          "toma": "t02",
-          "in": 18.12,
-          "out": 23.62,
-          "plano": "medio",
-          "camara": "empuje",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "y a veces al no tener los recursos correctos, esa tarea se vuelve un poco compleja.",
-          "por_que": "empuje: la dificultad, con empatía",
-          "empuje": 0.06,
-          "habla": 0
+          "por_que": "saludo, reconocimiento y la dificultad"
         },
         {
           "toma": "t02",
           "in": 23.62,
-          "out": 28.28,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Así que con el fin de poder cumplir con la visión que Dios nos ha dado como iglesia",
-          "por_que": "plano medio: contexto",
-          "habla": 0
-        },
-        {
-          "toma": "t02",
-          "in": 28.28,
-          "out": 33.56,
+          "out": 37.8,
           "plano": "cerrado",
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Quiero contarles que vamos a contar con una plataforma que se llama Impulso Plus",
-          "por_que": "punch-in: el anuncio (Impulso Plus)",
-          "habla": 0
-        },
-        {
-          "toma": "t02",
-          "in": 33.56,
-          "out": 37.8,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Que es una plataforma que sirve a muchas iglesias en Latinoamérica",
-          "por_que": "plano medio: contexto",
-          "habla": 0
+          "por_que": "la visión y el anuncio: Impulso Plus"
         },
         {
           "toma": "t02",
           "in": 38.2,
-          "out": 47.76,
-          "plano": "medio",
-          "camara": "empuje",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Entonces con el objetivo de que ustedes conozcan el estado actual de los líderes Y de los asistentes a los grupos Amistad",
-          "por_que": "empuje: el para qué",
-          "empuje": 0.06,
-          "habla": 0
-        },
-        {
-          "toma": "t02",
-          "in": 47.76,
-          "out": 52.82,
-          "plano": "cerrado",
-          "camara": "fijo",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Cómo están ellos en su vida espiritual, si han ido a encuentros, si se han bautizado",
-          "por_que": "punch-in: la lista de lo que verán",
-          "habla": 0
-        },
-        {
-          "toma": "t02",
-          "in": 52.82,
           "out": 60.1,
           "plano": "medio",
           "camara": "empuje",
+          "empuje": 0.05,
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Y mucho más van a poder conocerlo a través de esta plataforma que vamos a estar manejando en GER.",
-          "por_que": "empuje lento hasta el final: el cierre",
-          "empuje": 0.08,
-          "habla": 0
+          "por_que": "para qué les sirve; el cambio de plano esconde el salto de 0,4 s"
         }
       ],
-      "enfasis": [
-        "Impulso",
-        "Plus",
-        "cuidado"
-      ],
+      "enfasis": [],
       "personas": [
         "Melissa"
       ],
@@ -230,14 +145,23 @@
           "de Amistad"
         ]
       ],
+      "cierre": {
+        "objetos": [],
+        "dato": true
+      },
+      "notas_edicion": "Hermana de 2026-11-30-mas-cerca-lideres: mismos tres planos (medio, cerrado en el anuncio, medio con empuje). Tres frases grandes, una por bloque.",
+      "subtitulos": true,
+      "gancho": null,
+      "enfasis_grande": [
+        "cuidado pastoral",
+        "Impulso Plus",
+        "vida espiritual"
+      ],
+      "por_que": "Comunicado interno a pastores: reconocimiento → la dificultad del cuidado pastoral → Impulso Plus → qué van a poder ver de su gente.",
       "duracion": 53.6,
       "avisos": [
         "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
-      "cierre": {
-        "objetos": []
-      },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+      ]
     },
     {
       "id": "2026-11-30-mas-cerca-lideres",

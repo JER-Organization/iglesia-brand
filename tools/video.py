@@ -1031,6 +1031,25 @@ def recortar(src: Path, meta: dict, a: float, b: float, cx: float, zoom: float, 
     run(cmd + ["-movflags", "+faststart", str(out)])
 
 
+# Palabras que no cierran un renglón (norma de subtitulado: no separar artículo, preposición o conjunción de lo
+# que sigue). Si un grupo se corta por largo y termina en una de estas, pasan al grupo siguiente.
+NO_CIERRAN = {"de", "del", "la", "el", "los", "las", "un", "una", "unos", "unas", "a", "al", "en", "y", "e", "o",
+              "u", "que", "con", "por", "para", "su", "sus", "mi", "mis", "tu", "tus", "se", "lo", "le", "les",
+              "nos", "no", "muy", "más", "como", "sin", "sobre", "entre", "hasta", "desde", "durante", "mediante",
+              "según", "hacia", "tras", "cada", "mucho", "tan"}
+# Las que se pegan a la frase grande que sigue («en su | SU VIDA» → «EN SU VIDA ESPIRITUAL»): no las conjunciones.
+VAN_CON_LO_GRANDE = {"de", "del", "la", "el", "los", "las", "un", "una", "a", "al", "en", "su", "sus", "mi", "mis",
+                     "tu", "tus", "con", "por", "para", "nuestra", "nuestro"}
+
+
+def _arrastre(g: list[dict], minimo: int = 2) -> list[dict]:
+    """Las palabras del final de `g` que no cierran renglón (se sacan de `g` y se devuelven), dejando ≥ `minimo`."""
+    lleva: list[dict] = []
+    while len(g) > minimo and len(lleva) < 3 and g[-1]["w"].lower().strip("¿¡\"«»") in NO_CIERRAN:
+        lleva.insert(0, g.pop())
+    return lleva
+
+
 def agrupar(pal: list[dict], maxp: int = 4) -> list[list[dict]]:
     """Grupos de 2–4 palabras: corta en pausa ≥ 0,25 s, en puntuación o al llegar al tope."""
     grupos, g = [], []
@@ -1039,8 +1058,9 @@ def agrupar(pal: list[dict], maxp: int = 4) -> list[list[dict]]:
         fin = re.search(r"[.,;:!?¿¡…]$", w["w"])
         pausa = i + 1 < len(pal) and pal[i + 1]["s"] - w["e"] >= 0.25
         if len(g) >= maxp or fin or pausa or i + 1 == len(pal):
+            resto = _arrastre(g) if not (fin or i + 1 == len(pal)) else []
             grupos.append(g)
-            g = []
+            g = resto
     out: list[list[dict]] = []
     for g in grupos:                      # una palabra suelta se une al grupo anterior si cabe
         if out and len(g) == 1 and len(out[-1]) < maxp and g[0]["s"] - out[-1][-1]["e"] < 0.25:
@@ -1048,6 +1068,21 @@ def agrupar(pal: list[dict], maxp: int = 4) -> list[list[dict]]:
         else:
             out.append(g)
     return out
+
+
+MINUSCULA_SI_SIGUE = NO_CIERRAN | {"entonces", "cómo", "como", "quiero", "queremos", "así", "pero", "porque", "cuando",
+                                   "donde", "es", "son", "esta", "este", "esto", "hoy", "si", "sí", "también", "ya",
+                                   "vamos", "estamos", "tenemos", "ellos", "ellas", "nosotros", "ustedes", "todo",
+                                   "todos", "mucho", "siempre", "nunca", "aquí", "allí", "ahora"}
+
+
+def minusculas_de_whisper(pal: list[dict]) -> None:
+    """Whisper pone mayúscula al empezar cada segmento aunque la frase siga («…los líderes Y de los asistentes»).
+    Si la palabra anterior no cierra oración y la palabra es común (no un nombre), va en minúscula."""
+    for prev, w in zip(pal, pal[1:]):
+        t = w["w"]
+        if t[:1].isupper() and not re.search(r"[.!?…]$", prev["w"]) and t.lower().strip(".,;:!?…") in MINUSCULA_SI_SIGUE:
+            w["w"] = t[0].lower() + t[1:]
 
 
 def corregir(pal: list[dict], correcciones: list[list[str]]) -> None:
@@ -1196,6 +1231,7 @@ def armar(slug: str, sid: str, formato: str | None, kit_nombre: str | None, musi
         pal_short += pal_seg
         t = t0 + dur
     corregir(pal_short, sh.get("correcciones", []))
+    minusculas_de_whisper(pal_short)
     fin_video = round(t, 3)
     # El cierre es de la campaña: tokens → video.cierre (lema, fondo, objetos, firma). Sin campaña, el de la marca.
     vtok = tok.get("video") or {}
@@ -1536,19 +1572,38 @@ def agrupar_revelado(pal: list[dict], marca: list[int | None], maxp: int = 7) ->
     for i, w in enumerate(pal):
         m = marca[i]
         if g and m != gm:
-            grupos.append((g, gm is not None))
-            g = []
+            lleva: list[dict] = []
+            if m is not None and gm is None:         # empieza una frase grande: su artículo o preposición va con ella
+                while g and len(lleva) < 2 and g[-1]["w"].lower() in VAN_CON_LO_GRANDE:
+                    lleva.insert(0, g.pop())
+            if g:
+                grupos.append((g, gm is not None))
+            g = lleva
         gm = m
         g.append(w)
         if m is None:
             fin = re.search(r"[.,;:!?…]$", w["w"])
             pausa = i + 1 < len(pal) and pal[i + 1]["s"] - w["e"] >= 0.3
             if len(g) >= maxp or fin or pausa or len(" ".join(x["w"] for x in g)) >= 34:
+                resto = [] if fin else _arrastre(g)
                 grupos.append((g, False))
-                g = []
+                g = resto
     if g:
         grupos.append((g, gm is not None))
-    return grupos
+    for k in range(len(grupos) - 1):            # «y» sola (entre dos pausas) abre el grupo siguiente, no cierra el anterior
+        g, grande = grupos[k]
+        if not grande and len(g) == 1 and g[0]["w"].lower() in NO_CIERRAN and not grupos[k + 1][1]:
+            grupos[k + 1] = (g + grupos[k + 1][0], False)
+            grupos[k] = ([], False)
+    grupos = [x for x in grupos if x[0]]
+    out: list[tuple[list[dict], bool]] = []
+    for g, grande in grupos:                    # una palabra suelta que cierra la frase vuelve a la anterior si cabe
+        if (out and not grande and not out[-1][1] and len(g) == 1 and not re.search(r"[.,;:!?…]$", out[-1][0][-1]["w"])
+                and len(" ".join(x["w"] for x in out[-1][0] + g)) <= 46):
+            out[-1] = (out[-1][0] + g, False)
+        else:
+            out.append((g, grande))
+    return out
 
 
 def html_subtitulos_revelado(pal: list[dict], D: dict) -> str:
@@ -2098,7 +2153,8 @@ def loudnorm_2p(src: Path) -> str:
         m = json.loads(r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1])
         return (base + f":measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
                 f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,"
-                "aresample=48000,alimiter=limit=0.79:attack=3:release=60:level=disabled")  # techo −2 dB: AAC sube ~0,5
+                "aresample=192000,alimiter=limit=0.79:attack=2:release=60:level=disabled,aresample=48000")
+        # techo −2 dB sobremuestreado ×4: limita también el pico real entre muestras (el AAC lo sube ~0,5 dB)
     except (ValueError, KeyError):
         return base
 

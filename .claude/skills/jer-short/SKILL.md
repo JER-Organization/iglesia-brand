@@ -42,7 +42,7 @@ Vale igual para 9:16 y para 16:9: el formato sale del `tipo` (`video` → 16:9, 
 | **Rótulo sobre la cara** | En un plano con dos personas el rótulo de la izquierda pisa a la de la izquierda | Mover `t` del rótulo a un plano con aire, en `cortes.json` |
 | **Cierre que no es de la campaña** | El logo solo sobre fondo liso en plena Navidad | `"campana"` en `cortes.json`: el cierre sale de `video.cierre` en los tokens. Sin campaña, el de la marca |
 | **Sin cama musical** | `armar` avisa «SIN cama musical» | Si el director no la quitó a propósito (`"musica": null`), avisarle |
-| **Volumen o picos** | Un reel suena fuerte y el siguiente bajo | `render` normaliza a −14 LUFS en dos pasadas (lineal) con limitador a −2 dB → pico ≤ −1,5 dBFS tras el AAC. `revisar` avisa si se aleja > 1 LU o el pico pasa −1,4 |
+| **Volumen o picos** | Un reel suena fuerte y el siguiente bajo | `render` normaliza a −14 LUFS en dos pasadas (lineal) con limitador a −2 dB sobremuestreado ×4 (pico real) → pico ≤ −1,5 dBFS tras el AAC. `revisar` avisa si se aleja > 1 LU o el pico pasa −1,4 |
 | **Disco lleno** | HyperFrames se niega con < ~1 GB libre (`Low disk space`) | `df -h /`. Liberar espacio es decisión del usuario: decirlo, no borrar cachés por cuenta propia |
 | **Publicar con gente sin permiso** | El short sale con público reconocible | Si `personas` tiene a alguien sin `consentimiento`, decirlo en la entrega; `/jer-publicar` no lo publica |
 
