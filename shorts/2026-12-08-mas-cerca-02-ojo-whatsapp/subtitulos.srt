@@ -1,31 +1,31 @@
 1
-00:00:00,120 --> 00:00:00,640
+00:00:00,100 --> 00:00:00,620
 Hola,
 
 2
-00:00:00,700 --> 00:00:03,020
-en estos días recibirás un mensajito o
+00:00:00,680 --> 00:00:02,740
+en estos días recibirás un mensajito
 
 3
-00:00:03,020 --> 00:00:04,560
-una llamada de parte de nosotras.
+00:00:02,740 --> 00:00:04,540
+o una llamada de parte de nosotras.
 
 4
-00:00:04,920 --> 00:00:06,880
+00:00:04,900 --> 00:00:06,860
 Somos Roxana y Rosita.
 
 5
-00:00:07,200 --> 00:00:10,040
+00:00:07,280 --> 00:00:10,120
 Estaremos contactándonos con las personas que están
 
 6
-00:00:10,040 --> 00:00:12,400
-en iglesia para actualizar los datos y
+00:00:10,120 --> 00:00:12,080
+en iglesia para actualizar los datos
 
 7
-00:00:12,400 --> 00:00:13,580
-conocerte un poquito más.
+00:00:12,080 --> 00:00:13,660
+y conocerte un poquito más.
 
 8
-00:00:13,740 --> 00:00:15,320
+00:00:13,820 --> 00:00:15,400
 Queremos estar más cerca de ti.

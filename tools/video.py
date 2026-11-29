@@ -1524,25 +1524,32 @@ def html_index(D: dict, audio: dict, cierre: float) -> str:
 """
 
 
-LUZ_CLARA = 160    # YAVG (16–235) de la franja de subtítulos desde la que el fondo «come» el texto blanco
+LUZ_CLARA = 0.22   # fracción de píxeles claros (luma > 165) tras los subtítulos desde la que el texto blanco se pierde
 
 
 def planos_claros(D: dict, bottom: int, size: int) -> set:
     """Segmentos cuyo fondo detrás de los subtítulos es claro (camisa blanca, pared iluminada): ahí el texto
-    blanco con sombra suave no se lee, y esos grupos llevan un contorno oscuro más firme (clase «claro»)."""
+    blanco con sombra suave no se lee, y esos grupos llevan un contorno oscuro más firme (clase «claro»).
+    Se mide la FRACCIÓN de píxeles claros en la franja central (no el promedio: una blusa blanca junto a un sofá
+    oscuro promedia gris y engaña)."""
+    import numpy as np
     W, H = D["W"], D["H"]
     y0, alto = max(0, round(H - bottom - size * 2.4)), round(size * 2.6)
+    cw, cx = round(W * 0.6) // 2 * 2, round(W * 0.2)
     out = set()
     for k, c in enumerate(D["clips"], 1):
-        f = D["dir"] / c["src"]
-        r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-vf",
-                            f"fps=2,crop={round(W * 0.7)}:{alto}:{round(W * 0.15)}:{y0},signalstats,"
-                            "metadata=print:key=lavfi.signalstats.YAVG:file=-", "-f", "null", "-"],
-                           capture_output=True, text=True, check=False)
-        v = sorted(float(x.split("=")[1]) for x in r.stdout.splitlines() if "YAVG=" in x)
-        if v and v[int(len(v) * 0.75)] >= LUZ_CLARA:
+        r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(D["dir"] / c["src"]), "-vf",
+                            f"fps=2,crop={cw}:{alto}:{cx}:{y0}", "-f", "rawvideo", "-pix_fmt", "gray", "-"],
+                           capture_output=True, check=False)
+        n = cw * alto
+        if not r.stdout or len(r.stdout) < n:
+            continue
+        fr = np.frombuffer(r.stdout[:len(r.stdout) // n * n], np.uint8).reshape(-1, n)
+        v = sorted(((fr > 165).mean(axis=1)).tolist())
+        q = v[int(len(v) * 0.75)]
+        if q >= LUZ_CLARA:
             out.add(k)
-            log(f"subtítulos: fondo claro en s{k:02d} (luz {v[int(len(v) * 0.75)]:.0f}) → contorno firme")
+            log(f"subtítulos: fondo claro en s{k:02d} ({q:.0%} claro) → contorno firme")
     return out
 
 
@@ -1730,7 +1737,7 @@ def html_subtitulos_revelado(pal: list[dict], D: dict) -> str:
     #subs .g {{ position: absolute; left: 0; right: 0; bottom: {bottom}px; padding: 0 {round((W - maxw) / 2)}px; text-align: center;
                font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 600; font-size: {size}px; line-height: 1.12;
                letter-spacing: -0.02em; color: #fff; visibility: hidden; text-wrap: balance;
-               text-shadow: 0 1px 2px rgb(0 0 0 / .38), 0 2px 18px rgb(0 0 0 / .40); }}
+               text-shadow: 0 0 2px rgb(0 0 0 / .55), 0 1px 3px rgb(0 0 0 / .45), 0 2px 18px rgb(0 0 0 / .40); }}
     #subs .g.big {{ font-weight: 800; line-height: 0.95; letter-spacing: -0.045em; white-space: nowrap;
                    text-shadow: 0 2px 4px rgb(0 0 0 / .22), 0 4px 30px rgb(0 0 0 / .28); }}
     #subs .g.claro {{ text-shadow: {SOMBRA_CLARO}; }}

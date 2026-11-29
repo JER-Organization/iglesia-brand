@@ -443,79 +443,54 @@
       "titulo": "¡Ojo con tu WhatsApp!",
       "tipo": "reel",
       "campana": "mas-cerca-2026",
-      "gancho": "Si te escribimos, somos nosotras",
+      "gancho": "¡Ojo con tu WhatsApp!",
       "segmentos": [
         {
           "toma": "t13",
-          "in": 2.28,
-          "out": 7.0,
-          "plano": "conjunto",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Hola, en estos días recibirás un mensajito o una llamada de parte de nosotras.",
-          "por_que": "conjunto: presenta a quienes hablan",
-          "habla": 0
-        },
-        {
-          "toma": "t13",
-          "in": 7.0,
-          "out": 9.3,
-          "plano": "cerrado",
+          "in": 2.3,
+          "out": 7.02,
+          "plano": "medio",
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Somos Roxana y Rosita.",
-          "por_que": "plano de quien habla (persona 0) · punch-in: quiénes somos",
-          "quien": 0,
-          "habla": 0
-        },
-        {
-          "toma": "t13",
-          "in": 9.4,
-          "out": 14.38,
-          "plano": "conjunto",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Estaremos contactándonos con las personas que están en iglesia para actualizar los datos",
-          "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-          "habla": 0
-        },
-        {
-          "toma": "t13",
-          "in": 14.38,
-          "out": 16.04,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "y conocerte un poquito más.",
-          "por_que": "plano de quien habla (persona 0) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-          "habla": 0,
+          "por_que": "Rosita saluda: te va a llegar un mensaje o una llamada",
           "quien": 0
         },
         {
           "toma": "t13",
-          "in": 16.04,
-          "out": 17.85,
+          "in": 7.02,
+          "out": 9.37,
           "plano": "conjunto",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "«somos Roxana y Rosita»: se ven las dos"
+        },
+        {
+          "toma": "t13",
+          "in": 9.37,
+          "out": 16.04,
+          "plano": "medio",
           "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Queremos estar más cerca de ti.",
-          "por_que": "conjunto al cierre: la frase es de todas",
-          "empuje": 0.06,
-          "habla": 1
+          "por_que": "para qué: actualizar datos y conocerte",
+          "quien": 0,
+          "empuje": 0.04
+        },
+        {
+          "toma": "t13",
+          "in": 16.04,
+          "out": 17.7,
+          "plano": "cerrado",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "Roxana cierra: más cerca de ti",
+          "quien": 1
         }
       ],
-      "enfasis": [
-        "cerca",
-        "contigo",
-        "acompañe",
-        "importante",
-        "WhatsApp"
-      ],
+      "enfasis": [],
       "personas": [
         "Roxana",
         "Rosita"
@@ -535,12 +510,20 @@
           "JER"
         ]
       ],
-      "duracion": 15.5,
+      "duracion": 15.4,
       "avisos": [],
       "cierre": {
-        "objetos": []
+        "objetos": [],
+        "dato": true
       },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+      "notas_edicion": "Toma t13 completa y limpia. Rosita dice las tres primeras frases, Roxana la última. Medio a Rosita, conjunto cuando se presentan las dos, medio con empuje en el porqué, cerrado a Roxana en el cierre.",
+      "kit": "conversacion",
+      "enfasis_grande": [
+        "Roxana y Rosita",
+        "más cerca de ti"
+      ],
+      "por_que": "Aviso práctico: te va a escribir o llamar alguien de la iglesia, y son ellas; para qué (actualizar datos y conocerte).",
+      "subtitulos": true
     },
     {
       "id": "2026-12-10-mas-cerca-04-cambie-numero",

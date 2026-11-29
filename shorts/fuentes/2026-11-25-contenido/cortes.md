@@ -66,15 +66,14 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 
 ## 2026-12-08-mas-cerca-02-ojo-whatsapp — ¡Ojo con tu WhatsApp! (15 s)
 
-**Gancho:** Si te escribimos, somos nosotras  
-**Por qué:** —  
+**Gancho:** ¡Ojo con tu WhatsApp!  
+**Por qué:** Aviso práctico: te va a escribir o llamar alguien de la iglesia, y son ellas; para qué (actualizar datos y conocerte).  
 **Portada:** —
 
-1. `t13` 00:00:02.28 → 00:00:07.00 (4.7 s): «Hola, en estos días recibirás un mensajito o una llamada de parte de nosotras.»
-2. `t13` 00:00:07.00 → 00:00:09.30 (2.3 s): «Somos Roxana y Rosita.»
-3. `t13` 00:00:09.40 → 00:00:14.38 (5.0 s): «Estaremos contactándonos con las personas que están en iglesia para actualizar los datos»
-4. `t13` 00:00:14.38 → 00:00:16.04 (1.7 s): «y conocerte un poquito más.»
-5. `t13` 00:00:16.04 → 00:00:17.85 (1.8 s): «Queremos estar más cerca de ti.»
+1. `t13` 00:00:02.30 → 00:00:07.02 (4.7 s): «(sin voz)»
+2. `t13` 00:00:07.02 → 00:00:09.37 (2.3 s): «(sin voz)»
+3. `t13` 00:00:09.37 → 00:00:16.04 (6.7 s): «(sin voz)»
+4. `t13` 00:00:16.04 → 00:00:17.70 (1.7 s): «(sin voz)»
 
 
 ## 2026-12-10-mas-cerca-04-cambie-numero — ¿Y si cambié de número? (15 s)

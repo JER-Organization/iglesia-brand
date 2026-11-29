@@ -87,4 +87,4 @@ Cama: `--musica` > `musica` del short (`null` = sin) > la del kit **si el short 
 |---|---|---|
 | Editora de JER — anuncio de elecciones (nov. 2026) | look `mate`, subtítulos `revelado`, `enfasis_grande`, ventana, kit `conversacion` | [ficha](referencias/2026-11-elecciones-editora/ficha.md) |
 
-- **Contraste de subtítulos (motor):** si la franja detrás de los subtítulos es clara (camisa blanca, pared iluminada; `LUZ_CLARA` = YAVG 160), esos grupos llevan contorno oscuro firme. El gancho reparte sus líneas parejas (`text-wrap: balance`). [JER: comedia, nov. 2026]
+- **Contraste de subtítulos (motor):** si la franja detrás de los subtítulos es clara (camisa blanca, pared iluminada: ≥ 22 % de píxeles con luma > 165 en la franja, `LUZ_CLARA`), esos grupos llevan contorno oscuro firme. El gancho reparte sus líneas parejas (`text-wrap: balance`). [JER: comedia, nov. 2026]
