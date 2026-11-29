@@ -1,35 +1,55 @@
 1
-00:00:00,100 --> 00:00:00,700
+00:00:00,000 --> 00:00:00,250
 Hola,
 
 2
-00:00:00,840 --> 00:00:02,020
+00:00:00,390 --> 00:00:01,570
 soy Rosita Hola,
 
 3
-00:00:02,160 --> 00:00:04,780
-soy Roxana Quizás te preguntes por qué
+00:00:01,710 --> 00:00:02,700
+soy Roxana Quizás.
 
 4
-00:00:04,780 --> 00:00:06,340
-necesitan mis datos Y sí,
+00:00:02,700 --> 00:00:04,810
+Quizás te preguntes por qué necesitan
 
 5
-00:00:06,400 --> 00:00:08,740
-necesitamos tus datos actualizados para algo muy
+00:00:04,810 --> 00:00:05,210
+mis datos.
 
 6
-00:00:08,740 --> 00:00:11,640
-importante Porque queremos facilitar a los líderes
+00:00:05,280 --> 00:00:05,790
+Y sí,
 
 7
-00:00:11,640 --> 00:00:13,880
-de cada red para que puedan conocerte
+00:00:05,850 --> 00:00:07,950
+necesitamos tus datos actualizados para algo
 
 8
-00:00:13,880 --> 00:00:17,300
-y mantenerse en contacto contigo Por eso
+00:00:07,950 --> 00:00:09,100
+muy importante porque.
 
 9
-00:00:17,300 --> 00:00:19,320
-queremos estar más cerca de ti
+00:00:09,100 --> 00:00:11,090
+Porque queremos facilitar a los líderes
+
+10
+00:00:11,090 --> 00:00:11,890
+de cada red para
+
+11
+00:00:11,890 --> 00:00:14,230
+para que puedan conocerte y mantenerse
+
+12
+00:00:14,230 --> 00:00:15,620
+en contacto contigo por.
+
+13
+00:00:15,620 --> 00:00:17,710
+Por eso queremos estar más cerca
+
+14
+00:00:17,710 --> 00:00:18,190
+de ti

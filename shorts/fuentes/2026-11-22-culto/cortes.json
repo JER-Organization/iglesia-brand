@@ -72,10 +72,6 @@
         "pasó",
         "nueva"
       ],
-      "enfasis_grande": [
-        "eso ya pasó",
-        "nueva criatura"
-      ],
       "portada": {
         "toma": "t01",
         "t": 870.5,
@@ -96,6 +92,22 @@
         [
           "javes",
           "Jabes"
+        ],
+        [
+          "pasado Puede",
+          "pasado puede"
+        ],
+        [
+          "Que gobernar",
+          "que gobernar"
+        ],
+        [
+          "modo que si",
+          "De modo que si"
+        ],
+        [
+          "entonces.",
+          "entonces"
         ]
       ]
     },
@@ -179,10 +191,6 @@
         "mañana",
         "hoy"
       ],
-      "enfasis_grande": [
-        "el mañana no existe",
-        "existe el hoy"
-      ],
       "portada": {
         "toma": "t01",
         "t": 1036.0,
@@ -244,7 +252,8 @@
           "transicion": "fundido",
           "ajustar": false,
           "por_que": "Declaración final: «El día de hoy yo declaro que la presencia de Dios te acompañará todos los días de tu vida, y te bendecirá; bendecirá tu salida, bendecirá tu entrada». Termina antes de «desde ahora y hasta siempre», pegado a «denle un aplauso»",
-          "empuje": 0.05
+          "empuje": 0.05,
+          "sin_cola": true
         }
       ],
       "subtitulos": true,
@@ -255,10 +264,6 @@
         "apellido",
         "suficiente",
         "acompañará"
-      ],
-      "enfasis_grande": [
-        "más que suficiente",
-        "bendecirá tu entrada"
       ],
       "portada": {
         "toma": "t01",

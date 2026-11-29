@@ -1,79 +1,95 @@
 1
-00:00:00,120 --> 00:00:02,100
-Hace más de 2000 años en un
+00:00:00,000 --> 00:00:01,310
+Hace más de 2 .000 años,
 
 2
-00:00:02,100 --> 00:00:04,880
-humilde pesebre nació la esperanza del mundo.
+00:00:01,350 --> 00:00:02,530
+en un humilde pesebre,
 
 3
-00:00:05,160 --> 00:00:08,000
-En el libro de Mateo capítulo 1:21
+00:00:02,550 --> 00:00:04,410
+nació la esperanza del mundo.
 
 4
-00:00:08,000 --> 00:00:10,500
-dice y dará a luz un hijo
+00:00:04,690 --> 00:00:06,250
+En el libro de Mateo,
 
 5
-00:00:10,500 --> 00:00:13,260
-y llamará su nombre Jesús porque él
+00:00:06,270 --> 00:00:07,590
+capítulo 1:21,
 
 6
-00:00:13,260 --> 00:00:15,820
-salvará a su pueblo de sus pecados.
+00:00:07,670 --> 00:00:10,010
+dice y dará a luz un hijo,
 
 7
-00:00:15,820 --> 00:00:18,900
-En esta Navidad queremos celebrar que Jesús
+00:00:10,070 --> 00:00:11,530
+y llamará su nombre Jesús,
 
 8
-00:00:18,900 --> 00:00:19,560
-nació,
+00:00:11,810 --> 00:00:14,470
+porque él salvará a su pueblo
 
 9
-00:00:19,700 --> 00:00:21,500
-que está en nuestros corazones.
+00:00:14,470 --> 00:00:15,390
+de sus pecados.
 
 10
-00:00:21,540 --> 00:00:24,580
-Por eso este domingo quiero invitarte a
+00:00:15,940 --> 00:00:18,400
+En esta Navidad queremos celebrar que Jesús
 
 11
-00:00:24,580 --> 00:00:27,060
-nuestros dos servicios a las 9 de
+00:00:18,400 --> 00:00:19,060
+nació,
 
 12
-00:00:27,060 --> 00:00:28,420
-la mañana y a las 11 de
+00:00:19,220 --> 00:00:21,560
+que está en nuestros corazones. Por eso,
 
 13
-00:00:28,420 --> 00:00:30,040
-la mañana a que tengas un tiempo
+00:00:21,560 --> 00:00:24,780
+este domingo quiero invitarte a nuestros dos
 
 14
-00:00:30,040 --> 00:00:30,820
-con Él.
+00:00:24,780 --> 00:00:25,160
+servicios,
 
 15
-00:00:30,920 --> 00:00:32,880
-No te pierdas de las alabanzas.
+00:00:25,380 --> 00:00:27,000
+a las 9 de la mañana
 
 16
-00:00:32,880 --> 00:00:34,940
-Recuerda que tenemos un espacio para los
+00:00:27,000 --> 00:00:28,460
+y a las 11 de la mañana,
 
 17
-00:00:34,940 --> 00:00:35,260
-niños,
+00:00:28,460 --> 00:00:30,340
+a que tengas un tiempo con Él.
 
 18
-00:00:35,440 --> 00:00:37,540
-para los bebés y para toda la
+00:00:30,440 --> 00:00:30,600
+No.
 
 19
-00:00:37,540 --> 00:00:37,840
-familia.
+00:00:30,600 --> 00:00:32,400
+No te pierdas de las alabanzas.
 
 20
-00:00:38,080 --> 00:00:38,700
+00:00:32,400 --> 00:00:33,920
+Recuerda que tenemos un espacio
+
+21
+00:00:33,920 --> 00:00:34,780
+para los niños,
+
+22
+00:00:34,960 --> 00:00:36,880
+para los bebés y para toda
+
+23
+00:00:36,880 --> 00:00:37,360
+la familia.
+
+24
+00:00:37,600 --> 00:00:38,200
 Te esperamos.

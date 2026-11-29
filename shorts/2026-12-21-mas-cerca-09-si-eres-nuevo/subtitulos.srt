@@ -1,43 +1,55 @@
 1
-00:00:00,000 --> 00:00:00,960
+00:00:00,000 --> 00:00:00,160
 Hola,
 
 2
-00:00:01,160 --> 00:00:02,380
+00:00:00,360 --> 00:00:01,580
 soy Rosita Hola,
 
 3
-00:00:02,460 --> 00:00:03,020
-soy Roxana
+00:00:01,660 --> 00:00:02,980
+soy Roxana y.
 
 4
-00:00:03,480 --> 00:00:05,800
-Y yo soy Melissa Quiero decirte algo
+00:00:02,980 --> 00:00:05,600
+Y yo soy Melissa quiero decirte algo
 
 5
-00:00:05,800 --> 00:00:08,020
-si eres nuevo No tienes que tenerlo
+00:00:05,600 --> 00:00:06,780
+si eres nuevo no.
 
 6
-00:00:08,020 --> 00:00:11,160
-todo resuelto Estamos aquí para poder ayudarte
+00:00:06,780 --> 00:00:09,180
+No tienes que tenerlo todo resuelto estamos.
 
 7
-00:00:11,160 --> 00:00:13,920
-Y pronto nos conectaremos contigo Porque queremos
+00:00:09,180 --> 00:00:11,040
+Estamos aquí para poder ayudarte y.
 
 8
-00:00:13,920 --> 00:00:15,740
-estar más cerca de cada uno de
+00:00:11,040 --> 00:00:13,720
+Y pronto nos conectaremos contigo porque queremos
 
 9
-00:00:15,740 --> 00:00:17,520
-ustedes así que si recibes un mensaje
+00:00:13,720 --> 00:00:15,380
+estar más cerca de cada uno
 
 10
-00:00:17,520 --> 00:00:19,240
-nuestro será un gusto saludarte y conversar
+00:00:15,380 --> 00:00:16,230
+de ustedes así
 
 11
-00:00:19,240 --> 00:00:21,720
-contigo tres queremos estar más cerca de
+00:00:16,230 --> 00:00:17,890
+así que si recibes un mensaje nuestro
+
+12
+00:00:17,890 --> 00:00:20,150
+será un gusto saludarte y poder conversar
+
+13
+00:00:20,150 --> 00:00:20,610
+contigo
+
+14
+00:00:20,780 --> 00:00:23,350
+queremos estar más cerca de ti ¡Gracias!

@@ -5,40 +5,87 @@
   "id": "2026-11-26-el-manana-no-existe",
   "titulo": "El mañana no existe",
   "tipo": "reel",
+  "campana": "navidad-2026",
   "kit": "estandar",
-  "gancho": "El mañana no existe, existe el hoy",
-  "por_que": "Humor que la gente reconoce («quizás vuelva a llover… o mucho sol») y un remate fuerte contra la procrastinación. Planos medios del predicador en todo el tramo.",
-  "enfasis": [
-   "decidir",
-   "mañana",
-   "hoy"
-  ],
+  "gancho": "El mañana no existe",
+  "por_que": "Premisa (la vida se trata de decisiones) → tres excusas que la gente reconoce y que hacen reír (alcohol, trabajo, «quizás llueva o mucho sol») → el diagnóstico (lo dejan todo para mañana) → remate seco: existe el hoy.",
   "segmentos": [
    {
     "toma": "t01",
-    "in": 989.25,
-    "out": 997.63,
-    "encuadre": "auto",
-    "texto": "oh si pastor yo estoy pensando sabe que hace 20 años en decidir dejar el alcohol y todavía no lo puedo dejar"
+    "in": 973.2,
+    "out": 979.07,
+    "plano": "medio",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "Premisa que se entiende sola: «La vida se trata, señores, de decisiones; tú tienes que decidir». Corta antes de «toca a alguien» (indicación)",
+    "_encuadre": "sin rostro: centro"
    },
    {
     "toma": "t01",
-    "in": 1002.47,
-    "out": 1015.68,
-    "encuadre": "auto",
-    "texto": "decidir si trabajo o no trabajo a veces decido ir a la iglesia pero digo quizás vuelva a llover o mucho sol"
-   },
-   {
-    "toma": "t01",
-    "in": 1027.75,
-    "out": 1042.2,
-    "encuadre": "auto",
+    "in": 989.74,
+    "out": 997.6,
+    "plano": "medio",
+    "camara": "fijo",
     "transicion": "barrido",
-    "texto": "Hay personas que literalmente han fracasado porque todo lo han procrastinado, porque todo lo han dejado para mañana y el mañana no existe. Dígale a la persona, ayúdeme a predicar, el mañana no existe, existe el hoy.",
-    "reubicar": [
-     "Hay"
-    ]
+    "ajustar": false,
+    "por_que": "Excusa 1 en voz del oyente: «Sí, pastor… hace 20 años en decidir dejar el alcohol y todavía no lo puedo dejar». Se salta «toca a alguien, hay que decidir, ¿qué hay que hacer?». La transmisión disuelve del púlpito al plano azul en 990.97–991.93 (dentro del segmento)",
+    "_encuadre": "sin rostro: centro"
+   },
+   {
+    "toma": "t01",
+    "in": 1000.94,
+    "out": 1005.3,
+    "plano": "medio",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "Excusa 2: «Tengo más de 15 años decidir si trabajo o no trabajo»; se quita la pausa de 3,6 s antes",
+    "_encuadre": "sin rostro: centro"
+   },
+   {
+    "toma": "t01",
+    "in": 1008.5,
+    "out": 1016.0,
+    "plano": "medio",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "Excusa 3, la del humor: «A veces decido ir a la iglesia, pero digo: quizás vuelva a llover… o mucho sol». Cambio de luz del escenario en 1009.6–1011.3 (no es corte)",
+    "_encuadre": "sin rostro: centro"
+   },
+   {
+    "toma": "t01",
+    "in": 1027.84,
+    "out": 1037.6,
+    "plano": "medio",
+    "camara": "fijo",
+    "transicion": "barrido",
+    "ajustar": false,
+    "por_que": "Diagnóstico: «Hay personas que literalmente han fracasado… porque todo lo han dejado para mañana, y el mañana no existe». Se descarta la 4.ª excusa (estudios, 1018–1026) para no alargar",
+    "_encuadre": "sin rostro: centro"
+   },
+   {
+    "toma": "t01",
+    "in": 1040.48,
+    "out": 1041.65,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "Remate: «existe el hoy» (se quita «Dígale a la persona, ayúdeme a predicar, el mañana no existe»); corte en el valle entre «existe» y «existe»",
+    "empuje": 0.05,
+    "_encuadre": "sin rostro: centro"
    }
+  ],
+  "subtitulos": true,
+  "subtitulos_estilo": "jer",
+  "enfasis": [
+   "decisiones",
+   "alcohol",
+   "sol",
+   "mañana",
+   "hoy"
   ],
   "portada": {
    "toma": "t01",
@@ -51,426 +98,564 @@
   "consentimiento": {
    "predicador": "si"
   },
-  "duracion": 36.0,
+  "correcciones": [
+   [
+    "oh si pastor",
+    "Sí, pastor"
+   ]
+  ],
+  "notas_edicion": "Toma única t01. Seg 1 en el plano del púlpito; desde 991 todo en el plano medio con fondo azul (predicador centrado). Sin planos generales del público en el tramo. Solo medio (fuente 360p). Barrido al entrar a las excusas y al diagnóstico.",
+  "duracion": 36.5,
   "avisos": [
-   "t01 00:17:07: entrada en silencio: 2.0 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)",
-   "t01 00:17:07: entrada movida +1.91 s (revisar que sea la frase pensada)"
+   "t01 00:16:13: palabra estirada «aquí» 970.3–973.4 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)"
   ]
  },
  "formato": "9x16",
+ "subtitulos": true,
+ "subtitulos_estilo": "jer",
+ "look": "jer",
  "kit": "estandar",
  "tokens": "series/navidad-2026/tokens.json",
- "duracion": 39.64,
+ "duracion": 41.12,
  "palabras": [
   {
-   "w": "oh",
+   "w": "aquí",
    "s": 0.0,
-   "e": 0.57
+   "e": 0.2,
+   "seg": 1
   },
   {
-   "w": "si",
-   "s": 0.57,
-   "e": 0.91
+   "w": "la",
+   "s": 0.2,
+   "e": 0.46,
+   "seg": 1
+  },
+  {
+   "w": "vida",
+   "s": 0.46,
+   "e": 0.7,
+   "seg": 1
+  },
+  {
+   "w": "se",
+   "s": 0.7,
+   "e": 0.9,
+   "seg": 1
+  },
+  {
+   "w": "trata,",
+   "s": 0.9,
+   "e": 1.3,
+   "seg": 1
+  },
+  {
+   "w": "señores,",
+   "s": 1.4,
+   "e": 1.92,
+   "seg": 1
+  },
+  {
+   "w": "de",
+   "s": 1.92,
+   "e": 2.04,
+   "seg": 1
+  },
+  {
+   "w": "decisiones.",
+   "s": 2.04,
+   "e": 2.9,
+   "seg": 1
+  },
+  {
+   "w": "Tú",
+   "s": 3.61,
+   "e": 4.29,
+   "seg": 1
+  },
+  {
+   "w": "tienes",
+   "s": 4.29,
+   "e": 4.59,
+   "seg": 1
+  },
+  {
+   "w": "que",
+   "s": 4.59,
+   "e": 4.75,
+   "seg": 1
+  },
+  {
+   "w": "decidir,",
+   "s": 4.75,
+   "e": 5.41,
+   "seg": 1
+  },
+  {
+   "w": "toca.",
+   "s": 5.41,
+   "e": 5.87,
+   "seg": 1
+  },
+  {
+   "w": "Sí,",
+   "s": 5.87,
+   "e": 6.139,
+   "seg": 2
   },
   {
    "w": "pastor",
-   "s": 0.91,
-   "e": 1.21
+   "s": 6.139,
+   "e": 6.57,
+   "seg": 2
   },
   {
    "w": "yo",
-   "s": 1.21,
-   "e": 1.49
+   "s": 6.57,
+   "e": 6.91,
+   "seg": 2
   },
   {
    "w": "estoy",
-   "s": 1.49,
-   "e": 1.69
+   "s": 6.91,
+   "e": 7.07,
+   "seg": 2
   },
   {
    "w": "pensando",
-   "s": 1.69,
-   "e": 2.19
+   "s": 7.07,
+   "e": 7.57,
+   "seg": 2
   },
   {
    "w": "sabe",
-   "s": 2.19,
-   "e": 2.57
+   "s": 7.57,
+   "e": 7.95,
+   "seg": 2
   },
   {
    "w": "que",
-   "s": 2.57,
-   "e": 2.71
+   "s": 7.95,
+   "e": 8.07,
+   "seg": 2
   },
   {
    "w": "hace",
-   "s": 2.71,
-   "e": 2.81
+   "s": 8.07,
+   "e": 8.17,
+   "seg": 2
   },
   {
    "w": "20",
-   "s": 2.81,
-   "e": 3.23
+   "s": 8.17,
+   "e": 8.59,
+   "seg": 2
   },
   {
    "w": "años",
-   "s": 3.23,
-   "e": 3.83
+   "s": 8.59,
+   "e": 9.23,
+   "seg": 2
   },
   {
    "w": "en",
-   "s": 3.83,
-   "e": 4.49
+   "s": 9.23,
+   "e": 9.89,
+   "seg": 2
   },
   {
    "w": "decidir",
-   "s": 4.49,
-   "e": 5.61
+   "s": 9.89,
+   "e": 10.99,
+   "seg": 2
   },
   {
    "w": "dejar",
-   "s": 5.61,
-   "e": 5.95
+   "s": 10.99,
+   "e": 11.33,
+   "seg": 2
   },
   {
    "w": "el",
-   "s": 5.95,
-   "e": 6.31
+   "s": 11.33,
+   "e": 11.69,
+   "seg": 2
   },
   {
    "w": "alcohol",
-   "s": 6.31,
-   "e": 6.61
+   "s": 11.69,
+   "e": 11.97,
+   "seg": 2
   },
   {
    "w": "y",
-   "s": 6.61,
-   "e": 7.03
+   "s": 11.97,
+   "e": 12.39,
+   "seg": 2
   },
   {
    "w": "todavía",
-   "s": 7.03,
-   "e": 7.29
+   "s": 12.39,
+   "e": 12.67,
+   "seg": 2
   },
   {
    "w": "no",
-   "s": 7.29,
-   "e": 7.55
+   "s": 12.67,
+   "e": 12.95,
+   "seg": 2
   },
   {
    "w": "lo",
-   "s": 7.55,
-   "e": 7.65
+   "s": 12.95,
+   "e": 13.03,
+   "seg": 2
   },
   {
    "w": "puedo",
-   "s": 7.65,
-   "e": 7.83
+   "s": 13.03,
+   "e": 13.19,
+   "seg": 2
   },
   {
    "w": "dejar",
-   "s": 7.83,
-   "e": 8.09
+   "s": 13.19,
+   "e": 13.47,
+   "seg": 2
+  },
+  {
+   "w": "tengo",
+   "s": 13.73,
+   "e": 13.94,
+   "seg": 3
+  },
+  {
+   "w": "más",
+   "s": 13.94,
+   "e": 14.2,
+   "seg": 3
+  },
+  {
+   "w": "de",
+   "s": 14.2,
+   "e": 14.4,
+   "seg": 3
+  },
+  {
+   "w": "15",
+   "s": 14.4,
+   "e": 14.7,
+   "seg": 3
+  },
+  {
+   "w": "años",
+   "s": 14.7,
+   "e": 15.28,
+   "seg": 3
   },
   {
    "w": "decidir",
-   "s": 8.38,
-   "e": 8.85
+   "s": 15.28,
+   "e": 15.78,
+   "seg": 3
   },
   {
    "w": "si",
-   "s": 8.85,
-   "e": 8.99
+   "s": 15.78,
+   "e": 15.86,
+   "seg": 3
   },
   {
    "w": "trabajo",
-   "s": 8.99,
-   "e": 9.31
+   "s": 15.86,
+   "e": 16.2,
+   "seg": 3
   },
   {
    "w": "o",
-   "s": 9.31,
-   "e": 9.65
+   "s": 16.2,
+   "e": 16.52,
+   "seg": 3
   },
   {
    "w": "no",
-   "s": 9.65,
-   "e": 9.85
+   "s": 16.52,
+   "e": 16.72,
+   "seg": 3
   },
   {
-   "w": "trabajo",
-   "s": 9.85,
-   "e": 10.15
+   "w": "trabajo.",
+   "s": 16.72,
+   "e": 17.04,
+   "seg": 3
   },
   {
-   "w": "a",
-   "s": 10.15,
-   "e": 11.29
+   "w": "A",
+   "s": 18.09,
+   "e": 18.2,
+   "seg": 4
   },
   {
    "w": "veces",
-   "s": 14.49,
-   "e": 14.71
+   "s": 18.2,
+   "e": 18.4,
+   "seg": 4
   },
   {
    "w": "decido",
-   "s": 14.71,
-   "e": 15.25
+   "s": 18.4,
+   "e": 19.0,
+   "seg": 4
   },
   {
    "w": "ir",
-   "s": 15.25,
-   "e": 15.49
+   "s": 19.0,
+   "e": 19.18,
+   "seg": 4
   },
   {
    "w": "a",
-   "s": 15.49,
-   "e": 15.63
+   "s": 19.18,
+   "e": 19.3,
+   "seg": 4
   },
   {
    "w": "la",
-   "s": 15.63,
-   "e": 15.69
+   "s": 19.3,
+   "e": 19.38,
+   "seg": 4
   },
   {
    "w": "iglesia",
-   "s": 15.69,
-   "e": 16.03
+   "s": 19.38,
+   "e": 19.78,
+   "seg": 4
   },
   {
    "w": "pero",
-   "s": 16.03,
-   "e": 17.07
+   "s": 19.78,
+   "e": 20.76,
+   "seg": 4
   },
   {
    "w": "digo",
-   "s": 17.07,
-   "e": 17.29
+   "s": 20.76,
+   "e": 20.96,
+   "seg": 4
   },
   {
    "w": "quizás",
-   "s": 17.29,
-   "e": 18.07
+   "s": 20.96,
+   "e": 21.76,
+   "seg": 4
   },
   {
    "w": "vuelva",
-   "s": 18.07,
-   "e": 18.71
+   "s": 21.76,
+   "e": 22.4,
+   "seg": 4
   },
   {
    "w": "a",
-   "s": 18.71,
-   "e": 18.71
+   "s": 22.4,
+   "e": 22.4,
+   "seg": 4
   },
   {
    "w": "llover",
-   "s": 18.71,
-   "e": 18.97
+   "s": 22.4,
+   "e": 22.66,
+   "seg": 4
   },
   {
    "w": "o",
-   "s": 18.97,
-   "e": 20.05
+   "s": 23.56,
+   "e": 24.2,
+   "seg": 4
   },
   {
    "w": "mucho",
-   "s": 20.41,
-   "e": 20.73
+   "s": 24.2,
+   "e": 24.42,
+   "seg": 4
   },
   {
-   "w": "sol",
-   "s": 20.73,
-   "e": 21.13
+   "w": "sol.",
+   "s": 24.42,
+   "e": 24.8,
+   "seg": 4
   },
   {
    "w": "Hay",
-   "s": 21.69,
-   "e": 21.83
+   "s": 25.59,
+   "e": 25.69,
+   "seg": 5
   },
   {
    "w": "personas",
-   "s": 21.83,
-   "e": 22.11
+   "s": 25.69,
+   "e": 26.03,
+   "seg": 5
   },
   {
    "w": "que",
-   "s": 22.11,
-   "e": 22.41
+   "s": 26.03,
+   "e": 26.33,
+   "seg": 5
   },
   {
    "w": "literalmente",
-   "s": 22.41,
-   "e": 23.15
+   "s": 26.33,
+   "e": 27.09,
+   "seg": 5
   },
   {
    "w": "han",
-   "s": 23.15,
-   "e": 23.37
+   "s": 27.09,
+   "e": 27.29,
+   "seg": 5
   },
   {
    "w": "fracasado",
-   "s": 23.37,
-   "e": 24.43
+   "s": 27.29,
+   "e": 28.33,
+   "seg": 5
   },
   {
    "w": "porque",
-   "s": 24.43,
-   "e": 24.77
+   "s": 28.33,
+   "e": 28.67,
+   "seg": 5
   },
   {
    "w": "todo",
-   "s": 24.77,
-   "e": 25.05
+   "s": 28.67,
+   "e": 28.97,
+   "seg": 5
   },
   {
    "w": "lo",
-   "s": 25.05,
-   "e": 25.21
+   "s": 28.97,
+   "e": 29.11,
+   "seg": 5
   },
   {
    "w": "han",
-   "s": 25.21,
-   "e": 25.35
+   "s": 29.11,
+   "e": 29.25,
+   "seg": 5
   },
   {
    "w": "procrastinado,",
-   "s": 25.35,
-   "e": 26.27
+   "s": 29.25,
+   "e": 30.19,
+   "seg": 5
   },
   {
    "w": "porque",
-   "s": 26.43,
-   "e": 26.89
+   "s": 30.31,
+   "e": 30.83,
+   "seg": 5
   },
   {
    "w": "todo",
-   "s": 26.89,
-   "e": 27.35
+   "s": 30.83,
+   "e": 31.25,
+   "seg": 5
   },
   {
    "w": "lo",
-   "s": 27.35,
-   "e": 27.55
+   "s": 31.25,
+   "e": 31.45,
+   "seg": 5
   },
   {
    "w": "han",
-   "s": 27.55,
-   "e": 27.77
+   "s": 31.45,
+   "e": 31.67,
+   "seg": 5
   },
   {
    "w": "dejado",
-   "s": 27.77,
-   "e": 28.17
+   "s": 31.67,
+   "e": 32.07,
+   "seg": 5
   },
   {
    "w": "para",
-   "s": 28.17,
-   "e": 28.43
+   "s": 32.07,
+   "e": 32.33,
+   "seg": 5
   },
   {
    "w": "mañana",
-   "s": 28.43,
-   "e": 28.83
+   "s": 32.33,
+   "e": 32.75,
+   "seg": 5
   },
   {
    "w": "y",
-   "s": 28.83,
-   "e": 29.39
+   "s": 32.75,
+   "e": 33.31,
+   "seg": 5
   },
   {
    "w": "el",
-   "s": 29.39,
-   "e": 29.53
+   "s": 33.31,
+   "e": 33.43,
+   "seg": 5
   },
   {
    "w": "mañana",
-   "s": 29.53,
-   "e": 29.83
+   "s": 33.43,
+   "e": 33.71,
+   "seg": 5
   },
   {
    "w": "no",
-   "s": 29.83,
-   "e": 30.19
-  },
-  {
-   "w": "existe.",
-   "s": 30.19,
-   "e": 30.59
-  },
-  {
-   "w": "Dígale",
-   "s": 31.43,
-   "e": 32.03
-  },
-  {
-   "w": "a",
-   "s": 32.03,
-   "e": 32.17
-  },
-  {
-   "w": "la",
-   "s": 32.17,
-   "e": 32.23
-  },
-  {
-   "w": "persona,",
-   "s": 32.23,
-   "e": 32.53
-  },
-  {
-   "w": "ayúdeme",
-   "s": 32.61,
-   "e": 32.89
-  },
-  {
-   "w": "a",
-   "s": 32.89,
-   "e": 32.99
-  },
-  {
-   "w": "predicar,",
-   "s": 32.99,
-   "e": 33.21
-  },
-  {
-   "w": "el",
-   "s": 33.37,
-   "e": 33.45
-  },
-  {
-   "w": "mañana",
-   "s": 33.45,
-   "e": 33.75
-  },
-  {
-   "w": "no",
-   "s": 33.75,
-   "e": 34.11
+   "s": 33.71,
+   "e": 34.11,
+   "seg": 5
   },
   {
    "w": "existe,",
    "s": 34.11,
-   "e": 34.61
+   "e": 34.51,
+   "seg": 5
+  },
+  {
+   "w": "dígale",
+   "s": 34.83,
+   "e": 35.35,
+   "seg": 5
+  },
+  {
+   "w": "existe,",
+   "s": 35.35,
+   "e": 35.61,
+   "seg": 6
   },
   {
    "w": "existe",
-   "s": 34.67,
-   "e": 34.93
+   "s": 35.69,
+   "e": 35.89,
+   "seg": 6
   },
   {
    "w": "el",
-   "s": 34.93,
-   "e": 35.37
+   "s": 35.89,
+   "e": 36.37,
+   "seg": 6
   },
   {
-   "w": "hoy.",
-   "s": 35.37,
-   "e": 35.91
+   "w": "hoy,",
+   "s": 36.37,
+   "e": 37.03,
+   "seg": 6
   }
  ],
  "sonido": {
-  "cama": "musica/navidad-calida",
+  "cama": "musica/pulso-moderno",
   "ambiente": null
  },
- "armado": "2026-11-24T08:17:32"
+ "armado": "2026-11-28T23:26:42"
 }

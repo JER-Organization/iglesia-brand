@@ -6,131 +6,89 @@
   "titulo": "Navidad es Jesús",
   "tipo": "reel",
   "campana": "navidad-2026",
+  "kit": "conversacion",
+  "musica": "musica/navidad-calida",
+  "subtitulos": true,
   "gancho": "Navidad es Jesús",
-  "enfasis": [
-   "Jesús",
-   "esperanza",
-   "Navidad"
+  "enfasis": [],
+  "enfasis_grande": [
+   "esperanza del mundo",
+   "Jesús nació"
   ],
   "segmentos": [
    {
     "toma": "t33",
-    "in": 4.66,
-    "out": 9.68,
-    "plano": "cerrado",
+    "in": 5.15,
+    "out": 9.84,
+    "plano": "medio",
+    "quien": 0,
     "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "Hace más de 2000 años en un humilde pesebre nació la esperanza del mundo.",
-    "por_que": "punch-in: el gancho (nació la esperanza)",
-    "habla": 0,
-    "_encuadre": "cerrado de la persona 0 (x=0.521)"
-   },
-   {
-    "toma": "t33",
-    "in": 9.68,
-    "out": 13.14,
-    "plano": "medio",
-    "camara": "deriva",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "En el libro de Mateo capítulo 121 dice",
-    "por_que": "plano medio: contexto",
-    "habla": 0,
+    "por_que": "abre: hace 2000 años nació la esperanza del mundo (se salta «Video genérico de Navidad»)",
     "_encuadre": "medio de la persona 0 (x=0.521)"
    },
    {
     "toma": "t33",
-    "in": 13.14,
-    "out": 20.48,
+    "in": 9.84,
+    "out": 20.85,
+    "plano": "cerrado",
+    "quien": 0,
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "Mateo 1:21 leído entero, más cerca; la ventana con el versículo lo sostiene",
+    "_encuadre": "cerrado de la persona 0 (x=0.521)"
+   },
+   {
+    "toma": "t33",
+    "in": 20.85,
+    "out": 26.38,
     "plano": "medio",
+    "quien": 0,
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "celebramos que Jesús nació: vuelve al medio al cambiar de idea",
+    "_encuadre": "medio de la persona 0 (x=0.521)"
+   },
+   {
+    "toma": "t33",
+    "in": 26.38,
+    "out": 35.75,
+    "plano": "cerrado",
+    "quien": 0,
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "la invitación y el dato (dos servicios, 9:00 y 11:00), cerca",
+    "_encuadre": "cerrado de la persona 0 (x=0.521)"
+   },
+   {
+    "toma": "t33",
+    "in": 35.75,
+    "out": 43.7,
+    "plano": "medio",
+    "quien": 0,
     "camara": "empuje",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "y dará a luz un hijo y llamará su nombre Jesús porque él salvará a su pueblo de sus pecados.",
-    "por_que": "empuje: la lectura de Mateo 1:21",
-    "empuje": 0.08,
-    "habla": 0,
+    "por_que": "alabanzas, espacio para niños y bebés, «te esperamos»: empuje lento al cierre",
+    "empuje": 0.05,
     "_encuadre": "medio de la persona 0 (x=0.521)"
-   },
+   }
+  ],
+  "insertos": [
    {
-    "toma": "t33",
-    "in": 20.48,
-    "out": 26.18,
-    "plano": "medio",
-    "camara": "deriva",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "En esta Navidad queremos celebrar que Jesús nació, que está en nuestros corazones.",
-    "por_que": "plano medio: contexto",
-    "habla": 0,
-    "_encuadre": "medio de la persona 0 (x=0.521)"
-   },
-   {
-    "toma": "t33",
-    "in": 26.18,
-    "out": 30.28,
-    "plano": "cerrado",
-    "camara": "fijo",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "Por eso este domingo quiero invitarte a nuestros dos servicios",
-    "por_que": "punch-in: la invitación",
-    "habla": 0,
-    "_encuadre": "cerrado de la persona 0 (x=0.521)"
-   },
-   {
-    "toma": "t33",
-    "in": 30.28,
-    "out": 35.53,
-    "plano": "medio",
-    "camara": "deriva",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "a las 9 de la mañana y a las 11 de la mañana a que tengas un tiempo con Él.",
-    "por_que": "los horarios",
-    "habla": 0,
-    "_encuadre": "medio de la persona 0 (x=0.521)"
-   },
-   {
-    "toma": "t33",
-    "in": 35.53,
-    "out": 37.54,
-    "plano": "cerrado",
-    "camara": "fijo",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "No te pierdas de las alabanzas.",
-    "por_que": "las alabanzas",
-    "habla": 0,
-    "_encuadre": "cerrado de la persona 0 (x=0.521)"
-   },
-   {
-    "toma": "t33",
-    "in": 37.54,
-    "out": 42.62,
-    "plano": "medio",
-    "camara": "deriva",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "Recuerda que tenemos un espacio para los niños, para los bebés y para toda la familia.",
-    "por_que": "plano medio: contexto",
-    "habla": 0,
-    "_encuadre": "medio de la persona 0 (x=0.521)"
-   },
-   {
-    "toma": "t33",
-    "in": 42.62,
-    "out": 43.6,
-    "plano": "medio",
-    "camara": "empuje",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "Te esperamos.",
-    "por_que": "empuje lento hasta el final: el cierre",
-    "empuje": 0.1,
-    "habla": 0,
-    "_encuadre": "medio de la persona 0 (x=0.521)"
+    "tipo": "ventana",
+    "t": 6.0,
+    "dur": 9.6,
+    "titulo": "Mateo 1:21",
+    "referencia": "Mateo 1:21 (RVR1960)",
+    "texto": "Y dará a luz un hijo, y llamarás su nombre JESÚS, porque él salvará a su pueblo de sus pecados.",
+    "resaltado": "él salvará a su pueblo",
+    "pos": "arriba",
+    "entrada": "suave"
    }
   ],
   "correcciones": [
@@ -143,574 +101,696 @@
    "Melissa"
   ],
   "consentimiento": {
-   "Melissa": "pendiente"
+   "Melissa": "si"
   },
   "cta": "Domingos 9:00 y 11:00 · JER Iglesia",
-  "duracion": 38.9,
-  "avisos": [
-   "t33 00:00:35: nadie en cuadro mueve los labios (¿voz fuera de cámara?)",
-   "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-  ],
   "cierre": {
-   "objetos": []
+   "objetos": [],
+   "dato": true
   },
-  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+  "por_que": "Nació la esperanza → Mateo 1:21: él salvará a su pueblo → celebramos que Jesús nació → ven el domingo (9:00 y 11:00) → hay lugar para toda la familia.",
+  "notas_edicion": "Una sola toma (t33, Melissa sola, vertical rotada); no hay otra toma con este texto. Cortes solo en fin de oración para cambiar de plano: medio → cerrado (lectura) → medio → cerrado (invitación y horarios) → medio con empuje al cierre. El aviso «t33 00:00:35 nadie mueve los labios» es falso: revisado cuadro a cuadro, Melissa dice «No te pierdas de las alabanzas» sonriendo (la sonrisa baja el puntaje de labios); se conserva. Bordes medidos sobre el audio: Whisper en t33 va ~0,3–0,45 s adelantado.",
+  "duracion": 38.5,
+  "avisos": []
  },
  "formato": "9x16",
  "subtitulos": true,
- "kit": "navidad",
+ "subtitulos_estilo": "revelado",
+ "look": "mate",
+ "kit": "conversacion",
  "tokens": "series/navidad-2026/tokens.json",
- "duracion": 42.54,
+ "duracion": 42.6,
  "palabras": [
   {
    "w": "Hace",
-   "s": 0.12,
-   "e": 0.76
+   "s": 0.0,
+   "e": 0.29,
+   "seg": 1
   },
   {
    "w": "más",
-   "s": 0.76,
-   "e": 1.02
+   "s": 0.29,
+   "e": 0.53,
+   "seg": 1
   },
   {
    "w": "de",
-   "s": 1.02,
-   "e": 1.18
+   "s": 0.53,
+   "e": 0.71,
+   "seg": 1
   },
   {
-   "w": "2000",
-   "s": 1.18,
-   "e": 1.42
+   "w": "2",
+   "s": 0.71,
+   "e": 0.81,
+   "seg": 1
   },
   {
-   "w": "años",
-   "s": 1.42,
-   "e": 1.8
+   "w": ".000",
+   "s": 0.81,
+   "e": 1.09,
+   "seg": 1
+  },
+  {
+   "w": "años,",
+   "s": 1.09,
+   "e": 1.31,
+   "seg": 1
   },
   {
    "w": "en",
-   "s": 1.8,
-   "e": 2.0
+   "s": 1.35,
+   "e": 1.53,
+   "seg": 1
   },
   {
    "w": "un",
-   "s": 2.0,
-   "e": 2.1
+   "s": 1.53,
+   "e": 1.61,
+   "seg": 1
   },
   {
    "w": "humilde",
-   "s": 2.1,
-   "e": 2.46
+   "s": 1.61,
+   "e": 1.99,
+   "seg": 1
   },
   {
-   "w": "pesebre",
-   "s": 2.46,
-   "e": 2.96
+   "w": "pesebre,",
+   "s": 1.99,
+   "e": 2.53,
+   "seg": 1
   },
   {
    "w": "nació",
-   "s": 2.96,
-   "e": 3.42
+   "s": 2.55,
+   "e": 2.99,
+   "seg": 1
   },
   {
    "w": "la",
-   "s": 3.42,
-   "e": 3.62
+   "s": 2.99,
+   "e": 3.13,
+   "seg": 1
   },
   {
    "w": "esperanza",
-   "s": 3.62,
-   "e": 4.3
+   "s": 3.13,
+   "e": 3.81,
+   "seg": 1
   },
   {
    "w": "del",
-   "s": 4.3,
-   "e": 4.62
+   "s": 3.81,
+   "e": 4.13,
+   "seg": 1
   },
   {
    "w": "mundo.",
-   "s": 4.62,
-   "e": 4.88
+   "s": 4.13,
+   "e": 4.41,
+   "seg": 1
   },
   {
    "w": "En",
-   "s": 5.16,
-   "e": 5.62
+   "s": 4.69,
+   "e": 5.13,
+   "seg": 2
   },
   {
    "w": "el",
-   "s": 5.62,
-   "e": 5.76
+   "s": 5.13,
+   "e": 5.27,
+   "seg": 2
   },
   {
    "w": "libro",
-   "s": 5.76,
-   "e": 6.0
+   "s": 5.27,
+   "e": 5.51,
+   "seg": 2
   },
   {
    "w": "de",
-   "s": 6.0,
-   "e": 6.12
+   "s": 5.51,
+   "e": 5.63,
+   "seg": 2
   },
   {
-   "w": "Mateo",
-   "s": 6.12,
-   "e": 6.74
+   "w": "Mateo,",
+   "s": 5.63,
+   "e": 6.25,
+   "seg": 2
   },
   {
    "w": "capítulo",
-   "s": 6.74,
-   "e": 7.3
+   "s": 6.27,
+   "e": 6.83,
+   "seg": 2
   },
   {
-   "w": "1:21",
-   "s": 7.3,
-   "e": 8.0
+   "w": "1:21,",
+   "s": 6.83,
+   "e": 7.59,
+   "seg": 2
   },
   {
    "w": "dice",
-   "s": 8.0,
-   "e": 8.48
+   "s": 7.67,
+   "e": 8.01,
+   "seg": 2
   },
   {
    "w": "y",
-   "s": 8.48,
-   "e": 9.2
+   "s": 8.01,
+   "e": 8.71,
+   "seg": 2
   },
   {
    "w": "dará",
-   "s": 9.2,
-   "e": 9.66
+   "s": 8.71,
+   "e": 9.17,
+   "seg": 2
   },
   {
    "w": "a",
-   "s": 9.66,
-   "e": 9.72
+   "s": 9.17,
+   "e": 9.23,
+   "seg": 2
   },
   {
    "w": "luz",
-   "s": 9.72,
-   "e": 9.96
+   "s": 9.23,
+   "e": 9.47,
+   "seg": 2
   },
   {
    "w": "un",
-   "s": 9.96,
-   "e": 10.18
+   "s": 9.47,
+   "e": 9.69,
+   "seg": 2
   },
   {
-   "w": "hijo",
-   "s": 10.18,
-   "e": 10.5
+   "w": "hijo,",
+   "s": 9.69,
+   "e": 10.01,
+   "seg": 2
   },
   {
    "w": "y",
-   "s": 10.5,
-   "e": 10.72
+   "s": 10.07,
+   "e": 10.23,
+   "seg": 2
   },
   {
    "w": "llamará",
-   "s": 10.72,
-   "e": 11.1
+   "s": 10.23,
+   "e": 10.63,
+   "seg": 2
   },
   {
    "w": "su",
-   "s": 11.1,
-   "e": 11.36
+   "s": 10.63,
+   "e": 10.87,
+   "seg": 2
   },
   {
    "w": "nombre",
-   "s": 11.36,
-   "e": 11.66
+   "s": 10.87,
+   "e": 11.15,
+   "seg": 2
   },
   {
-   "w": "Jesús",
-   "s": 11.66,
-   "e": 12.0
+   "w": "Jesús,",
+   "s": 11.15,
+   "e": 11.53,
+   "seg": 2
   },
   {
    "w": "porque",
-   "s": 12.0,
-   "e": 12.78
+   "s": 11.81,
+   "e": 12.35,
+   "seg": 2
   },
   {
    "w": "él",
-   "s": 12.78,
-   "e": 13.26
+   "s": 12.35,
+   "e": 12.77,
+   "seg": 2
   },
   {
    "w": "salvará",
-   "s": 13.26,
-   "e": 14.32
+   "s": 12.77,
+   "e": 13.85,
+   "seg": 2
   },
   {
    "w": "a",
-   "s": 14.32,
-   "e": 14.48
+   "s": 13.85,
+   "e": 13.99,
+   "seg": 2
   },
   {
    "w": "su",
-   "s": 14.48,
-   "e": 14.62
+   "s": 13.99,
+   "e": 14.13,
+   "seg": 2
   },
   {
    "w": "pueblo",
-   "s": 14.62,
-   "e": 14.96
+   "s": 14.13,
+   "e": 14.47,
+   "seg": 2
   },
   {
    "w": "de",
-   "s": 14.96,
-   "e": 15.22
+   "s": 14.47,
+   "e": 14.75,
+   "seg": 2
   },
   {
    "w": "sus",
-   "s": 15.22,
-   "e": 15.36
+   "s": 14.75,
+   "e": 14.87,
+   "seg": 2
   },
   {
    "w": "pecados.",
-   "s": 15.36,
-   "e": 15.82
+   "s": 14.87,
+   "e": 15.39,
+   "seg": 2
   },
   {
    "w": "En",
-   "s": 15.82,
-   "e": 16.76
+   "s": 15.94,
+   "e": 16.36,
+   "seg": 3
   },
   {
    "w": "esta",
-   "s": 16.76,
-   "e": 17.06
+   "s": 16.36,
+   "e": 16.58,
+   "seg": 3
   },
   {
    "w": "Navidad",
-   "s": 17.06,
-   "e": 17.56
+   "s": 16.58,
+   "e": 17.08,
+   "seg": 3
   },
   {
    "w": "queremos",
-   "s": 17.56,
-   "e": 17.8
+   "s": 17.08,
+   "e": 17.32,
+   "seg": 3
   },
   {
    "w": "celebrar",
-   "s": 17.8,
-   "e": 18.54
+   "s": 17.32,
+   "e": 18.06,
+   "seg": 3
   },
   {
    "w": "que",
-   "s": 18.54,
-   "e": 18.68
+   "s": 18.06,
+   "e": 18.2,
+   "seg": 3
   },
   {
    "w": "Jesús",
-   "s": 18.68,
-   "e": 18.9
+   "s": 18.2,
+   "e": 18.4,
+   "seg": 3
   },
   {
    "w": "nació,",
-   "s": 18.9,
-   "e": 19.56
+   "s": 18.4,
+   "e": 19.06,
+   "seg": 3
   },
   {
    "w": "que",
-   "s": 19.7,
-   "e": 20.22
+   "s": 19.22,
+   "e": 19.74,
+   "seg": 3
   },
   {
    "w": "está",
-   "s": 20.22,
-   "e": 20.44
+   "s": 19.74,
+   "e": 19.94,
+   "seg": 3
   },
   {
    "w": "en",
-   "s": 20.44,
-   "e": 20.62
+   "s": 19.94,
+   "e": 20.14,
+   "seg": 3
   },
   {
    "w": "nuestros",
-   "s": 20.62,
-   "e": 20.8
+   "s": 20.14,
+   "e": 20.32,
+   "seg": 3
   },
   {
    "w": "corazones.",
-   "s": 20.8,
-   "e": 21.5
+   "s": 20.32,
+   "e": 21.04,
+   "seg": 3
   },
   {
    "w": "Por",
-   "s": 21.54,
-   "e": 21.78
+   "s": 21.04,
+   "e": 21.23,
+   "seg": 3
   },
   {
-   "w": "eso",
-   "s": 21.78,
-   "e": 22.0
+   "w": "eso,",
+   "s": 21.3,
+   "e": 21.56,
+   "seg": 4
   },
   {
    "w": "este",
-   "s": 22.0,
-   "e": 22.46
+   "s": 21.56,
+   "e": 21.96,
+   "seg": 4
   },
   {
    "w": "domingo",
-   "s": 22.46,
-   "e": 23.0
+   "s": 21.96,
+   "e": 22.54,
+   "seg": 4
   },
   {
    "w": "quiero",
-   "s": 23.0,
-   "e": 23.34
+   "s": 22.54,
+   "e": 22.84,
+   "seg": 4
   },
   {
    "w": "invitarte",
-   "s": 23.34,
-   "e": 24.26
+   "s": 22.84,
+   "e": 23.78,
+   "seg": 4
   },
   {
    "w": "a",
-   "s": 24.26,
-   "e": 24.58
+   "s": 23.78,
+   "e": 24.1,
+   "seg": 4
   },
   {
    "w": "nuestros",
-   "s": 24.58,
-   "e": 24.84
+   "s": 24.1,
+   "e": 24.36,
+   "seg": 4
   },
   {
    "w": "dos",
-   "s": 24.84,
-   "e": 25.26
+   "s": 24.36,
+   "e": 24.78,
+   "seg": 4
   },
   {
-   "w": "servicios",
-   "s": 25.26,
-   "e": 25.62
+   "w": "servicios,",
+   "s": 24.78,
+   "e": 25.16,
+   "seg": 4
   },
   {
    "w": "a",
-   "s": 25.62,
-   "e": 26.38
+   "s": 25.38,
+   "e": 25.92,
+   "seg": 4
   },
   {
    "w": "las",
-   "s": 26.38,
-   "e": 26.56
+   "s": 25.92,
+   "e": 26.02,
+   "seg": 4
   },
   {
    "w": "9",
-   "s": 26.56,
-   "e": 26.9
+   "s": 26.02,
+   "e": 26.4,
+   "seg": 4
   },
   {
    "w": "de",
-   "s": 26.9,
-   "e": 27.06
+   "s": 26.4,
+   "e": 26.58,
+   "seg": 4
   },
   {
    "w": "la",
-   "s": 27.06,
-   "e": 27.14
+   "s": 26.58,
+   "e": 26.64,
+   "seg": 4
   },
   {
    "w": "mañana",
-   "s": 27.14,
-   "e": 27.5
+   "s": 26.64,
+   "e": 27.0,
+   "seg": 4
   },
   {
    "w": "y",
-   "s": 27.5,
-   "e": 27.74
+   "s": 27.0,
+   "e": 27.24,
+   "seg": 4
   },
   {
    "w": "a",
-   "s": 27.74,
-   "e": 27.82
+   "s": 27.24,
+   "e": 27.34,
+   "seg": 4
   },
   {
    "w": "las",
-   "s": 27.82,
-   "e": 27.94
+   "s": 27.34,
+   "e": 27.46,
+   "seg": 4
   },
   {
    "w": "11",
-   "s": 27.94,
-   "e": 28.24
+   "s": 27.46,
+   "e": 27.76,
+   "seg": 4
   },
   {
    "w": "de",
-   "s": 28.24,
-   "e": 28.42
+   "s": 27.76,
+   "e": 27.94,
+   "seg": 4
   },
   {
    "w": "la",
-   "s": 28.42,
-   "e": 28.48
+   "s": 27.94,
+   "e": 27.98,
+   "seg": 4
   },
   {
-   "w": "mañana",
-   "s": 28.48,
-   "e": 28.86
+   "w": "mañana,",
+   "s": 27.98,
+   "e": 28.46,
+   "seg": 4
   },
   {
    "w": "a",
-   "s": 28.86,
-   "e": 29.1
+   "s": 28.46,
+   "e": 28.64,
+   "seg": 4
   },
   {
    "w": "que",
-   "s": 29.1,
-   "e": 29.24
+   "s": 28.64,
+   "e": 28.7,
+   "seg": 4
   },
   {
    "w": "tengas",
-   "s": 29.24,
-   "e": 29.6
+   "s": 28.7,
+   "e": 29.12,
+   "seg": 4
   },
   {
    "w": "un",
-   "s": 29.6,
-   "e": 29.7
+   "s": 29.12,
+   "e": 29.22,
+   "seg": 4
   },
   {
    "w": "tiempo",
-   "s": 29.7,
-   "e": 30.04
+   "s": 29.22,
+   "e": 29.56,
+   "seg": 4
   },
   {
    "w": "con",
-   "s": 30.04,
-   "e": 30.5
+   "s": 29.56,
+   "e": 29.98,
+   "seg": 4
   },
   {
    "w": "Él.",
-   "s": 30.5,
-   "e": 30.82
+   "s": 29.98,
+   "e": 30.34,
+   "seg": 4
+  },
+  {
+   "w": "No.",
+   "s": 30.44,
+   "e": 30.6,
+   "seg": 4
   },
   {
    "w": "No",
-   "s": 30.92,
-   "e": 31.42
+   "s": 30.6,
+   "e": 30.94,
+   "seg": 5
   },
   {
    "w": "te",
-   "s": 31.42,
-   "e": 31.54
+   "s": 30.94,
+   "e": 31.06,
+   "seg": 5
   },
   {
    "w": "pierdas",
-   "s": 31.54,
-   "e": 31.9
+   "s": 31.06,
+   "e": 31.42,
+   "seg": 5
   },
   {
    "w": "de",
-   "s": 31.9,
-   "e": 32.0
+   "s": 31.42,
+   "e": 31.52,
+   "seg": 5
   },
   {
    "w": "las",
-   "s": 32.0,
-   "e": 32.1
+   "s": 31.52,
+   "e": 31.62,
+   "seg": 5
   },
   {
    "w": "alabanzas.",
-   "s": 32.1,
-   "e": 32.88
+   "s": 31.62,
+   "e": 32.4,
+   "seg": 5
   },
   {
    "w": "Recuerda",
-   "s": 32.88,
-   "e": 33.36
+   "s": 32.4,
+   "e": 32.88,
+   "seg": 5
   },
   {
    "w": "que",
-   "s": 33.36,
-   "e": 33.46
+   "s": 32.88,
+   "e": 32.98,
+   "seg": 5
   },
   {
    "w": "tenemos",
-   "s": 33.46,
-   "e": 33.72
+   "s": 32.98,
+   "e": 33.22,
+   "seg": 5
   },
   {
    "w": "un",
-   "s": 33.72,
-   "e": 34.0
+   "s": 33.22,
+   "e": 33.5,
+   "seg": 5
   },
   {
    "w": "espacio",
-   "s": 34.0,
-   "e": 34.42
+   "s": 33.5,
+   "e": 33.92,
+   "seg": 5
   },
   {
    "w": "para",
-   "s": 34.42,
-   "e": 34.78
+   "s": 33.92,
+   "e": 34.3,
+   "seg": 5
   },
   {
    "w": "los",
-   "s": 34.78,
-   "e": 34.94
+   "s": 34.3,
+   "e": 34.46,
+   "seg": 5
   },
   {
    "w": "niños,",
-   "s": 34.94,
-   "e": 35.26
+   "s": 34.46,
+   "e": 34.78,
+   "seg": 5
   },
   {
    "w": "para",
-   "s": 35.44,
-   "e": 35.96
+   "s": 34.96,
+   "e": 35.48,
+   "seg": 5
   },
   {
    "w": "los",
-   "s": 35.96,
-   "e": 36.2
+   "s": 35.48,
+   "e": 35.72,
+   "seg": 5
   },
   {
    "w": "bebés",
-   "s": 36.2,
-   "e": 36.66
+   "s": 35.72,
+   "e": 36.2,
+   "seg": 5
   },
   {
    "w": "y",
-   "s": 36.66,
-   "e": 36.86
+   "s": 36.2,
+   "e": 36.38,
+   "seg": 5
   },
   {
    "w": "para",
-   "s": 36.86,
-   "e": 37.06
+   "s": 36.38,
+   "e": 36.58,
+   "seg": 5
   },
   {
    "w": "toda",
-   "s": 37.06,
-   "e": 37.36
+   "s": 36.58,
+   "e": 36.88,
+   "seg": 5
   },
   {
    "w": "la",
-   "s": 37.36,
-   "e": 37.54
+   "s": 36.88,
+   "e": 37.04,
+   "seg": 5
   },
   {
    "w": "familia.",
-   "s": 37.54,
-   "e": 37.84
+   "s": 37.04,
+   "e": 37.36,
+   "seg": 5
   },
   {
    "w": "Te",
-   "s": 38.08,
-   "e": 38.22
+   "s": 37.6,
+   "e": 37.74,
+   "seg": 5
   },
   {
    "w": "esperamos.",
-   "s": 38.22,
-   "e": 38.7
+   "s": 37.74,
+   "e": 38.2,
+   "seg": 5
   }
  ],
  "sonido": {
   "cama": "musica/navidad-calida",
   "ambiente": null
  },
- "armado": "2026-11-27T08:48:29"
+ "armado": "2026-11-28T23:17:26"
 }

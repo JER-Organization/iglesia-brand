@@ -131,53 +131,51 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 
 - ⚠ t29 00:00:41: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)
 
-## 2026-12-19-mas-cerca-08-no-solo-datos — Esto no es solamente actualizar datos (19 s)
+## 2026-12-19-mas-cerca-08-no-solo-datos — Esto no es solamente actualizar datos (18 s)
 
 **Gancho:** ¿Para qué mis datos?  
-**Por qué:** —  
+**Por qué:** La duda de quien recibe el mensaje (¿para qué mis datos?) → es importante → para que los líderes te conozcan y sigan en contacto → más cerca de ti.  
 **Portada:** —
 
-1. `t30` 00:00:05.55 → 00:00:07.05 (1.5 s): «Hola, soy Rosita»
-2. `t30` 00:00:07.05 → 00:00:08.41 (1.4 s): «Hola, soy Roxana»
-3. `t30` 00:00:08.41 → 00:00:11.31 (2.9 s): «Quizás te preguntes por qué necesitan mis datos»
-4. `t30` 00:00:11.31 → 00:00:14.81 (3.5 s): «Y sí, necesitamos tus datos actualizados para algo muy importante»
-5. `t30` 00:00:14.81 → 00:00:21.61 (6.8 s): «Porque queremos facilitar a los líderes de cada red para que puedan conocerte y mantenerse en contacto contigo»
-6. `t30` 00:00:21.61 → 00:00:25.00 (3.4 s): «Por eso queremos estar más cerca de ti»
+1. `t30` 00:00:06.00 → 00:00:08.70 (2.7 s): «(sin voz)»
+2. `t30` 00:00:08.80 → 00:00:11.38 (2.6 s): «(sin voz)»
+3. `t30` 00:00:11.38 → 00:00:15.20 (3.8 s): «(sin voz)»
+4. `t30` 00:00:15.20 → 00:00:17.99 (2.8 s): «(sin voz)»
+5. `t30` 00:00:17.99 → 00:00:21.72 (3.7 s): «(sin voz)»
+6. `t30` 00:00:22.30 → 00:00:24.80 (2.5 s): «(sin voz)»
 
 
-## 2026-12-21-mas-cerca-09-si-eres-nuevo — Si eres nuevo, esto también es para ti (22 s)
+## 2026-12-21-mas-cerca-09-si-eres-nuevo — Si eres nuevo, esto también es para ti (23 s)
 
 **Gancho:** Si eres nuevo, esto es para ti  
-**Por qué:** —  
+**Por qué:** Presentación → si eres nuevo no tienes que tenerlo resuelto → estamos para ayudarte y te vamos a buscar → si te llega un mensaje, somos nosotras → más cerca de ti.  
 **Portada:** —
 
-1. `t25` 00:00:19.62 → 00:00:23.05 (3.4 s): «Hola, soy Rosita Hola, soy Roxana»
-2. `t25` 00:00:23.65 → 00:00:26.86 (3.2 s): «yo soy Melissa Quiero decirte algo si eres nuevo»
-3. `t25` 00:00:26.86 → 00:00:29.28 (2.4 s): «No tienes que tenerlo todo resuelto»
-4. `t25` 00:00:29.28 → 00:00:33.48 (4.2 s): «Estamos aquí para poder ayudarte Y pronto nos conectaremos contigo»
-5. `t25` 00:00:33.48 → 00:00:36.30 (2.8 s): «Porque queremos estar más cerca de cada uno de ustedes»
-6. `t25` 00:00:47.50 → 00:00:51.00 (3.5 s): «así que si recibes un mensaje nuestro será un gusto saludarte y conversar contigo»
-7. `t25` 00:01:37.95 → 00:01:40.30 (2.3 s): «queremos estar más cerca de ti»
+1. `t25` 00:00:20.42 → 00:00:23.40 (3.0 s): «(sin voz)»
+2. `t25` 00:00:23.40 → 00:00:27.20 (3.8 s): «(sin voz)»
+3. `t25` 00:00:27.20 → 00:00:29.60 (2.4 s): «(sin voz)»
+4. `t25` 00:00:29.60 → 00:00:31.46 (1.9 s): «(sin voz)»
+5. `t25` 00:00:31.46 → 00:00:36.65 (5.2 s): «(sin voz)»
+6. `t25` 00:01:07.55 → 00:01:12.10 (4.5 s): «(sin voz)»
+7. `t25` 00:01:38.40 → 00:01:40.50 (2.1 s): «(sin voz)»
 
 
-## 2026-12-22-mas-cerca-10-estamos-aqui — Estamos aquí para caminar contigo (23 s)
+## 2026-12-22-mas-cerca-10-estamos-aqui — Estamos aquí para caminar contigo (22 s)
 
 **Gancho:** No caminas solo  
-**Por qué:** —  
+**Por qué:** De eso se trata → la vida con Dios no se camina sola → queremos conocerte y que tengas quién te acompañe → atento al WhatsApp → nos vemos pronto, más cerca de ti.  
 **Portada:** —
 
-1. `t32` 00:00:03.45 → 00:00:04.86 (1.4 s): «Hola, soy Rosita.»
-2. `t32` 00:00:04.86 → 00:00:06.36 (1.5 s): «Hola, soy Roxana.»
-3. `t32` 00:00:06.36 → 00:00:07.60 (1.2 s): «Y al final de»
-4. `t32` 00:00:10.50 → 00:00:12.70 (2.2 s): «se trata todo esto.»
-5. `t32` 00:00:13.50 → 00:00:14.68 (1.2 s): «De recordar»
-6. `t32` 00:00:24.50 → 00:00:27.68 (3.2 s): «que la vida con Dios no es un camino de recorrer solos.»
-7. `t32` 00:00:27.68 → 00:00:30.75 (3.1 s): «Queremos conocerte, conectar contigo»
-8. `t32` 00:01:04.30 → 00:01:07.28 (3.0 s): «Así que mantente pendiente de tu WhatsApp.»
-9. `t32` 00:01:07.28 → 00:01:09.55 (2.3 s): «Queremos estar en contacto contigo.»
-10. `t32` 00:01:39.40 → 00:01:40.82 (1.4 s): «Nos vemos pronto»
-11. `t32` 00:01:40.82 → 00:01:43.80 (3.0 s): «Y recuerda, estamos más cerca de ti»
+1. `t32` 00:00:03.75 → 00:00:06.55 (2.8 s): «(sin voz)»
+2. `t32` 00:00:10.50 → 00:00:12.80 (2.3 s): «(sin voz)»
+3. `t32` 00:00:23.95 → 00:00:27.85 (3.9 s): «(sin voz)»
+4. `t32` 00:00:45.00 → 00:00:49.38 (4.4 s): «(sin voz)»
+5. `t32` 00:00:49.38 → 00:00:52.40 (3.0 s): «(sin voz)»
+6. `t32` 00:01:07.55 → 00:01:09.70 (2.2 s): «(sin voz)»
+7. `t32` 00:01:40.02 → 00:01:43.62 (3.6 s): «(sin voz)»
 
+- ⚠ t32 00:00:23: palabra estirada «es» 22.1–25.7 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
+- ⚠ t32 00:01:40: palabra estirada «vemos» 97.9–100.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
 
 ## 2026-12-05-mas-cerca-detras-de-camaras — Detrás de cámaras: Más Cerca (28 s)
 
@@ -194,6 +192,7 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 7. `t32` 00:01:36.20 → 00:01:43.62 (7.4 s): «(sin voz)»
 
 - ⚠ t14 00:00:10: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)
+- ⚠ t32 00:01:36: palabra estirada «vemos» 97.9–100.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
 
 ## 2026-12-03-navidad-invita-diciembre — Diciembre: trae a tu familia (22 s)
 

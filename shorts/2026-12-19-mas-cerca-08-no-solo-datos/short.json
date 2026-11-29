@@ -4,108 +4,88 @@
  "short": {
   "id": "2026-12-19-mas-cerca-08-no-solo-datos",
   "titulo": "Esto no es solamente actualizar datos",
-  "tipo": "reel",
-  "campana": "mas-cerca-2026",
   "gancho": "¿Para qué mis datos?",
   "segmentos": [
    {
     "toma": "t30",
-    "in": 5.55,
-    "out": 7.05,
-    "plano": "conjunto",
-    "camara": "deriva",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "Hola, soy Rosita",
-    "por_que": "conjunto: presenta a quienes hablan",
-    "habla": 0,
-    "_encuadre": "conjunto de 2"
-   },
-   {
-    "toma": "t30",
-    "in": 7.05,
-    "out": 8.41,
+    "in": 6.0,
+    "out": 8.7,
     "plano": "conjunto",
     "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "Hola, soy Roxana",
-    "por_que": "conjunto: no se distingue quién habla",
-    "habla": "?",
-    "_encuadre": "conjunto de 2"
+    "por_que": "Se presentan las dos (Rosita y Roxana) en un solo plano: el corte entre los dos «hola» no aportaba",
+    "_encuadre": "conjunto de 2 · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t30",
-    "in": 8.41,
-    "out": 11.31,
+    "in": 8.8,
+    "out": 11.38,
     "plano": "medio",
-    "camara": "deriva",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "Quizás te preguntes por qué necesitan mis datos",
-    "por_que": "plano de quien habla (persona 1) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-    "habla": 1,
     "quien": 1,
-    "_encuadre": "medio de la persona 1 (x=0.576)"
-   },
-   {
-    "toma": "t30",
-    "in": 11.31,
-    "out": 14.81,
-    "plano": "conjunto",
     "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "Y sí, necesitamos tus datos actualizados para algo muy importante",
-    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · punch-in: algo muy importante",
-    "habla": 1,
-    "_encuadre": "conjunto de 2"
+    "por_que": "Roxana pone en palabras la duda de quien recibe el mensaje",
+    "_encuadre": "medio de la persona 1 (x=0.576) · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t30",
-    "in": 14.81,
-    "out": 21.61,
-    "plano": "medio",
-    "camara": "deriva",
+    "in": 11.38,
+    "out": 15.2,
+    "plano": "cerrado",
+    "quien": 1,
+    "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "Porque queremos facilitar a los líderes de cada red para que puedan conocerte y mantenerse en contacto contigo",
-    "por_que": "plano de quien habla (persona 1) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-    "habla": 1,
-    "quien": 1,
-    "_encuadre": "medio de la persona 1 (x=0.576)"
+    "por_que": "El dato: sí, los necesitamos para algo muy importante (corte en el hueco de 11,34–11,42)",
+    "_encuadre": "cerrado de la persona 1 (x=0.576) · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t30",
-    "in": 21.61,
-    "out": 25.0,
+    "in": 15.2,
+    "out": 17.99,
+    "plano": "medio",
+    "quien": 1,
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "Para qué: facilitar a los líderes de cada red",
+    "_encuadre": "medio de la persona 1 (x=0.576) · zoom limitado a 1.50 por la fuente de 720p"
+   },
+   {
+    "toma": "t30",
+    "in": 17.99,
+    "out": 21.72,
+    "plano": "cerrado",
+    "quien": 1,
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "La idea clave: conocerte y mantenerse en contacto contigo",
+    "_encuadre": "cerrado de la persona 1 (x=0.576) · zoom limitado a 1.50 por la fuente de 720p"
+   },
+   {
+    "toma": "t30",
+    "in": 22.3,
+    "out": 24.8,
     "plano": "conjunto",
     "camara": "empuje",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "Por eso queremos estar más cerca de ti",
-    "por_que": "conjunto al cierre: la frase es de todas",
-    "empuje": 0.06,
-    "habla": 0,
-    "_encuadre": "conjunto de 2"
+    "por_que": "Cierre de las dos («por eso queremos estar más cerca de ti»); se quita 0,6 s de pausa antes",
+    "empuje": 0.05,
+    "_encuadre": "conjunto de 2 · zoom limitado a 1.50 por la fuente de 720p"
    }
   ],
-  "enfasis": [
-   "cerca",
-   "contigo",
-   "acompañe",
-   "importante",
-   "WhatsApp"
-  ],
   "personas": [
-   "Roxana",
-   "Rosita"
+   "Rosita",
+   "Roxana"
   ],
   "consentimiento": {
-   "Roxana": "pendiente",
-   "Rosita": "pendiente"
+   "Rosita": "si",
+   "Roxana": "si"
   },
-  "cta": "Una iglesia más cerca de ti · JER Iglesia",
   "correcciones": [
    [
     "GER",
@@ -114,6 +94,10 @@
    [
     "Jerez",
     "JER"
+   ],
+   [
+    "mi edad",
+    "mis datos"
    ]
   ],
   "rotulos": [
@@ -124,276 +108,361 @@
     "cargo": "Equipo Más Cerca"
    }
   ],
-  "duracion": 19.5,
-  "avisos": [
-   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  "enfasis_grande": [
+   "muy importante",
+   "en contacto contigo"
   ],
+  "por_que": "La duda de quien recibe el mensaje (¿para qué mis datos?) → es importante → para que los líderes te conozcan y sigan en contacto → más cerca de ti.",
+  "notas_edicion": "Única toma del texto (video 8 = t30), limpia de principio a fin: solo se quita el «3, 2, 1, video 8» y la pausa antes del cierre. Roxana (derecha) dice casi todo: se alterna medio↔cerrado sobre ella para dar ritmo; conjunto al presentar y al cierre, que dicen las dos. Melissa no aparece en esta toma.",
+  "duracion": 18.1,
+  "tipo": "reel",
+  "campana": "mas-cerca-2026",
+  "kit": "conversacion",
+  "subtitulos": true,
+  "enfasis": [],
+  "cta": "Una iglesia más cerca de ti · JER Iglesia",
   "cierre": {
-   "objetos": []
+   "objetos": [],
+   "dato": true
   },
-  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+  "avisos": []
  },
  "formato": "9x16",
  "subtitulos": true,
- "kit": "estandar",
+ "subtitulos_estilo": "revelado",
+ "look": "mate",
+ "kit": "conversacion",
  "tokens": "series/mas-cerca-2026/tokens.json",
- "duracion": 22.65,
+ "duracion": 22.08,
  "palabras": [
   {
    "w": "Hola,",
-   "s": 0.1,
-   "e": 0.7
+   "s": 0.0,
+   "e": 0.25,
+   "seg": 1
   },
   {
    "w": "soy",
-   "s": 0.84,
-   "e": 1.02
+   "s": 0.39,
+   "e": 0.57,
+   "seg": 1
   },
   {
    "w": "Rosita",
-   "s": 1.02,
-   "e": 1.5
+   "s": 0.57,
+   "e": 1.05,
+   "seg": 1
   },
   {
    "w": "Hola,",
-   "s": 1.5,
-   "e": 2.02
+   "s": 1.05,
+   "e": 1.57,
+   "seg": 1
   },
   {
    "w": "soy",
-   "s": 2.16,
-   "e": 2.42
+   "s": 1.71,
+   "e": 1.97,
+   "seg": 1
   },
   {
    "w": "Roxana",
-   "s": 2.42,
-   "e": 2.86
+   "s": 1.97,
+   "e": 2.41,
+   "seg": 1
+  },
+  {
+   "w": "Quizás.",
+   "s": 2.41,
+   "e": 2.7,
+   "seg": 1
   },
   {
    "w": "Quizás",
-   "s": 2.86,
-   "e": 3.58
+   "s": 2.7,
+   "e": 3.03,
+   "seg": 2
   },
   {
    "w": "te",
-   "s": 3.58,
-   "e": 3.68
+   "s": 3.03,
+   "e": 3.13,
+   "seg": 2
   },
   {
    "w": "preguntes",
-   "s": 3.68,
-   "e": 4.3
+   "s": 3.13,
+   "e": 3.75,
+   "seg": 2
   },
   {
    "w": "por",
-   "s": 4.3,
-   "e": 4.56
+   "s": 3.75,
+   "e": 4.01,
+   "seg": 2
   },
   {
    "w": "qué",
-   "s": 4.56,
-   "e": 4.78
+   "s": 4.01,
+   "e": 4.23,
+   "seg": 2
   },
   {
    "w": "necesitan",
-   "s": 4.78,
-   "e": 5.36
+   "s": 4.23,
+   "e": 4.81,
+   "seg": 2
   },
   {
    "w": "mis",
-   "s": 5.36,
-   "e": 5.5
+   "s": 4.81,
+   "e": 4.95,
+   "seg": 2
   },
   {
-   "w": "datos",
-   "s": 5.5,
-   "e": 5.76
+   "w": "datos.",
+   "s": 4.95,
+   "e": 5.21,
+   "seg": 2
   },
   {
    "w": "Y",
-   "s": 5.76,
-   "e": 6.1
+   "s": 5.28,
+   "e": 5.55,
+   "seg": 3
   },
   {
    "w": "sí,",
-   "s": 6.1,
-   "e": 6.34
+   "s": 5.55,
+   "e": 5.79,
+   "seg": 3
   },
   {
    "w": "necesitamos",
-   "s": 6.4,
-   "e": 7.06
+   "s": 5.85,
+   "e": 6.51,
+   "seg": 3
   },
   {
    "w": "tus",
-   "s": 7.06,
-   "e": 7.22
+   "s": 6.51,
+   "e": 6.67,
+   "seg": 3
   },
   {
    "w": "datos",
-   "s": 7.22,
-   "e": 7.36
+   "s": 6.67,
+   "e": 6.81,
+   "seg": 3
   },
   {
    "w": "actualizados",
-   "s": 7.36,
-   "e": 8.04
+   "s": 6.81,
+   "e": 7.49,
+   "seg": 3
   },
   {
    "w": "para",
-   "s": 8.04,
-   "e": 8.3
+   "s": 7.49,
+   "e": 7.75,
+   "seg": 3
   },
   {
    "w": "algo",
-   "s": 8.3,
-   "e": 8.5
+   "s": 7.75,
+   "e": 7.95,
+   "seg": 3
   },
   {
    "w": "muy",
-   "s": 8.5,
-   "e": 8.74
+   "s": 7.95,
+   "e": 8.19,
+   "seg": 3
   },
   {
    "w": "importante",
-   "s": 8.74,
-   "e": 9.26
+   "s": 8.19,
+   "e": 8.71,
+   "seg": 3
+  },
+  {
+   "w": "porque.",
+   "s": 8.71,
+   "e": 9.1,
+   "seg": 3
   },
   {
    "w": "Porque",
-   "s": 9.26,
-   "e": 9.9
+   "s": 9.1,
+   "e": 9.35,
+   "seg": 4
   },
   {
    "w": "queremos",
-   "s": 9.9,
-   "e": 10.22
+   "s": 9.35,
+   "e": 9.67,
+   "seg": 4
   },
   {
    "w": "facilitar",
-   "s": 10.22,
-   "e": 10.88
+   "s": 9.67,
+   "e": 10.33,
+   "seg": 4
   },
   {
    "w": "a",
-   "s": 10.88,
-   "e": 11.1
+   "s": 10.33,
+   "e": 10.55,
+   "seg": 4
   },
   {
    "w": "los",
-   "s": 11.1,
-   "e": 11.24
+   "s": 10.55,
+   "e": 10.69,
+   "seg": 4
   },
   {
    "w": "líderes",
-   "s": 11.24,
-   "e": 11.64
+   "s": 10.69,
+   "e": 11.09,
+   "seg": 4
   },
   {
    "w": "de",
-   "s": 11.64,
-   "e": 11.7
+   "s": 11.09,
+   "e": 11.15,
+   "seg": 4
   },
   {
    "w": "cada",
-   "s": 11.7,
-   "e": 11.9
+   "s": 11.15,
+   "e": 11.35,
+   "seg": 4
   },
   {
    "w": "red",
-   "s": 11.9,
-   "e": 12.2
+   "s": 11.35,
+   "e": 11.65,
+   "seg": 4
   },
   {
    "w": "para",
-   "s": 12.2,
-   "e": 12.6
+   "s": 11.65,
+   "e": 11.89,
+   "seg": 4
+  },
+  {
+   "w": "para",
+   "s": 11.89,
+   "e": 12.05,
+   "seg": 5
   },
   {
    "w": "que",
-   "s": 12.6,
-   "e": 12.82
+   "s": 12.05,
+   "e": 12.27,
+   "seg": 5
   },
   {
    "w": "puedan",
-   "s": 12.82,
-   "e": 13.18
+   "s": 12.27,
+   "e": 12.63,
+   "seg": 5
   },
   {
    "w": "conocerte",
-   "s": 13.18,
-   "e": 13.88
+   "s": 12.63,
+   "e": 13.33,
+   "seg": 5
   },
   {
    "w": "y",
-   "s": 13.88,
-   "e": 14.12
+   "s": 13.33,
+   "e": 13.57,
+   "seg": 5
   },
   {
    "w": "mantenerse",
-   "s": 14.12,
-   "e": 14.78
+   "s": 13.57,
+   "e": 14.23,
+   "seg": 5
   },
   {
    "w": "en",
-   "s": 14.78,
-   "e": 14.92
+   "s": 14.23,
+   "e": 14.37,
+   "seg": 5
   },
   {
    "w": "contacto",
-   "s": 14.92,
-   "e": 15.5
+   "s": 14.37,
+   "e": 14.95,
+   "seg": 5
   },
   {
    "w": "contigo",
-   "s": 15.5,
-   "e": 16.06
+   "s": 14.95,
+   "e": 15.51,
+   "seg": 5
+  },
+  {
+   "w": "por.",
+   "s": 15.51,
+   "e": 15.62,
+   "seg": 5
   },
   {
    "w": "Por",
-   "s": 16.06,
-   "e": 16.9
+   "s": 15.62,
+   "e": 15.77,
+   "seg": 6
   },
   {
    "w": "eso",
-   "s": 16.9,
-   "e": 17.3
+   "s": 15.77,
+   "e": 16.17,
+   "seg": 6
   },
   {
    "w": "queremos",
-   "s": 17.3,
-   "e": 17.56
+   "s": 16.17,
+   "e": 16.43,
+   "seg": 6
   },
   {
    "w": "estar",
-   "s": 17.56,
-   "e": 18.16
+   "s": 16.43,
+   "e": 17.03,
+   "seg": 6
   },
   {
    "w": "más",
-   "s": 18.16,
-   "e": 18.52
+   "s": 17.03,
+   "e": 17.39,
+   "seg": 6
   },
   {
    "w": "cerca",
-   "s": 18.52,
-   "e": 18.84
+   "s": 17.39,
+   "e": 17.71,
+   "seg": 6
   },
   {
    "w": "de",
-   "s": 18.84,
-   "e": 19.06
+   "s": 17.71,
+   "e": 17.93,
+   "seg": 6
   },
   {
    "w": "ti",
-   "s": 19.06,
-   "e": 19.32
+   "s": 17.93,
+   "e": 18.19,
+   "seg": 6
   }
  ],
  "sonido": {
-  "cama": "musica/celebracion-acustica",
+  "cama": "musica/esperanza-piano",
   "ambiente": null
  },
- "armado": "2026-11-27T08:42:15"
+ "armado": "2026-11-28T23:10:56"
 }

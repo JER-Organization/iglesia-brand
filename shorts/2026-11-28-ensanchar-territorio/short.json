@@ -5,33 +5,55 @@
   "id": "2026-11-28-ensanchar-territorio",
   "titulo": "Dios desea ensanchar tu territorio",
   "tipo": "reel",
+  "campana": "navidad-2026",
   "kit": "calma",
   "gancho": "No importa de dónde vienes",
-  "por_que": "La declaración final, lenta y con promesa: cierra la serie de la semana con el título de la prédica. Abre con el plano general del salón (público de espaldas, la pantalla con el título).",
+  "por_que": "El título de la prédica dicho sobre el salón lleno → la promesa sin condiciones (no importa el barrio, el apellido, la familia; Él es más que suficiente) → la declaración final: su presencia te acompañará, bendecirá tu salida y tu entrada.",
+  "segmentos": [
+   {
+    "toma": "t01",
+    "in": 2541.05,
+    "out": 2549.4,
+    "plano": "conjunto",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "Apertura en el plano general (público de espaldas, la pantalla con «La oración que cambia nuestro territorio»): «Dios desea ensanchar tu territorio; Él desea bendecir tu vida». La transmisión disuelve al plano medio en 2547.5–2548.3: se deja su propio fundido",
+    "_encuadre": "sin rostro: centro"
+   },
+   {
+    "toma": "t01",
+    "in": 2549.4,
+    "out": 2572.3,
+    "plano": "medio",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "Continuo, sin saltos: «Mucho, muy grandemente, más allá de lo que tú soñaste… no importa el barrio, el lugar, tu apellido, la familia de donde tú provengas: Él es más que suficiente para bendecir tu vida»",
+    "_encuadre": "sin rostro: centro"
+   },
+   {
+    "toma": "t01",
+    "in": 2575.72,
+    "out": 2591.52,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "fundido",
+    "ajustar": false,
+    "por_que": "Declaración final: «El día de hoy yo declaro que la presencia de Dios te acompañará todos los días de tu vida, y te bendecirá; bendecirá tu salida, bendecirá tu entrada». Termina antes de «desde ahora y hasta siempre», pegado a «denle un aplauso»",
+    "empuje": 0.05,
+    "sin_cola": true,
+    "_encuadre": "sin rostro: centro"
+   }
+  ],
+  "subtitulos": true,
+  "subtitulos_estilo": "jer",
   "enfasis": [
    "territorio",
    "barrio",
    "apellido",
-   "suficiente"
-  ],
-  "musica": "musica/oracion-pad",
-  "segmentos": [
-   {
-    "toma": "t01",
-    "in": 2538.4,
-    "out": 2548.36,
-    "encuadre": "centro",
-    "texto": "bendecir Dios desea ensanchar tu territorio Él desea bendecir tu vida",
-    "ajustar": false
-   },
-   {
-    "toma": "t01",
-    "in": 2548.76,
-    "out": 2571.6,
-    "encuadre": "auto",
-    "zoom": 1.15,
-    "texto": "Mucho, muy grandemente Más allá de lo que tú soñaste o experimentaste no importa el barrio el lugar tu apellido la familia de donde tu provengas el es mas que suficiente para bendecir tu vida"
-   }
+   "suficiente",
+   "acompañará"
   ],
   "portada": {
    "toma": "t01",
@@ -46,253 +68,500 @@
    "predicador": "si",
    "publico": "de_espaldas"
   },
-  "duracion": 32.8,
-  "avisos": [],
   "correcciones": [
    [
     "el es mas que",
-    "él es más que"
+    "Él es más que"
    ],
    [
     "donde tu provengas",
     "donde tú provengas"
+   ],
+   [
+    "el dia de hoy",
+    "el día de hoy"
+   ],
+   [
+    "acompañara",
+    "acompañará"
+   ],
+   [
+    "dias",
+    "días"
+   ],
+   [
+    "bendecira",
+    "bendecirá"
    ]
+  ],
+  "notas_edicion": "Toma única t01. Seg 1 en plano general (el predicador es pequeño en el escenario; conjunto, no buscar rostro) con el fundido propio de la transmisión al plano medio azul; seg 2 y 3 en ese plano medio (predicador centrado, fondo azul liso) hasta 2597. Segmentos largos y continuos: kit calma, sin punch-in; un solo fundido antes de la declaración. Cama del kit (se quita «musica/oracion-pad» de la dirección vieja).",
+  "duracion": 47.1,
+  "avisos": [
+   "t01 00:42:21: palabra estirada «desea» 2540.1–2542.0 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)",
+   "t01 00:42:21: palabra estirada «ensanchar» 2542.0–2544.1 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)",
+   "t01 00:42:21: palabra estirada «mucho,» 2548.3–2550.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)",
+   "t01 00:42:29: palabra estirada «mucho,» 2548.3–2550.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)",
+   "t01 00:42:29: palabra estirada «experimentaste.» 2554.1–2555.7 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)",
+   "t01 00:42:29: palabra estirada «para» 2568.2–2570.4 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)",
+   "t01 00:42:55: palabra estirada «desde» 2591.2–2593.0 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)"
   ]
  },
  "formato": "9x16",
+ "subtitulos": true,
+ "subtitulos_estilo": "jer",
+ "look": "jer",
  "kit": "calma",
  "tokens": "series/navidad-2026/tokens.json",
- "duracion": 35.8,
+ "duracion": 50.05,
  "palabras": [
   {
-   "w": "Dios",
-   "s": 0.08,
-   "e": 1.18
-  },
-  {
    "w": "desea",
-   "s": 2.85,
-   "e": 3.61
+   "s": 0.0,
+   "e": 0.97,
+   "seg": 1
   },
   {
    "w": "ensanchar",
-   "s": 4.12,
-   "e": 5.66
+   "s": 0.97,
+   "e": 3.01,
+   "seg": 1
   },
   {
    "w": "tu",
-   "s": 5.66,
-   "e": 5.82
+   "s": 3.01,
+   "e": 3.19,
+   "seg": 1
   },
   {
-   "w": "territorio",
-   "s": 5.82,
-   "e": 6.6
+   "w": "territorio.",
+   "s": 3.19,
+   "e": 3.93,
+   "seg": 1
   },
   {
    "w": "Él",
-   "s": 6.6,
-   "e": 7.52
+   "s": 4.88,
+   "e": 5.52,
+   "seg": 1
   },
   {
    "w": "desea",
-   "s": 8.16,
-   "e": 8.6
+   "s": 5.52,
+   "e": 5.96,
+   "seg": 1
   },
   {
    "w": "bendecir",
-   "s": 8.6,
-   "e": 9.24
+   "s": 5.96,
+   "e": 6.62,
+   "seg": 1
   },
   {
    "w": "tu",
-   "s": 9.24,
-   "e": 9.48
+   "s": 6.62,
+   "e": 6.84,
+   "seg": 1
   },
   {
-   "w": "vida",
-   "s": 9.48,
-   "e": 9.74
+   "w": "vida,",
+   "s": 6.84,
+   "e": 7.14,
+   "seg": 1
   },
   {
-   "w": "Mucho,",
-   "s": 9.48,
-   "e": 11.3
+   "w": "mucho,",
+   "s": 7.26,
+   "e": 8.35,
+   "seg": 1
+  },
+  {
+   "w": "mucho,",
+   "s": 8.35,
+   "e": 9.48,
+   "seg": 2
   },
   {
    "w": "muy",
-   "s": 11.3,
-   "e": 11.46
+   "s": 9.58,
+   "e": 9.8,
+   "seg": 2
   },
   {
-   "w": "grandemente",
-   "s": 11.46,
-   "e": 12.2
-  },
-  {
-   "w": "Más",
-   "s": 12.2,
-   "e": 12.66
-  },
-  {
-   "w": "allá",
-   "s": 12.66,
-   "e": 13.0
-  },
-  {
-   "w": "de",
-   "s": 13.0,
-   "e": 13.22
-  },
-  {
-   "w": "lo",
-   "s": 13.22,
-   "e": 13.36
-  },
-  {
-   "w": "que",
-   "s": 13.36,
-   "e": 13.56
-  },
-  {
-   "w": "tú",
-   "s": 13.56,
-   "e": 13.8
-  },
-  {
-   "w": "soñaste",
-   "s": 13.8,
-   "e": 14.36
-  },
-  {
-   "w": "o",
-   "s": 14.36,
-   "e": 14.66
-  },
-  {
-   "w": "experimentaste",
-   "s": 14.66,
-   "e": 16.22
-  },
-  {
-   "w": "no",
-   "s": 16.22,
-   "e": 16.58
-  },
-  {
-   "w": "importa",
-   "s": 17.38,
-   "e": 18.86
-  },
-  {
-   "w": "el",
-   "s": 18.86,
-   "e": 19.22
-  },
-  {
-   "w": "barrio",
-   "s": 19.22,
-   "e": 19.68
-  },
-  {
-   "w": "el",
-   "s": 19.68,
-   "e": 20.7
-  },
-  {
-   "w": "lugar",
-   "s": 21.18,
-   "e": 21.52
-  },
-  {
-   "w": "tu",
-   "s": 21.52,
-   "e": 22.62
-  },
-  {
-   "w": "apellido",
-   "s": 22.87,
-   "e": 23.57
-  },
-  {
-   "w": "la",
-   "s": 23.57,
-   "e": 24.65
-  },
-  {
-   "w": "familia",
-   "s": 24.68,
-   "e": 25.1
-  },
-  {
-   "w": "de",
-   "s": 25.1,
-   "e": 25.36
-  },
-  {
-   "w": "donde",
-   "s": 25.36,
-   "e": 25.54
-  },
-  {
-   "w": "tú",
-   "s": 25.54,
-   "e": 25.78
-  },
-  {
-   "w": "provengas",
-   "s": 25.78,
-   "e": 26.34
-  },
-  {
-   "w": "él",
-   "s": 26.34,
-   "e": 27.44
-  },
-  {
-   "w": "es",
-   "s": 27.92,
-   "e": 28.04
+   "w": "grandemente,",
+   "s": 9.8,
+   "e": 10.66,
+   "seg": 2
   },
   {
    "w": "más",
-   "s": 28.04,
-   "e": 28.26
+   "s": 10.66,
+   "e": 10.94,
+   "seg": 2
+  },
+  {
+   "w": "allá",
+   "s": 10.94,
+   "e": 11.3,
+   "seg": 2
+  },
+  {
+   "w": "de",
+   "s": 11.3,
+   "e": 11.58,
+   "seg": 2
+  },
+  {
+   "w": "lo",
+   "s": 11.58,
+   "e": 11.7,
+   "seg": 2
   },
   {
    "w": "que",
-   "s": 28.26,
-   "e": 28.44
+   "s": 11.7,
+   "e": 11.88,
+   "seg": 2
   },
   {
-   "w": "suficiente",
-   "s": 28.44,
-   "e": 28.86
+   "w": "tú",
+   "s": 11.88,
+   "e": 12.16,
+   "seg": 2
   },
   {
-   "w": "para",
-   "s": 28.86,
-   "e": 30.22
+   "w": "soñaste",
+   "s": 12.16,
+   "e": 12.7,
+   "seg": 2
   },
   {
-   "w": "bendecir",
-   "s": 31.02,
-   "e": 31.54
+   "w": "o",
+   "s": 12.7,
+   "e": 13.06,
+   "seg": 2
+  },
+  {
+   "w": "experimentaste.",
+   "s": 13.06,
+   "e": 14.6,
+   "seg": 2
+  },
+  {
+   "w": "No",
+   "s": 15.59,
+   "e": 16.83,
+   "seg": 2
+  },
+  {
+   "w": "importa",
+   "s": 16.83,
+   "e": 17.21,
+   "seg": 2
+  },
+  {
+   "w": "el",
+   "s": 17.21,
+   "e": 17.59,
+   "seg": 2
+  },
+  {
+   "w": "barrio.",
+   "s": 17.59,
+   "e": 18.05,
+   "seg": 2
+  },
+  {
+   "w": "El",
+   "s": 18.91,
+   "e": 19.57,
+   "seg": 2
+  },
+  {
+   "w": "lugar,",
+   "s": 19.57,
+   "e": 19.79,
+   "seg": 2
   },
   {
    "w": "tu",
+   "s": 20.03,
+   "e": 21.21,
+   "seg": 2
+  },
+  {
+   "w": "apellido.",
+   "s": 21.21,
+   "e": 21.93,
+   "seg": 2
+  },
+  {
+   "w": "La",
+   "s": 22.48,
+   "e": 23.08,
+   "seg": 2
+  },
+  {
+   "w": "familia",
+   "s": 23.08,
+   "e": 23.48,
+   "seg": 2
+  },
+  {
+   "w": "de",
+   "s": 23.48,
+   "e": 23.72,
+   "seg": 2
+  },
+  {
+   "w": "donde",
+   "s": 23.72,
+   "e": 23.9,
+   "seg": 2
+  },
+  {
+   "w": "tú",
+   "s": 23.9,
+   "e": 24.14,
+   "seg": 2
+  },
+  {
+   "w": "provengas,",
+   "s": 24.14,
+   "e": 24.74,
+   "seg": 2
+  },
+  {
+   "w": "Él",
+   "s": 24.84,
+   "e": 26.24,
+   "seg": 2
+  },
+  {
+   "w": "es",
+   "s": 26.24,
+   "e": 26.4,
+   "seg": 2
+  },
+  {
+   "w": "más",
+   "s": 26.4,
+   "e": 26.64,
+   "seg": 2
+  },
+  {
+   "w": "que",
+   "s": 26.64,
+   "e": 26.78,
+   "seg": 2
+  },
+  {
+   "w": "suficiente",
+   "s": 26.78,
+   "e": 27.2,
+   "seg": 2
+  },
+  {
+   "w": "para",
+   "s": 27.2,
+   "e": 29.34,
+   "seg": 2
+  },
+  {
+   "w": "bendecir",
+   "s": 29.34,
+   "e": 29.92,
+   "seg": 2
+  },
+  {
+   "w": "tu",
+   "s": 29.92,
+   "e": 30.08,
+   "seg": 2
+  },
+  {
+   "w": "vida.",
+   "s": 30.08,
+   "e": 30.3,
+   "seg": 2
+  },
+  {
+   "w": "el",
+   "s": 30.65,
+   "e": 30.8,
+   "seg": 3
+  },
+  {
+   "w": "día",
+   "s": 30.8,
+   "e": 31.06,
+   "seg": 3
+  },
+  {
+   "w": "de",
+   "s": 31.06,
+   "e": 31.18,
+   "seg": 3
+  },
+  {
+   "w": "hoy",
+   "s": 31.18,
+   "e": 31.4,
+   "seg": 3
+  },
+  {
+   "w": "yo",
+   "s": 31.4,
+   "e": 31.54,
+   "seg": 3
+  },
+  {
+   "w": "declaro.",
    "s": 31.54,
-   "e": 31.72
+   "e": 32.16,
+   "seg": 3
+  },
+  {
+   "w": "Que",
+   "s": 32.86,
+   "e": 33.42,
+   "seg": 3
+  },
+  {
+   "w": "la",
+   "s": 33.42,
+   "e": 33.52,
+   "seg": 3
+  },
+  {
+   "w": "presencia",
+   "s": 33.52,
+   "e": 34.1,
+   "seg": 3
+  },
+  {
+   "w": "de",
+   "s": 34.1,
+   "e": 34.28,
+   "seg": 3
+  },
+  {
+   "w": "Dios",
+   "s": 34.28,
+   "e": 34.44,
+   "seg": 3
+  },
+  {
+   "w": "te",
+   "s": 34.44,
+   "e": 34.56,
+   "seg": 3
+  },
+  {
+   "w": "acompañará.",
+   "s": 34.56,
+   "e": 35.16,
+   "seg": 3
+  },
+  {
+   "w": "todos",
+   "s": 36.73,
+   "e": 37.23,
+   "seg": 3
+  },
+  {
+   "w": "los",
+   "s": 37.23,
+   "e": 37.49,
+   "seg": 3
+  },
+  {
+   "w": "días",
+   "s": 37.49,
+   "e": 37.71,
+   "seg": 3
+  },
+  {
+   "w": "de",
+   "s": 37.71,
+   "e": 37.85,
+   "seg": 3
+  },
+  {
+   "w": "tu",
+   "s": 37.85,
+   "e": 37.97,
+   "seg": 3
   },
   {
    "w": "vida",
-   "s": 31.72,
-   "e": 31.94
+   "s": 37.97,
+   "e": 38.21,
+   "seg": 3
+  },
+  {
+   "w": "y",
+   "s": 39.21,
+   "e": 39.71,
+   "seg": 3
+  },
+  {
+   "w": "te",
+   "s": 39.71,
+   "e": 39.83,
+   "seg": 3
+  },
+  {
+   "w": "bendecirá",
+   "s": 39.83,
+   "e": 40.81,
+   "seg": 3
+  },
+  {
+   "w": "bendecirá",
+   "s": 42.37,
+   "e": 42.87,
+   "seg": 3
+  },
+  {
+   "w": "tu",
+   "s": 42.87,
+   "e": 43.03,
+   "seg": 3
+  },
+  {
+   "w": "salida",
+   "s": 43.03,
+   "e": 43.59,
+   "seg": 3
+  },
+  {
+   "w": "bendecirá",
+   "s": 44.67,
+   "e": 45.61,
+   "seg": 3
+  },
+  {
+   "w": "tu",
+   "s": 45.61,
+   "e": 45.71,
+   "seg": 3
+  },
+  {
+   "w": "entrada",
+   "s": 45.71,
+   "e": 46.09,
+   "seg": 3
+  },
+  {
+   "w": "desde",
+   "s": 46.09,
+   "e": 46.45,
+   "seg": 3
   }
  ],
  "sonido": {
-  "cama": "musica/oracion-pad",
+  "cama": "musica/intimo-guitarra",
   "ambiente": null
  },
- "armado": "2026-11-24T08:18:43"
+ "armado": "2026-11-28T23:28:09"
 }

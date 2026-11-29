@@ -6,461 +6,562 @@
   "titulo": "21 días de ayuno 2027",
   "tipo": "reel",
   "campana": "ayuno-2027",
-  "kit": "calma",
-  "musica": "musica/motivacion-cinematica",
-  "musica_vol": 0.1,
+  "kit": "conversacion",
+  "subtitulos": true,
   "gancho": "2027 comienza buscando a Dios",
-  "enfasis": [
-   "Dios",
-   "ayuno",
-   "2027",
-   "presencia"
+  "enfasis": [],
+  "enfasis_grande": [
+   "21 días de ayuno",
+   "un año diferente"
   ],
   "segmentos": [
    {
     "toma": "t35",
-    "in": 20.8,
-    "out": 22.3,
+    "in": 20.85,
+    "out": 25.3,
     "plano": "medio",
-    "camara": "deriva",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "nuevo año está por comenzar",
-    "por_que": "la 2.ª toma (la 1.ª tiene 3 s de pausa)",
-    "habla": 0,
-    "_encuadre": "medio de la persona 0 (x=0.444)"
-   },
-   {
-    "toma": "t35",
-    "in": 22.3,
-    "out": 25.1,
-    "plano": "medio",
-    "camara": "empuje",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "y queremos empezarlo en la presencia de Dios",
-    "por_que": "empuje: en la presencia de Dios",
-    "empuje": 0.08,
-    "habla": 0,
-    "_encuadre": "medio de la persona 0 (x=0.444)"
-   },
-   {
-    "toma": "t35",
-    "in": 39.2,
-    "out": 43.25,
-    "plano": "cerrado",
+    "quien": 0,
     "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "acercan nuestros 21 días de ayuno, un tiempo para fortalecer nuestra fe,",
-    "por_que": "punch-in: 21 días de ayuno",
-    "habla": 0,
+    "por_que": "2.º intento de la apertura: el 1.º (12,2–19,2) tiene una pausa de 3 s dentro de «empezarlo en…»",
+    "_encuadre": "medio de la persona 0 (x=0.444)"
+   },
+   {
+    "toma": "t35",
+    "in": 38.85,
+    "out": 43.65,
+    "plano": "cerrado",
+    "quien": 0,
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "3.er intento (el limpio): «Se acercan nuestros 21 días de ayuno…» — el dato, cerca; el 2.º intento (27,6) dice «y grabación» y se traba",
     "_encuadre": "cerrado de la persona 0 (x=0.444)"
    },
    {
     "toma": "t35",
-    "in": 43.25,
-    "out": 47.45,
+    "in": 43.65,
+    "out": 47.65,
     "plano": "medio",
-    "camara": "deriva",
+    "quien": 0,
+    "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "poner cada propósito en sus manos y buscar su dirección.",
-    "por_que": "plano medio: contexto",
-    "habla": 0,
+    "por_que": "…poner cada propósito en sus manos y buscar su dirección (misma toma, cambio de plano en la pausa)",
     "_encuadre": "medio de la persona 0 (x=0.444)"
    },
    {
     "toma": "t35",
-    "in": 51.65,
-    "out": 54.85,
+    "in": 52.3,
+    "out": 61.15,
     "plano": "cerrado",
+    "quien": 0,
     "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "La Biblia nos dice en Mateo 6 .33,",
-    "por_que": "Mateo 6:33",
-    "habla": 0,
+    "por_que": "Mateo 6:33 de un tirón (no hay pausa entre «6:33» y «busca»: no se corta); cerrado para dejar fuera el celular del que lee",
     "_encuadre": "cerrado de la persona 0 (x=0.444)"
    },
    {
     "toma": "t35",
-    "in": 54.85,
-    "out": 60.85,
+    "in": 75.35,
+    "out": 79.75,
     "plano": "medio",
+    "quien": 0,
     "camara": "empuje",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "busca primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.",
-    "por_que": "empuje: el versículo, profundo",
-    "empuje": 0.08,
-    "habla": 0,
+    "por_que": "2.º intento del lema (el 1.º, 69,8, sigue con «Prepárate» y se interrumpe): lema + «un año diferente», empuje al cierre",
+    "empuje": 0.05,
     "_encuadre": "medio de la persona 0 (x=0.444)"
-   },
+   }
+  ],
+  "insertos": [
    {
-    "toma": "t35",
-    "in": 75.45,
-    "out": 77.55,
-    "plano": "cerrado",
-    "camara": "fijo",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "2027 comienza buscando a Dios",
-    "por_que": "la toma buena del lema",
-    "habla": 0,
-    "_encuadre": "cerrado de la persona 0 (x=0.444)"
-   },
-   {
-    "toma": "t35",
-    "in": 77.55,
-    "out": 79.7,
-    "plano": "medio",
-    "camara": "empuje",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "Haz que este año sea un año diferente",
-    "por_que": "empuje lento hasta el final: el cierre",
-    "empuje": 0.1,
-    "habla": 0,
-    "_encuadre": "medio de la persona 0 (x=0.444)"
+    "tipo": "ventana",
+    "t": 14.6,
+    "dur": 7.8,
+    "titulo": "Mateo 6:33",
+    "referencia": "Mateo 6:33 (RVR1960)",
+    "texto": "Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.",
+    "resaltado": "buscad primeramente el reino de Dios",
+    "pos": "arriba",
+    "entrada": "suave"
    }
   ],
   "correcciones": [
    [
-    "6 .33",
-    "6:33"
-   ],
-   [
-    "nuevo año está",
-    "Un nuevo año está"
-   ],
-   [
-    "acercan nuestros",
-    "Se acercan nuestros"
+    "6, 33,",
+    "6:33,"
    ]
   ],
   "personas": [
    "Melissa"
   ],
   "consentimiento": {
-   "Melissa": "pendiente"
+   "Melissa": "si"
   },
   "cta": "21 días de ayuno · JER Iglesia",
-  "duracion": 26.0,
-  "avisos": [
-   "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-  ],
   "cierre": {
-   "objetos": []
+   "objetos": [],
+   "dato": true
   },
-  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas.",
-  "tokens": "mas-cerca-2026"
+  "por_que": "Un año nuevo empieza en la presencia de Dios → se acercan los 21 días de ayuno (para qué) → Mateo 6:33 → 2027 comienza buscando a Dios.",
+  "notas_edicion": "t35 tiene 2–3 intentos por frase; se toma el limpio de cada una (ver por_que de cada segmento). t34 es otro guion de expectativa de ayuno (más largo, «para más información…»): queda de respaldo, no se mezcla (otra ropa/encuadre no verificado). Kit conversación y no calma: es una invitación a cámara en interior, no una oración; calma pondría fundidos entre frases de la misma toma (parece error) y subtítulos jer en vez de revelado. Sin `musica` ni `tokens`: cama del kit (esperanza-piano) y cierre de marca (la campaña ayuno-2027 no tiene tokens; los de mas-cerca no corresponden). Correcciones «Un»/«Se»: la transcripción actual pone esas palabras al final del intento anterior; si se re-transcribe y ya aparecen, quitar esas dos correcciones. Bordes medidos sobre el audio: Whisper en t35 va ~0,3–0,6 s adelantado.",
+  "duracion": 26.5,
+  "avisos": []
  },
  "formato": "9x16",
  "subtitulos": true,
- "kit": "calma",
- "tokens": "series/mas-cerca-2026/tokens.json",
- "duracion": 29.2,
+ "subtitulos_estilo": "revelado",
+ "look": "mate",
+ "kit": "conversacion",
+ "tokens": "brand/tokens.json",
+ "duracion": 29.72,
  "palabras": [
   {
+   "w": "Un",
+   "s": 0.0,
+   "e": 0.14,
+   "seg": 1
+  },
+  {
+   "w": "nuevo",
+   "s": 0.14,
+   "e": 0.38,
+   "seg": 1
+  },
+  {
+   "w": "año",
+   "s": 0.38,
+   "e": 0.68,
+   "seg": 1
+  },
+  {
+   "w": "está",
+   "s": 0.68,
+   "e": 0.84,
+   "seg": 1
+  },
+  {
+   "w": "por",
+   "s": 0.84,
+   "e": 1.0,
+   "seg": 1
+  },
+  {
+   "w": "comenzar",
+   "s": 1.0,
+   "e": 1.52,
+   "seg": 1
+  },
+  {
+   "w": "y",
+   "s": 1.52,
+   "e": 1.62,
+   "seg": 1
+  },
+  {
+   "w": "queremos",
+   "s": 1.62,
+   "e": 1.92,
+   "seg": 1
+  },
+  {
+   "w": "empezarlo",
+   "s": 1.92,
+   "e": 2.6,
+   "seg": 1
+  },
+  {
+   "w": "en",
+   "s": 2.6,
+   "e": 2.84,
+   "seg": 1
+  },
+  {
+   "w": "la",
+   "s": 2.84,
+   "e": 2.98,
+   "seg": 1
+  },
+  {
+   "w": "presencia",
+   "s": 2.98,
+   "e": 3.66,
+   "seg": 1
+  },
+  {
+   "w": "de",
+   "s": 3.66,
+   "e": 3.82,
+   "seg": 1
+  },
+  {
+   "w": "Dios.",
+   "s": 3.82,
+   "e": 4.06,
+   "seg": 1
+  },
+  {
    "w": "Se",
-   "s": 4.37,
-   "e": 4.474
+   "s": 4.45,
+   "e": 4.87,
+   "seg": 2
   },
   {
    "w": "acercan",
-   "s": 4.474,
-   "e": 4.709
+   "s": 4.87,
+   "e": 5.31,
+   "seg": 2
   },
   {
    "w": "nuestros",
-   "s": 4.709,
-   "e": 4.97
+   "s": 5.31,
+   "e": 5.45,
+   "seg": 2
   },
   {
    "w": "21",
-   "s": 4.97,
-   "e": 5.47
+   "s": 5.45,
+   "e": 5.95,
+   "seg": 2
   },
   {
    "w": "días",
-   "s": 5.47,
-   "e": 5.81
+   "s": 5.95,
+   "e": 6.31,
+   "seg": 2
   },
   {
    "w": "de",
-   "s": 5.81,
-   "e": 5.89
+   "s": 6.31,
+   "e": 6.41,
+   "seg": 2
   },
   {
    "w": "ayuno,",
-   "s": 5.89,
-   "e": 6.23
+   "s": 6.41,
+   "e": 6.75,
+   "seg": 2
   },
   {
    "w": "un",
-   "s": 6.25,
-   "e": 6.43
+   "s": 6.75,
+   "e": 6.93,
+   "seg": 2
   },
   {
    "w": "tiempo",
-   "s": 6.43,
-   "e": 6.73
+   "s": 6.93,
+   "e": 7.25,
+   "seg": 2
   },
   {
    "w": "para",
-   "s": 6.73,
-   "e": 7.01
+   "s": 7.25,
+   "e": 7.51,
+   "seg": 2
   },
   {
    "w": "fortalecer",
-   "s": 7.01,
-   "e": 7.71
+   "s": 7.51,
+   "e": 8.23,
+   "seg": 2
   },
   {
    "w": "nuestra",
-   "s": 7.71,
-   "e": 7.97
+   "s": 8.23,
+   "e": 8.47,
+   "seg": 2
   },
   {
-   "w": "fe,",
-   "s": 7.97,
-   "e": 8.31
+   "w": "fe",
+   "s": 8.47,
+   "e": 8.79,
+   "seg": 2
   },
   {
    "w": "poner",
-   "s": 8.41,
-   "e": 9.29
+   "s": 9.28,
+   "e": 9.8,
+   "seg": 3
   },
   {
    "w": "cada",
-   "s": 9.29,
-   "e": 9.83
+   "s": 9.8,
+   "e": 10.32,
+   "seg": 3
   },
   {
    "w": "propósito",
-   "s": 9.83,
-   "e": 10.51
+   "s": 10.32,
+   "e": 11.06,
+   "seg": 3
   },
   {
    "w": "en",
-   "s": 10.51,
-   "e": 10.71
+   "s": 11.06,
+   "e": 11.2,
+   "seg": 3
   },
   {
    "w": "sus",
-   "s": 10.71,
-   "e": 10.85
+   "s": 11.2,
+   "e": 11.34,
+   "seg": 3
   },
   {
    "w": "manos",
-   "s": 10.85,
-   "e": 11.27
+   "s": 11.34,
+   "e": 11.76,
+   "seg": 3
   },
   {
    "w": "y",
-   "s": 11.27,
-   "e": 11.49
+   "s": 11.76,
+   "e": 11.98,
+   "seg": 3
   },
   {
    "w": "buscar",
-   "s": 11.49,
-   "e": 11.71
+   "s": 11.98,
+   "e": 12.2,
+   "seg": 3
   },
   {
    "w": "su",
-   "s": 11.71,
-   "e": 11.97
+   "s": 12.2,
+   "e": 12.46,
+   "seg": 3
   },
   {
    "w": "dirección.",
-   "s": 11.97,
-   "e": 12.43
+   "s": 12.46,
+   "e": 12.92,
+   "seg": 3
   },
   {
    "w": "La",
-   "s": 12.68,
-   "e": 13.28
+   "s": 13.25,
+   "e": 13.45,
+   "seg": 4
   },
   {
    "w": "Biblia",
-   "s": 13.28,
-   "e": 13.72
+   "s": 13.45,
+   "e": 13.77,
+   "seg": 4
   },
   {
    "w": "nos",
-   "s": 13.72,
-   "e": 13.82
+   "s": 13.77,
+   "e": 13.85,
+   "seg": 4
   },
   {
    "w": "dice",
-   "s": 13.82,
-   "e": 14.04
+   "s": 13.85,
+   "e": 14.09,
+   "seg": 4
   },
   {
    "w": "en",
-   "s": 14.04,
-   "e": 14.16
+   "s": 14.09,
+   "e": 14.19,
+   "seg": 4
   },
   {
    "w": "Mateo",
-   "s": 14.16,
-   "e": 14.5
+   "s": 14.19,
+   "e": 14.65,
+   "seg": 4
   },
   {
    "w": "6:33,",
-   "s": 14.5,
-   "e": 15.6
+   "s": 14.65,
+   "e": 15.61,
+   "seg": 4
   },
   {
    "w": "busca",
-   "s": 15.86,
-   "e": 16.3
+   "s": 15.91,
+   "e": 16.35,
+   "seg": 4
   },
   {
    "w": "primeramente",
-   "s": 16.3,
-   "e": 17.12
+   "s": 16.35,
+   "e": 17.17,
+   "seg": 4
   },
   {
    "w": "el",
-   "s": 17.12,
-   "e": 17.38
+   "s": 17.17,
+   "e": 17.43,
+   "seg": 4
   },
   {
    "w": "reino",
-   "s": 17.38,
-   "e": 17.8
+   "s": 17.43,
+   "e": 17.87,
+   "seg": 4
   },
   {
    "w": "de",
-   "s": 17.8,
-   "e": 17.88
+   "s": 17.87,
+   "e": 17.93,
+   "seg": 4
   },
   {
    "w": "Dios",
-   "s": 17.88,
-   "e": 18.12
+   "s": 17.93,
+   "e": 18.17,
+   "seg": 4
   },
   {
    "w": "y",
-   "s": 18.12,
-   "e": 18.22
+   "s": 18.17,
+   "e": 18.27,
+   "seg": 4
   },
   {
    "w": "su",
-   "s": 18.22,
-   "e": 18.34
+   "s": 18.27,
+   "e": 18.39,
+   "seg": 4
   },
   {
    "w": "justicia,",
-   "s": 18.34,
-   "e": 18.96
+   "s": 18.39,
+   "e": 19.01,
+   "seg": 4
   },
   {
    "w": "y",
-   "s": 19.0,
-   "e": 19.5
+   "s": 19.01,
+   "e": 19.53,
+   "seg": 4
   },
   {
    "w": "todas",
-   "s": 19.5,
-   "e": 19.82
+   "s": 19.53,
+   "e": 19.87,
+   "seg": 4
   },
   {
    "w": "estas",
-   "s": 19.82,
-   "e": 20.08
+   "s": 19.87,
+   "e": 20.13,
+   "seg": 4
   },
   {
    "w": "cosas",
-   "s": 20.08,
-   "e": 20.44
+   "s": 20.13,
+   "e": 20.47,
+   "seg": 4
   },
   {
    "w": "os",
-   "s": 20.44,
-   "e": 20.72
+   "s": 20.47,
+   "e": 20.73,
+   "seg": 4
   },
   {
    "w": "serán",
-   "s": 20.72,
-   "e": 21.0
+   "s": 20.73,
+   "e": 21.07,
+   "seg": 4
   },
   {
    "w": "añadidas.",
-   "s": 21.0,
-   "e": 21.6
+   "s": 21.07,
+   "e": 21.65,
+   "seg": 4
   },
   {
    "w": "2027",
-   "s": 22.42,
-   "e": 22.78
+   "s": 22.95,
+   "e": 23.31,
+   "seg": 5
   },
   {
    "w": "comienza",
-   "s": 22.78,
-   "e": 23.14
+   "s": 23.31,
+   "e": 23.67,
+   "seg": 5
   },
   {
    "w": "buscando",
-   "s": 23.14,
-   "e": 23.48
+   "s": 23.67,
+   "e": 23.93,
+   "seg": 5
   },
   {
    "w": "a",
-   "s": 23.48,
-   "e": 23.72
+   "s": 23.93,
+   "e": 24.17,
+   "seg": 5
   },
   {
-   "w": "Dios",
-   "s": 23.72,
-   "e": 23.85
+   "w": "Dios.",
+   "s": 24.17,
+   "e": 24.33,
+   "seg": 5
   },
   {
    "w": "Haz",
-   "s": 23.9,
-   "e": 24.24
+   "s": 24.45,
+   "e": 24.67,
+   "seg": 5
   },
   {
    "w": "que",
-   "s": 24.24,
-   "e": 24.36
+   "s": 24.67,
+   "e": 24.81,
+   "seg": 5
   },
   {
    "w": "este",
-   "s": 24.36,
-   "e": 24.56
+   "s": 24.81,
+   "e": 25.01,
+   "seg": 5
   },
   {
    "w": "año",
-   "s": 24.56,
-   "e": 24.82
+   "s": 25.01,
+   "e": 25.27,
+   "seg": 5
   },
   {
    "w": "sea",
-   "s": 24.82,
-   "e": 25.16
+   "s": 25.27,
+   "e": 25.59,
+   "seg": 5
   },
   {
    "w": "un",
-   "s": 25.16,
-   "e": 25.3
+   "s": 25.59,
+   "e": 25.73,
+   "seg": 5
   },
   {
    "w": "año",
-   "s": 25.3,
-   "e": 25.46
+   "s": 25.73,
+   "e": 25.89,
+   "seg": 5
   },
   {
-   "w": "diferente",
-   "s": 25.46,
-   "e": 25.78
+   "w": "diferente.",
+   "s": 25.89,
+   "e": 26.15,
+   "seg": 5
   }
  ],
  "sonido": {
-  "cama": "musica/motivacion-cinematica",
+  "cama": "musica/esperanza-piano",
   "ambiente": null
  },
- "armado": "2026-11-27T08:50:12"
+ "armado": "2026-11-28T23:30:02"
 }

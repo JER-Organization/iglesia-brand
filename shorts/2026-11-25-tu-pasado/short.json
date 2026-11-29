@@ -5,57 +5,79 @@
   "id": "2026-11-25-tu-pasado",
   "titulo": "Tu pasado no gobierna tu futuro",
   "tipo": "reel",
+  "campana": "navidad-2026",
   "kit": "estandar",
-  "gancho": "Tu pasado no gobierna tu futuro",
-  "por_que": "La frase más reenviable de la prédica: idea completa en 28 s, con la lista de errores que cualquiera reconoce y el remate repetido.",
-  "enfasis": [
-   "pasado",
-   "futuro",
-   "pasó"
-  ],
-  "sonidos": [
-   {
-    "t": 0.0,
-    "id": "sfx/subida-luz",
-    "vol": 0.25
-   }
-  ],
+  "gancho": "Tu pasado no te gobierna",
+  "por_que": "Idea (tu pasado explica pero no gobierna) → la lista de errores que todos reconocen → «eso ya pasó» → remate con 2 Corintios 5:17: nueva criatura.",
   "segmentos": [
    {
     "toma": "t01",
-    "in": 840.46,
-    "out": 848.2,
-    "encuadre": "auto",
-    "zoom": 1.25,
-    "texto": "tu pasado puede explicar algunas cosas de tu vida pero no tiene que gobernar tu futuro"
+    "in": 840.26,
+    "out": 848.6,
+    "plano": "medio",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "Idea completa: tu pasado puede explicar algunas cosas, pero no tiene que gobernar tu futuro. Corta antes de la repetición (848.95)",
+    "_encuadre": "sin rostro: centro"
    },
    {
     "toma": "t01",
     "in": 854.74,
-    "out": 866.15,
-    "encuadre": "auto",
-    "zoom": 1.25,
-    "texto": "Sí, que te fue mal, tomaste malas decisiones, cometiste errores, volviste a cometer errores, pero eso ya pasó.",
-    "reubicar": [
-     "Sí,"
-    ]
+    "out": 858.5,
+    "plano": "medio",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "«Sí, que te fue mal, tomaste malas decisiones»: la lista empieza; out en la pausa de 1,9 s",
+    "_encuadre": "sin rostro: centro"
    },
    {
     "toma": "t01",
-    "in": 869.13,
-    "out": 875.01,
-    "encuadre": "auto",
-    "zoom": 1.25,
-    "transicion": "zoom",
-    "texto": "Tu pasado no tiene entonces que gobernar tu futuro.",
-    "reubicar": [
-     "Tu"
-    ]
+    "in": 859.92,
+    "out": 866.3,
+    "plano": "medio",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "«cometiste errores, volviste a cometer errores, pero eso ya pasó. Tu…»: se quita la pausa larga; el punch-in del kit esconde el salto; incluye el «Tu» que abre la frase siguiente",
+    "_encuadre": "sin rostro: centro"
+   },
+   {
+    "toma": "t01",
+    "in": 869.12,
+    "out": 874.88,
+    "plano": "medio",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "«…pasado no tiene entonces que gobernar tu futuro»: se quitan 3 s de silencio entre «Tu» y «pasado»",
+    "_encuadre": "sin rostro: centro"
+   },
+   {
+    "toma": "t01",
+    "in": 921.98,
+    "out": 926.6,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "barrido",
+    "ajustar": false,
+    "por_que": "Remate bíblico: «De modo que si alguno está en Cristo, nueva criatura es» (segundo intento, sin «dice la Biblia» ni «dígalo»). Otro plano de la transmisión (fondo azul, más cerca)",
+    "empuje": 0.05,
+    "_encuadre": "sin rostro: centro"
    }
+  ],
+  "subtitulos": true,
+  "subtitulos_estilo": "jer",
+  "enfasis": [
+   "pasado",
+   "futuro",
+   "pasó",
+   "nueva"
   ],
   "portada": {
    "toma": "t01",
-   "t": 869.5,
+   "t": 870.5,
    "titulo": "Tu pasado no gobierna tu futuro"
   },
   "personas": [
@@ -64,238 +86,370 @@
   "consentimiento": {
    "predicador": "si"
   },
-  "duracion": 25.0,
+  "notas_edicion": "Toma única t01 (transmisión 640×360). Segmentos 1–4 en el plano del púlpito (predicador al centro-izquierda, pantalla azul a la derecha), sin cortes de la transmisión; el 5 está en otro plano (cerca, fondo azul) tras el plano general de 897–910. Solo medio: la fuente no aguanta cerrado. Se descarta la repetición «tu pasado puede explicar…» (848.95–853.6) y el arranque «la Biblia nos enseña que el nombre de Jabes…» (depende del contexto).",
+  "duracion": 28.9,
   "avisos": [
-   "t01 00:14:14: entrada en silencio: 1.3 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)",
-   "t01 00:14:14: entrada movida +1.22 s (revisar que sea la frase pensada)",
-   "t01 00:14:29: entrada en silencio: 3.4 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)",
-   "t01 00:14:29: entrada movida +3.31 s (revisar que sea la frase pensada)"
+   "t01 00:14:19: palabra estirada «volviste» 861.2–862.9 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)"
+  ],
+  "correcciones": [
+   [
+    "javes",
+    "Jabes"
+   ],
+   [
+    "pasado Puede",
+    "pasado puede"
+   ],
+   [
+    "Que gobernar",
+    "que gobernar"
+   ],
+   [
+    "modo que si",
+    "De modo que si"
+   ],
+   [
+    "entonces.",
+    "entonces"
+   ]
   ]
  },
  "formato": "9x16",
+ "subtitulos": true,
+ "subtitulos_estilo": "jer",
+ "look": "jer",
  "kit": "estandar",
  "tokens": "series/navidad-2026/tokens.json",
- "duracion": 28.63,
+ "duracion": 33.09,
  "palabras": [
   {
-   "w": "tu",
+   "w": "Pero",
    "s": 0.0,
-   "e": 0.15
+   "e": 0.14,
+   "seg": 1
+  },
+  {
+   "w": "tu",
+   "s": 0.14,
+   "e": 0.38,
+   "seg": 1
   },
   {
    "w": "pasado",
-   "s": 0.15,
-   "e": 0.71
+   "s": 0.38,
+   "e": 0.84,
+   "seg": 1
   },
   {
    "w": "puede",
-   "s": 0.71,
-   "e": 1.21
+   "s": 0.84,
+   "e": 1.48,
+   "seg": 1
   },
   {
    "w": "explicar",
-   "s": 1.21,
-   "e": 1.57
+   "s": 1.48,
+   "e": 1.78,
+   "seg": 1
   },
   {
    "w": "algunas",
-   "s": 1.57,
-   "e": 2.05
+   "s": 1.78,
+   "e": 2.26,
+   "seg": 1
   },
   {
    "w": "cosas",
-   "s": 2.05,
-   "e": 2.41
+   "s": 2.26,
+   "e": 2.64,
+   "seg": 1
   },
   {
    "w": "de",
-   "s": 2.41,
-   "e": 2.61
+   "s": 2.64,
+   "e": 2.82,
+   "seg": 1
   },
   {
    "w": "tu",
-   "s": 2.61,
-   "e": 2.69
+   "s": 2.82,
+   "e": 2.88,
+   "seg": 1
   },
   {
    "w": "vida",
-   "s": 2.69,
-   "e": 2.95
+   "s": 2.88,
+   "e": 3.14,
+   "seg": 1
   },
   {
    "w": "pero",
-   "s": 2.95,
-   "e": 3.57
+   "s": 3.14,
+   "e": 3.78,
+   "seg": 1
   },
   {
    "w": "no",
-   "s": 3.57,
-   "e": 3.89
+   "s": 3.78,
+   "e": 4.1,
+   "seg": 1
   },
   {
    "w": "tiene",
-   "s": 3.89,
-   "e": 4.41
+   "s": 4.1,
+   "e": 4.54,
+   "seg": 1
   },
   {
    "w": "que",
-   "s": 4.41,
-   "e": 5.67
+   "s": 4.54,
+   "e": 5.32,
+   "seg": 1
   },
   {
    "w": "gobernar",
-   "s": 5.67,
-   "e": 6.27
+   "s": 5.32,
+   "e": 6.48,
+   "seg": 1
   },
   {
    "w": "tu",
-   "s": 6.27,
-   "e": 6.57
-  },
-  {
-   "w": "futuro",
-   "s": 6.57,
-   "e": 7.23
-  },
-  {
-   "w": "Sí,",
-   "s": 7.84,
-   "e": 8.105
-  },
-  {
-   "w": "que",
-   "s": 8.105,
-   "e": 8.37
-  },
-  {
-   "w": "te",
-   "s": 8.37,
-   "e": 8.47
-  },
-  {
-   "w": "fue",
-   "s": 8.47,
-   "e": 8.65
-  },
-  {
-   "w": "mal,",
-   "s": 8.65,
-   "e": 8.99
-  },
-  {
-   "w": "tomaste",
-   "s": 9.13,
-   "e": 9.99
-  },
-  {
-   "w": "malas",
-   "s": 9.99,
-   "e": 10.33
-  },
-  {
-   "w": "decisiones,",
-   "s": 10.33,
-   "e": 11.13
-  },
-  {
-   "w": "cometiste",
-   "s": 12.09,
-   "e": 13.33
-  },
-  {
-   "w": "errores,",
-   "s": 13.33,
-   "e": 14.01
-  },
-  {
-   "w": "volviste",
-   "s": 14.05,
-   "e": 15.37
-  },
-  {
-   "w": "a",
-   "s": 15.82,
-   "e": 15.98
-  },
-  {
-   "w": "cometer",
-   "s": 15.98,
-   "e": 16.34
-  },
-  {
-   "w": "errores,",
-   "s": 16.34,
-   "e": 16.94
-  },
-  {
-   "w": "pero",
-   "s": 16.94,
-   "e": 18.0
-  },
-  {
-   "w": "eso",
-   "s": 18.12,
-   "e": 18.28
-  },
-  {
-   "w": "ya",
-   "s": 18.28,
-   "e": 18.42
-  },
-  {
-   "w": "pasó.",
-   "s": 18.42,
-   "e": 18.72
-  },
-  {
-   "w": "Tu",
-   "s": 19.21,
-   "e": 19.33
-  },
-  {
-   "w": "pasado",
-   "s": 19.33,
-   "e": 19.57
-  },
-  {
-   "w": "no",
-   "s": 19.57,
-   "e": 19.89
-  },
-  {
-   "w": "tiene",
-   "s": 19.89,
-   "e": 20.23
-  },
-  {
-   "w": "entonces",
-   "s": 20.23,
-   "e": 20.71
-  },
-  {
-   "w": "que",
-   "s": 20.71,
-   "e": 22.01
-  },
-  {
-   "w": "gobernar",
-   "s": 22.27,
-   "e": 22.95
-  },
-  {
-   "w": "tu",
-   "s": 22.95,
-   "e": 24.09
+   "s": 6.48,
+   "e": 6.78,
+   "seg": 1
   },
   {
    "w": "futuro.",
-   "s": 24.18,
-   "e": 24.62
+   "s": 6.78,
+   "e": 7.26,
+   "seg": 1
+  },
+  {
+   "w": "Sí,",
+   "s": 8.34,
+   "e": 8.47,
+   "seg": 2
+  },
+  {
+   "w": "que",
+   "s": 8.63,
+   "e": 8.97,
+   "seg": 2
+  },
+  {
+   "w": "te",
+   "s": 8.97,
+   "e": 9.07,
+   "seg": 2
+  },
+  {
+   "w": "fue",
+   "s": 9.07,
+   "e": 9.25,
+   "seg": 2
+  },
+  {
+   "w": "mal,",
+   "s": 9.25,
+   "e": 9.61,
+   "seg": 2
+  },
+  {
+   "w": "tomaste",
+   "s": 9.73,
+   "e": 10.61,
+   "seg": 2
+  },
+  {
+   "w": "malas",
+   "s": 10.61,
+   "e": 10.93,
+   "seg": 2
+  },
+  {
+   "w": "decisiones.",
+   "s": 10.93,
+   "e": 11.75,
+   "seg": 2
+  },
+  {
+   "w": "cometiste",
+   "s": 12.1,
+   "e": 12.51,
+   "seg": 3
+  },
+  {
+   "w": "errores,",
+   "s": 12.51,
+   "e": 13.17,
+   "seg": 3
+  },
+  {
+   "w": "volviste",
+   "s": 13.39,
+   "e": 15.03,
+   "seg": 3
+  },
+  {
+   "w": "a",
+   "s": 15.03,
+   "e": 15.13,
+   "seg": 3
+  },
+  {
+   "w": "cometer",
+   "s": 15.13,
+   "e": 15.55,
+   "seg": 3
+  },
+  {
+   "w": "errores.",
+   "s": 15.55,
+   "e": 16.07,
+   "seg": 3
+  },
+  {
+   "w": "Pero",
+   "s": 16.77,
+   "e": 17.33,
+   "seg": 3
+  },
+  {
+   "w": "eso",
+   "s": 17.33,
+   "e": 17.47,
+   "seg": 3
+  },
+  {
+   "w": "ya",
+   "s": 17.47,
+   "e": 17.61,
+   "seg": 3
+  },
+  {
+   "w": "pasó.",
+   "s": 17.61,
+   "e": 17.91,
+   "seg": 3
+  },
+  {
+   "w": "pasado",
+   "s": 18.55,
+   "e": 18.93,
+   "seg": 4
+  },
+  {
+   "w": "no",
+   "s": 18.93,
+   "e": 19.23,
+   "seg": 4
+  },
+  {
+   "w": "tiene",
+   "s": 19.23,
+   "e": 19.59,
+   "seg": 4
+  },
+  {
+   "w": "entonces.",
+   "s": 19.59,
+   "e": 20.11,
+   "seg": 4
+  },
+  {
+   "w": "que",
+   "s": 21.06,
+   "e": 21.66,
+   "seg": 4
+  },
+  {
+   "w": "gobernar",
+   "s": 21.66,
+   "e": 22.32,
+   "seg": 4
+  },
+  {
+   "w": "tu",
+   "s": 22.32,
+   "e": 23.52,
+   "seg": 4
+  },
+  {
+   "w": "futuro.",
+   "s": 23.52,
+   "e": 23.94,
+   "seg": 4
+  },
+  {
+   "w": "De",
+   "s": 24.32,
+   "e": 24.467,
+   "seg": 5
+  },
+  {
+   "w": "modo",
+   "s": 24.467,
+   "e": 24.688,
+   "seg": 5
+  },
+  {
+   "w": "que",
+   "s": 24.688,
+   "e": 24.873,
+   "seg": 5
+  },
+  {
+   "w": "si",
+   "s": 24.873,
+   "e": 25.02,
+   "seg": 5
+  },
+  {
+   "w": "alguno",
+   "s": 25.02,
+   "e": 25.38,
+   "seg": 5
+  },
+  {
+   "w": "está",
+   "s": 25.38,
+   "e": 25.5,
+   "seg": 5
+  },
+  {
+   "w": "en",
+   "s": 25.5,
+   "e": 25.6,
+   "seg": 5
+  },
+  {
+   "w": "Cristo",
+   "s": 25.6,
+   "e": 25.88,
+   "seg": 5
+  },
+  {
+   "w": "nueva",
+   "s": 25.88,
+   "e": 26.74,
+   "seg": 5
+  },
+  {
+   "w": "criatura",
+   "s": 26.74,
+   "e": 27.78,
+   "seg": 5
+  },
+  {
+   "w": "es",
+   "s": 27.78,
+   "e": 28.42,
+   "seg": 5
   }
  ],
  "sonido": {
-  "cama": "musica/navidad-calida",
+  "cama": "musica/pulso-moderno",
   "ambiente": null
  },
- "armado": "2026-11-24T08:16:37"
+ "armado": "2026-11-28T23:32:37"
 }

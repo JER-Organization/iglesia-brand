@@ -2,54 +2,52 @@
 <html><head><meta charset="UTF-8"></head><body>
 <template>
   <style>
+    @font-face { font-family: "Geist Mono"; src: url("assets/fonts/GeistMono.woff2"); font-weight: 100 900; font-display: block; }
     #cierre { position: absolute; inset: 0; opacity: 0; overflow: hidden; }
-    #c-fondo { position: absolute; inset: 0; background: var(--c-fondo, #2a0f12) url(assets/cierre/fondo.jpg) center / cover no-repeat; }
-    #c-vineta { position: absolute; inset: 0; background: radial-gradient(75% 60% at 50% 46%, transparent 40%, rgb(0 0 0 / .55)); }
-    #cierre .ob { position: absolute; transform: translateX(-50%); filter: drop-shadow(0 15px 23px rgb(0 0 0 / .45)); }
-    #cierre .ob.cuelga { transform-origin: 50% 0; }
-    #c-centro { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); display: flex;
-                flex-direction: column; align-items: center; gap: 42px; text-align: center; }
-    #c-lema { font-family: var(--f-script, var(--f-display)), cursive; font-size: 162px; line-height: 1.05;
-              color: var(--c-sobre-fondo, #f4ead8); padding: 0 .3em; text-shadow: 0 4px 24px rgb(0 0 0 / .45); }
-    #c-logo { width: 238px; height: 148px; background: var(--c-sobre-fondo, #f4ead8);
+    #c-fondo { position: absolute; inset: 0; background: var(--c-fondo, #4a1420) url(assets/cierre/fondo.jpg) center / cover no-repeat; }
+    #c-vineta { position: absolute; inset: 0; background: radial-gradient(80% 62% at 50% 45%, transparent 35%, rgb(0 0 0 / .5)); }
+    #cierre .ob { position: absolute; transform: translateX(-50%); filter: drop-shadow(0 15px 27px rgb(0 0 0 / .45)); }
+    #c-centro { position: absolute; left: 0; right: 0; top: 46%; transform: translateY(-50%); display: flex;
+                flex-direction: column; align-items: center; text-align: center; }
+    #c-logo { width: 367px; height: 136px; background: var(--c-sobre-fondo, #f3e8dc);
               -webkit-mask: url(assets/jer.svg) center / contain no-repeat; mask: url(assets/jer.svg) center / contain no-repeat; }
-    #c-cta { font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 600; font-size: 39px;
-             letter-spacing: .14em; text-transform: uppercase; color: var(--c-sobre-fondo, #f4ead8); opacity: .9; max-width: 80%; }
+    #c-lema { margin-top: 81px; font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 600;
+              font-size: 113px; line-height: 1.02; letter-spacing: -0.035em; color: var(--c-sobre-fondo, #f3e8dc); }
+    #c-lema .res { position: relative; display: inline-block; padding: 0 .16em; margin-left: .04em; }
+    #c-lema .caja { position: absolute; inset: .06em 0 .02em 0; background: var(--c-claro, #f3e8dc); transform-origin: 0 50%; }
+    #c-lema .txt { position: relative; font-style: italic; font-weight: 800; color: var(--c-sobre-claro, #6e1a2a); }
+    #c-dato { margin-top: 65px; font-family: "Geist Mono", monospace; font-weight: 500; font-size: 35px;
+              letter-spacing: .08em; text-transform: uppercase; color: var(--c-sobre-fondo, #f3e8dc); opacity: .85; max-width: 82%;
+              text-wrap: balance; }
   </style>
   <div id="cierre" data-composition-id="cierre" data-width="1080" data-height="1920" data-duration="4.000">
     <div id="c-fondo"></div>
-    <img class="ob cuelga" id="c-o1" src="assets/cierre/o1.png" style="left: 20%; width: 30%; top: -6%;" alt="">
-    <img class="ob cuelga" id="c-o2" src="assets/cierre/o2.png" style="left: 80%; width: 34%; top: -10%;" alt="">
-    <img class="ob base" id="c-o3" src="assets/cierre/o3.png" style="left: 18%; width: 40%; bottom: -2%;" alt="">
-    <img class="ob base" id="c-o4" src="assets/cierre/o4.png" style="left: 82%; width: 26%; bottom: 1%;" alt="">
+    <img class="ob" id="c-o1" src="assets/cierre/o1.png" style="left: 20%; width: 30%; top: -6%;" alt="">
     <div id="c-vineta"></div>
     <div id="c-centro">
-      <div id="c-lema">Mi casa, mi familia</div>
       <div id="c-logo"></div>
-      <div id="c-cta">Síguenos · JER Iglesia</div>
+      <div id="c-lema">Mi casa,<br>mi <span class="res"><span class="caja"></span><span class="txt">familia</span></span></div>
+      
     </div>
   </div>
   <script>
-    const O = [{"id": "#c-o1", "mov": "cuelga", "rot": 0}, {"id": "#c-o2", "mov": "cuelga", "rot": 0}, {"id": "#c-o3", "mov": "base", "rot": -6}, {"id": "#c-o4", "mov": "base", "rot": 0}], T = 4.000, H = 1920;
+    const O = [{"id": "#c-o1", "rot": 0}], T = 4.000, H = 1920;
     const tl = gsap.timeline({ paused: true });
-    tl.to("#cierre", { opacity: 1, duration: 0.45, ease: "power1.inOut" }, 0)
-      .fromTo("#c-fondo", { scale: 1.08 }, { scale: 1, duration: T, ease: "power1.out" }, 0);
-    // Los objetos llegan según su física: lo que cuelga baja y se mece, lo apoyado sube, lo que flota aparece.
-    O.forEach((o, i) => {
-      const t = 0.15 + i * 0.12;
-      if (o.mov === "cuelga") {
-        tl.fromTo(o.id, { y: -0.16 * H, opacity: 0, rotation: o.rot - 4 }, { y: 0, opacity: 1, rotation: o.rot, duration: 1.4, ease: "back.out(1.2)" }, t)
-          .to(o.id, { rotation: o.rot + 1.5, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: Math.max(0, Math.floor((T - t - 1.4) / 1.1) - 1) }, t + 1.4);
-      } else if (o.mov === "base") {
-        tl.fromTo(o.id, { y: 0.06 * H, opacity: 0, rotation: o.rot }, { y: 0, opacity: 1, rotation: o.rot, duration: 1.1, ease: "power3.out" }, t);
-      } else {
-        tl.fromTo(o.id, { scale: 0.94, opacity: 0 }, { scale: 1, opacity: 1, duration: 1.1, ease: "power2.out" }, t);
-      }
+    // 1. Fondo. 2. JER solo, al centro del bloque. 3. El logo sube a su sitio y entra el lema; el resaltado crece
+    // de izquierda a derecha. 4. El dato.
+    const centro = document.querySelector("#c-centro"), logo = document.querySelector("#c-logo");
+    const baja = centro.offsetHeight / 2 - logo.offsetHeight / 2;
+    tl.to("#cierre", { opacity: 1, duration: 0.4, ease: "power1.inOut" }, 0)
+      .fromTo("#c-fondo", { scale: 1.06 }, { scale: 1, duration: T, ease: "power1.out" }, 0)
+      .set("#c-lema", { opacity: 0 }, 0)
+      .fromTo("#c-logo", { opacity: 0, y: baja + 18, scale: 0.96 }, { opacity: 1, y: baja, scale: 1, duration: 0.6, ease: "power3.out" }, 0.25)
+      .to("#c-logo", { y: 0, duration: 0.6, ease: "power3.inOut" }, 1.05)
+      .fromTo("#c-lema", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.3)
+      .fromTo("#c-lema .caja", { scaleX: 0 }, { scaleX: 1, duration: 0.52, ease: "expo.out" }, 1.55);
+    
+    O.forEach((o) => {
+      tl.fromTo(o.id, { y: 0.05 * H, opacity: 0, rotation: o.rot }, { y: 0, opacity: 1, rotation: o.rot, duration: 1.4, ease: "power3.out" }, 0.5);
     });
-    // El lema se escribe de izquierda a derecha; después el logo y el CTA.
-    tl.fromTo("#c-lema", { clipPath: "inset(-40% 105% -40% -5%)" }, { clipPath: "inset(-40% -5% -40% -5%)", duration: 1.3, ease: "power1.inOut" }, 0.45)
-      .fromTo("#c-logo", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, 1.45)
-      .fromTo("#c-cta", { opacity: 0, y: 12 }, { opacity: 0.9, y: 0, duration: 0.5, ease: "power2.out" }, 1.75);
     tl.set({}, {}, T);
     window.__timelines["cierre"] = tl;
   </script>

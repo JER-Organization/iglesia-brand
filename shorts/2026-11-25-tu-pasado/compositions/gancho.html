@@ -3,14 +3,15 @@
 <template>
   <style>
     #gancho { position: absolute; inset: 0; pointer-events: none; }
-    #gancho .t { position: absolute; left: 0; right: 0; top: 300px; padding: 0 86px; text-align: center; }
+    #gancho .t { position: absolute; left: 0; right: 0; top: 270px; padding: 0 86px; text-align: center;
+                 text-wrap: balance; }
     #gancho .t span { display: inline; font-family: var(--f-display, "Archivo"), serif; font-weight: 700;
-                      font-size: 84px; line-height: 1.12; color: var(--c-sobre-claro, #1c1414);
+                      font-size: 76px; line-height: 1.12; color: var(--c-sobre-claro, #1c1414);
                       background: var(--c-claro, #f4ead8); padding: .08em .28em; box-decoration-break: clone;
                       -webkit-box-decoration-break: clone; border-radius: .12em; }
   </style>
   <div id="gancho" data-composition-id="gancho" data-width="1080" data-height="1920" data-duration="3.2">
-    <div class="t"><span id="g-txt">Tu pasado no gobierna tu futuro</span></div>
+    <div class="t"><span id="g-txt">Tu pasado no te gobierna</span></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });

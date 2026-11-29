@@ -5,37 +5,45 @@
 <style>
   html, body { margin: 0; background: #000; overflow: hidden; }
   #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--c-fondo, #000); }
-  .toma { position: absolute; inset: 0; will-change: transform, opacity; }
+  .toma { position: absolute; inset: 0; will-change: transform, opacity; transform-origin: 50% 36%; }
   .toma video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   [data-composition-id="main"] > div[data-composition-src] { position: absolute; inset: 0; }
   #luz { position: absolute; inset: -20%; pointer-events: none; mix-blend-mode: screen; opacity: 0; z-index: 3;
           background: radial-gradient(40% 55% at 30% 45%, rgb(255 190 110 / .85), transparent 70%),
                       radial-gradient(35% 45% at 70% 60%, rgb(255 120 90 / .55), transparent 70%); }
   #destello { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; z-index: 3; }
-  #el-subs { z-index: 6; } #el-gancho { z-index: 7; } #el-cierre { z-index: 8; }
+  #el-subs { z-index: 6; } #el-rot { z-index: 6; } #el-gancho { z-index: 7; } #el-cierre { z-index: 8; }
 </style></head>
 <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="35.8" data-width="1080" data-height="1920">
-      <div class="toma" id="w-s01"><video id="s01" class="clip" src="assets/clips/s01.mp4" playsinline data-start="0.0" data-duration="9.96" data-media-start="0.6" data-track-index="0" data-has-audio="true" data-volume="1" data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0.0, "v": 1}, {"t": 9.88, "v": 1}, {"t": 9.96, "v": 0}]}]}'></video></div>
-      <div class="toma" id="w-s02"><video id="s02" class="clip" src="assets/clips/s02.mp4" playsinline data-start="9.36" data-duration="22.84" data-media-start="0.6" data-track-index="1" data-has-audio="true" data-volume="1" data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.6, "v": 1}, {"t": 22.76, "v": 1}, {"t": 22.84, "v": 0}]}]}'></video></div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="50.05" data-width="1080" data-height="1920">
+      <div class="toma" id="w-s01"><video id="s01" class="clip" src="assets/clips/s01.mp4" playsinline data-start="0.0" data-duration="8.35" data-media-start="0.6" data-track-index="0" data-has-audio="true" data-volume="1" data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0.0, "v": 1}, {"t": 8.27, "v": 1}, {"t": 8.35, "v": 0}]}]}'></video></div>
+      <div class="toma" id="w-s02"><video id="s02" class="clip" src="assets/clips/s02.mp4" playsinline data-start="8.35" data-duration="22.9" data-media-start="0.6" data-track-index="1" data-has-audio="true" data-volume="1" data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.03, "v": 1}, {"t": 22.82, "v": 1}, {"t": 22.9, "v": 0}]}]}'></video></div>
+      <div class="toma" id="w-s03"><video id="s03" class="clip" src="assets/clips/s03.mp4" playsinline data-start="30.65" data-duration="15.8" data-media-start="0.6" data-track-index="0" data-has-audio="true" data-volume="1" data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.6, "v": 1}, {"t": 15.4, "v": 1}, {"t": 15.8, "v": 0}]}]}'></video></div>
       <div id="luz"></div><div id="destello"></div>
 
-      <div id="el-subs" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-track-kind="captions" data-start="0" data-duration="32.2" data-track-index="5" data-width="1080" data-height="1920"></div>
+      <div id="el-subs" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-track-kind="captions" data-start="0" data-duration="46.45" data-track-index="5" data-width="1080" data-height="1920"></div>
       <div id="el-gancho" data-composition-id="gancho" data-composition-src="compositions/gancho.html" data-start="0" data-duration="3.2" data-track-index="6" data-width="1080" data-height="1920"></div>
-      <div id="el-cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="31.800" data-duration="4.000" data-track-index="7" data-width="1080" data-height="1920"></div>
-      <audio id="cama" src="assets/audio/musica-oracion-pad.mp3" data-start="0" data-duration="35.8" data-track-index="10" data-volume="0.15" data-fade-in="0.6" data-fade-out="1.8"></audio>
-      <audio id="firma" src="assets/audio/firma-jer-navidad.mp3" data-start="32.350" data-track-index="12" data-volume="0.5"></audio>
+      <div id="el-cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="46.200" data-duration="3.850" data-track-index="7" data-width="1080" data-height="1920"></div>
+      <audio id="cama" src="assets/audio/musica-intimo-guitarra.mp3" data-start="0" data-duration="50.05" data-track-index="10" data-volume="0.13" data-fade-in="0.6" data-fade-out="1.8"></audio>
     </div>
 <script>
   // GENERADO por tools/video.py armar — las transiciones salen del kit «calma» (shorts/_kit/kits.json).
-  const D = {"clips": [{"id": "s01", "src": "assets/clips/s01.mp4", "start": 0.0, "dur": 9.96, "media_start": 0.6, "audio": true, "transicion": "entrada", "solape": 0.0, "punch": null}, {"id": "s02", "src": "assets/clips/s02.mp4", "start": 9.36, "dur": 22.84, "media_start": 0.6, "audio": true, "transicion": "fundido", "solape": 0.6, "punch": null}], "kit": {"nombre": "calma", "descripcion": "Oraci\u00f3n, testimonios, momentos \u00edntimos: fundidos de 0,6 s, sin punch-in, sin efectos de sonido.", "transicion": {"tipo": "fundido", "dur": 0.6}, "punch": 1.0, "deriva": 0.025, "cierre": 2.8, "sfx": false, "audio": {"cama": "musica/intimo-guitarra", "firma": "firma/jer"}}, "fin": 32.2, "W": 1080, "H": 1920};
+  const D = {"clips": [{"id": "s01", "src": "assets/clips/s01.mp4", "start": 0.0, "dur": 8.35, "media_start": 0.6, "audio": true, "toma_in": 2541.05, "transicion": "entrada", "solape": 0.0, "punch": null, "camara": "fijo", "empuje": null}, {"id": "s02", "src": "assets/clips/s02.mp4", "start": 8.35, "dur": 22.9, "media_start": 0.6, "audio": true, "toma_in": 2549.4, "transicion": "corte", "solape": 0.0, "punch": null, "camara": "fijo", "empuje": null}, {"id": "s03", "src": "assets/clips/s03.mp4", "start": 30.65, "dur": 15.8, "media_start": 0.6, "audio": true, "toma_in": 2575.72, "transicion": "fundido", "solape": 0.6, "punch": null, "camara": "empuje", "empuje": 0.05}], "kit": {"nombre": "calma", "descripcion": "Oraci\u00f3n, testimonios, momentos \u00edntimos: fundidos de 0,6 s, sin punch-in, sin efectos de sonido.", "transicion": {"tipo": "fundido", "dur": 0.6}, "punch": 1.0, "deriva": 0.025, "cierre": 2.8, "sfx": false, "audio": {"cama": "musica/intimo-guitarra", "firma": "firma/jer"}}, "fin": 46.45, "W": 1080, "H": 1920};
   const tl = gsap.timeline({ paused: true });
   const K = D.kit;
   D.clips.forEach((c, i) => {
     const w = "#w-" + c.id, t = c.start, fin = c.start + c.dur;
     // Movimiento de cámara leve dentro de cada toma (oculta los saltos de corte).
-    const z0 = c.punch ? c.punch : (i % 2 ? (K.punch || 1.0) : 1.0);
-    tl.fromTo(w, { scale: z0 }, { scale: z0 * (1 + (K.deriva || 0)), duration: c.dur, ease: "none" }, t);
+    const z0 = c.punch ? c.punch : (c.camara ? 1.0 : (i % 2 ? (K.punch || 1.0) : 1.0));
+    // camara: «fijo» = plano quieto (el zoom lo da el recorte) · «empuje» = acercamiento lento y continuo, para lo
+    // íntimo o lo que pesa · «deriva» (por defecto) = deriva leve del kit, casi imperceptible.
+    if (c.camara === "fijo") {
+      tl.set(w, { scale: z0 }, t);
+    } else if (c.camara === "empuje") {
+      tl.fromTo(w, { scale: z0 }, { scale: z0 * (1 + (c.empuje || 0.08)), duration: c.dur, ease: "sine.inOut" }, t);
+    } else {
+      tl.fromTo(w, { scale: z0 }, { scale: z0 * (1 + (K.deriva || 0)), duration: c.dur, ease: "none" }, t);
+    }
     if (i === 0) { tl.fromTo(w, { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power1.out" }, 0); return; }
     const s = c.solape || 0.001;
     if (c.transicion === "fundido" || c.transicion === "luz") {
@@ -58,7 +66,7 @@
   });
   // Final: la última toma se apaga hacia el cierre.
   tl.to("#w-" + D.clips[D.clips.length - 1].id, { opacity: 0, duration: 0.5, ease: "power1.in" }, D.fin - 0.4);
-  tl.set({}, {}, 35.8);
+  tl.set({}, {}, 50.05);
   window.__timelines["main"] = tl;
 </script>
 </body></html>

@@ -489,9 +489,13 @@ def cola_final(d: Path, toma: dict, src: Path, a: float, b: float) -> float:
     """Salida del ÚLTIMO segmento: donde la voz se apaga de verdad (medida en el audio, no el final de Whisper, que
     corta la última sílaba) + COLA_FINAL, sin llegar a lo que se dice después en la toma. Sin esto el cierre
     entra encima de la última palabra y el final se siente apurado."""
-    ult = [w for w in palabras_toma(d, toma["id"], todas=True) if a < w["s"] < b]
-    t_w = ult[-1]["e"] if ult else b
-    tope = min(toma["duracion"], t_w + 2.0)
+    pal = palabras_toma(d, toma["id"], todas=True)
+    ult = [w for w in pal if a < w["s"] < b]
+    t_w = min(ult[-1]["e"], b + 1.0) if ult else b     # una palabra estirada por Whisper no arrastra la cola
+    sig = next((w["s"] for w in pal if w["s"] >= b - 0.02 and w not in ult), None)
+    tope = min(toma["duracion"], t_w + 2.0, (sig - 0.05) if sig else 1e9)   # nunca dentro de lo que sigue
+    if tope <= b:
+        return b
     r = borde_voz(src, t_w, tope)
     fin_voz = max(t_w, r[0]) if r else t_w
     limite = (r[1] - 0.12) if r and r[1] else tope

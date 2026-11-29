@@ -1,51 +1,59 @@
 1
-00:00:00,100 --> 00:00:00,620
+00:00:00,000 --> 00:00:00,250
 Hola,
 
 2
-00:00:00,660 --> 00:00:02,040
-soy Rosita. Hola,
+00:00:00,370 --> 00:00:01,670
+soy Rosita Hola,
 
 3
-00:00:02,120 --> 00:00:02,820
-soy Roxana.
+00:00:01,830 --> 00:00:02,800
+soy Roxana y.
 
 4
-00:00:03,000 --> 00:00:04,060
-Y al final,
+00:00:02,800 --> 00:00:04,460
+Al final de eso se trata todo
 
 5
-00:00:04,060 --> 00:00:06,200
-de eso se trata todo esto.
+00:00:04,460 --> 00:00:04,880
+esto.
 
 6
-00:00:06,470 --> 00:00:08,450
-De recordar que la vida con Dios
+00:00:05,100 --> 00:00:06,570
+de recordar que la vida con Dios
 
 7
-00:00:08,450 --> 00:00:10,710
+00:00:06,570 --> 00:00:08,850
 no es un camino de recorrer solos.
 
 8
-00:00:10,710 --> 00:00:12,430
+00:00:09,000 --> 00:00:09,990
 Queremos conocerte,
 
 9
-00:00:12,530 --> 00:00:16,280
-conectar contigo Así que mantente pendiente de
+00:00:10,070 --> 00:00:11,770
+conectar contigo y que puedas contar
 
 10
-00:00:16,280 --> 00:00:16,680
-tu WhatsApp.
+00:00:11,770 --> 00:00:13,350
+con personas que te acompañen.
 
 11
-00:00:16,840 --> 00:00:18,980
-Queremos estar en contacto contigo.
+00:00:13,380 --> 00:00:15,930
+Así que mantente pendiente de tu WhatsApp,
 
 12
-00:00:19,030 --> 00:00:21,590
-Nos vemos pronto Y recuerda,
+00:00:16,190 --> 00:00:16,400
+que.
 
 13
-00:00:21,590 --> 00:00:23,250
-estamos más cerca de ti
+00:00:16,400 --> 00:00:18,350
+Queremos estar en contacto contigo.
+
+14
+00:00:18,550 --> 00:00:20,490
+Nos vemos pronto y recuerda,
+
+15
+00:00:20,490 --> 00:00:22,130
+estamos más cerca de ti.
