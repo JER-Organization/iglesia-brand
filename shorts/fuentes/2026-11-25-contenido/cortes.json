@@ -1611,72 +1611,38 @@
       "tipo": "reel",
       "campana": "navidad-2026",
       "gancho": "Diciembre es para acercarnos",
-      "enfasis": [
-        "Navidad",
-        "Jesús",
-        "familia"
-      ],
+      "enfasis": [],
       "segmentos": [
         {
           "toma": "t37",
-          "in": 2.0,
-          "out": 6.0,
+          "in": 2.12,
+          "out": 10.37,
           "plano": "medio",
-          "camara": "deriva",
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Diciembre es el momento perfecto para acercarnos más a Dios",
-          "por_que": "plano medio: contexto",
-          "habla": 0
+          "por_que": "abre: diciembre y el propósito de la Navidad"
         },
         {
           "toma": "t37",
-          "in": 6.0,
-          "out": 10.36,
+          "in": 10.37,
+          "out": 18.6,
           "plano": "cerrado",
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "e invitar a que las personas conozcan el verdadero propósito de la Navidad.",
-          "por_que": "punch-in: el propósito de la Navidad",
-          "habla": 0
-        },
-        {
-          "toma": "t37",
-          "in": 10.36,
-          "out": 13.32,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Así que trae a todos tus amigos, trae a toda tu familia",
-          "por_que": "plano medio: contexto",
-          "habla": 0
-        },
-        {
-          "toma": "t37",
-          "in": 13.32,
-          "out": 18.6,
-          "plano": "medio",
-          "camara": "empuje",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "para que conozcan el mensaje de amor que tiene Jesús para cada uno de ustedes.",
-          "por_que": "empuje: el mensaje de amor de Jesús",
-          "empuje": 0.08,
-          "habla": 0
+          "por_que": "la invitación, más cerca: trae a tu familia"
         },
         {
           "toma": "t37",
           "in": 18.6,
-          "out": 24.2,
-          "plano": "cerrado",
-          "camara": "fijo",
+          "out": 23.98,
+          "plano": "medio",
+          "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Este domingo de diciembre a las 9 de la mañana y a las 11 de la mañana.",
-          "por_que": "punch-in: el dato (domingo, 9 y 11)",
-          "habla": 0
+          "por_que": "el dato (horarios), con empuje lento al cierre",
+          "empuje": 0.05
         }
       ],
       "personas": [
@@ -1686,14 +1652,23 @@
         "Melissa": "pendiente"
       },
       "cta": "Domingos 9:00 y 11:00 · JER Iglesia",
-      "duracion": 22.2,
+      "duracion": 21.9,
       "avisos": [
         "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
       ],
       "cierre": {
-        "objetos": []
+        "objetos": [],
+        "dato": true
       },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+      "notas_edicion": "Una sola toma limpia de Melissa; cortes solo en fin de oración para cambiar de plano (medio → cerrado en la invitación → medio con empuje en el dato).",
+      "kit": "conversacion",
+      "musica": "musica/navidad-calida",
+      "enfasis_grande": [
+        "verdadero propósito",
+        "toda tu familia"
+      ],
+      "por_que": "Diciembre → el sentido real de la Navidad → trae a los tuyos → cuándo (domingos 9:00 y 11:00).",
+      "subtitulos": true
     },
     {
       "id": "2026-12-18-navidad-es-jesus",

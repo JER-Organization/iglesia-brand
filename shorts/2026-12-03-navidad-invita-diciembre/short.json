@@ -7,77 +7,41 @@
   "tipo": "reel",
   "campana": "navidad-2026",
   "gancho": "Diciembre es para acercarnos",
-  "enfasis": [
-   "Navidad",
-   "Jesús",
-   "familia"
-  ],
+  "enfasis": [],
   "segmentos": [
    {
     "toma": "t37",
-    "in": 2.0,
-    "out": 6.0,
+    "in": 2.12,
+    "out": 10.37,
     "plano": "medio",
-    "camara": "deriva",
+    "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "Diciembre es el momento perfecto para acercarnos más a Dios",
-    "por_que": "plano medio: contexto",
-    "habla": 0,
+    "por_que": "abre: diciembre y el propósito de la Navidad",
     "_encuadre": "medio de la persona 0 (x=0.531)"
    },
    {
     "toma": "t37",
-    "in": 6.0,
-    "out": 10.36,
+    "in": 10.37,
+    "out": 18.6,
     "plano": "cerrado",
     "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "e invitar a que las personas conozcan el verdadero propósito de la Navidad.",
-    "por_que": "punch-in: el propósito de la Navidad",
-    "habla": 0,
+    "por_que": "la invitación, más cerca: trae a tu familia",
     "_encuadre": "cerrado de la persona 0 (x=0.531)"
-   },
-   {
-    "toma": "t37",
-    "in": 10.36,
-    "out": 13.32,
-    "plano": "medio",
-    "camara": "deriva",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "Así que trae a todos tus amigos, trae a toda tu familia",
-    "por_que": "plano medio: contexto",
-    "habla": 0,
-    "_encuadre": "medio de la persona 0 (x=0.531)"
-   },
-   {
-    "toma": "t37",
-    "in": 13.32,
-    "out": 18.6,
-    "plano": "medio",
-    "camara": "empuje",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "para que conozcan el mensaje de amor que tiene Jesús para cada uno de ustedes.",
-    "por_que": "empuje: el mensaje de amor de Jesús",
-    "empuje": 0.08,
-    "habla": 0,
-    "_encuadre": "medio de la persona 0 (x=0.531)"
    },
    {
     "toma": "t37",
     "in": 18.6,
-    "out": 24.2,
-    "plano": "cerrado",
-    "camara": "fijo",
+    "out": 23.98,
+    "plano": "medio",
+    "camara": "empuje",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "Este domingo de diciembre a las 9 de la mañana y a las 11 de la mañana.",
-    "por_que": "punch-in: el dato (domingo, 9 y 11)",
-    "habla": 0,
-    "_encuadre": "cerrado de la persona 0 (x=0.531)"
+    "por_que": "el dato (horarios), con empuje lento al cierre",
+    "empuje": 0.05,
+    "_encuadre": "medio de la persona 0 (x=0.531)"
    }
   ],
   "personas": [
@@ -87,360 +51,438 @@
    "Melissa": "pendiente"
   },
   "cta": "Domingos 9:00 y 11:00 · JER Iglesia",
-  "duracion": 22.2,
+  "duracion": 21.9,
   "avisos": [
    "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
   ],
   "cierre": {
-   "objetos": []
+   "objetos": [],
+   "dato": true
   },
-  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+  "notas_edicion": "Una sola toma limpia de Melissa; cortes solo en fin de oración para cambiar de plano (medio → cerrado en la invitación → medio con empuje en el dato).",
+  "kit": "conversacion",
+  "musica": "musica/navidad-calida",
+  "enfasis_grande": [
+   "verdadero propósito",
+   "toda tu familia"
+  ],
+  "por_que": "Diciembre → el sentido real de la Navidad → trae a los tuyos → cuándo (domingos 9:00 y 11:00).",
+  "subtitulos": true
  },
  "formato": "9x16",
  "subtitulos": true,
- "kit": "navidad",
+ "subtitulos_estilo": "revelado",
+ "look": "mate",
+ "kit": "conversacion",
  "tokens": "series/navidad-2026/tokens.json",
- "duracion": 25.8,
+ "duracion": 26.34,
  "palabras": [
   {
    "w": "Diciembre",
-   "s": 0.12,
-   "e": 0.6
+   "s": 0.0,
+   "e": 0.48,
+   "seg": 1
   },
   {
    "w": "es",
-   "s": 0.6,
-   "e": 0.84
+   "s": 0.48,
+   "e": 0.72,
+   "seg": 1
   },
   {
    "w": "el",
-   "s": 0.84,
-   "e": 0.98
+   "s": 0.72,
+   "e": 0.86,
+   "seg": 1
   },
   {
    "w": "momento",
-   "s": 0.98,
-   "e": 1.26
+   "s": 0.86,
+   "e": 1.14,
+   "seg": 1
   },
   {
    "w": "perfecto",
-   "s": 1.26,
-   "e": 2.46
+   "s": 1.14,
+   "e": 2.34,
+   "seg": 1
   },
   {
    "w": "para",
-   "s": 2.46,
-   "e": 2.76
+   "s": 2.34,
+   "e": 2.64,
+   "seg": 1
   },
   {
    "w": "acercarnos",
-   "s": 2.76,
-   "e": 3.34
+   "s": 2.64,
+   "e": 3.22,
+   "seg": 1
   },
   {
    "w": "más",
-   "s": 3.34,
-   "e": 3.64
+   "s": 3.22,
+   "e": 3.52,
+   "seg": 1
   },
   {
    "w": "a",
-   "s": 3.64,
-   "e": 3.8
+   "s": 3.52,
+   "e": 3.68,
+   "seg": 1
   },
   {
    "w": "Dios",
-   "s": 3.8,
-   "e": 4.0
+   "s": 3.68,
+   "e": 3.88,
+   "seg": 1
   },
   {
    "w": "e",
-   "s": 4.0,
-   "e": 4.22
+   "s": 3.88,
+   "e": 4.1,
+   "seg": 1
   },
   {
    "w": "invitar",
-   "s": 4.22,
-   "e": 4.64
+   "s": 4.1,
+   "e": 4.52,
+   "seg": 1
   },
   {
    "w": "a",
-   "s": 4.64,
-   "e": 4.8
+   "s": 4.52,
+   "e": 4.68,
+   "seg": 1
   },
   {
    "w": "que",
-   "s": 4.8,
-   "e": 4.96
+   "s": 4.68,
+   "e": 4.84,
+   "seg": 1
   },
   {
    "w": "las",
-   "s": 4.96,
-   "e": 5.1
+   "s": 4.84,
+   "e": 4.98,
+   "seg": 1
   },
   {
    "w": "personas",
-   "s": 5.1,
-   "e": 5.44
+   "s": 4.98,
+   "e": 5.32,
+   "seg": 1
   },
   {
    "w": "conozcan",
-   "s": 5.44,
-   "e": 6.12
+   "s": 5.32,
+   "e": 6.0,
+   "seg": 1
   },
   {
    "w": "el",
-   "s": 6.12,
-   "e": 6.34
+   "s": 6.0,
+   "e": 6.22,
+   "seg": 1
   },
   {
    "w": "verdadero",
-   "s": 6.34,
-   "e": 6.92
+   "s": 6.22,
+   "e": 6.8,
+   "seg": 1
   },
   {
    "w": "propósito",
-   "s": 6.92,
-   "e": 7.68
+   "s": 6.8,
+   "e": 7.56,
+   "seg": 1
   },
   {
    "w": "de",
-   "s": 7.68,
-   "e": 7.78
+   "s": 7.56,
+   "e": 7.66,
+   "seg": 1
   },
   {
    "w": "la",
-   "s": 7.78,
-   "e": 7.86
+   "s": 7.66,
+   "e": 7.74,
+   "seg": 1
   },
   {
    "w": "Navidad.",
-   "s": 7.86,
-   "e": 8.28
+   "s": 7.74,
+   "e": 8.16,
+   "seg": 1
   },
   {
    "w": "Así",
-   "s": 8.46,
-   "e": 8.94
+   "s": 8.34,
+   "e": 8.82,
+   "seg": 2
   },
   {
    "w": "que",
-   "s": 8.94,
-   "e": 9.18
+   "s": 8.82,
+   "e": 9.06,
+   "seg": 2
   },
   {
    "w": "trae",
-   "s": 9.18,
-   "e": 9.46
+   "s": 9.06,
+   "e": 9.34,
+   "seg": 2
   },
   {
    "w": "a",
-   "s": 9.46,
-   "e": 9.54
+   "s": 9.34,
+   "e": 9.42,
+   "seg": 2
   },
   {
    "w": "todos",
-   "s": 9.54,
-   "e": 9.7
+   "s": 9.42,
+   "e": 9.58,
+   "seg": 2
   },
   {
    "w": "tus",
-   "s": 9.7,
-   "e": 9.86
+   "s": 9.58,
+   "e": 9.74,
+   "seg": 2
   },
   {
    "w": "amigos,",
-   "s": 9.86,
-   "e": 10.16
+   "s": 9.74,
+   "e": 10.04,
+   "seg": 2
   },
   {
    "w": "trae",
-   "s": 10.38,
-   "e": 10.58
+   "s": 10.26,
+   "e": 10.46,
+   "seg": 2
   },
   {
    "w": "a",
-   "s": 10.58,
-   "e": 10.68
+   "s": 10.46,
+   "e": 10.56,
+   "seg": 2
   },
   {
    "w": "toda",
-   "s": 10.68,
-   "e": 10.82
+   "s": 10.56,
+   "e": 10.7,
+   "seg": 2
   },
   {
    "w": "tu",
-   "s": 10.82,
-   "e": 10.98
+   "s": 10.7,
+   "e": 10.86,
+   "seg": 2
   },
   {
    "w": "familia",
-   "s": 10.98,
-   "e": 11.32
+   "s": 10.86,
+   "e": 11.2,
+   "seg": 2
   },
   {
    "w": "para",
-   "s": 11.32,
-   "e": 12.02
+   "s": 11.2,
+   "e": 11.9,
+   "seg": 2
   },
   {
    "w": "que",
-   "s": 12.02,
-   "e": 12.24
+   "s": 11.9,
+   "e": 12.12,
+   "seg": 2
   },
   {
    "w": "conozcan",
-   "s": 12.24,
-   "e": 12.98
+   "s": 12.12,
+   "e": 12.86,
+   "seg": 2
   },
   {
    "w": "el",
-   "s": 12.98,
-   "e": 13.22
+   "s": 12.86,
+   "e": 13.1,
+   "seg": 2
   },
   {
    "w": "mensaje",
-   "s": 13.22,
-   "e": 13.94
+   "s": 13.1,
+   "e": 13.82,
+   "seg": 2
   },
   {
    "w": "de",
-   "s": 13.94,
-   "e": 14.16
+   "s": 13.82,
+   "e": 14.04,
+   "seg": 2
   },
   {
    "w": "amor",
-   "s": 14.16,
-   "e": 14.54
+   "s": 14.04,
+   "e": 14.42,
+   "seg": 2
   },
   {
    "w": "que",
-   "s": 14.54,
-   "e": 14.74
+   "s": 14.42,
+   "e": 14.62,
+   "seg": 2
   },
   {
    "w": "tiene",
-   "s": 14.74,
-   "e": 15.02
+   "s": 14.62,
+   "e": 14.9,
+   "seg": 2
   },
   {
    "w": "Jesús",
-   "s": 15.02,
-   "e": 15.28
+   "s": 14.9,
+   "e": 15.16,
+   "seg": 2
   },
   {
    "w": "para",
-   "s": 15.28,
-   "e": 15.6
+   "s": 15.16,
+   "e": 15.48,
+   "seg": 2
   },
   {
    "w": "cada",
-   "s": 15.6,
-   "e": 15.74
+   "s": 15.48,
+   "e": 15.62,
+   "seg": 2
   },
   {
    "w": "uno",
-   "s": 15.74,
-   "e": 16.06
+   "s": 15.62,
+   "e": 15.94,
+   "seg": 2
   },
   {
    "w": "de",
-   "s": 16.06,
-   "e": 16.14
+   "s": 15.94,
+   "e": 16.02,
+   "seg": 2
   },
   {
    "w": "ustedes.",
-   "s": 16.14,
-   "e": 16.44
+   "s": 16.02,
+   "e": 16.32,
+   "seg": 2
   },
   {
    "w": "Este",
-   "s": 16.76,
-   "e": 17.24
+   "s": 16.64,
+   "e": 17.12,
+   "seg": 3
   },
   {
    "w": "domingo",
-   "s": 17.24,
-   "e": 17.94
+   "s": 17.12,
+   "e": 17.82,
+   "seg": 3
   },
   {
    "w": "de",
-   "s": 17.94,
-   "e": 18.58
+   "s": 17.82,
+   "e": 18.46,
+   "seg": 3
   },
   {
    "w": "diciembre",
-   "s": 18.58,
-   "e": 19.24
+   "s": 18.46,
+   "e": 19.12,
+   "seg": 3
   },
   {
    "w": "a",
-   "s": 19.24,
-   "e": 19.56
+   "s": 19.12,
+   "e": 19.44,
+   "seg": 3
   },
   {
    "w": "las",
-   "s": 19.56,
-   "e": 19.72
+   "s": 19.44,
+   "e": 19.6,
+   "seg": 3
   },
   {
    "w": "9",
-   "s": 19.72,
-   "e": 19.94
+   "s": 19.6,
+   "e": 19.82,
+   "seg": 3
   },
   {
    "w": "de",
-   "s": 19.94,
-   "e": 20.1
+   "s": 19.82,
+   "e": 19.98,
+   "seg": 3
   },
   {
    "w": "la",
-   "s": 20.1,
-   "e": 20.12
+   "s": 19.98,
+   "e": 20.0,
+   "seg": 3
   },
   {
    "w": "mañana",
-   "s": 20.12,
-   "e": 20.46
+   "s": 20.0,
+   "e": 20.34,
+   "seg": 3
   },
   {
    "w": "y",
-   "s": 20.46,
-   "e": 20.96
+   "s": 20.34,
+   "e": 20.84,
+   "seg": 3
   },
   {
    "w": "a",
-   "s": 20.96,
-   "e": 21.1
+   "s": 20.84,
+   "e": 20.98,
+   "seg": 3
   },
   {
    "w": "las",
-   "s": 21.1,
-   "e": 21.22
+   "s": 20.98,
+   "e": 21.1,
+   "seg": 3
   },
   {
    "w": "11",
-   "s": 21.22,
-   "e": 21.44
+   "s": 21.1,
+   "e": 21.32,
+   "seg": 3
   },
   {
    "w": "de",
-   "s": 21.44,
-   "e": 21.62
+   "s": 21.32,
+   "e": 21.5,
+   "seg": 3
   },
   {
    "w": "la",
-   "s": 21.62,
-   "e": 21.66
+   "s": 21.5,
+   "e": 21.54,
+   "seg": 3
   },
   {
    "w": "mañana.",
-   "s": 21.66,
-   "e": 21.98
+   "s": 21.54,
+   "e": 21.86,
+   "seg": 3
   }
  ],
  "sonido": {
   "cama": "musica/navidad-calida",
   "ambiente": null
  },
- "armado": "2026-11-27T08:47:09"
+ "armado": "2026-11-28T22:02:57"
 }

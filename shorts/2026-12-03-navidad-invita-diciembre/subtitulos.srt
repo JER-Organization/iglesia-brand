@@ -1,43 +1,47 @@
 1
-00:00:00,120 --> 00:00:03,340
+00:00:00,000 --> 00:00:03,220
 Diciembre es el momento perfecto para acercarnos
 
 2
-00:00:03,340 --> 00:00:04,960
-más a Dios e invitar a que
+00:00:03,220 --> 00:00:04,520
+más a Dios e invitar
 
 3
-00:00:04,960 --> 00:00:07,780
-las personas conozcan el verdadero propósito de
+00:00:04,520 --> 00:00:06,800
+a que las personas conozcan el verdadero
 
 4
-00:00:07,780 --> 00:00:08,280
-la Navidad.
+00:00:06,800 --> 00:00:08,160
+propósito de la Navidad.
 
 5
-00:00:08,460 --> 00:00:10,160
+00:00:08,340 --> 00:00:10,040
 Así que trae a todos tus amigos,
 
 6
-00:00:10,380 --> 00:00:12,240
-trae a toda tu familia para que
+00:00:10,260 --> 00:00:11,200
+trae a toda tu familia
 
 7
-00:00:12,240 --> 00:00:15,020
-conozcan el mensaje de amor que tiene
+00:00:11,200 --> 00:00:14,420
+para que conozcan el mensaje de amor
 
 8
-00:00:15,020 --> 00:00:16,440
-Jesús para cada uno de ustedes.
+00:00:14,420 --> 00:00:15,940
+que tiene Jesús para cada uno
 
 9
-00:00:16,760 --> 00:00:19,940
-Este domingo de diciembre a las 9
+00:00:15,940 --> 00:00:16,320
+de ustedes.
 
 10
-00:00:19,940 --> 00:00:21,440
-de la mañana y a las 11
+00:00:16,640 --> 00:00:19,820
+Este domingo de diciembre a las 9
 
 11
-00:00:21,440 --> 00:00:21,980
+00:00:19,820 --> 00:00:21,320
+de la mañana y a las 11
+
+12
+00:00:21,320 --> 00:00:21,860
 de la mañana.

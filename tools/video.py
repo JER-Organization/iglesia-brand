@@ -2048,7 +2048,7 @@ def copia_drive(final: Path) -> Path:
     tamaño nativo, baja el lado corto a 720 (la fuente son proxies de 720p: no se pierde detalle real)."""
     m = probe(final)
     dst = final.with_name(f"{final.stem}-drive.mp4")
-    kbps = int(DRIVE_MB * 8000 / m["duracion"]) - 160
+    kbps = int(DRIVE_MB * 8000 / m["duracion"]) - 200   # el audio va tal cual (AAC 192k, ya masterizado)
     vf = []
     if kbps < DRIVE_KBPS_1080 and min(m["ancho"], m["alto"]) > 720:
         vf = ["-vf", "scale=720:-2:flags=lanczos" if m["ancho"] < m["alto"] else "scale=-2:720:flags=lanczos"]
@@ -2057,7 +2057,7 @@ def copia_drive(final: Path) -> Path:
              "-preset", "slow", "-profile:v", "high", "-pix_fmt", "yuv420p", "-passlogfile", str(log_pass)]
     run(["ffmpeg", "-v", "error", "-y", "-i", str(final), *vf, *comun, "-pass", "1", "-an", "-f", "null", "-"])
     run(["ffmpeg", "-v", "error", "-y", "-i", str(final), *vf, *comun, "-pass", "2",
-         "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(dst)])
+         "-c:a", "copy", "-movflags", "+faststart", str(dst)])
     for f in final.parent.glob(f"{log_pass.name}*"):
         f.unlink()
     md = probe(dst)
@@ -2262,7 +2262,8 @@ def audio_master(src: Path, dst: Path) -> tuple[float, float]:
 def revisar(sid: str) -> None:
     from PIL import Image, ImageDraw, ImageFont
     p = short_dir(sid)
-    vids = sorted((p / "renders").glob(f"{sid}*.mp4"), key=lambda x: x.stat().st_mtime)
+    vids = sorted((x for x in (p / "renders").glob(f"{sid}*.mp4") if not x.stem.endswith("-drive")),
+                  key=lambda x: x.stat().st_mtime)
     if not vids:
         sys.exit("[video] no hay render (tools/video.sh render)")
     f = vids[-1]

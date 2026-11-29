@@ -225,14 +225,12 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 ## 2026-12-03-navidad-invita-diciembre — Diciembre: trae a tu familia (22 s)
 
 **Gancho:** Diciembre es para acercarnos  
-**Por qué:** —  
+**Por qué:** Diciembre → el sentido real de la Navidad → trae a los tuyos → cuándo (domingos 9:00 y 11:00).  
 **Portada:** —
 
-1. `t37` 00:00:02.00 → 00:00:06.00 (4.0 s): «Diciembre es el momento perfecto para acercarnos más a Dios»
-2. `t37` 00:00:06.00 → 00:00:10.36 (4.4 s): «e invitar a que las personas conozcan el verdadero propósito de la Navidad.»
-3. `t37` 00:00:10.36 → 00:00:13.32 (3.0 s): «Así que trae a todos tus amigos, trae a toda tu familia»
-4. `t37` 00:00:13.32 → 00:00:18.60 (5.3 s): «para que conozcan el mensaje de amor que tiene Jesús para cada uno de ustedes.»
-5. `t37` 00:00:18.60 → 00:00:24.20 (5.6 s): «Este domingo de diciembre a las 9 de la mañana y a las 11 de la mañana.»
+1. `t37` 00:00:02.12 → 00:00:10.37 (8.2 s): «(sin voz)»
+2. `t37` 00:00:10.37 → 00:00:18.60 (8.2 s): «(sin voz)»
+3. `t37` 00:00:18.60 → 00:00:23.98 (5.4 s): «(sin voz)»
 
 - ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
