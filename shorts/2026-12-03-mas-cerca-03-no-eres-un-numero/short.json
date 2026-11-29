@@ -1,0 +1,334 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "mas-cerca-2026",
+ "short": {
+  "id": "2026-12-03-mas-cerca-03-no-eres-un-numero",
+  "titulo": "No eres un número más",
+  "tipo": "reel",
+  "campana": "mas-cerca-2026",
+  "gancho": "Eres parte de esta familia",
+  "segmentos": [
+   {
+    "toma": "t18",
+    "in": 22.5,
+    "out": 27.54,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "detrás de cada persona hay una historia, una familia, sueños y también procesos",
+    "por_que": "conjunto: presenta a quienes hablan",
+    "habla": 0,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t18",
+    "in": 27.54,
+    "out": 29.0,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Por eso estamos trabajando",
+    "por_que": "plano de quien habla (persona 2) · «Por eso estamos trabajando» de la toma fluida",
+    "empuje": 0.06,
+    "quien": 2,
+    "habla": 2,
+    "_encuadre": "medio de la persona 2 (x=0.603)"
+   },
+   {
+    "toma": "t18",
+    "in": 37.95,
+    "out": 43.6,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "para que cada persona pueda tener a alguien que la acompañe en su caminar con Dios.",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 2,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t18",
+    "in": 43.75,
+    "out": 47.4,
+    "plano": "conjunto",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Y queremos que sepas que tú eres importante para nosotros.",
+    "por_que": "conjunto al cierre: la frase es de todas",
+    "empuje": 0.06,
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   }
+  ],
+  "enfasis": [
+   "cerca",
+   "contigo",
+   "acompañe",
+   "importante",
+   "WhatsApp"
+  ],
+  "personas": [
+   "Roxana",
+   "Rosita"
+  ],
+  "consentimiento": {
+   "Roxana": "pendiente",
+   "Rosita": "pendiente"
+  },
+  "cta": "Una iglesia más cerca de ti · JER Iglesia",
+  "correcciones": [
+   [
+    "GER",
+    "JER"
+   ],
+   [
+    "Jerez",
+    "JER"
+   ],
+   [
+    "detrás de cada",
+    "Detrás de cada"
+   ]
+  ],
+  "duracion": 15.8,
+  "avisos": [
+   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "9x16",
+ "subtitulos": true,
+ "kit": "estandar",
+ "tokens": "series/mas-cerca-2026/tokens.json",
+ "duracion": 19.0,
+ "palabras": [
+  {
+   "w": "Detrás",
+   "s": 0.0,
+   "e": 0.42
+  },
+  {
+   "w": "de",
+   "s": 0.42,
+   "e": 0.52
+  },
+  {
+   "w": "cada",
+   "s": 0.52,
+   "e": 0.68
+  },
+  {
+   "w": "persona",
+   "s": 0.68,
+   "e": 1.12
+  },
+  {
+   "w": "hay",
+   "s": 1.12,
+   "e": 1.78
+  },
+  {
+   "w": "una",
+   "s": 1.78,
+   "e": 1.94
+  },
+  {
+   "w": "historia,",
+   "s": 1.94,
+   "e": 2.26
+  },
+  {
+   "w": "una",
+   "s": 2.54,
+   "e": 2.8
+  },
+  {
+   "w": "familia,",
+   "s": 2.8,
+   "e": 3.22
+  },
+  {
+   "w": "sueños",
+   "s": 3.5,
+   "e": 3.98
+  },
+  {
+   "w": "y",
+   "s": 3.98,
+   "e": 4.1
+  },
+  {
+   "w": "también",
+   "s": 4.1,
+   "e": 4.32
+  },
+  {
+   "w": "procesos",
+   "s": 4.32,
+   "e": 5.04
+  },
+  {
+   "w": "Por",
+   "s": 5.04,
+   "e": 5.58
+  },
+  {
+   "w": "eso",
+   "s": 5.58,
+   "e": 5.8
+  },
+  {
+   "w": "estamos",
+   "s": 5.8,
+   "e": 5.94
+  },
+  {
+   "w": "trabajando",
+   "s": 5.94,
+   "e": 6.46
+  },
+  {
+   "w": "para",
+   "s": 6.53,
+   "e": 7.87
+  },
+  {
+   "w": "que",
+   "s": 7.87,
+   "e": 8.13
+  },
+  {
+   "w": "cada",
+   "s": 8.13,
+   "e": 8.33
+  },
+  {
+   "w": "persona",
+   "s": 8.33,
+   "e": 8.75
+  },
+  {
+   "w": "pueda",
+   "s": 8.75,
+   "e": 9.25
+  },
+  {
+   "w": "tener",
+   "s": 9.25,
+   "e": 9.69
+  },
+  {
+   "w": "a",
+   "s": 9.69,
+   "e": 9.89
+  },
+  {
+   "w": "alguien",
+   "s": 9.89,
+   "e": 10.11
+  },
+  {
+   "w": "que",
+   "s": 10.11,
+   "e": 10.29
+  },
+  {
+   "w": "la",
+   "s": 10.29,
+   "e": 10.35
+  },
+  {
+   "w": "acompañe",
+   "s": 10.35,
+   "e": 10.91
+  },
+  {
+   "w": "en",
+   "s": 10.91,
+   "e": 11.05
+  },
+  {
+   "w": "su",
+   "s": 11.05,
+   "e": 11.17
+  },
+  {
+   "w": "caminar",
+   "s": 11.17,
+   "e": 11.55
+  },
+  {
+   "w": "con",
+   "s": 11.55,
+   "e": 11.73
+  },
+  {
+   "w": "Dios.",
+   "s": 11.73,
+   "e": 11.99
+  },
+  {
+   "w": "Y",
+   "s": 12.33,
+   "e": 12.64
+  },
+  {
+   "w": "queremos",
+   "s": 12.64,
+   "e": 12.96
+  },
+  {
+   "w": "que",
+   "s": 12.96,
+   "e": 13.2
+  },
+  {
+   "w": "sepas",
+   "s": 13.2,
+   "e": 13.64
+  },
+  {
+   "w": "que",
+   "s": 13.64,
+   "e": 13.98
+  },
+  {
+   "w": "tú",
+   "s": 13.98,
+   "e": 14.28
+  },
+  {
+   "w": "eres",
+   "s": 14.28,
+   "e": 14.5
+  },
+  {
+   "w": "importante",
+   "s": 14.5,
+   "e": 14.84
+  },
+  {
+   "w": "para",
+   "s": 14.84,
+   "e": 15.34
+  },
+  {
+   "w": "nosotros.",
+   "s": 15.34,
+   "e": 15.64
+  }
+ ],
+ "sonido": {
+  "cama": "musica/celebracion-acustica",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:35:48"
+}

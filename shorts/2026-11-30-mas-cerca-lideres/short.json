@@ -1,0 +1,503 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "mas-cerca-2026",
+ "short": {
+  "id": "2026-11-30-mas-cerca-lideres",
+  "titulo": "Comunicado a líderes y voluntarios",
+  "tipo": "video",
+  "campana": "mas-cerca-2026",
+  "kit": "calma",
+  "musica": "musica/esperanza-piano",
+  "musica_vol": 0.06,
+  "segmentos": [
+   {
+    "toma": "t03",
+    "in": 5.3,
+    "out": 12.85,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Queridos líderes y voluntarios de Jerez, sabemos cuánto aman al Señor y durante largo tiempo sus acciones lo han demostrado.",
+    "por_que": "plano medio: contexto",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.412)"
+   },
+   {
+    "toma": "t03",
+    "in": 12.85,
+    "out": 18.65,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Con el objetivo de seguir construyendo el reino de Dios en la tierra,",
+    "por_que": "empuje: construir el reino",
+    "empuje": 0.06,
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.412)"
+   },
+   {
+    "toma": "t03",
+    "in": 18.65,
+    "out": 24.44,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "quiero contarles que pronto vamos a migrar a una plataforma llamada Impulso Plus,",
+    "por_que": "punch-in: el anuncio (Impulso Plus)",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.412)"
+   },
+   {
+    "toma": "t03",
+    "in": 24.44,
+    "out": 27.26,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "donde podremos estar más cerca de ti",
+    "por_que": "plano medio: contexto",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.412)"
+   },
+   {
+    "toma": "t03",
+    "in": 27.26,
+    "out": 33.34,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "y poder tener una mayor conexión y cuidado espiritual los unos con los otros.",
+    "por_que": "empuje: conexión y cuidado",
+    "empuje": 0.06,
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.412)"
+   },
+   {
+    "toma": "t03",
+    "in": 33.34,
+    "out": 36.6,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Así que próximamente estaremos enviando más información.",
+    "por_que": "punch-in: lo que viene",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.412)"
+   }
+  ],
+  "enfasis": [
+   "Impulso",
+   "Plus",
+   "cerca"
+  ],
+  "personas": [
+   "Melissa"
+  ],
+  "consentimiento": {
+   "Melissa": "pendiente"
+  },
+  "cta": "Más cerca · JER Iglesia",
+  "correcciones": [
+   [
+    "Jerez",
+    "JER"
+   ]
+  ],
+  "duracion": 31.3,
+  "avisos": [
+   "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "16x9",
+ "subtitulos": true,
+ "kit": "calma",
+ "tokens": "series/mas-cerca-2026/tokens.json",
+ "duracion": 34.5,
+ "palabras": [
+  {
+   "w": "Queridos",
+   "s": 0.12,
+   "e": 0.78
+  },
+  {
+   "w": "líderes",
+   "s": 0.78,
+   "e": 1.4
+  },
+  {
+   "w": "y",
+   "s": 1.4,
+   "e": 1.5
+  },
+  {
+   "w": "voluntarios",
+   "s": 1.5,
+   "e": 2.12
+  },
+  {
+   "w": "de",
+   "s": 2.12,
+   "e": 2.26
+  },
+  {
+   "w": "JER,",
+   "s": 2.26,
+   "e": 2.48
+  },
+  {
+   "w": "sabemos",
+   "s": 2.52,
+   "e": 2.78
+  },
+  {
+   "w": "cuánto",
+   "s": 2.78,
+   "e": 3.58
+  },
+  {
+   "w": "aman",
+   "s": 3.58,
+   "e": 3.92
+  },
+  {
+   "w": "al",
+   "s": 3.92,
+   "e": 4.16
+  },
+  {
+   "w": "Señor",
+   "s": 4.16,
+   "e": 4.46
+  },
+  {
+   "w": "y",
+   "s": 4.46,
+   "e": 4.76
+  },
+  {
+   "w": "durante",
+   "s": 4.76,
+   "e": 5.0
+  },
+  {
+   "w": "largo",
+   "s": 5.0,
+   "e": 5.32
+  },
+  {
+   "w": "tiempo",
+   "s": 5.32,
+   "e": 5.7
+  },
+  {
+   "w": "sus",
+   "s": 5.7,
+   "e": 6.0
+  },
+  {
+   "w": "acciones",
+   "s": 6.0,
+   "e": 6.48
+  },
+  {
+   "w": "lo",
+   "s": 6.48,
+   "e": 6.7
+  },
+  {
+   "w": "han",
+   "s": 6.7,
+   "e": 6.86
+  },
+  {
+   "w": "demostrado.",
+   "s": 6.86,
+   "e": 7.5
+  },
+  {
+   "w": "Con",
+   "s": 7.6,
+   "e": 8.14
+  },
+  {
+   "w": "el",
+   "s": 8.14,
+   "e": 8.32
+  },
+  {
+   "w": "objetivo",
+   "s": 8.32,
+   "e": 8.6
+  },
+  {
+   "w": "de",
+   "s": 8.6,
+   "e": 8.92
+  },
+  {
+   "w": "seguir",
+   "s": 8.92,
+   "e": 9.2
+  },
+  {
+   "w": "construyendo",
+   "s": 9.2,
+   "e": 10.44
+  },
+  {
+   "w": "el",
+   "s": 10.44,
+   "e": 11.28
+  },
+  {
+   "w": "reino",
+   "s": 11.28,
+   "e": 11.8
+  },
+  {
+   "w": "de",
+   "s": 11.8,
+   "e": 12.36
+  },
+  {
+   "w": "Dios",
+   "s": 12.36,
+   "e": 12.66
+  },
+  {
+   "w": "en",
+   "s": 12.66,
+   "e": 12.82
+  },
+  {
+   "w": "la",
+   "s": 12.82,
+   "e": 12.92
+  },
+  {
+   "w": "tierra,",
+   "s": 12.92,
+   "e": 13.26
+  },
+  {
+   "w": "quiero",
+   "s": 13.44,
+   "e": 13.8
+  },
+  {
+   "w": "contarles",
+   "s": 13.8,
+   "e": 14.52
+  },
+  {
+   "w": "que",
+   "s": 14.52,
+   "e": 14.76
+  },
+  {
+   "w": "pronto",
+   "s": 14.76,
+   "e": 15.18
+  },
+  {
+   "w": "vamos",
+   "s": 15.18,
+   "e": 15.7
+  },
+  {
+   "w": "a",
+   "s": 15.7,
+   "e": 16.1
+  },
+  {
+   "w": "migrar",
+   "s": 16.1,
+   "e": 16.42
+  },
+  {
+   "w": "a",
+   "s": 16.42,
+   "e": 16.64
+  },
+  {
+   "w": "una",
+   "s": 16.64,
+   "e": 16.88
+  },
+  {
+   "w": "plataforma",
+   "s": 16.88,
+   "e": 17.28
+  },
+  {
+   "w": "llamada",
+   "s": 17.28,
+   "e": 18.08
+  },
+  {
+   "w": "Impulso",
+   "s": 18.08,
+   "e": 18.8
+  },
+  {
+   "w": "Plus,",
+   "s": 18.8,
+   "e": 19.02
+  },
+  {
+   "w": "donde",
+   "s": 19.26,
+   "e": 19.94
+  },
+  {
+   "w": "podremos",
+   "s": 19.94,
+   "e": 20.5
+  },
+  {
+   "w": "estar",
+   "s": 20.5,
+   "e": 20.88
+  },
+  {
+   "w": "más",
+   "s": 20.88,
+   "e": 21.16
+  },
+  {
+   "w": "cerca",
+   "s": 21.16,
+   "e": 21.5
+  },
+  {
+   "w": "de",
+   "s": 21.5,
+   "e": 21.74
+  },
+  {
+   "w": "ti",
+   "s": 21.74,
+   "e": 21.96
+  },
+  {
+   "w": "y",
+   "s": 21.96,
+   "e": 22.78
+  },
+  {
+   "w": "poder",
+   "s": 22.78,
+   "e": 23.02
+  },
+  {
+   "w": "tener",
+   "s": 23.02,
+   "e": 23.4
+  },
+  {
+   "w": "una",
+   "s": 23.4,
+   "e": 24.48
+  },
+  {
+   "w": "mayor",
+   "s": 24.48,
+   "e": 24.94
+  },
+  {
+   "w": "conexión",
+   "s": 24.94,
+   "e": 25.72
+  },
+  {
+   "w": "y",
+   "s": 25.72,
+   "e": 25.86
+  },
+  {
+   "w": "cuidado",
+   "s": 25.86,
+   "e": 26.2
+  },
+  {
+   "w": "espiritual",
+   "s": 26.2,
+   "e": 26.76
+  },
+  {
+   "w": "los",
+   "s": 26.76,
+   "e": 27.16
+  },
+  {
+   "w": "unos",
+   "s": 27.16,
+   "e": 27.36
+  },
+  {
+   "w": "con",
+   "s": 27.36,
+   "e": 27.6
+  },
+  {
+   "w": "los",
+   "s": 27.6,
+   "e": 27.74
+  },
+  {
+   "w": "otros.",
+   "s": 27.74,
+   "e": 28.04
+  },
+  {
+   "w": "Así",
+   "s": 28.04,
+   "e": 28.8
+  },
+  {
+   "w": "que",
+   "s": 28.8,
+   "e": 28.98
+  },
+  {
+   "w": "próximamente",
+   "s": 28.98,
+   "e": 29.6
+  },
+  {
+   "w": "estaremos",
+   "s": 29.6,
+   "e": 29.98
+  },
+  {
+   "w": "enviando",
+   "s": 29.98,
+   "e": 30.48
+  },
+  {
+   "w": "más",
+   "s": 30.48,
+   "e": 30.66
+  },
+  {
+   "w": "información.",
+   "s": 30.66,
+   "e": 31.08
+  }
+ ],
+ "sonido": {
+  "cama": "musica/esperanza-piano",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:33:18"
+}

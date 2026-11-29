@@ -1,0 +1,349 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "mas-cerca-2026",
+ "short": {
+  "id": "2026-12-10-mas-cerca-04-cambie-numero",
+  "titulo": "¿Y si cambié de número?",
+  "tipo": "reel",
+  "campana": "mas-cerca-2026",
+  "gancho": "¿Sigues con el mismo número?",
+  "segmentos": [
+   {
+    "toma": "t20",
+    "in": 3.58,
+    "out": 5.19,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Hola, soy Roxana.",
+    "por_que": "conjunto: presenta a quienes hablan",
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t20",
+    "in": 5.19,
+    "out": 6.56,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Hola, soy Rosita.",
+    "por_que": "plano de quien habla (persona 0) · plano cerrado fijo: la idea o el dato",
+    "quien": 0,
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.394)"
+   },
+   {
+    "toma": "t20",
+    "in": 6.62,
+    "out": 10.72,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Queremos estar en contacto contigo porque la pregunta sería,",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 0,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t20",
+    "in": 10.72,
+    "out": 14.25,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "¿tienes el mismo número de celular de hace dos años?",
+    "por_que": "plano de quien habla (persona 0) · punch-in: la pregunta del gancho",
+    "quien": 0,
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.394)"
+   },
+   {
+    "toma": "t20",
+    "in": 34.75,
+    "out": 37.0,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "por lo tanto queremos actualizar tus datos.",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 0,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t20",
+    "in": 37.1,
+    "out": 39.5,
+    "plano": "conjunto",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Por eso queremos estar más cerca de ti.",
+    "por_que": "conjunto al cierre: la frase es de todas",
+    "empuje": 0.06,
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   }
+  ],
+  "enfasis": [
+   "cerca",
+   "contigo",
+   "acompañe",
+   "importante",
+   "WhatsApp"
+  ],
+  "personas": [
+   "Roxana",
+   "Rosita"
+  ],
+  "consentimiento": {
+   "Roxana": "pendiente",
+   "Rosita": "pendiente"
+  },
+  "cta": "Una iglesia más cerca de ti · JER Iglesia",
+  "correcciones": [
+   [
+    "GER",
+    "JER"
+   ],
+   [
+    "Jerez",
+    "JER"
+   ]
+  ],
+  "rotulos": [
+   {
+    "t": 0.01999999999999999,
+    "dur": 3.4,
+    "nombre": "Roxana y Rosita",
+    "cargo": "Equipo Más Cerca"
+   }
+  ],
+  "duracion": 15.3,
+  "avisos": [
+   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "9x16",
+ "subtitulos": true,
+ "kit": "estandar",
+ "tokens": "series/mas-cerca-2026/tokens.json",
+ "duracion": 18.46,
+ "palabras": [
+  {
+   "w": "Hola,",
+   "s": 0.12,
+   "e": 0.72
+  },
+  {
+   "w": "soy",
+   "s": 0.86,
+   "e": 1.08
+  },
+  {
+   "w": "Roxana.",
+   "s": 1.08,
+   "e": 1.54
+  },
+  {
+   "w": "Hola,",
+   "s": 1.68,
+   "e": 2.12
+  },
+  {
+   "w": "soy",
+   "s": 2.18,
+   "e": 2.34
+  },
+  {
+   "w": "Rosita.",
+   "s": 2.34,
+   "e": 2.84
+  },
+  {
+   "w": "Queremos",
+   "s": 3.06,
+   "e": 3.66
+  },
+  {
+   "w": "estar",
+   "s": 3.66,
+   "e": 3.94
+  },
+  {
+   "w": "en",
+   "s": 3.94,
+   "e": 4.14
+  },
+  {
+   "w": "contacto",
+   "s": 4.14,
+   "e": 4.62
+  },
+  {
+   "w": "contigo",
+   "s": 4.62,
+   "e": 5.2
+  },
+  {
+   "w": "porque",
+   "s": 5.2,
+   "e": 6.12
+  },
+  {
+   "w": "la",
+   "s": 6.12,
+   "e": 6.28
+  },
+  {
+   "w": "pregunta",
+   "s": 6.28,
+   "e": 6.58
+  },
+  {
+   "w": "sería,",
+   "s": 6.58,
+   "e": 6.94
+  },
+  {
+   "w": "¿tienes",
+   "s": 7.22,
+   "e": 7.96
+  },
+  {
+   "w": "el",
+   "s": 7.96,
+   "e": 8.08
+  },
+  {
+   "w": "mismo",
+   "s": 8.08,
+   "e": 8.42
+  },
+  {
+   "w": "número",
+   "s": 8.42,
+   "e": 8.84
+  },
+  {
+   "w": "de",
+   "s": 8.84,
+   "e": 9.0
+  },
+  {
+   "w": "celular",
+   "s": 9.0,
+   "e": 9.3
+  },
+  {
+   "w": "de",
+   "s": 9.3,
+   "e": 9.64
+  },
+  {
+   "w": "hace",
+   "s": 9.64,
+   "e": 9.8
+  },
+  {
+   "w": "dos",
+   "s": 9.8,
+   "e": 9.96
+  },
+  {
+   "w": "años?",
+   "s": 9.96,
+   "e": 10.42
+  },
+  {
+   "w": "por",
+   "s": 10.63,
+   "e": 10.89
+  },
+  {
+   "w": "lo",
+   "s": 10.89,
+   "e": 11.01
+  },
+  {
+   "w": "tanto",
+   "s": 11.01,
+   "e": 11.23
+  },
+  {
+   "w": "queremos",
+   "s": 11.23,
+   "e": 11.47
+  },
+  {
+   "w": "actualizar",
+   "s": 11.47,
+   "e": 12.21
+  },
+  {
+   "w": "tus",
+   "s": 12.21,
+   "e": 12.37
+  },
+  {
+   "w": "datos.",
+   "s": 12.37,
+   "e": 12.67
+  },
+  {
+   "w": "Por",
+   "s": 12.97,
+   "e": 13.49
+  },
+  {
+   "w": "eso",
+   "s": 13.49,
+   "e": 13.73
+  },
+  {
+   "w": "queremos",
+   "s": 13.73,
+   "e": 13.93
+  },
+  {
+   "w": "estar",
+   "s": 13.93,
+   "e": 14.33
+  },
+  {
+   "w": "más",
+   "s": 14.33,
+   "e": 14.57
+  },
+  {
+   "w": "cerca",
+   "s": 14.57,
+   "e": 14.85
+  },
+  {
+   "w": "de",
+   "s": 14.85,
+   "e": 14.99
+  },
+  {
+   "w": "ti.",
+   "s": 14.99,
+   "e": 15.19
+  }
+ ],
+ "sonido": {
+  "cama": "musica/celebracion-acustica",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:37:38"
+}

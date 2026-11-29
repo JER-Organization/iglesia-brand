@@ -1,0 +1,108 @@
+{
+  "feed": {
+    "png": "artes/mas-cerca-2026/2026-12-23-mas-cerca-story-10-cierre/v3/feed_1080x1350.png",
+    "size": [
+      1080,
+      1350
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Más",
+        "px": 162,
+        "x": 79.90625,
+        "y": 425.125,
+        "w": 920.1875,
+        "h": 142.546875
+      },
+      {
+        "slot": "titulo2",
+        "texto": "Cerca",
+        "px": 199.8,
+        "x": 71.921875,
+        "y": 567.671875,
+        "w": 928.171875,
+        "h": 163.828125
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Porque crecer juntos y en familia siempre será mejor",
+        "px": 38.88,
+        "x": 79.90625,
+        "y": 763.890625,
+        "w": 535.53125,
+        "h": 101.0625
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/general/corazon-tejido/v1/cutout.png",
+        "z": 1,
+        "x": 574.2685546875,
+        "y": 310.7468566894531,
+        "w": 493.056640625,
+        "h": 458.5063171386719
+      }
+    ],
+    "tapado": [],
+    "zonaSegura": []
+  },
+  "story": {
+    "png": "artes/mas-cerca-2026/2026-12-23-mas-cerca-story-10-cierre/v3/story_1080x1920.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Más",
+        "px": 172.8,
+        "x": 79.90625,
+        "y": 653.15625,
+        "w": 920.1875,
+        "h": 152.046875
+      },
+      {
+        "slot": "titulo2",
+        "texto": "Cerca",
+        "px": 205.2,
+        "x": 71.703125,
+        "y": 805.203125,
+        "w": 928.390625,
+        "h": 168.265625
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Porque crecer juntos y en familia siempre será mejor",
+        "px": 38.88,
+        "x": 79.90625,
+        "y": 1005.859375,
+        "w": 535.53125,
+        "h": 101.0625
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/general/corazon-tejido/v1/cutout.png",
+        "z": 1,
+        "x": 561.9453735351562,
+        "y": 546.4730224609375,
+        "w": 517.7030639648438,
+        "h": 481.428955078125
+      }
+    ],
+    "tapado": [],
+    "zonaSegura": []
+  }
+}

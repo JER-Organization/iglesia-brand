@@ -1,0 +1,525 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "jer-2026-12",
+ "short": {
+  "id": "2026-12-04-comedia-cosas-de-iglesia",
+  "titulo": "Cosas que pasan en la iglesia",
+  "tipo": "reel",
+  "campana": "jer-2026-12",
+  "tokens": "navidad-2026",
+  "kit": "estandar",
+  "musica": "musica/alegre-divertido",
+  "gancho": "Cosas que pasan en la iglesia",
+  "enfasis": [
+   "ratito",
+   "hora",
+   "terminó",
+   "altar"
+  ],
+  "segmentos": [
+   {
+    "toma": "t45",
+    "in": 1.54,
+    "out": 15.07,
+    "encuadre": "centro",
+    "texto": "Meli, Meli, Meli, Meli, Meli, quiero preguntarte algo. Sí, dime. ¿Tú crees que me puedes dar una consejería? Es un ratito nomás. Sí, claro, con gusto. Esta consejería va a durar una hora.",
+    "habla": 0
+   },
+   {
+    "toma": "t46",
+    "in": 1.22,
+    "out": 11.61,
+    "encuadre": "centro",
+    "transicion": "barrido",
+    "texto": "Rosita, ¿cómo estás? Oiga, me atrasé por la lluvia. Hola, qué bueno que viniste. Ay, para qué bien si se terminó el servicio.",
+    "habla": 0
+   },
+   {
+    "toma": "t49",
+    "in": 1.5,
+    "out": 11.22,
+    "encuadre": "centro",
+    "transicion": "barrido",
+    "texto": "¡Ay, qué bonito, mijo, saltando en el altar! Uy, sí, qué linda. Pero yo quisiera que lo bajes porque ahora mismo me llama la atención Melissa, la hija del pastor.",
+    "habla": 0
+   }
+  ],
+  "sonidos": [
+   {
+    "t": 12.6,
+    "id": "sfx/disco-raya"
+   },
+   {
+    "t": 22.0,
+    "id": "sfx/risas",
+    "vol": 0.25
+   },
+   {
+    "t": 31.0,
+    "id": "sfx/boing"
+   }
+  ],
+  "personas": [
+   "Melissa",
+   "Rosita",
+   "elenco"
+  ],
+  "consentimiento": {
+   "Melissa": "pendiente",
+   "Rosita": "pendiente",
+   "elenco": "pendiente"
+  },
+  "cta": "Mi casa, mi familia · JER Iglesia",
+  "duracion": 33.6,
+  "avisos": [
+   "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«elenco»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  }
+ },
+ "formato": "9x16",
+ "subtitulos": true,
+ "kit": "estandar",
+ "tokens": "series/navidad-2026/tokens.json",
+ "duracion": 37.24,
+ "palabras": [
+  {
+   "w": "Meli,",
+   "s": 0.12,
+   "e": 0.56
+  },
+  {
+   "w": "Meli,",
+   "s": 0.56,
+   "e": 0.78
+  },
+  {
+   "w": "Meli,",
+   "s": 0.8,
+   "e": 1.0
+  },
+  {
+   "w": "Meli,",
+   "s": 1.0,
+   "e": 1.22
+  },
+  {
+   "w": "Meli,",
+   "s": 1.22,
+   "e": 1.44
+  },
+  {
+   "w": "quiero",
+   "s": 1.46,
+   "e": 1.64
+  },
+  {
+   "w": "preguntarte",
+   "s": 1.64,
+   "e": 2.68
+  },
+  {
+   "w": "algo.",
+   "s": 2.68,
+   "e": 2.96
+  },
+  {
+   "w": "Sí,",
+   "s": 3.28,
+   "e": 3.42
+  },
+  {
+   "w": "dime.",
+   "s": 3.48,
+   "e": 3.7
+  },
+  {
+   "w": "¿Tú",
+   "s": 4.58,
+   "e": 5.02
+  },
+  {
+   "w": "crees",
+   "s": 5.02,
+   "e": 5.16
+  },
+  {
+   "w": "que",
+   "s": 5.16,
+   "e": 5.24
+  },
+  {
+   "w": "me",
+   "s": 5.24,
+   "e": 5.3
+  },
+  {
+   "w": "puedes",
+   "s": 5.3,
+   "e": 5.48
+  },
+  {
+   "w": "dar",
+   "s": 5.48,
+   "e": 5.58
+  },
+  {
+   "w": "una",
+   "s": 5.58,
+   "e": 5.7
+  },
+  {
+   "w": "consejería?",
+   "s": 5.7,
+   "e": 6.22
+  },
+  {
+   "w": "Es",
+   "s": 6.22,
+   "e": 6.3
+  },
+  {
+   "w": "un",
+   "s": 6.3,
+   "e": 6.32
+  },
+  {
+   "w": "ratito",
+   "s": 6.32,
+   "e": 6.7
+  },
+  {
+   "w": "nomás.",
+   "s": 6.7,
+   "e": 7.02
+  },
+  {
+   "w": "Sí,",
+   "s": 7.36,
+   "e": 7.8
+  },
+  {
+   "w": "claro,",
+   "s": 7.84,
+   "e": 8.08
+  },
+  {
+   "w": "con",
+   "s": 8.28,
+   "e": 8.42
+  },
+  {
+   "w": "gusto.",
+   "s": 8.42,
+   "e": 8.72
+  },
+  {
+   "w": "Esta",
+   "s": 10.38,
+   "e": 10.82
+  },
+  {
+   "w": "consejería",
+   "s": 10.82,
+   "e": 11.54
+  },
+  {
+   "w": "va",
+   "s": 11.54,
+   "e": 11.68
+  },
+  {
+   "w": "a",
+   "s": 11.68,
+   "e": 11.74
+  },
+  {
+   "w": "durar",
+   "s": 11.74,
+   "e": 12.02
+  },
+  {
+   "w": "una",
+   "s": 12.02,
+   "e": 12.5
+  },
+  {
+   "w": "hora.",
+   "s": 12.5,
+   "e": 13.12
+  },
+  {
+   "w": "Rosita,",
+   "s": 13.65,
+   "e": 14.59
+  },
+  {
+   "w": "¿cómo",
+   "s": 14.61,
+   "e": 14.83
+  },
+  {
+   "w": "estás?",
+   "s": 14.83,
+   "e": 15.13
+  },
+  {
+   "w": "Oiga,",
+   "s": 15.35,
+   "e": 15.55
+  },
+  {
+   "w": "me",
+   "s": 15.55,
+   "e": 15.69
+  },
+  {
+   "w": "atrasé",
+   "s": 15.69,
+   "e": 15.99
+  },
+  {
+   "w": "por",
+   "s": 15.99,
+   "e": 16.15
+  },
+  {
+   "w": "la",
+   "s": 16.15,
+   "e": 16.27
+  },
+  {
+   "w": "lluvia.",
+   "s": 16.27,
+   "e": 16.87
+  },
+  {
+   "w": "Hola,",
+   "s": 17.27,
+   "e": 17.69
+  },
+  {
+   "w": "qué",
+   "s": 17.75,
+   "e": 17.89
+  },
+  {
+   "w": "bueno",
+   "s": 17.89,
+   "e": 18.13
+  },
+  {
+   "w": "que",
+   "s": 18.13,
+   "e": 18.29
+  },
+  {
+   "w": "viniste.",
+   "s": 18.29,
+   "e": 18.89
+  },
+  {
+   "w": "Ay,",
+   "s": 20.65,
+   "e": 21.07
+  },
+  {
+   "w": "para",
+   "s": 21.21,
+   "e": 21.77
+  },
+  {
+   "w": "qué",
+   "s": 21.77,
+   "e": 21.93
+  },
+  {
+   "w": "bien",
+   "s": 21.93,
+   "e": 22.25
+  },
+  {
+   "w": "si",
+   "s": 22.25,
+   "e": 22.43
+  },
+  {
+   "w": "se",
+   "s": 22.43,
+   "e": 22.55
+  },
+  {
+   "w": "terminó",
+   "s": 22.55,
+   "e": 22.99
+  },
+  {
+   "w": "el",
+   "s": 22.99,
+   "e": 23.07
+  },
+  {
+   "w": "servicio.",
+   "s": 23.07,
+   "e": 23.37
+  },
+  {
+   "w": "¡Ay,",
+   "s": 24.04,
+   "e": 24.44
+  },
+  {
+   "w": "qué",
+   "s": 24.44,
+   "e": 24.52
+  },
+  {
+   "w": "bonito,",
+   "s": 24.52,
+   "e": 24.86
+  },
+  {
+   "w": "mijo,",
+   "s": 25.04,
+   "e": 25.46
+  },
+  {
+   "w": "saltando",
+   "s": 25.48,
+   "e": 25.92
+  },
+  {
+   "w": "en",
+   "s": 25.92,
+   "e": 25.98
+  },
+  {
+   "w": "el",
+   "s": 25.98,
+   "e": 26.08
+  },
+  {
+   "w": "altar!",
+   "s": 26.08,
+   "e": 26.36
+  },
+  {
+   "w": "Uy,",
+   "s": 26.94,
+   "e": 27.34
+  },
+  {
+   "w": "sí,",
+   "s": 27.34,
+   "e": 27.52
+  },
+  {
+   "w": "qué",
+   "s": 27.58,
+   "e": 27.72
+  },
+  {
+   "w": "linda.",
+   "s": 27.72,
+   "e": 28.5
+  },
+  {
+   "w": "Pero",
+   "s": 28.86,
+   "e": 29.26
+  },
+  {
+   "w": "yo",
+   "s": 29.26,
+   "e": 29.46
+  },
+  {
+   "w": "quisiera",
+   "s": 29.46,
+   "e": 29.8
+  },
+  {
+   "w": "que",
+   "s": 29.8,
+   "e": 29.92
+  },
+  {
+   "w": "lo",
+   "s": 29.92,
+   "e": 30.04
+  },
+  {
+   "w": "bajes",
+   "s": 30.04,
+   "e": 30.4
+  },
+  {
+   "w": "porque",
+   "s": 30.4,
+   "e": 30.58
+  },
+  {
+   "w": "ahora",
+   "s": 30.58,
+   "e": 30.74
+  },
+  {
+   "w": "mismo",
+   "s": 30.74,
+   "e": 30.98
+  },
+  {
+   "w": "me",
+   "s": 30.98,
+   "e": 31.14
+  },
+  {
+   "w": "llama",
+   "s": 31.14,
+   "e": 31.32
+  },
+  {
+   "w": "la",
+   "s": 31.32,
+   "e": 31.5
+  },
+  {
+   "w": "atención",
+   "s": 31.5,
+   "e": 31.92
+  },
+  {
+   "w": "Melissa,",
+   "s": 31.92,
+   "e": 32.38
+  },
+  {
+   "w": "la",
+   "s": 32.66,
+   "e": 32.78
+  },
+  {
+   "w": "hija",
+   "s": 32.78,
+   "e": 33.0
+  },
+  {
+   "w": "del",
+   "s": 33.0,
+   "e": 33.08
+  },
+  {
+   "w": "pastor.",
+   "s": 33.08,
+   "e": 33.52
+  }
+ ],
+ "sonido": {
+  "cama": "musica/alegre-divertido",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:53:38"
+}

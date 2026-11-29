@@ -1,0 +1,489 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "mas-cerca-2026",
+ "short": {
+  "id": "2026-12-22-mas-cerca-10-estamos-aqui",
+  "titulo": "Estamos aquí para caminar contigo",
+  "tipo": "reel",
+  "campana": "mas-cerca-2026",
+  "gancho": "No caminas solo",
+  "segmentos": [
+   {
+    "toma": "t32",
+    "in": 3.45,
+    "out": 4.86,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Hola, soy Rosita.",
+    "por_que": "conjunto: presenta a quienes hablan",
+    "habla": 0,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t32",
+    "in": 4.86,
+    "out": 6.36,
+    "plano": "conjunto",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Hola, soy Roxana.",
+    "por_que": "conjunto: no se distingue quién habla",
+    "habla": "?",
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t32",
+    "in": 6.36,
+    "out": 7.6,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Y al final de",
+    "por_que": "plano de quien habla (persona 1) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 1,
+    "quien": 1,
+    "_encuadre": "medio de la persona 1 (x=0.531)"
+   },
+   {
+    "toma": "t32",
+    "in": 10.5,
+    "out": 12.7,
+    "plano": "conjunto",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "se trata todo esto.",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · plano cerrado fijo: la idea o el dato",
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t32",
+    "in": 13.5,
+    "out": 14.68,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "De recordar",
+    "por_que": "plano de quien habla (persona 0) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 0,
+    "quien": 0,
+    "_encuadre": "medio de la persona 0 (x=0.387)"
+   },
+   {
+    "toma": "t32",
+    "in": 24.5,
+    "out": 27.68,
+    "plano": "conjunto",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "que la vida con Dios no es un camino de recorrer solos.",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · empuje: no es un camino para recorrer solos",
+    "empuje": 0.06,
+    "habla": 0,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t32",
+    "in": 27.68,
+    "out": 30.75,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Queremos conocerte, conectar contigo",
+    "por_que": "plano de quien habla (persona 1) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 1,
+    "quien": 1,
+    "_encuadre": "medio de la persona 1 (x=0.531)"
+   },
+   {
+    "toma": "t32",
+    "in": 64.3,
+    "out": 67.28,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Así que mantente pendiente de tu WhatsApp.",
+    "por_que": "plano de quien habla (persona 0) — corte a quien toma la palabra · punch-in: WhatsApp",
+    "quien": 0,
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.387)"
+   },
+   {
+    "toma": "t32",
+    "in": 67.28,
+    "out": 69.55,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Queremos estar en contacto contigo.",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 0,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t32",
+    "in": 99.4,
+    "out": 100.82,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Nos vemos pronto",
+    "por_que": "plano de quien habla (persona 0) · la última toma, la buena",
+    "quien": 0,
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.387)"
+   },
+   {
+    "toma": "t32",
+    "in": 100.82,
+    "out": 103.8,
+    "plano": "conjunto",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Y recuerda, estamos más cerca de ti",
+    "por_que": "conjunto al cierre: la frase es de todas",
+    "empuje": 0.06,
+    "habla": 0,
+    "_encuadre": "conjunto de 2"
+   }
+  ],
+  "enfasis": [
+   "cerca",
+   "contigo",
+   "acompañe",
+   "importante",
+   "WhatsApp"
+  ],
+  "personas": [
+   "Roxana",
+   "Rosita"
+  ],
+  "consentimiento": {
+   "Roxana": "pendiente",
+   "Rosita": "pendiente"
+  },
+  "cta": "Una iglesia más cerca de ti · JER Iglesia",
+  "correcciones": [
+   [
+    "GER",
+    "JER"
+   ],
+   [
+    "Jerez",
+    "JER"
+   ],
+   [
+    "final de se trata",
+    "final, de eso se trata"
+   ]
+  ],
+  "duracion": 23.5,
+  "avisos": [
+   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "9x16",
+ "subtitulos": true,
+ "kit": "estandar",
+ "tokens": "series/mas-cerca-2026/tokens.json",
+ "duracion": 26.63,
+ "palabras": [
+  {
+   "w": "Hola,",
+   "s": 0.1,
+   "e": 0.62
+  },
+  {
+   "w": "soy",
+   "s": 0.66,
+   "e": 0.82
+  },
+  {
+   "w": "Rosita.",
+   "s": 0.82,
+   "e": 1.3
+  },
+  {
+   "w": "Hola,",
+   "s": 1.52,
+   "e": 2.04
+  },
+  {
+   "w": "soy",
+   "s": 2.12,
+   "e": 2.34
+  },
+  {
+   "w": "Roxana.",
+   "s": 2.34,
+   "e": 2.82
+  },
+  {
+   "w": "Y",
+   "s": 3.0,
+   "e": 3.4
+  },
+  {
+   "w": "al",
+   "s": 3.4,
+   "e": 3.5
+  },
+  {
+   "w": "final,",
+   "s": 3.5,
+   "e": 4.06
+  },
+  {
+   "w": "de",
+   "s": 4.06,
+   "e": 4.34
+  },
+  {
+   "w": "eso",
+   "s": 4.34,
+   "e": 4.69
+  },
+  {
+   "w": "se",
+   "s": 4.69,
+   "e": 4.97
+  },
+  {
+   "w": "trata",
+   "s": 4.97,
+   "e": 5.46
+  },
+  {
+   "w": "todo",
+   "s": 5.46,
+   "e": 5.8
+  },
+  {
+   "w": "esto.",
+   "s": 5.8,
+   "e": 6.2
+  },
+  {
+   "w": "De",
+   "s": 6.47,
+   "e": 6.99
+  },
+  {
+   "w": "recordar",
+   "s": 6.99,
+   "e": 7.53
+  },
+  {
+   "w": "que",
+   "s": 7.63,
+   "e": 7.77
+  },
+  {
+   "w": "la",
+   "s": 7.77,
+   "e": 7.87
+  },
+  {
+   "w": "vida",
+   "s": 7.87,
+   "e": 8.05
+  },
+  {
+   "w": "con",
+   "s": 8.05,
+   "e": 8.23
+  },
+  {
+   "w": "Dios",
+   "s": 8.23,
+   "e": 8.45
+  },
+  {
+   "w": "no",
+   "s": 8.45,
+   "e": 8.67
+  },
+  {
+   "w": "es",
+   "s": 8.67,
+   "e": 8.79
+  },
+  {
+   "w": "un",
+   "s": 8.79,
+   "e": 8.89
+  },
+  {
+   "w": "camino",
+   "s": 8.89,
+   "e": 9.17
+  },
+  {
+   "w": "de",
+   "s": 9.17,
+   "e": 9.43
+  },
+  {
+   "w": "recorrer",
+   "s": 9.43,
+   "e": 9.99
+  },
+  {
+   "w": "solos.",
+   "s": 9.99,
+   "e": 10.71
+  },
+  {
+   "w": "Queremos",
+   "s": 10.71,
+   "e": 11.67
+  },
+  {
+   "w": "conocerte,",
+   "s": 11.67,
+   "e": 12.43
+  },
+  {
+   "w": "conectar",
+   "s": 12.53,
+   "e": 13.03
+  },
+  {
+   "w": "contigo",
+   "s": 13.03,
+   "e": 13.69
+  },
+  {
+   "w": "Así",
+   "s": 13.9,
+   "e": 14.42
+  },
+  {
+   "w": "que",
+   "s": 14.42,
+   "e": 14.62
+  },
+  {
+   "w": "mantente",
+   "s": 14.62,
+   "e": 15.48
+  },
+  {
+   "w": "pendiente",
+   "s": 15.48,
+   "e": 16.06
+  },
+  {
+   "w": "de",
+   "s": 16.06,
+   "e": 16.28
+  },
+  {
+   "w": "tu",
+   "s": 16.28,
+   "e": 16.4
+  },
+  {
+   "w": "WhatsApp.",
+   "s": 16.4,
+   "e": 16.68
+  },
+  {
+   "w": "Queremos",
+   "s": 16.84,
+   "e": 17.36
+  },
+  {
+   "w": "estar",
+   "s": 17.36,
+   "e": 17.78
+  },
+  {
+   "w": "en",
+   "s": 17.78,
+   "e": 17.98
+  },
+  {
+   "w": "contacto",
+   "s": 17.98,
+   "e": 18.5
+  },
+  {
+   "w": "contigo.",
+   "s": 18.5,
+   "e": 18.98
+  },
+  {
+   "w": "Nos",
+   "s": 19.03,
+   "e": 19.87
+  },
+  {
+   "w": "vemos",
+   "s": 19.87,
+   "e": 20.13
+  },
+  {
+   "w": "pronto",
+   "s": 20.13,
+   "e": 20.45
+  },
+  {
+   "w": "Y",
+   "s": 20.45,
+   "e": 20.89
+  },
+  {
+   "w": "recuerda,",
+   "s": 20.89,
+   "e": 21.59
+  },
+  {
+   "w": "estamos",
+   "s": 21.59,
+   "e": 22.01
+  },
+  {
+   "w": "más",
+   "s": 22.01,
+   "e": 22.43
+  },
+  {
+   "w": "cerca",
+   "s": 22.43,
+   "e": 22.79
+  },
+  {
+   "w": "de",
+   "s": 22.79,
+   "e": 23.05
+  },
+  {
+   "w": "ti",
+   "s": 23.05,
+   "e": 23.25
+  }
+ ],
+ "sonido": {
+  "cama": "musica/celebracion-acustica",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:56:32"
+}

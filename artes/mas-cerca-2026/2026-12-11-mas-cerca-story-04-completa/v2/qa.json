@@ -1,0 +1,55 @@
+{
+  "story": {
+    "png": "artes/mas-cerca-2026/2026-12-11-mas-cerca-story-04-completa/v2/story_1080x1920.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Una iglesia es mucho más",
+        "px": 86.4,
+        "x": 79.90625,
+        "y": 361.5,
+        "w": 920.1875,
+        "h": 152.0625
+      },
+      {
+        "slot": "titulo2",
+        "texto": "que un lugar al que…",
+        "px": 108,
+        "x": 75.59375,
+        "y": 513.5625,
+        "w": 924.5,
+        "h": 265.640625
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Completa la frase",
+        "px": 49.68,
+        "x": 79.90625,
+        "y": 811.59375,
+        "w": 741.296875,
+        "h": 64.59375
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/general/llave-antigua/v1/cutout.png",
+        "z": 1,
+        "x": 676.4240112304688,
+        "y": 547.752685546875,
+        "w": 418.33953857421875,
+        "h": 440.49462890625
+      }
+    ],
+    "tapado": [],
+    "zonaSegura": []
+  }
+}

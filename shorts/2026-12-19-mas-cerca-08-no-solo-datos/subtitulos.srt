@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:00,700
+Hola,
+
+2
+00:00:00,840 --> 00:00:02,020
+soy Rosita Hola,
+
+3
+00:00:02,160 --> 00:00:04,780
+soy Roxana Quizás te preguntes por qué
+
+4
+00:00:04,780 --> 00:00:06,340
+necesitan mis datos Y sí,
+
+5
+00:00:06,400 --> 00:00:08,740
+necesitamos tus datos actualizados para algo muy
+
+6
+00:00:08,740 --> 00:00:11,640
+importante Porque queremos facilitar a los líderes
+
+7
+00:00:11,640 --> 00:00:13,880
+de cada red para que puedan conocerte
+
+8
+00:00:13,880 --> 00:00:17,300
+y mantenerse en contacto contigo Por eso
+
+9
+00:00:17,300 --> 00:00:19,320
+queremos estar más cerca de ti

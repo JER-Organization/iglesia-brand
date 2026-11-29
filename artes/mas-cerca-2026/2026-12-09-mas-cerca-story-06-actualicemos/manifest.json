@@ -1,0 +1,55 @@
+{
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-27 06:20",
+      "nota": "primera composición",
+      "formatos": [
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "story": "artes/mas-cerca-2026/2026-12-09-mas-cerca-story-06-actualicemos/v1/story.png"
+      },
+      "qa": {
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-27 06:21",
+      "nota": "v2: tamaños, logo, sin chip chico",
+      "formatos": [
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "story": "artes/mas-cerca-2026/2026-12-09-mas-cerca-story-06-actualicemos/v2/story.png"
+      },
+      "qa": {
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 3,
+      "fecha": "2026-11-27 06:21",
+      "nota": "v3: llave junto al subtítulo, libre del título",
+      "formatos": [
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "story": "artes/mas-cerca-2026/2026-12-09-mas-cerca-story-06-actualicemos/v3/story.png"
+      },
+      "qa": {
+        "story": "OK"
+      },
+      "drive": {}
+    }
+  ],
+  "vigente": 3,
+  "id": "2026-12-09-mas-cerca-story-06-actualicemos",
+  "campana": "mas-cerca-2026"
+}

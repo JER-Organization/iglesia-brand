@@ -1,0 +1,10 @@
+{
+  "name": "2026-12-08-mas-cerca-02-ojo-whatsapp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.8.148 preview",
+    "check": "npx --yes hyperframes@0.8.148 check",
+    "render": "npx --yes hyperframes@0.8.148 render"
+  }
+}

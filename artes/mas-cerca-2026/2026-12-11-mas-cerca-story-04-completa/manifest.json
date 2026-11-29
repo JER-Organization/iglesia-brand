@@ -1,0 +1,39 @@
+{
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-27 06:20",
+      "nota": "primera composición",
+      "formatos": [
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "story": "artes/mas-cerca-2026/2026-12-11-mas-cerca-story-04-completa/v1/story.png"
+      },
+      "qa": {
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-27 06:21",
+      "nota": "v2: tamaños, logo, sin chip chico",
+      "formatos": [
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "story": "artes/mas-cerca-2026/2026-12-11-mas-cerca-story-04-completa/v2/story.png"
+      },
+      "qa": {
+        "story": "OK"
+      },
+      "drive": {}
+    }
+  ],
+  "vigente": 2,
+  "id": "2026-12-11-mas-cerca-story-04-completa",
+  "campana": "mas-cerca-2026"
+}

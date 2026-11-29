@@ -1,0 +1,61 @@
+{
+  "story": {
+    "png": "artes/mas-cerca-2026/2026-12-18-mas-cerca-story-08-ya-recibiste/v1/story_1080x1920.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "etiqueta",
+        "texto": "MÁS CERCA",
+        "px": 23.76,
+        "x": 103.65625,
+        "y": 349.625,
+        "w": 203.5,
+        "h": 26
+      },
+      {
+        "slot": "titulo",
+        "texto": "¿Ya recibiste",
+        "px": 81,
+        "x": 79.90625,
+        "y": 428.53125,
+        "w": 920.1875,
+        "h": 71.265625
+      },
+      {
+        "slot": "titulo2",
+        "texto": "nuestro mensaje?",
+        "px": 124.2,
+        "x": 74.953125,
+        "y": 499.796875,
+        "w": 925.140625,
+        "h": 203.6875
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/sobre-lacre/v1/cutout.png",
+        "z": 3,
+        "x": 440.2908020019531,
+        "y": 576.8111572265625,
+        "w": 545.0120849609375,
+        "h": 420.752685546875
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "titulo2",
+        "objeto": "navidad/sobre-lacre/v1",
+        "pct": 20
+      }
+    ],
+    "zonaSegura": []
+  }
+}

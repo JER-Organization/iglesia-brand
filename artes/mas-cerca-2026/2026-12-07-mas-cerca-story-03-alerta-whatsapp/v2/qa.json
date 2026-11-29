@@ -1,0 +1,61 @@
+{
+  "story": {
+    "png": "artes/mas-cerca-2026/2026-12-07-mas-cerca-story-03-alerta-whatsapp/v2/story_1080x1920.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "¡No es",
+        "px": 129.6,
+        "x": 79.90625,
+        "y": 383.09375,
+        "w": 920.1875,
+        "h": 114.03125
+      },
+      {
+        "slot": "titulo2",
+        "texto": "spam!",
+        "px": 216,
+        "x": 71.28125,
+        "y": 497.125,
+        "w": 928.8125,
+        "h": 177.109375
+      },
+      {
+        "slot": "subtitulo2",
+        "texto": "Si recibes un mensaje nuestro · Queremos estar más cerca de ",
+        "px": 45.36,
+        "x": 79.90625,
+        "y": 1219.5625,
+        "w": 572.796875,
+        "h": 176.859375
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/sobre-lacre/v1/cutout.png",
+        "z": 3,
+        "x": 152.39306640625,
+        "y": 548.4566040039062,
+        "w": 775.2138671875,
+        "h": 592.6806030273438
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "titulo2",
+        "objeto": "navidad/sobre-lacre/v1",
+        "pct": 27
+      }
+    ],
+    "zonaSegura": []
+  }
+}

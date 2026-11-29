@@ -1,0 +1,39 @@
+1
+00:00:00,120 --> 00:00:00,720
+Hola,
+
+2
+00:00:00,860 --> 00:00:02,120
+soy Roxana. Hola,
+
+3
+00:00:02,180 --> 00:00:02,840
+soy Rosita.
+
+4
+00:00:03,060 --> 00:00:06,280
+Queremos estar en contacto contigo porque la
+
+5
+00:00:06,280 --> 00:00:06,940
+pregunta sería,
+
+6
+00:00:07,220 --> 00:00:09,640
+¿tienes el mismo número de celular de
+
+7
+00:00:09,640 --> 00:00:10,420
+hace dos años?
+
+8
+00:00:10,630 --> 00:00:12,670
+por lo tanto queremos actualizar tus datos.
+
+9
+00:00:12,970 --> 00:00:14,990
+Por eso queremos estar más cerca de
+
+10
+00:00:14,990 --> 00:00:15,190
+ti.

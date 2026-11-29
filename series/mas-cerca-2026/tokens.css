@@ -1,0 +1,36 @@
+/* GENERADO por tools/render.py desde tokens.json (con herencia) — no editar */
+@font-face { font-family: "Archivo"; src: url("/brand/fonts/Archivo.ttf"); font-weight: 100 900; font-style: normal; font-stretch: 62% 125%; font-display: block; }
+@font-face { font-family: "Archivo"; src: url("/brand/fonts/Archivo-Italic.ttf"); font-weight: 100 900; font-style: italic; font-stretch: 62% 125%; font-display: block; }
+:root {
+  --c-noche: #16233F;
+  --c-ambar: #E2A33C;
+  --c-hueso: #F2EDE4;
+  --c-tinta: #121417;
+  --c-blanco: #FFFFFF;
+  --c-vino: #6E1A2A;
+  --c-rosa: #B3646E;
+  --c-rosa-claro: #EBC3C4;
+  --c-crema: #F3E8DC;
+  --c-fondo: var(--c-vino);
+  --c-fondo-alt: var(--c-rosa);
+  --c-claro: var(--c-crema);
+  --c-sobre-fondo: var(--c-blanco);
+  --c-sobre-claro: var(--c-vino);
+  --c-acento: var(--c-rosa-claro);
+  --c-sombra: var(--c-tinta);
+  --f-display: "Archivo";
+  --f-text: "Archivo";
+  --t-display-weight: 900;
+  --t-display-stretch: 125%;
+  --t-display-style: italic;
+  --t-leading-display: 0.88;
+  --t-text-weight: 450;
+  --t-leading-text: 1.35;
+  --t-tracking-caps: 0.1em;
+  --t-angulo: 9deg;
+  --s-margin-ratio: 0.074;
+  --s-gap-ratio: 0.03;
+  --r-sm: 6px;
+  --r-lg: 24px;
+  --campana: "mas-cerca";
+}

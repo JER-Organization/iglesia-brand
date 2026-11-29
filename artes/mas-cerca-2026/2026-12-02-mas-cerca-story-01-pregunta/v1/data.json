@@ -1,0 +1,27 @@
+{
+  "plantilla": "escena",
+  "formatos": "story",
+  "tono": "claro",
+  "filtro": "calido",
+  "etiqueta": "MÁS CERCA",
+  "titulo": "¿Crecer en la fe es algo",
+  "titulo2": "que hacemos solos?",
+  "fondo": "asset:texturas/papel-crema@1",
+  "objetos": [
+    {
+      "src": "asset:general/corazon-tejido@1",
+      "x": 80,
+      "y": 44,
+      "w": 34,
+      "rot": 10,
+      "capa": "frente"
+    }
+  ],
+  "css": {
+    "--justify": "flex-start",
+    "--head-top": "calc(var(--u) * 5)",
+    "--title-size": "calc(var(--u) * 8.4)",
+    "--title2-size": "calc(var(--u) * 11)",
+    "--foot-size": "calc(var(--u) * 3)"
+  }
+}

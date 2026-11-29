@@ -39,10 +39,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FORMATS = {"feed": (1080, 1350), "square": (1080, 1080), "story": (1080, 1920), "screen": (1920, 1080)}
-COLS = ["id", "fecha", "dia", "semana", "campana", "serie", "tematica", "pieza", "formatos", "canales",
-        "objetivo", "titulo_arte", "texto_arte", "caption", "cta", "idea_visual", "estado", "version",
-        "url_arte", "url_carpeta", "actualizado", "notas", "alt", "publicado_el", "url_post", "fuente"]
-# fuente: culto/evento de origen de un short (/jer-clips) · alt / publicado_el / url_post: /jer-publicar (texto alternativo, fecha real de publicación, enlace del post por canal)
+# Esquema del plan (genai-resources/skills/jer/jer-plan/references/esquema-plan.md). Las 5 primeras después
+# del id son las que llena quien planifica (a mano en la hoja o por Claude); luego las del equipo; luego las de Claude.
+COLS = ["id", "fecha", "tipo", "tematica", "canales", "fuente",          # quien planifica
+        "estado", "url_post", "notas",                                    # el equipo (estado desde aprobado)
+        "titulo_arte", "texto_arte", "caption", "url_arte",               # Claude, visibles para revisar
+        "serie", "pieza", "formatos", "cta", "alt", "version", "publicado_el"]   # Claude (y publicado_el: equipo)
+TIPOS = ("imagen", "reel", "video", "pantalla")
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 
 
 def now() -> str:
@@ -59,7 +63,17 @@ def plan_read(camp: str) -> list[dict]:
     if not p.exists():
         return []
     with p.open(newline="", encoding="utf-8") as f:
-        return [{c: r.get(c, "") or "" for c in COLS} for r in csv.DictReader(f)]
+        rows = [{c: r.get(c, "") or "" for c in COLS} for r in csv.DictReader(f)]
+    for r in rows:                      # derivada (no se guarda): el día de la semana sale de la fecha
+        r["dia"] = dia_de(r["fecha"])
+    return rows
+
+
+def dia_de(fecha: str) -> str:
+    try:
+        return DIAS[dt.date.fromisoformat(fecha.strip()[:10]).weekday()]
+    except ValueError:
+        return ""
 
 
 @contextlib.contextmanager
@@ -79,7 +93,7 @@ def plan_write(camp: str, rows: list[dict]) -> None:
     p = plan_path(camp)
     tmp = p.with_suffix(".csv.tmp")
     with tmp.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=COLS)
+        w = csv.DictWriter(f, fieldnames=COLS, extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)
     os.replace(tmp, p)
@@ -91,7 +105,6 @@ def plan_update(camp: str, ident: str, **kv) -> None:
         for r in rows:
             if r["id"] == ident:
                 r.update({k: str(v) for k, v in kv.items()})
-                r["actualizado"] = now()
                 plan_write(camp, rows)
                 return
     print(f"[arte] aviso: «{ident}» no está en plan/{camp}.csv (arte aislado)")
@@ -388,8 +401,7 @@ def cmd_registrar(a) -> int:
     save_manifest(d, m)
     if a.v == m.get("vigente"):
         links = {f: u for f, u in v["drive"].items() if f != "carpeta"}
-        plan_update(camp, ident, url_arte=" · ".join(f"{f}: {u}" for f, u in links.items()),
-                    url_carpeta=v["drive"].get("carpeta", ""))
+        plan_update(camp, ident, url_arte=" · ".join(f"{f}: {u}" for f, u in links.items()))
     print(f"[arte] {a.ref} v{a.v} {a.formato} → {a.url}")
     return 0
 

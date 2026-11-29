@@ -1,0 +1,55 @@
+{
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-27 06:21",
+      "nota": "v1: pregunta arriba, sobre bajo el título, tercio inferior libre para la encuesta, sobre kraft",
+      "formatos": [
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "story": "artes/mas-cerca-2026/2026-12-18-mas-cerca-story-08-ya-recibiste/v1/story.png"
+      },
+      "qa": {
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-27 06:22",
+      "nota": "v2: aire entre ¿ y NUESTRO (se leía Ñ), sobre más chico bajo MENSAJE?, MÁS CERCA al pie junto al logo (el chip quedaba ilegible)",
+      "formatos": [
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "story": "artes/mas-cerca-2026/2026-12-18-mas-cerca-story-08-ya-recibiste/v2/story.png"
+      },
+      "qa": {
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 3,
+      "fecha": "2026-11-27 06:22",
+      "nota": "v3: la pregunta se apoya en el sobre (sobre detrás de MENSAJE?); zona de encuesta ≥ 450 px",
+      "formatos": [
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "story": "artes/mas-cerca-2026/2026-12-18-mas-cerca-story-08-ya-recibiste/v3/story.png"
+      },
+      "qa": {
+        "story": "OK"
+      },
+      "drive": {}
+    }
+  ],
+  "vigente": 3,
+  "id": "2026-12-18-mas-cerca-story-08-ya-recibiste",
+  "campana": "mas-cerca-2026"
+}

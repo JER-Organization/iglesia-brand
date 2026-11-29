@@ -1,0 +1,30 @@
+{
+  "plantilla": "escena",
+  "formatos": "story",
+  "tono": "oscuro",
+  "filtro": "calido",
+  "etiqueta": "Completa la frase",
+  "titulo": "Una iglesia es mucho más",
+  "titulo2": "que un lugar al que…",
+  "fondo": "asset:texturas/terciopelo-bordo@1",
+  "objetos": [
+    {
+      "src": "asset:general/llave-antigua@1",
+      "x": 82,
+      "y": 42,
+      "w": 30,
+      "rot": 8,
+      "capa": "atras",
+      "ajuste": {
+        "brillo": 1.1
+      }
+    }
+  ],
+  "css": {
+    "--justify": "flex-start",
+    "--head-top": "calc(var(--u) * 5)",
+    "--title-size": "calc(var(--u) * 8.4)",
+    "--title2-size": "calc(var(--u) * 10)",
+    "--foot-size": "calc(var(--u) * 3)"
+  }
+}

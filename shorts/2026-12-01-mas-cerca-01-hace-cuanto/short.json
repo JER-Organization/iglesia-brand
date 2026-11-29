@@ -1,0 +1,489 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "mas-cerca-2026",
+ "short": {
+  "id": "2026-12-01-mas-cerca-01-hace-cuanto",
+  "titulo": "¿Hace cuánto no hablamos?",
+  "tipo": "reel",
+  "campana": "mas-cerca-2026",
+  "gancho": "Tenemos algo que contarte",
+  "segmentos": [
+   {
+    "toma": "t07",
+    "in": 3.5,
+    "out": 4.1,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Hola,",
+    "por_que": "conjunto: presenta a quienes hablan",
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t07",
+    "in": 5.7,
+    "out": 6.54,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "soy Rosita.",
+    "por_que": "plano de quien habla (persona 0) · presentación",
+    "quien": 0,
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.464)"
+   },
+   {
+    "toma": "t07",
+    "in": 6.54,
+    "out": 9.05,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Hola, soy Roxana y tenemos algo que contarte.",
+    "por_que": "plano de quien habla (persona 1) — corte a quien toma la palabra · presentación",
+    "quien": 1,
+    "habla": 1,
+    "_encuadre": "cerrado de la persona 1 (x=0.627)"
+   },
+   {
+    "toma": "t07",
+    "in": 9.05,
+    "out": 12.77,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "¿Sabías que para nosotros no es solamente compartir cada domingo?",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t07",
+    "in": 12.77,
+    "out": 17.87,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "También nos gustaría saber cómo estás, cómo te encuentras y cómo es tu caminar con Dios,",
+    "por_que": "plano de quien habla (persona 1) · empuje: cómo es tu caminar con Dios",
+    "empuje": 0.06,
+    "quien": 1,
+    "habla": 1,
+    "_encuadre": "medio de la persona 1 (x=0.627)"
+   },
+   {
+    "toma": "t07",
+    "in": 17.87,
+    "out": 20.42,
+    "plano": "conjunto",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "porque la fe también se vive acompañada.",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t07",
+    "in": 20.42,
+    "out": 25.48,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Por eso estamos preparando algo muy especial para ti y queremos compartirlo contigo.",
+    "por_que": "plano de quien habla (persona 1) · plano medio: contexto",
+    "quien": 1,
+    "habla": 1,
+    "_encuadre": "medio de la persona 1 (x=0.627)"
+   },
+   {
+    "toma": "t07",
+    "in": 25.48,
+    "out": 27.3,
+    "plano": "conjunto",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Queremos estar cerca de ti.",
+    "por_que": "conjunto al cierre: la frase es de todas",
+    "empuje": 0.06,
+    "habla": 0,
+    "_encuadre": "conjunto de 2"
+   }
+  ],
+  "enfasis": [
+   "cerca",
+   "contigo",
+   "acompañe",
+   "importante",
+   "WhatsApp"
+  ],
+  "personas": [
+   "Roxana",
+   "Rosita"
+  ],
+  "consentimiento": {
+   "Roxana": "pendiente",
+   "Rosita": "pendiente"
+  },
+  "cta": "Una iglesia más cerca de ti · JER Iglesia",
+  "correcciones": [
+   [
+    "GER",
+    "JER"
+   ],
+   [
+    "Jerez",
+    "JER"
+   ]
+  ],
+  "rotulos": [
+   {
+    "t": 0.7000000000000001,
+    "dur": 3.4,
+    "nombre": "Rosita y Roxana",
+    "cargo": "Equipo Más Cerca"
+   }
+  ],
+  "duracion": 22.2,
+  "avisos": [
+   "t07 00:00:03: segmento de menos de 0,8 s",
+   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "9x16",
+ "subtitulos": true,
+ "kit": "estandar",
+ "tokens": "series/mas-cerca-2026/tokens.json",
+ "duracion": 25.4,
+ "palabras": [
+  {
+   "w": "Hola,",
+   "s": 0.1,
+   "e": 0.6
+  },
+  {
+   "w": "soy",
+   "s": 0.74,
+   "e": 0.86
+  },
+  {
+   "w": "Rosita.",
+   "s": 0.86,
+   "e": 1.42
+  },
+  {
+   "w": "Hola,",
+   "s": 1.46,
+   "e": 1.84
+  },
+  {
+   "w": "soy",
+   "s": 1.9,
+   "e": 2.08
+  },
+  {
+   "w": "Roxana",
+   "s": 2.08,
+   "e": 2.48
+  },
+  {
+   "w": "y",
+   "s": 2.48,
+   "e": 2.7
+  },
+  {
+   "w": "tenemos",
+   "s": 2.7,
+   "e": 2.94
+  },
+  {
+   "w": "algo",
+   "s": 2.94,
+   "e": 3.28
+  },
+  {
+   "w": "que",
+   "s": 3.28,
+   "e": 3.42
+  },
+  {
+   "w": "contarte.",
+   "s": 3.42,
+   "e": 3.86
+  },
+  {
+   "w": "¿Sabías",
+   "s": 4.04,
+   "e": 4.56
+  },
+  {
+   "w": "que",
+   "s": 4.56,
+   "e": 4.68
+  },
+  {
+   "w": "para",
+   "s": 4.68,
+   "e": 4.88
+  },
+  {
+   "w": "nosotros",
+   "s": 4.88,
+   "e": 5.22
+  },
+  {
+   "w": "no",
+   "s": 5.22,
+   "e": 5.64
+  },
+  {
+   "w": "es",
+   "s": 5.64,
+   "e": 5.74
+  },
+  {
+   "w": "solamente",
+   "s": 5.74,
+   "e": 6.02
+  },
+  {
+   "w": "compartir",
+   "s": 6.02,
+   "e": 6.62
+  },
+  {
+   "w": "cada",
+   "s": 6.62,
+   "e": 7.08
+  },
+  {
+   "w": "domingo?",
+   "s": 7.08,
+   "e": 7.64
+  },
+  {
+   "w": "También",
+   "s": 7.7,
+   "e": 8.26
+  },
+  {
+   "w": "nos",
+   "s": 8.26,
+   "e": 8.44
+  },
+  {
+   "w": "gustaría",
+   "s": 8.44,
+   "e": 8.7
+  },
+  {
+   "w": "saber",
+   "s": 8.7,
+   "e": 9.02
+  },
+  {
+   "w": "cómo",
+   "s": 9.02,
+   "e": 9.44
+  },
+  {
+   "w": "estás,",
+   "s": 9.44,
+   "e": 9.82
+  },
+  {
+   "w": "cómo",
+   "s": 10.06,
+   "e": 10.22
+  },
+  {
+   "w": "te",
+   "s": 10.22,
+   "e": 10.44
+  },
+  {
+   "w": "encuentras",
+   "s": 10.44,
+   "e": 10.96
+  },
+  {
+   "w": "y",
+   "s": 10.96,
+   "e": 11.12
+  },
+  {
+   "w": "cómo",
+   "s": 11.12,
+   "e": 11.38
+  },
+  {
+   "w": "es",
+   "s": 11.38,
+   "e": 11.62
+  },
+  {
+   "w": "tu",
+   "s": 11.62,
+   "e": 11.74
+  },
+  {
+   "w": "caminar",
+   "s": 11.74,
+   "e": 12.18
+  },
+  {
+   "w": "con",
+   "s": 12.18,
+   "e": 12.4
+  },
+  {
+   "w": "Dios,",
+   "s": 12.4,
+   "e": 12.72
+  },
+  {
+   "w": "porque",
+   "s": 12.82,
+   "e": 13.24
+  },
+  {
+   "w": "la",
+   "s": 13.24,
+   "e": 13.44
+  },
+  {
+   "w": "fe",
+   "s": 13.44,
+   "e": 13.68
+  },
+  {
+   "w": "también",
+   "s": 13.68,
+   "e": 14.06
+  },
+  {
+   "w": "se",
+   "s": 14.06,
+   "e": 14.36
+  },
+  {
+   "w": "vive",
+   "s": 14.36,
+   "e": 14.54
+  },
+  {
+   "w": "acompañada.",
+   "s": 14.54,
+   "e": 15.3
+  },
+  {
+   "w": "Por",
+   "s": 15.34,
+   "e": 15.66
+  },
+  {
+   "w": "eso",
+   "s": 15.66,
+   "e": 15.92
+  },
+  {
+   "w": "estamos",
+   "s": 15.92,
+   "e": 16.08
+  },
+  {
+   "w": "preparando",
+   "s": 16.08,
+   "e": 16.76
+  },
+  {
+   "w": "algo",
+   "s": 16.76,
+   "e": 17.02
+  },
+  {
+   "w": "muy",
+   "s": 17.02,
+   "e": 17.48
+  },
+  {
+   "w": "especial",
+   "s": 17.48,
+   "e": 17.92
+  },
+  {
+   "w": "para",
+   "s": 17.92,
+   "e": 18.24
+  },
+  {
+   "w": "ti",
+   "s": 18.24,
+   "e": 18.5
+  },
+  {
+   "w": "y",
+   "s": 18.5,
+   "e": 18.74
+  },
+  {
+   "w": "queremos",
+   "s": 18.74,
+   "e": 19.0
+  },
+  {
+   "w": "compartirlo",
+   "s": 19.0,
+   "e": 19.76
+  },
+  {
+   "w": "contigo.",
+   "s": 19.76,
+   "e": 20.28
+  },
+  {
+   "w": "Queremos",
+   "s": 20.48,
+   "e": 21.04
+  },
+  {
+   "w": "estar",
+   "s": 21.04,
+   "e": 21.4
+  },
+  {
+   "w": "cerca",
+   "s": 21.4,
+   "e": 21.74
+  },
+  {
+   "w": "de",
+   "s": 21.74,
+   "e": 21.96
+  },
+  {
+   "w": "ti.",
+   "s": 21.96,
+   "e": 22.12
+  }
+ ],
+ "sonido": {
+  "cama": "musica/celebracion-acustica",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:34:44"
+}

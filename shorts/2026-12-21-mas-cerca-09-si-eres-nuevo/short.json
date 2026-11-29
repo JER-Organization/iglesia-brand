@@ -1,0 +1,483 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "mas-cerca-2026",
+ "short": {
+  "id": "2026-12-21-mas-cerca-09-si-eres-nuevo",
+  "titulo": "Si eres nuevo, esto también es para ti",
+  "tipo": "reel",
+  "campana": "mas-cerca-2026",
+  "gancho": "Si eres nuevo, esto es para ti",
+  "segmentos": [
+   {
+    "toma": "t25",
+    "in": 19.62,
+    "out": 23.05,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Hola, soy Rosita Hola, soy Roxana",
+    "por_que": "conjunto: presenta a quienes hablan",
+    "habla": 2,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t25",
+    "in": 23.65,
+    "out": 26.86,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "yo soy Melissa Quiero decirte algo si eres nuevo",
+    "por_que": "plano de quien habla (persona 1) · empuje lento: lo íntimo o lo profundo",
+    "empuje": 0.06,
+    "quien": 1,
+    "habla": 1,
+    "_encuadre": "medio de la persona 1 (x=0.511)"
+   },
+   {
+    "toma": "t25",
+    "in": 26.86,
+    "out": 29.28,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "No tienes que tenerlo todo resuelto",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t25",
+    "in": 29.28,
+    "out": 33.48,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Estamos aquí para poder ayudarte Y pronto nos conectaremos contigo",
+    "por_que": "plano de quien habla (persona 1) · empuje lento: lo íntimo o lo profundo",
+    "empuje": 0.06,
+    "quien": 1,
+    "habla": 1,
+    "_encuadre": "medio de la persona 1 (x=0.511)"
+   },
+   {
+    "toma": "t25",
+    "in": 33.48,
+    "out": 36.3,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Porque queremos estar más cerca de cada uno de ustedes",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t25",
+    "in": 47.5,
+    "out": 51.0,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "así que si recibes un mensaje nuestro será un gusto saludarte y conversar contigo",
+    "por_que": "plano de quien habla (persona 1) · la 1.ª toma completa de la última frase",
+    "empuje": 0.06,
+    "quien": 1,
+    "habla": 1,
+    "_encuadre": "medio de la persona 1 (x=0.511)"
+   },
+   {
+    "toma": "t25",
+    "in": 97.95,
+    "out": 100.3,
+    "plano": "conjunto",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "queremos estar más cerca de ti",
+    "por_que": "conjunto al cierre: la frase es de todas",
+    "empuje": 0.06,
+    "habla": "?",
+    "_encuadre": "conjunto de 2"
+   }
+  ],
+  "enfasis": [
+   "cerca",
+   "contigo",
+   "acompañe",
+   "importante",
+   "WhatsApp"
+  ],
+  "personas": [
+   "Roxana",
+   "Rosita",
+   "Melissa"
+  ],
+  "consentimiento": {
+   "Roxana": "pendiente",
+   "Rosita": "pendiente",
+   "Melissa": "pendiente"
+  },
+  "cta": "Una iglesia más cerca de ti · JER Iglesia",
+  "correcciones": [
+   [
+    "GER",
+    "JER"
+   ],
+   [
+    "Jerez",
+    "JER"
+   ],
+   [
+    "yo soy Melissa",
+    "Y yo soy Melissa"
+   ]
+  ],
+  "rotulos": [
+   {
+    "t": 0.0,
+    "dur": 3.4,
+    "nombre": "Equipo Más Cerca",
+    "cargo": "Rosita, Roxana y Melissa"
+   }
+  ],
+  "duracion": 22.1,
+  "avisos": [
+   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "9x16",
+ "subtitulos": true,
+ "kit": "estandar",
+ "tokens": "series/mas-cerca-2026/tokens.json",
+ "duracion": 25.13,
+ "palabras": [
+  {
+   "w": "Hola,",
+   "s": 0.0,
+   "e": 0.96
+  },
+  {
+   "w": "soy",
+   "s": 1.16,
+   "e": 1.42
+  },
+  {
+   "w": "Rosita",
+   "s": 1.42,
+   "e": 1.94
+  },
+  {
+   "w": "Hola,",
+   "s": 1.94,
+   "e": 2.38
+  },
+  {
+   "w": "soy",
+   "s": 2.46,
+   "e": 2.62
+  },
+  {
+   "w": "Roxana",
+   "s": 2.62,
+   "e": 3.02
+  },
+  {
+   "w": "Y",
+   "s": 3.48,
+   "e": 3.586
+  },
+  {
+   "w": "yo",
+   "s": 3.586,
+   "e": 3.727
+  },
+  {
+   "w": "soy",
+   "s": 3.727,
+   "e": 3.903
+  },
+  {
+   "w": "Melissa",
+   "s": 3.903,
+   "e": 4.22
+  },
+  {
+   "w": "Quiero",
+   "s": 4.22,
+   "e": 5.18
+  },
+  {
+   "w": "decirte",
+   "s": 5.18,
+   "e": 5.52
+  },
+  {
+   "w": "algo",
+   "s": 5.52,
+   "e": 5.8
+  },
+  {
+   "w": "si",
+   "s": 5.8,
+   "e": 6.1
+  },
+  {
+   "w": "eres",
+   "s": 6.1,
+   "e": 6.28
+  },
+  {
+   "w": "nuevo",
+   "s": 6.28,
+   "e": 6.64
+  },
+  {
+   "w": "No",
+   "s": 6.64,
+   "e": 7.16
+  },
+  {
+   "w": "tienes",
+   "s": 7.16,
+   "e": 7.4
+  },
+  {
+   "w": "que",
+   "s": 7.4,
+   "e": 7.6
+  },
+  {
+   "w": "tenerlo",
+   "s": 7.6,
+   "e": 8.02
+  },
+  {
+   "w": "todo",
+   "s": 8.02,
+   "e": 8.32
+  },
+  {
+   "w": "resuelto",
+   "s": 8.32,
+   "e": 9.06
+  },
+  {
+   "w": "Estamos",
+   "s": 9.06,
+   "e": 9.72
+  },
+  {
+   "w": "aquí",
+   "s": 9.72,
+   "e": 10.06
+  },
+  {
+   "w": "para",
+   "s": 10.06,
+   "e": 10.3
+  },
+  {
+   "w": "poder",
+   "s": 10.3,
+   "e": 10.6
+  },
+  {
+   "w": "ayudarte",
+   "s": 10.6,
+   "e": 11.16
+  },
+  {
+   "w": "Y",
+   "s": 11.16,
+   "e": 11.4
+  },
+  {
+   "w": "pronto",
+   "s": 11.4,
+   "e": 11.72
+  },
+  {
+   "w": "nos",
+   "s": 11.72,
+   "e": 11.98
+  },
+  {
+   "w": "conectaremos",
+   "s": 11.98,
+   "e": 12.62
+  },
+  {
+   "w": "contigo",
+   "s": 12.62,
+   "e": 13.26
+  },
+  {
+   "w": "Porque",
+   "s": 13.26,
+   "e": 13.6
+  },
+  {
+   "w": "queremos",
+   "s": 13.6,
+   "e": 13.92
+  },
+  {
+   "w": "estar",
+   "s": 13.92,
+   "e": 14.2
+  },
+  {
+   "w": "más",
+   "s": 14.2,
+   "e": 14.5
+  },
+  {
+   "w": "cerca",
+   "s": 14.5,
+   "e": 14.86
+  },
+  {
+   "w": "de",
+   "s": 14.86,
+   "e": 15.04
+  },
+  {
+   "w": "cada",
+   "s": 15.04,
+   "e": 15.3
+  },
+  {
+   "w": "uno",
+   "s": 15.3,
+   "e": 15.58
+  },
+  {
+   "w": "de",
+   "s": 15.58,
+   "e": 15.74
+  },
+  {
+   "w": "ustedes",
+   "s": 15.74,
+   "e": 16.08
+  },
+  {
+   "w": "así",
+   "s": 16.12,
+   "e": 16.44
+  },
+  {
+   "w": "que",
+   "s": 16.44,
+   "e": 16.66
+  },
+  {
+   "w": "si",
+   "s": 16.66,
+   "e": 16.82
+  },
+  {
+   "w": "recibes",
+   "s": 16.82,
+   "e": 17.16
+  },
+  {
+   "w": "un",
+   "s": 17.16,
+   "e": 17.26
+  },
+  {
+   "w": "mensaje",
+   "s": 17.26,
+   "e": 17.52
+  },
+  {
+   "w": "nuestro",
+   "s": 17.52,
+   "e": 17.74
+  },
+  {
+   "w": "será",
+   "s": 17.74,
+   "e": 18.1
+  },
+  {
+   "w": "un",
+   "s": 18.1,
+   "e": 18.2
+  },
+  {
+   "w": "gusto",
+   "s": 18.2,
+   "e": 18.32
+  },
+  {
+   "w": "saludarte",
+   "s": 18.32,
+   "e": 18.84
+  },
+  {
+   "w": "y",
+   "s": 18.84,
+   "e": 18.94
+  },
+  {
+   "w": "conversar",
+   "s": 18.94,
+   "e": 19.24
+  },
+  {
+   "w": "contigo",
+   "s": 19.24,
+   "e": 19.56
+  },
+  {
+   "w": "tres",
+   "s": 19.58,
+   "e": 19.7
+  },
+  {
+   "w": "queremos",
+   "s": 19.7,
+   "e": 20.36
+  },
+  {
+   "w": "estar",
+   "s": 20.36,
+   "e": 20.88
+  },
+  {
+   "w": "más",
+   "s": 20.88,
+   "e": 21.16
+  },
+  {
+   "w": "cerca",
+   "s": 21.16,
+   "e": 21.46
+  },
+  {
+   "w": "de",
+   "s": 21.46,
+   "e": 21.72
+  }
+ ],
+ "sonido": {
+  "cama": "musica/celebracion-acustica",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:55:32"
+}

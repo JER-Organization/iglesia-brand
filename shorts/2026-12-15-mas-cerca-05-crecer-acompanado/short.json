@@ -1,0 +1,430 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "mas-cerca-2026",
+ "short": {
+  "id": "2026-12-15-mas-cerca-05-crecer-acompanado",
+  "titulo": "Crecer también es caminar acompañado",
+  "tipo": "reel",
+  "campana": "mas-cerca-2026",
+  "gancho": "Crecemos mejor juntos",
+  "segmentos": [
+   {
+    "toma": "t19",
+    "in": 3.3,
+    "out": 4.6,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Te quiero hacer una pregunta,",
+    "por_que": "conjunto: presenta a quienes hablan",
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t19",
+    "in": 4.6,
+    "out": 10.3,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "¿alguna vez has sentido que tienes preguntas sobre tu fe y que necesitas conversarlo con alguien?",
+    "por_que": "plano de quien habla (persona 1) · empuje: la pregunta sensible",
+    "empuje": 0.06,
+    "quien": 1,
+    "habla": 1,
+    "_encuadre": "medio de la persona 1 (x=0.497)"
+   },
+   {
+    "toma": "t19",
+    "in": 10.4,
+    "out": 13.29,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Bueno, y es que no se trata de hacerlo solo,",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t19",
+    "in": 13.29,
+    "out": 18.85,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "por eso queremos que los líderes estén más cerca de ti acompañándote en este caminar espiritual",
+    "por_que": "plano de quien habla (persona 1) · empuje lento: lo íntimo o lo profundo",
+    "empuje": 0.06,
+    "quien": 1,
+    "habla": 1,
+    "_encuadre": "medio de la persona 1 (x=0.497)"
+   },
+   {
+    "toma": "t19",
+    "in": 34.25,
+    "out": 39.1,
+    "plano": "conjunto",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "No tenemos que hacerlo solos, por eso queremos estar más cerca de ti.",
+    "por_que": "conjunto al cierre: la frase es de todas",
+    "empuje": 0.06,
+    "habla": "?",
+    "_encuadre": "conjunto de 2"
+   }
+  ],
+  "enfasis": [
+   "cerca",
+   "contigo",
+   "acompañe",
+   "importante",
+   "WhatsApp"
+  ],
+  "personas": [
+   "Roxana",
+   "Rosita"
+  ],
+  "consentimiento": {
+   "Roxana": "pendiente",
+   "Rosita": "pendiente"
+  },
+  "cta": "Una iglesia más cerca de ti · JER Iglesia",
+  "correcciones": [
+   [
+    "GER",
+    "JER"
+   ],
+   [
+    "Jerez",
+    "JER"
+   ]
+  ],
+  "duracion": 20.3,
+  "avisos": [
+   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "9x16",
+ "subtitulos": true,
+ "kit": "estandar",
+ "tokens": "series/mas-cerca-2026/tokens.json",
+ "duracion": 23.5,
+ "palabras": [
+  {
+   "w": "Te",
+   "s": 0.0,
+   "e": 0.3
+  },
+  {
+   "w": "quiero",
+   "s": 0.3,
+   "e": 0.5
+  },
+  {
+   "w": "hacer",
+   "s": 0.5,
+   "e": 0.66
+  },
+  {
+   "w": "una",
+   "s": 0.66,
+   "e": 0.84
+  },
+  {
+   "w": "pregunta,",
+   "s": 0.84,
+   "e": 1.16
+  },
+  {
+   "w": "¿alguna",
+   "s": 1.42,
+   "e": 1.88
+  },
+  {
+   "w": "vez",
+   "s": 1.88,
+   "e": 2.1
+  },
+  {
+   "w": "has",
+   "s": 2.1,
+   "e": 2.3
+  },
+  {
+   "w": "sentido",
+   "s": 2.3,
+   "e": 2.7
+  },
+  {
+   "w": "que",
+   "s": 2.7,
+   "e": 3.08
+  },
+  {
+   "w": "tienes",
+   "s": 3.08,
+   "e": 3.36
+  },
+  {
+   "w": "preguntas",
+   "s": 3.36,
+   "e": 3.78
+  },
+  {
+   "w": "sobre",
+   "s": 3.78,
+   "e": 4.26
+  },
+  {
+   "w": "tu",
+   "s": 4.26,
+   "e": 4.46
+  },
+  {
+   "w": "fe",
+   "s": 4.46,
+   "e": 4.64
+  },
+  {
+   "w": "y",
+   "s": 4.64,
+   "e": 4.86
+  },
+  {
+   "w": "que",
+   "s": 4.86,
+   "e": 4.96
+  },
+  {
+   "w": "necesitas",
+   "s": 4.96,
+   "e": 5.62
+  },
+  {
+   "w": "conversarlo",
+   "s": 5.62,
+   "e": 6.26
+  },
+  {
+   "w": "con",
+   "s": 6.26,
+   "e": 6.46
+  },
+  {
+   "w": "alguien?",
+   "s": 6.46,
+   "e": 6.76
+  },
+  {
+   "w": "Bueno,",
+   "s": 7.14,
+   "e": 7.48
+  },
+  {
+   "w": "y",
+   "s": 7.54,
+   "e": 7.68
+  },
+  {
+   "w": "es",
+   "s": 7.68,
+   "e": 7.78
+  },
+  {
+   "w": "que",
+   "s": 7.78,
+   "e": 7.9
+  },
+  {
+   "w": "no",
+   "s": 7.9,
+   "e": 8.16
+  },
+  {
+   "w": "se",
+   "s": 8.16,
+   "e": 8.32
+  },
+  {
+   "w": "trata",
+   "s": 8.32,
+   "e": 8.62
+  },
+  {
+   "w": "de",
+   "s": 8.62,
+   "e": 9.04
+  },
+  {
+   "w": "hacerlo",
+   "s": 9.04,
+   "e": 9.42
+  },
+  {
+   "w": "solo,",
+   "s": 9.42,
+   "e": 9.78
+  },
+  {
+   "w": "por",
+   "s": 10.0,
+   "e": 10.24
+  },
+  {
+   "w": "eso",
+   "s": 10.24,
+   "e": 10.44
+  },
+  {
+   "w": "queremos",
+   "s": 10.44,
+   "e": 10.66
+  },
+  {
+   "w": "que",
+   "s": 10.66,
+   "e": 10.94
+  },
+  {
+   "w": "los",
+   "s": 10.94,
+   "e": 11.06
+  },
+  {
+   "w": "líderes",
+   "s": 11.06,
+   "e": 11.66
+  },
+  {
+   "w": "estén",
+   "s": 11.66,
+   "e": 12.34
+  },
+  {
+   "w": "más",
+   "s": 12.34,
+   "e": 12.54
+  },
+  {
+   "w": "cerca",
+   "s": 12.54,
+   "e": 12.82
+  },
+  {
+   "w": "de",
+   "s": 12.82,
+   "e": 13.02
+  },
+  {
+   "w": "ti",
+   "s": 13.02,
+   "e": 13.22
+  },
+  {
+   "w": "acompañándote",
+   "s": 13.22,
+   "e": 14.22
+  },
+  {
+   "w": "en",
+   "s": 14.22,
+   "e": 14.36
+  },
+  {
+   "w": "este",
+   "s": 14.36,
+   "e": 14.52
+  },
+  {
+   "w": "caminar",
+   "s": 14.52,
+   "e": 14.9
+  },
+  {
+   "w": "espiritual",
+   "s": 14.9,
+   "e": 15.36
+  },
+  {
+   "w": "No",
+   "s": 15.53,
+   "e": 16.07
+  },
+  {
+   "w": "tenemos",
+   "s": 16.07,
+   "e": 16.61
+  },
+  {
+   "w": "que",
+   "s": 16.61,
+   "e": 17.05
+  },
+  {
+   "w": "hacerlo",
+   "s": 17.05,
+   "e": 17.31
+  },
+  {
+   "w": "solos,",
+   "s": 17.31,
+   "e": 17.93
+  },
+  {
+   "w": "por",
+   "s": 17.93,
+   "e": 18.47
+  },
+  {
+   "w": "eso",
+   "s": 18.47,
+   "e": 18.71
+  },
+  {
+   "w": "queremos",
+   "s": 18.71,
+   "e": 18.93
+  },
+  {
+   "w": "estar",
+   "s": 18.93,
+   "e": 19.33
+  },
+  {
+   "w": "más",
+   "s": 19.33,
+   "e": 19.57
+  },
+  {
+   "w": "cerca",
+   "s": 19.57,
+   "e": 19.85
+  },
+  {
+   "w": "de",
+   "s": 19.85,
+   "e": 20.05
+  },
+  {
+   "w": "ti.",
+   "s": 20.05,
+   "e": 20.21
+  }
+ ],
+ "sonido": {
+  "cama": "musica/celebracion-acustica",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:39:38"
+}

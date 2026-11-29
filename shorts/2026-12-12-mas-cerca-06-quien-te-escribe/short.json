@@ -1,0 +1,363 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "mas-cerca-2026",
+ "short": {
+  "id": "2026-12-12-mas-cerca-06-quien-te-escribe",
+  "titulo": "¿Quién te va a escribir?",
+  "tipo": "reel",
+  "campana": "mas-cerca-2026",
+  "gancho": "Equipo Más Cerca",
+  "segmentos": [
+   {
+    "toma": "t24",
+    "in": 6.3,
+    "out": 10.12,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "vamos a presentarnos oficialmente porque nos vas a ver bastante por aquí.",
+    "por_que": "conjunto: presenta a quienes hablan",
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t24",
+    "in": 10.12,
+    "out": 12.85,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Y también nos vas a encontrar en tu WhatsApp.",
+    "por_que": "plano de quien habla (persona 0) · punch-in: WhatsApp",
+    "quien": 0,
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.36)"
+   },
+   {
+    "toma": "t24",
+    "in": 13.11,
+    "out": 20.41,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Vamos a estar contactando a las personas en nuestra iglesia para conocerlas, actualizar datos y mantenernos conectados.",
+    "por_que": "plano de quien habla (persona 1) — corte a quien toma la palabra · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 1,
+    "quien": 1,
+    "_encuadre": "medio de la persona 1 (x=0.552)"
+   },
+   {
+    "toma": "t24",
+    "in": 20.41,
+    "out": 24.25,
+    "plano": "conjunto",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Así que ya sabes, si recibes un mensaje, somos nosotras.",
+    "por_que": "conjunto al cierre: la frase es de todas",
+    "empuje": 0.06,
+    "habla": 0,
+    "_encuadre": "conjunto de 2"
+   }
+  ],
+  "enfasis": [
+   "cerca",
+   "contigo",
+   "acompañe",
+   "importante",
+   "WhatsApp"
+  ],
+  "personas": [
+   "Roxana",
+   "Rosita"
+  ],
+  "consentimiento": {
+   "Roxana": "pendiente",
+   "Rosita": "pendiente"
+  },
+  "cta": "Una iglesia más cerca de ti · JER Iglesia",
+  "correcciones": [
+   [
+    "GER",
+    "JER"
+   ],
+   [
+    "Jerez",
+    "JER"
+   ]
+  ],
+  "rotulos": [
+   {
+    "t": 0.3,
+    "dur": 6.2,
+    "nombre": "Roxana + Rosita",
+    "cargo": "Equipo Más Cerca"
+   }
+  ],
+  "duracion": 17.7,
+  "avisos": [
+   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "9x16",
+ "subtitulos": true,
+ "kit": "estandar",
+ "tokens": "series/mas-cerca-2026/tokens.json",
+ "duracion": 20.89,
+ "palabras": [
+  {
+   "w": "vamos",
+   "s": 0.09,
+   "e": 0.31
+  },
+  {
+   "w": "a",
+   "s": 0.31,
+   "e": 0.47
+  },
+  {
+   "w": "presentarnos",
+   "s": 0.47,
+   "e": 0.93
+  },
+  {
+   "w": "oficialmente",
+   "s": 0.93,
+   "e": 1.63
+  },
+  {
+   "w": "porque",
+   "s": 1.63,
+   "e": 2.03
+  },
+  {
+   "w": "nos",
+   "s": 2.03,
+   "e": 2.47
+  },
+  {
+   "w": "vas",
+   "s": 2.47,
+   "e": 2.61
+  },
+  {
+   "w": "a",
+   "s": 2.61,
+   "e": 2.71
+  },
+  {
+   "w": "ver",
+   "s": 2.71,
+   "e": 2.85
+  },
+  {
+   "w": "bastante",
+   "s": 2.85,
+   "e": 3.15
+  },
+  {
+   "w": "por",
+   "s": 3.15,
+   "e": 3.45
+  },
+  {
+   "w": "aquí.",
+   "s": 3.45,
+   "e": 3.71
+  },
+  {
+   "w": "Y",
+   "s": 3.93,
+   "e": 4.47
+  },
+  {
+   "w": "también",
+   "s": 4.47,
+   "e": 4.93
+  },
+  {
+   "w": "nos",
+   "s": 4.93,
+   "e": 5.15
+  },
+  {
+   "w": "vas",
+   "s": 5.15,
+   "e": 5.33
+  },
+  {
+   "w": "a",
+   "s": 5.33,
+   "e": 5.45
+  },
+  {
+   "w": "encontrar",
+   "s": 5.45,
+   "e": 5.69
+  },
+  {
+   "w": "en",
+   "s": 5.69,
+   "e": 5.97
+  },
+  {
+   "w": "tu",
+   "s": 5.97,
+   "e": 6.07
+  },
+  {
+   "w": "WhatsApp.",
+   "s": 6.07,
+   "e": 6.37
+  },
+  {
+   "w": "Vamos",
+   "s": 6.67,
+   "e": 7.25
+  },
+  {
+   "w": "a",
+   "s": 7.25,
+   "e": 7.43
+  },
+  {
+   "w": "estar",
+   "s": 7.43,
+   "e": 7.57
+  },
+  {
+   "w": "contactando",
+   "s": 7.57,
+   "e": 8.17
+  },
+  {
+   "w": "a",
+   "s": 8.17,
+   "e": 8.31
+  },
+  {
+   "w": "las",
+   "s": 8.31,
+   "e": 8.45
+  },
+  {
+   "w": "personas",
+   "s": 8.45,
+   "e": 8.83
+  },
+  {
+   "w": "en",
+   "s": 8.83,
+   "e": 9.01
+  },
+  {
+   "w": "nuestra",
+   "s": 9.01,
+   "e": 9.13
+  },
+  {
+   "w": "iglesia",
+   "s": 9.13,
+   "e": 9.51
+  },
+  {
+   "w": "para",
+   "s": 9.51,
+   "e": 10.25
+  },
+  {
+   "w": "conocerlas,",
+   "s": 10.25,
+   "e": 11.11
+  },
+  {
+   "w": "actualizar",
+   "s": 11.15,
+   "e": 11.75
+  },
+  {
+   "w": "datos",
+   "s": 11.75,
+   "e": 12.11
+  },
+  {
+   "w": "y",
+   "s": 12.11,
+   "e": 12.39
+  },
+  {
+   "w": "mantenernos",
+   "s": 12.39,
+   "e": 13.03
+  },
+  {
+   "w": "conectados.",
+   "s": 13.03,
+   "e": 13.69
+  },
+  {
+   "w": "Así",
+   "s": 14.01,
+   "e": 14.49
+  },
+  {
+   "w": "que",
+   "s": 14.49,
+   "e": 14.69
+  },
+  {
+   "w": "ya",
+   "s": 14.69,
+   "e": 14.81
+  },
+  {
+   "w": "sabes,",
+   "s": 14.81,
+   "e": 15.11
+  },
+  {
+   "w": "si",
+   "s": 15.19,
+   "e": 15.33
+  },
+  {
+   "w": "recibes",
+   "s": 15.33,
+   "e": 15.73
+  },
+  {
+   "w": "un",
+   "s": 15.73,
+   "e": 15.85
+  },
+  {
+   "w": "mensaje,",
+   "s": 15.85,
+   "e": 16.25
+  },
+  {
+   "w": "somos",
+   "s": 16.35,
+   "e": 16.69
+  },
+  {
+   "w": "nosotras.",
+   "s": 16.69,
+   "e": 17.47
+  }
+ ],
+ "sonido": {
+  "cama": "musica/celebracion-acustica",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:38:36"
+}

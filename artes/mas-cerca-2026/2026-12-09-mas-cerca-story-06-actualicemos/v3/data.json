@@ -1,0 +1,42 @@
+{
+  "plantilla": "escena",
+  "formatos": "story",
+  "tono": "claro",
+  "filtro": "calido",
+  "titulo": "¿Cambiaste",
+  "titulo2": "de número?",
+  "subtitulo": "Actualicemos tus datos · Queremos seguir conectados contigo",
+  "fondo": "asset:texturas/lino-crema@1",
+  "objetos": [
+    {
+      "src": "asset:general/llave-antigua@1",
+      "x": 80,
+      "y": 40,
+      "w": 20,
+      "rot": 14,
+      "capa": "atras",
+      "blur": 0.15,
+      "ajuste": {
+        "saturacion": 0.92
+      }
+    },
+    {
+      "src": "asset:general/casita-madera@1",
+      "x": 70,
+      "y": 80,
+      "w": 60,
+      "capa": "frente"
+    }
+  ],
+  "css": {
+    "--justify": "flex-start",
+    "--head-top": "calc(var(--u) * 4)",
+    "--title-size": "calc(var(--u) * 9.4)",
+    "--title2-size": "calc(var(--u) * 11)",
+    "--sub-size": "calc(var(--u) * 4)",
+    "--sub-w": "20ch",
+    "--foot-size": "calc(var(--u) * 3)",
+    "--foot-dir": "column",
+    "--foot-align": "flex-start"
+  }
+}

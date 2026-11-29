@@ -1,0 +1,807 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "jer-2026-12",
+ "short": {
+  "id": "2026-12-05-normas-del-templo",
+  "titulo": "Cuidemos nuestra casa: normas del templo",
+  "tipo": "video",
+  "campana": "jer-2026-12",
+  "tokens": "navidad-2026",
+  "kit": "calma",
+  "musica": "musica/esperanza-piano",
+  "musica_vol": 0.07,
+  "subtitulos": false,
+  "segmentos": [
+   {
+    "toma": "t40",
+    "in": 4.9,
+    "out": 5.4,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "La",
+    "por_que": "«La…»: se corta la pausa de 1,5 s",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.536)"
+   },
+   {
+    "toma": "t40",
+    "in": 6.9,
+    "out": 9.53,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Biblia nos enseña que Dios es un Dios de orden",
+    "por_que": "punch-in: Dios de orden",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.536)"
+   },
+   {
+    "toma": "t40",
+    "in": 9.53,
+    "out": 16.4,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "y por eso hoy quiero compartirte ciertos puntos que nos ayudarán a mantener una buena experiencia dentro del templo.",
+    "por_que": "plano medio: contexto",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.536)"
+   },
+   {
+    "toma": "t40",
+    "in": 17.45,
+    "out": 21.98,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Recuerda apagar tu celular o ponerlo en silencio.",
+    "por_que": "norma 1",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.536)"
+   },
+   {
+    "toma": "t40",
+    "in": 21.98,
+    "out": 26.8,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "También tenemos los acomodadores y recuerda seguir sus instrucciones.",
+    "por_que": "norma 2",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.536)"
+   },
+   {
+    "toma": "t40",
+    "in": 27.3,
+    "out": 35.95,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Los papitos que vienen con niños deben de mantenerlos junto a ellos, para así evitar correr en el auditorio y tampoco subir al altar.",
+    "por_que": "norma 3 (niños): la más larga, empuje",
+    "empuje": 0.06,
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.536)"
+   },
+   {
+    "toma": "t40",
+    "in": 36.25,
+    "out": 41.3,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "La vestimenta debe ser respetuosa y modesta para venir al templo.",
+    "por_que": "norma 4",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.536)"
+   },
+   {
+    "toma": "t40",
+    "in": 41.6,
+    "out": 45.46,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Las comidas y bebidas no están permitidas dentro del auditorio.",
+    "por_que": "norma 5",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.536)"
+   },
+   {
+    "toma": "t40",
+    "in": 45.46,
+    "out": 50.9,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Y los baños estarán disponibles antes y después de cada servicio.",
+    "por_que": "norma 6",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.536)"
+   },
+   {
+    "toma": "t40",
+    "in": 61.75,
+    "out": 64.9,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Gracias por cuidar nuestra casa.",
+    "por_que": "agradecimiento",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.536)"
+   },
+   {
+    "toma": "t40",
+    "in": 65.0,
+    "out": 68.35,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Recuerda, GER es mi casa, mi familia.",
+    "por_que": "«Mi casa, mi familia»: empuje al cierre",
+    "empuje": 0.08,
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.536)"
+   }
+  ],
+  "rotulos": [
+   {
+    "t": 10.0,
+    "dur": 4.35,
+    "nombre": "1 · Celular en silencio"
+   },
+   {
+    "t": 14.55,
+    "dur": 4.6,
+    "nombre": "2 · Sigue a los acomodadores"
+   },
+   {
+    "t": 19.35,
+    "dur": 8.45,
+    "nombre": "3 · Niños con sus papás"
+   },
+   {
+    "t": 28.0,
+    "dur": 4.85,
+    "nombre": "4 · Vestimenta modesta"
+   },
+   {
+    "t": 33.05,
+    "dur": 3.66,
+    "nombre": "5 · Sin comida ni bebida"
+   },
+   {
+    "t": 36.91,
+    "dur": 5.2,
+    "nombre": "6 · Baños: antes y después"
+   }
+  ],
+  "correcciones": [
+   [
+    "GER",
+    "JER"
+   ],
+   [
+    "Norma Sere",
+    "normas de JER"
+   ]
+  ],
+  "personas": [
+   "Melissa"
+  ],
+  "consentimiento": {
+   "Melissa": "pendiente"
+  },
+  "cta": "Mi casa, mi familia · JER Iglesia",
+  "duracion": 48.8,
+  "avisos": [
+   "t40 00:00:04: segmento de menos de 0,8 s",
+   "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "16x9",
+ "subtitulos": false,
+ "kit": "calma",
+ "tokens": "series/navidad-2026/tokens.json",
+ "duracion": 52.45,
+ "palabras": [
+  {
+   "w": "Sere",
+   "s": 0.0,
+   "e": 0.13
+  },
+  {
+   "w": "Biblia",
+   "s": 0.5,
+   "e": 1.01
+  },
+  {
+   "w": "nos",
+   "s": 1.01,
+   "e": 1.11
+  },
+  {
+   "w": "enseña",
+   "s": 1.11,
+   "e": 1.79
+  },
+  {
+   "w": "que",
+   "s": 1.79,
+   "e": 2.03
+  },
+  {
+   "w": "Dios",
+   "s": 2.03,
+   "e": 2.29
+  },
+  {
+   "w": "es",
+   "s": 2.29,
+   "e": 2.41
+  },
+  {
+   "w": "un",
+   "s": 2.41,
+   "e": 2.55
+  },
+  {
+   "w": "Dios",
+   "s": 2.55,
+   "e": 2.71
+  },
+  {
+   "w": "de",
+   "s": 2.71,
+   "e": 2.85
+  },
+  {
+   "w": "orden",
+   "s": 2.85,
+   "e": 3.13
+  },
+  {
+   "w": "y",
+   "s": 3.13,
+   "e": 3.39
+  },
+  {
+   "w": "por",
+   "s": 3.39,
+   "e": 3.55
+  },
+  {
+   "w": "eso",
+   "s": 3.55,
+   "e": 3.83
+  },
+  {
+   "w": "hoy",
+   "s": 3.83,
+   "e": 4.03
+  },
+  {
+   "w": "quiero",
+   "s": 4.03,
+   "e": 4.23
+  },
+  {
+   "w": "compartirte",
+   "s": 4.23,
+   "e": 4.79
+  },
+  {
+   "w": "ciertos",
+   "s": 4.79,
+   "e": 5.31
+  },
+  {
+   "w": "puntos",
+   "s": 5.31,
+   "e": 5.55
+  },
+  {
+   "w": "que",
+   "s": 5.55,
+   "e": 5.87
+  },
+  {
+   "w": "nos",
+   "s": 5.87,
+   "e": 5.99
+  },
+  {
+   "w": "ayudarán",
+   "s": 5.99,
+   "e": 6.47
+  },
+  {
+   "w": "a",
+   "s": 6.47,
+   "e": 6.61
+  },
+  {
+   "w": "mantener",
+   "s": 6.61,
+   "e": 6.99
+  },
+  {
+   "w": "una",
+   "s": 6.99,
+   "e": 7.33
+  },
+  {
+   "w": "buena",
+   "s": 7.33,
+   "e": 7.71
+  },
+  {
+   "w": "experiencia",
+   "s": 7.71,
+   "e": 8.23
+  },
+  {
+   "w": "dentro",
+   "s": 8.23,
+   "e": 9.07
+  },
+  {
+   "w": "del",
+   "s": 9.07,
+   "e": 9.37
+  },
+  {
+   "w": "templo.",
+   "s": 9.37,
+   "e": 9.85
+  },
+  {
+   "w": "Recuerda",
+   "s": 10.11,
+   "e": 10.85
+  },
+  {
+   "w": "apagar",
+   "s": 10.85,
+   "e": 11.65
+  },
+  {
+   "w": "tu",
+   "s": 11.65,
+   "e": 12.01
+  },
+  {
+   "w": "celular",
+   "s": 12.01,
+   "e": 12.45
+  },
+  {
+   "w": "o",
+   "s": 12.45,
+   "e": 12.87
+  },
+  {
+   "w": "ponerlo",
+   "s": 12.87,
+   "e": 13.57
+  },
+  {
+   "w": "en",
+   "s": 13.57,
+   "e": 13.85
+  },
+  {
+   "w": "silencio.",
+   "s": 13.85,
+   "e": 14.49
+  },
+  {
+   "w": "También",
+   "s": 14.61,
+   "e": 15.13
+  },
+  {
+   "w": "tenemos",
+   "s": 15.13,
+   "e": 16.15
+  },
+  {
+   "w": "los",
+   "s": 16.15,
+   "e": 16.45
+  },
+  {
+   "w": "acomodadores",
+   "s": 16.45,
+   "e": 17.19
+  },
+  {
+   "w": "y",
+   "s": 17.19,
+   "e": 17.79
+  },
+  {
+   "w": "recuerda",
+   "s": 17.79,
+   "e": 18.21
+  },
+  {
+   "w": "seguir",
+   "s": 18.21,
+   "e": 18.37
+  },
+  {
+   "w": "sus",
+   "s": 18.37,
+   "e": 18.57
+  },
+  {
+   "w": "instrucciones.",
+   "s": 18.57,
+   "e": 19.25
+  },
+  {
+   "w": "Los",
+   "s": 19.45,
+   "e": 19.99
+  },
+  {
+   "w": "papitos",
+   "s": 19.99,
+   "e": 20.55
+  },
+  {
+   "w": "que",
+   "s": 20.55,
+   "e": 20.85
+  },
+  {
+   "w": "vienen",
+   "s": 20.85,
+   "e": 21.09
+  },
+  {
+   "w": "con",
+   "s": 21.09,
+   "e": 21.27
+  },
+  {
+   "w": "niños",
+   "s": 21.27,
+   "e": 21.53
+  },
+  {
+   "w": "deben",
+   "s": 21.53,
+   "e": 21.87
+  },
+  {
+   "w": "de",
+   "s": 21.87,
+   "e": 22.05
+  },
+  {
+   "w": "mantenerlos",
+   "s": 22.05,
+   "e": 22.69
+  },
+  {
+   "w": "junto",
+   "s": 22.69,
+   "e": 22.93
+  },
+  {
+   "w": "a",
+   "s": 22.93,
+   "e": 23.15
+  },
+  {
+   "w": "ellos,",
+   "s": 23.15,
+   "e": 23.47
+  },
+  {
+   "w": "para",
+   "s": 23.61,
+   "e": 24.11
+  },
+  {
+   "w": "así",
+   "s": 24.11,
+   "e": 24.39
+  },
+  {
+   "w": "evitar",
+   "s": 24.39,
+   "e": 24.79
+  },
+  {
+   "w": "correr",
+   "s": 24.79,
+   "e": 25.57
+  },
+  {
+   "w": "en",
+   "s": 25.57,
+   "e": 25.83
+  },
+  {
+   "w": "el",
+   "s": 25.83,
+   "e": 25.95
+  },
+  {
+   "w": "auditorio",
+   "s": 25.95,
+   "e": 26.59
+  },
+  {
+   "w": "y",
+   "s": 26.59,
+   "e": 26.73
+  },
+  {
+   "w": "tampoco",
+   "s": 26.73,
+   "e": 26.97
+  },
+  {
+   "w": "subir",
+   "s": 26.97,
+   "e": 27.39
+  },
+  {
+   "w": "al",
+   "s": 27.39,
+   "e": 27.57
+  },
+  {
+   "w": "altar.",
+   "s": 27.57,
+   "e": 27.87
+  },
+  {
+   "w": "La",
+   "s": 28.09,
+   "e": 28.41
+  },
+  {
+   "w": "vestimenta",
+   "s": 28.41,
+   "e": 29.43
+  },
+  {
+   "w": "debe",
+   "s": 29.43,
+   "e": 29.91
+  },
+  {
+   "w": "ser",
+   "s": 29.91,
+   "e": 30.21
+  },
+  {
+   "w": "respetuosa",
+   "s": 30.21,
+   "e": 31.11
+  },
+  {
+   "w": "y",
+   "s": 31.11,
+   "e": 31.35
+  },
+  {
+   "w": "modesta",
+   "s": 31.35,
+   "e": 31.85
+  },
+  {
+   "w": "para",
+   "s": 31.85,
+   "e": 32.11
+  },
+  {
+   "w": "venir",
+   "s": 32.11,
+   "e": 32.31
+  },
+  {
+   "w": "al",
+   "s": 32.31,
+   "e": 32.49
+  },
+  {
+   "w": "templo.",
+   "s": 32.49,
+   "e": 32.95
+  },
+  {
+   "w": "Las",
+   "s": 33.17,
+   "e": 33.49
+  },
+  {
+   "w": "comidas",
+   "s": 33.49,
+   "e": 33.99
+  },
+  {
+   "w": "y",
+   "s": 33.99,
+   "e": 34.09
+  },
+  {
+   "w": "bebidas",
+   "s": 34.09,
+   "e": 34.57
+  },
+  {
+   "w": "no",
+   "s": 34.57,
+   "e": 34.87
+  },
+  {
+   "w": "están",
+   "s": 34.87,
+   "e": 35.07
+  },
+  {
+   "w": "permitidas",
+   "s": 35.07,
+   "e": 35.61
+  },
+  {
+   "w": "dentro",
+   "s": 35.61,
+   "e": 35.93
+  },
+  {
+   "w": "del",
+   "s": 35.93,
+   "e": 36.15
+  },
+  {
+   "w": "auditorio.",
+   "s": 36.15,
+   "e": 36.91
+  },
+  {
+   "w": "Y",
+   "s": 36.91,
+   "e": 37.41
+  },
+  {
+   "w": "los",
+   "s": 37.41,
+   "e": 37.57
+  },
+  {
+   "w": "baños",
+   "s": 37.57,
+   "e": 37.91
+  },
+  {
+   "w": "estarán",
+   "s": 37.91,
+   "e": 38.41
+  },
+  {
+   "w": "disponibles",
+   "s": 38.41,
+   "e": 39.03
+  },
+  {
+   "w": "antes",
+   "s": 39.03,
+   "e": 39.87
+  },
+  {
+   "w": "y",
+   "s": 39.87,
+   "e": 40.35
+  },
+  {
+   "w": "después",
+   "s": 40.35,
+   "e": 40.75
+  },
+  {
+   "w": "de",
+   "s": 40.75,
+   "e": 41.55
+  },
+  {
+   "w": "cada",
+   "s": 41.55,
+   "e": 41.81
+  },
+  {
+   "w": "servicio.",
+   "s": 41.81,
+   "e": 42.21
+  },
+  {
+   "w": "Gracias",
+   "s": 42.44,
+   "e": 43.24
+  },
+  {
+   "w": "por",
+   "s": 43.33,
+   "e": 44.13
+  },
+  {
+   "w": "cuidar",
+   "s": 44.13,
+   "e": 44.65
+  },
+  {
+   "w": "nuestra",
+   "s": 44.65,
+   "e": 44.93
+  },
+  {
+   "w": "casa.",
+   "s": 44.93,
+   "e": 45.35
+  },
+  {
+   "w": "Recuerda,",
+   "s": 45.61,
+   "e": 46.41
+  },
+  {
+   "w": "JER",
+   "s": 46.41,
+   "e": 46.97
+  },
+  {
+   "w": "es",
+   "s": 46.97,
+   "e": 47.23
+  },
+  {
+   "w": "mi",
+   "s": 47.23,
+   "e": 47.45
+  },
+  {
+   "w": "casa,",
+   "s": 47.45,
+   "e": 47.85
+  },
+  {
+   "w": "mi",
+   "s": 48.01,
+   "e": 48.21
+  },
+  {
+   "w": "familia.",
+   "s": 48.21,
+   "e": 48.69
+  }
+ ],
+ "sonido": {
+  "cama": "musica/esperanza-piano",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:51:43"
+}

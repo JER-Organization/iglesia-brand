@@ -1,0 +1,10 @@
+{
+  "name": "2026-12-03-mas-cerca-03-no-eres-un-numero",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.8.148 preview",
+    "check": "npx --yes hyperframes@0.8.148 check",
+    "render": "npx --yes hyperframes@0.8.148 render"
+  }
+}

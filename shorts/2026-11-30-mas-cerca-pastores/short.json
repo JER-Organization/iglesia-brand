@@ -1,0 +1,901 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "mas-cerca-2026",
+ "short": {
+  "id": "2026-11-30-mas-cerca-pastores",
+  "titulo": "Comunicado a los pastores: Impulso Plus",
+  "tipo": "video",
+  "campana": "mas-cerca-2026",
+  "kit": "calma",
+  "musica": "musica/esperanza-piano",
+  "musica_vol": 0.06,
+  "segmentos": [
+   {
+    "toma": "t02",
+    "in": 6.1,
+    "out": 12.74,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Queridos pastores Jerez, sabemos cuánto aman al Señor y durante años sus acciones lo han demostrado.",
+    "por_que": "plano medio: contexto",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.441)"
+   },
+   {
+    "toma": "t02",
+    "in": 12.74,
+    "out": 18.12,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Sin embargo, sabemos que el cuidado pastoral no siempre es sencillo",
+    "por_que": "punch-in: «sin embargo», el problema",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.441)"
+   },
+   {
+    "toma": "t02",
+    "in": 18.12,
+    "out": 23.62,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "y a veces al no tener los recursos correctos, esa tarea se vuelve un poco compleja.",
+    "por_que": "empuje: la dificultad, con empatía",
+    "empuje": 0.06,
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.441)"
+   },
+   {
+    "toma": "t02",
+    "in": 23.62,
+    "out": 28.28,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Así que con el fin de poder cumplir con la visión que Dios nos ha dado como iglesia",
+    "por_que": "plano medio: contexto",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.441)"
+   },
+   {
+    "toma": "t02",
+    "in": 28.28,
+    "out": 33.56,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Quiero contarles que vamos a contar con una plataforma que se llama Impulso Plus",
+    "por_que": "punch-in: el anuncio (Impulso Plus)",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.441)"
+   },
+   {
+    "toma": "t02",
+    "in": 33.56,
+    "out": 37.8,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Que es una plataforma que sirve a muchas iglesias en Latinoamérica",
+    "por_que": "plano medio: contexto",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.441)"
+   },
+   {
+    "toma": "t02",
+    "in": 38.2,
+    "out": 47.76,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Entonces con el objetivo de que ustedes conozcan el estado actual de los líderes Y de los asistentes a los grupos Amistad",
+    "por_que": "empuje: el para qué",
+    "empuje": 0.06,
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.441)"
+   },
+   {
+    "toma": "t02",
+    "in": 47.76,
+    "out": 52.82,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Cómo están ellos en su vida espiritual, si han ido a encuentros, si se han bautizado",
+    "por_que": "punch-in: la lista de lo que verán",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.441)"
+   },
+   {
+    "toma": "t02",
+    "in": 52.82,
+    "out": 60.1,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Y mucho más van a poder conocerlo a través de esta plataforma que vamos a estar manejando en GER.",
+    "por_que": "empuje lento hasta el final: el cierre",
+    "empuje": 0.08,
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.441)"
+   }
+  ],
+  "enfasis": [
+   "Impulso",
+   "Plus",
+   "cuidado"
+  ],
+  "personas": [
+   "Melissa"
+  ],
+  "consentimiento": {
+   "Melissa": "pendiente"
+  },
+  "cta": "Más cerca · JER Iglesia",
+  "correcciones": [
+   [
+    "Jerez",
+    "JER"
+   ],
+   [
+    "GER",
+    "JER"
+   ],
+   [
+    "Amistad",
+    "de Amistad"
+   ]
+  ],
+  "duracion": 53.6,
+  "avisos": [
+   "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "16x9",
+ "subtitulos": true,
+ "kit": "calma",
+ "tokens": "series/mas-cerca-2026/tokens.json",
+ "duracion": 56.8,
+ "palabras": [
+  {
+   "w": "Queridos",
+   "s": 0.12,
+   "e": 0.7
+  },
+  {
+   "w": "pastores",
+   "s": 0.7,
+   "e": 1.28
+  },
+  {
+   "w": "JER,",
+   "s": 1.28,
+   "e": 1.68
+  },
+  {
+   "w": "sabemos",
+   "s": 1.78,
+   "e": 2.42
+  },
+  {
+   "w": "cuánto",
+   "s": 2.42,
+   "e": 3.08
+  },
+  {
+   "w": "aman",
+   "s": 3.08,
+   "e": 3.22
+  },
+  {
+   "w": "al",
+   "s": 3.22,
+   "e": 3.42
+  },
+  {
+   "w": "Señor",
+   "s": 3.42,
+   "e": 3.7
+  },
+  {
+   "w": "y",
+   "s": 3.7,
+   "e": 4.34
+  },
+  {
+   "w": "durante",
+   "s": 4.34,
+   "e": 4.56
+  },
+  {
+   "w": "años",
+   "s": 4.56,
+   "e": 4.96
+  },
+  {
+   "w": "sus",
+   "s": 4.96,
+   "e": 5.14
+  },
+  {
+   "w": "acciones",
+   "s": 5.14,
+   "e": 5.56
+  },
+  {
+   "w": "lo",
+   "s": 5.56,
+   "e": 5.74
+  },
+  {
+   "w": "han",
+   "s": 5.74,
+   "e": 5.88
+  },
+  {
+   "w": "demostrado.",
+   "s": 5.88,
+   "e": 6.48
+  },
+  {
+   "w": "Sin",
+   "s": 6.8,
+   "e": 7.48
+  },
+  {
+   "w": "embargo,",
+   "s": 7.48,
+   "e": 7.86
+  },
+  {
+   "w": "sabemos",
+   "s": 8.0,
+   "e": 8.42
+  },
+  {
+   "w": "que",
+   "s": 8.42,
+   "e": 8.92
+  },
+  {
+   "w": "el",
+   "s": 8.92,
+   "e": 9.36
+  },
+  {
+   "w": "cuidado",
+   "s": 9.36,
+   "e": 9.7
+  },
+  {
+   "w": "pastoral",
+   "s": 9.7,
+   "e": 10.22
+  },
+  {
+   "w": "no",
+   "s": 10.22,
+   "e": 10.72
+  },
+  {
+   "w": "siempre",
+   "s": 10.72,
+   "e": 11.16
+  },
+  {
+   "w": "es",
+   "s": 11.16,
+   "e": 11.38
+  },
+  {
+   "w": "sencillo",
+   "s": 11.38,
+   "e": 12.02
+  },
+  {
+   "w": "y",
+   "s": 12.02,
+   "e": 12.58
+  },
+  {
+   "w": "a",
+   "s": 12.58,
+   "e": 12.76
+  },
+  {
+   "w": "veces",
+   "s": 12.76,
+   "e": 12.98
+  },
+  {
+   "w": "al",
+   "s": 12.98,
+   "e": 13.14
+  },
+  {
+   "w": "no",
+   "s": 13.14,
+   "e": 13.26
+  },
+  {
+   "w": "tener",
+   "s": 13.26,
+   "e": 13.56
+  },
+  {
+   "w": "los",
+   "s": 13.56,
+   "e": 13.74
+  },
+  {
+   "w": "recursos",
+   "s": 13.74,
+   "e": 14.06
+  },
+  {
+   "w": "correctos,",
+   "s": 14.06,
+   "e": 15.0
+  },
+  {
+   "w": "esa",
+   "s": 15.0,
+   "e": 15.72
+  },
+  {
+   "w": "tarea",
+   "s": 15.72,
+   "e": 16.18
+  },
+  {
+   "w": "se",
+   "s": 16.18,
+   "e": 16.4
+  },
+  {
+   "w": "vuelve",
+   "s": 16.4,
+   "e": 16.68
+  },
+  {
+   "w": "un",
+   "s": 16.68,
+   "e": 16.76
+  },
+  {
+   "w": "poco",
+   "s": 16.76,
+   "e": 16.9
+  },
+  {
+   "w": "compleja.",
+   "s": 16.9,
+   "e": 17.52
+  },
+  {
+   "w": "Así",
+   "s": 17.52,
+   "e": 18.14
+  },
+  {
+   "w": "que",
+   "s": 18.14,
+   "e": 18.36
+  },
+  {
+   "w": "con",
+   "s": 18.36,
+   "e": 18.56
+  },
+  {
+   "w": "el",
+   "s": 18.56,
+   "e": 18.72
+  },
+  {
+   "w": "fin",
+   "s": 18.72,
+   "e": 18.96
+  },
+  {
+   "w": "de",
+   "s": 18.96,
+   "e": 19.12
+  },
+  {
+   "w": "poder",
+   "s": 19.12,
+   "e": 19.34
+  },
+  {
+   "w": "cumplir",
+   "s": 19.34,
+   "e": 20.04
+  },
+  {
+   "w": "con",
+   "s": 20.04,
+   "e": 20.16
+  },
+  {
+   "w": "la",
+   "s": 20.16,
+   "e": 20.32
+  },
+  {
+   "w": "visión",
+   "s": 20.32,
+   "e": 20.66
+  },
+  {
+   "w": "que",
+   "s": 20.66,
+   "e": 20.76
+  },
+  {
+   "w": "Dios",
+   "s": 20.76,
+   "e": 20.92
+  },
+  {
+   "w": "nos",
+   "s": 20.92,
+   "e": 21.12
+  },
+  {
+   "w": "ha",
+   "s": 21.12,
+   "e": 21.24
+  },
+  {
+   "w": "dado",
+   "s": 21.24,
+   "e": 21.48
+  },
+  {
+   "w": "como",
+   "s": 21.48,
+   "e": 21.74
+  },
+  {
+   "w": "iglesia",
+   "s": 21.74,
+   "e": 22.18
+  },
+  {
+   "w": "Quiero",
+   "s": 22.18,
+   "e": 23.1
+  },
+  {
+   "w": "contarles",
+   "s": 23.1,
+   "e": 23.76
+  },
+  {
+   "w": "que",
+   "s": 23.76,
+   "e": 24.18
+  },
+  {
+   "w": "vamos",
+   "s": 24.18,
+   "e": 24.58
+  },
+  {
+   "w": "a",
+   "s": 24.58,
+   "e": 24.78
+  },
+  {
+   "w": "contar",
+   "s": 24.78,
+   "e": 24.98
+  },
+  {
+   "w": "con",
+   "s": 24.98,
+   "e": 25.2
+  },
+  {
+   "w": "una",
+   "s": 25.2,
+   "e": 25.4
+  },
+  {
+   "w": "plataforma",
+   "s": 25.4,
+   "e": 25.78
+  },
+  {
+   "w": "que",
+   "s": 25.78,
+   "e": 26.18
+  },
+  {
+   "w": "se",
+   "s": 26.18,
+   "e": 26.28
+  },
+  {
+   "w": "llama",
+   "s": 26.28,
+   "e": 26.58
+  },
+  {
+   "w": "Impulso",
+   "s": 26.58,
+   "e": 27.26
+  },
+  {
+   "w": "Plus",
+   "s": 27.26,
+   "e": 27.46
+  },
+  {
+   "w": "Que",
+   "s": 27.46,
+   "e": 27.82
+  },
+  {
+   "w": "es",
+   "s": 27.82,
+   "e": 28.38
+  },
+  {
+   "w": "una",
+   "s": 28.38,
+   "e": 28.54
+  },
+  {
+   "w": "plataforma",
+   "s": 28.54,
+   "e": 28.9
+  },
+  {
+   "w": "que",
+   "s": 28.9,
+   "e": 29.24
+  },
+  {
+   "w": "sirve",
+   "s": 29.24,
+   "e": 29.56
+  },
+  {
+   "w": "a",
+   "s": 29.56,
+   "e": 29.7
+  },
+  {
+   "w": "muchas",
+   "s": 29.7,
+   "e": 30.12
+  },
+  {
+   "w": "iglesias",
+   "s": 30.12,
+   "e": 30.82
+  },
+  {
+   "w": "en",
+   "s": 30.82,
+   "e": 30.98
+  },
+  {
+   "w": "Latinoamérica",
+   "s": 30.98,
+   "e": 31.56
+  },
+  {
+   "w": "Entonces",
+   "s": 31.84,
+   "e": 32.36
+  },
+  {
+   "w": "con",
+   "s": 32.36,
+   "e": 32.86
+  },
+  {
+   "w": "el",
+   "s": 32.86,
+   "e": 33.12
+  },
+  {
+   "w": "objetivo",
+   "s": 33.12,
+   "e": 33.6
+  },
+  {
+   "w": "de",
+   "s": 33.6,
+   "e": 33.78
+  },
+  {
+   "w": "que",
+   "s": 33.78,
+   "e": 33.88
+  },
+  {
+   "w": "ustedes",
+   "s": 33.88,
+   "e": 34.1
+  },
+  {
+   "w": "conozcan",
+   "s": 34.1,
+   "e": 34.9
+  },
+  {
+   "w": "el",
+   "s": 34.9,
+   "e": 35.68
+  },
+  {
+   "w": "estado",
+   "s": 35.68,
+   "e": 36.14
+  },
+  {
+   "w": "actual",
+   "s": 36.14,
+   "e": 36.84
+  },
+  {
+   "w": "de",
+   "s": 36.84,
+   "e": 37.36
+  },
+  {
+   "w": "los",
+   "s": 37.36,
+   "e": 37.54
+  },
+  {
+   "w": "líderes",
+   "s": 37.54,
+   "e": 38.3
+  },
+  {
+   "w": "Y",
+   "s": 38.3,
+   "e": 38.8
+  },
+  {
+   "w": "de",
+   "s": 38.8,
+   "e": 39.02
+  },
+  {
+   "w": "los",
+   "s": 39.02,
+   "e": 39.2
+  },
+  {
+   "w": "asistentes",
+   "s": 39.2,
+   "e": 40.04
+  },
+  {
+   "w": "a",
+   "s": 40.04,
+   "e": 40.22
+  },
+  {
+   "w": "los",
+   "s": 40.22,
+   "e": 40.36
+  },
+  {
+   "w": "grupos",
+   "s": 40.36,
+   "e": 40.66
+  },
+  {
+   "w": "de",
+   "s": 40.66,
+   "e": 40.845
+  },
+  {
+   "w": "Amistad",
+   "s": 40.845,
+   "e": 41.26
+  },
+  {
+   "w": "Cómo",
+   "s": 41.26,
+   "e": 41.96
+  },
+  {
+   "w": "están",
+   "s": 41.96,
+   "e": 42.26
+  },
+  {
+   "w": "ellos",
+   "s": 42.26,
+   "e": 42.68
+  },
+  {
+   "w": "en",
+   "s": 42.68,
+   "e": 43.1
+  },
+  {
+   "w": "su",
+   "s": 43.1,
+   "e": 43.24
+  },
+  {
+   "w": "vida",
+   "s": 43.24,
+   "e": 43.42
+  },
+  {
+   "w": "espiritual,",
+   "s": 43.42,
+   "e": 43.88
+  },
+  {
+   "w": "si",
+   "s": 44.08,
+   "e": 44.16
+  },
+  {
+   "w": "han",
+   "s": 44.16,
+   "e": 44.26
+  },
+  {
+   "w": "ido",
+   "s": 44.26,
+   "e": 44.44
+  },
+  {
+   "w": "a",
+   "s": 44.44,
+   "e": 44.5
+  },
+  {
+   "w": "encuentros,",
+   "s": 44.5,
+   "e": 45.22
+  },
+  {
+   "w": "si",
+   "s": 45.24,
+   "e": 45.38
+  },
+  {
+   "w": "se",
+   "s": 45.38,
+   "e": 45.46
+  },
+  {
+   "w": "han",
+   "s": 45.46,
+   "e": 45.56
+  },
+  {
+   "w": "bautizado",
+   "s": 45.56,
+   "e": 46.32
+  },
+  {
+   "w": "Y",
+   "s": 46.32,
+   "e": 47.34
+  },
+  {
+   "w": "mucho",
+   "s": 47.34,
+   "e": 47.86
+  },
+  {
+   "w": "más",
+   "s": 47.86,
+   "e": 48.18
+  },
+  {
+   "w": "van",
+   "s": 48.18,
+   "e": 48.58
+  },
+  {
+   "w": "a",
+   "s": 48.58,
+   "e": 48.76
+  },
+  {
+   "w": "poder",
+   "s": 48.76,
+   "e": 49.0
+  },
+  {
+   "w": "conocerlo",
+   "s": 49.0,
+   "e": 49.68
+  },
+  {
+   "w": "a",
+   "s": 49.68,
+   "e": 49.78
+  },
+  {
+   "w": "través",
+   "s": 49.78,
+   "e": 50.06
+  },
+  {
+   "w": "de",
+   "s": 50.06,
+   "e": 50.24
+  },
+  {
+   "w": "esta",
+   "s": 50.24,
+   "e": 50.48
+  },
+  {
+   "w": "plataforma",
+   "s": 50.48,
+   "e": 50.92
+  },
+  {
+   "w": "que",
+   "s": 50.92,
+   "e": 51.64
+  },
+  {
+   "w": "vamos",
+   "s": 51.64,
+   "e": 51.88
+  },
+  {
+   "w": "a",
+   "s": 51.88,
+   "e": 52.06
+  },
+  {
+   "w": "estar",
+   "s": 52.06,
+   "e": 52.3
+  },
+  {
+   "w": "manejando",
+   "s": 52.3,
+   "e": 52.92
+  },
+  {
+   "w": "en",
+   "s": 52.92,
+   "e": 53.2
+  },
+  {
+   "w": "JER.",
+   "s": 53.2,
+   "e": 53.44
+  }
+ ],
+ "sonido": {
+  "cama": "musica/esperanza-piano",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:31:17"
+}

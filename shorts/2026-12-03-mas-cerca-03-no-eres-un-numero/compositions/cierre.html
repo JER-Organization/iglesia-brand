@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"></head><body>
+<template>
+  <style>
+    @font-face { font-family: "Geist Mono"; src: url("assets/fonts/GeistMono.woff2"); font-weight: 100 900; font-display: block; }
+    #cierre { position: absolute; inset: 0; opacity: 0; overflow: hidden; }
+    #c-fondo { position: absolute; inset: 0; background: var(--c-fondo, #4a1420) url(assets/cierre/fondo.jpg) center / cover no-repeat; }
+    #c-vineta { position: absolute; inset: 0; background: radial-gradient(80% 62% at 50% 45%, transparent 35%, rgb(0 0 0 / .5)); }
+    #cierre .ob { position: absolute; transform: translateX(-50%); filter: drop-shadow(0 15px 27px rgb(0 0 0 / .45)); }
+    #c-centro { position: absolute; left: 0; right: 0; top: 46%; transform: translateY(-50%); display: flex;
+                flex-direction: column; align-items: center; text-align: center; }
+    #c-logo { width: 367px; height: 136px; background: var(--c-sobre-fondo, #f3e8dc);
+              -webkit-mask: url(assets/jer.svg) center / contain no-repeat; mask: url(assets/jer.svg) center / contain no-repeat; }
+    #c-lema { margin-top: 81px; font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 600;
+              font-size: 113px; line-height: 1.02; letter-spacing: -0.035em; color: var(--c-sobre-fondo, #f3e8dc); }
+    #c-lema .res { position: relative; display: inline-block; padding: 0 .16em; margin-left: .04em; }
+    #c-lema .caja { position: absolute; inset: .06em 0 .02em 0; background: var(--c-claro, #f3e8dc); transform-origin: 0 50%; }
+    #c-lema .txt { position: relative; font-style: italic; font-weight: 800; color: var(--c-sobre-claro, #6e1a2a); }
+    #c-dato { margin-top: 65px; font-family: "Geist Mono", monospace; font-weight: 500; font-size: 35px;
+              letter-spacing: .08em; text-transform: uppercase; color: var(--c-sobre-fondo, #f3e8dc); opacity: .85; max-width: 82%; }
+  </style>
+  <div id="cierre" data-composition-id="cierre" data-width="1080" data-height="1920" data-duration="3.600">
+    <div id="c-fondo"></div>
+
+    <div id="c-vineta"></div>
+    <div id="c-centro">
+      <div id="c-logo"></div>
+      <div id="c-lema">Mi casa,<br>mi <span class="res"><span class="caja"></span><span class="txt">familia</span></span></div>
+      
+    </div>
+  </div>
+  <script>
+    const O = [], T = 3.600, H = 1920;
+    const tl = gsap.timeline({ paused: true });
+    // 1. Fondo. 2. JER solo, al centro del bloque. 3. El logo sube a su sitio y entra el lema; el resaltado crece
+    // de izquierda a derecha. 4. El dato.
+    const centro = document.querySelector("#c-centro"), logo = document.querySelector("#c-logo");
+    const baja = centro.offsetHeight / 2 - logo.offsetHeight / 2;
+    tl.to("#cierre", { opacity: 1, duration: 0.4, ease: "power1.inOut" }, 0)
+      .fromTo("#c-fondo", { scale: 1.06 }, { scale: 1, duration: T, ease: "power1.out" }, 0)
+      .set("#c-lema", { opacity: 0 }, 0)
+      .fromTo("#c-logo", { opacity: 0, y: baja + 18, scale: 0.96 }, { opacity: 1, y: baja, scale: 1, duration: 0.6, ease: "power3.out" }, 0.25)
+      .to("#c-logo", { y: 0, duration: 0.6, ease: "power3.inOut" }, 1.05)
+      .fromTo("#c-lema", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.3)
+      .fromTo("#c-lema .caja", { scaleX: 0 }, { scaleX: 1, duration: 0.52, ease: "expo.out" }, 1.55);
+    
+    O.forEach((o) => {
+      tl.fromTo(o.id, { y: 0.05 * H, opacity: 0, rotation: o.rot }, { y: 0, opacity: 1, rotation: o.rot, duration: 1.4, ease: "power3.out" }, 0.5);
+    });
+    tl.set({}, {}, T);
+    window.__timelines["cierre"] = tl;
+  </script>
+</template></body></html>

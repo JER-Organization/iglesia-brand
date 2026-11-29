@@ -1,12 +1,17 @@
 # Planificación de artes
 
-Una fila por pieza (arte, short o diapositiva de pantalla), con el esquema de
-`genai-resources/skills/jer/jer-plan/references/esquema-plan.md`. Cada CSV es una pestaña de la hoja
+Una fila por pieza (imagen, reel, video o diapositiva de pantalla), con el esquema de
+`genai-resources/skills/jer/jer-plan/references/esquema-plan.md` (20 columnas; para pedir una pieza bastan
+Fecha, Tipo, Qué se dice, Dónde y Material). Cada CSV es una pestaña de la hoja
 «JER · Plan de contenido» (Drive, `JER/Plan`), que mantiene `/jer-publicar`.
 
 | Archivo | Campaña | Periodo | Filas |
 |---|---|---|---|
-| `navidad-2026.csv` | Navidad «Una Navidad más» | 6–27 dic 2026 (+ la invitación del 29 nov, S0) | 19 |
+| `jer-2026-11.csv` | Marca madre, noviembre (domingo de elecciones) | 28 nov 2026 | 1 |
+| `navidad-2026.csv` | Navidad «Una Navidad más» | 3–27 dic 2026 | 8 |
+| `mas-cerca-2026.csv` | «Más Cerca» (actualización de datos, Impulso Plus) | 30 nov – 23 dic 2026 (fechas PROPUESTAS) | 22 |
+| `jer-2026-12.csv` | Marca madre, diciembre (normas del templo, comedia) | dic 2026 | 2 |
+| `ayuno-2027.csv` | 21 días de ayuno y oración 2027 | expectativa 28 dic; inicio POR CONFIRMAR | 1 |
 
 ## Fuente
 
@@ -17,22 +22,26 @@ concepto «Una Navidad más: personas que este año tienen algo que no tenían»
 «video de lanzamiento + testimonio con música» y, de Vida y Familia, «meta visible (familias o
 canastas), avance cada domingo».
 
-## Cadencia de Navidad 2026
+## Navidad 2026: solo lo planificado
 
-El plan no fija cuántas **artes** por semana (habla de 5–6 piezas semanales, casi todas video).
-Se eligieron **4–7 artes por semana, 18 en total** (S1: 6 · S2: 4 · S3: 7 · S4: 1, solo el domingo 27):
+**Regla (2026-11-27):** el plan lleva solo piezas con una fuente concreta (el documento de la campaña, un guion,
+un video grabado o un pedido explícito). No se rellena con una cadencia propia: lo que no está planificado se
+sugiere en el chat, no se crea como fila. Se quitaron 11 filas que solo venían de una cadencia propuesta
+(prédica en 60 s ×3, anuncios de la semana ×2, anuncio del culto de Navidad, historia 1, cómo sumarte,
+recordatorio de aportes, últimos días, recordatorio del culto del 24).
 
-- **Domingos:** meta (presentación el 6, avance el 13 y el 20, resultado en el cierre del 27),
-  porque el plan pide avance cada domingo; van también a pantalla.
-- **Lanzamiento** el domingo 6; **cierre** el domingo 27.
-- **Prédica en 60 s:** una portada por semana. Los clips de video (el plan pide 2 por semana) llevan cada
-  uno su fila `pieza=short` cuando `/jer-clips` los saca del culto; su portada usa la plantilla de la serie.
-- **Anuncios JER:** uno por semana, el viernes (el flujo semanal deja el anuncio listo el viernes
-  para la pantalla del domingo). El de S2 es el del culto o evento especial de Navidad.
-- **Historias Vida y Familia:** una cada 2 semanas (10 y 22 dic); la segunda es el testimonio con
-  música, la pieza central.
-- **Invitación / recordatorio / cuenta regresiva** a mitad de semana para explicar cómo aportar.
-- S3 concentra más artes por la semana de Navidad (recordatorio el 24, agradecimiento el 25).
+Quedan, con su fuente:
+
+- **Lanzamiento** (6 dic) y **testimonio con música** (22 dic): la pieza central que fija el plan de contenido.
+- **Meta visible** (presentación el 6, avance el 13 y el 20, cierre el 27): «meta visible, avance cada domingo»
+  del plan de contenido. Sin cifras todavía.
+- **Videos grabados el 25 nov:** «Navidad invita» (3 dic) y «Navidad es Jesús» (18 dic).
+
+También salieron del plan el **culto en familia (29 nov)** y el **agradecimiento (25 dic)**: no venían de ninguna
+fuente y el primero era Navidad en noviembre. Sus artes (`artes/navidad-2026/<id>/`, v4 y v2) y sus enlaces de
+Drive siguen ahí; si se retoman, se vuelve a agregar la fila con el mismo id.
+
+El reel de elecciones (28 nov) pasó a `jer-2026-11.csv`: no es de Navidad.
 
 ## Las 7 series del plan de contenido
 
@@ -54,10 +63,31 @@ Los nombres son propuestas que el plan deja para cerrar en la reunión. La pregu
 
 1. **Meta total** de la campaña y si se cuenta en **familias o canastas**.
 2. **Avance** de la meta al 13 y al 20 de diciembre, y **total final** al 27.
-3. **Cómo aportar:** qué se puede aportar, dónde se entrega y **fecha límite**.
-4. **Culto o evento especial de Navidad:** si existe (¿Nochebuena, jueves 24?), día, hora y lugar.
-5. **Hora del culto** del domingo 27 (cierre).
-6. **Actividades de la semana** del 13 de diciembre (anuncio del 11).
-7. **Idea del mensaje** de los domingos 6, 13 y 20 (portadas de Prédica en 60 s).
-8. **Las dos personas de Historias Vida y Familia:** nombre, qué tienen este año que no tenían,
-   su historia y el consentimiento firmado antes de grabar.
+3. **La persona del testimonio:** nombre, qué tiene este año que no tenía, su historia y el consentimiento
+   firmado antes de grabar.
+
+## Grabación del 25 de noviembre (`shorts/fuentes/2026-11-25-contenido/`)
+
+49 tomas (proxies Sony 720p, `C0xxxS03.MP4`; los originales no llegaron) en `~/Videos/JER/2026-11-25-contenido/`
+(fuera del repo). Las tomas t33–t49 se grabaron con la cámara girada: `tools/video.sh rotar … 90` las endereza.
+
+| Qué se grabó | Tomas | Pieza(s) |
+|---|---|---|
+| Más Cerca: los 10 reels del documento (Roxana, Rosita; Melissa en el 09) | t04–t32 | 10 reels 9:16 + su versión 16:9 |
+| Bloopers de la grabación | t01, t12, t14, t16, t32 | «Detrás de cámaras» (story 05 del documento) |
+| Comunicados de Melissa a pastores y a líderes (Impulso Plus) | t02, t03 | 2 videos 16:9 para WhatsApp interno |
+| Normas del templo (Melissa) | t39, t40 | video 16:9 sin subtítulos (6 rótulos): redes y pantalla |
+| Elecciones: «un solo servicio 9:30» | t27, t28 | reel para el sábado 28 nov (elecciones seccionales del domingo 29) |
+| Navidad es Jesús · Diciembre, trae a tu familia | t33, t37 | 2 reels |
+| Expectativa 21 días de ayuno 2027 | t34, t35 | 1 reel |
+| Comedia (consejería «de un ratito», llegar tarde, el niño en el altar) | t41–t49 | 1 reel |
+| **No se grabó:** «El propósito de Dios en la mujer» | — | falta grabarlo |
+
+### Datos por confirmar (Más Cerca y grabación)
+
+1. **Fechas de Más Cerca** (el documento no las da): la propuesta es 30 nov – 23 dic, 2–3 reels por semana.
+2. **Consentimiento** de Roxana, Rosita y Melissa (y del elenco de la comedia) para publicar: hoy `pendiente`.
+3. **Horario de diciembre:** los videos de Navidad dicen «dos servicios, 9:00 y 11:00»; el guion decía «único 9:30».
+4. **Inicio de los 21 días de ayuno.**
+5. **Originales de cámara** (`C0xxx.MP4`, sin `S03`) para que los reels verticales no salgan blandos.
+6. **Mensaje de difusión de WhatsApp** (§05 del documento): listo para enviar tal cual; no es un arte.

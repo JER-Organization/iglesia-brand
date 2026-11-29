@@ -1,0 +1,29 @@
+{
+  "plantilla": "escena",
+  "formatos": "story",
+  "tono": "claro",
+  "filtro": "calido",
+  "etiqueta": "MÁS CERCA",
+  "titulo": "¿Ya recibiste",
+  "titulo2": "nuestro mensaje?",
+  "fondo": "asset:texturas/papel-kraft@1",
+  "objetos": [
+    {
+      "src": "asset:navidad/sobre-lacre@1",
+      "x": 66,
+      "y": 41,
+      "w": 46,
+      "rot": -9,
+      "capa": "frente",
+      "ajuste": {
+        "calidez": 0.04
+      }
+    }
+  ],
+  "css": {
+    "--justify": "space-between",
+    "--head-top": "calc(var(--u) * 4)",
+    "--title-size": "calc(var(--u) * 7.5)",
+    "--title2-size": "calc(var(--u) * 11.5)"
+  }
+}

@@ -1,0 +1,716 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "navidad-2026",
+ "short": {
+  "id": "2026-12-18-navidad-es-jesus",
+  "titulo": "Navidad es Jesús",
+  "tipo": "reel",
+  "campana": "navidad-2026",
+  "gancho": "Navidad es Jesús",
+  "enfasis": [
+   "Jesús",
+   "esperanza",
+   "Navidad"
+  ],
+  "segmentos": [
+   {
+    "toma": "t33",
+    "in": 4.66,
+    "out": 9.68,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Hace más de 2000 años en un humilde pesebre nació la esperanza del mundo.",
+    "por_que": "punch-in: el gancho (nació la esperanza)",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.521)"
+   },
+   {
+    "toma": "t33",
+    "in": 9.68,
+    "out": 13.14,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "En el libro de Mateo capítulo 121 dice",
+    "por_que": "plano medio: contexto",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.521)"
+   },
+   {
+    "toma": "t33",
+    "in": 13.14,
+    "out": 20.48,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "y dará a luz un hijo y llamará su nombre Jesús porque él salvará a su pueblo de sus pecados.",
+    "por_que": "empuje: la lectura de Mateo 1:21",
+    "empuje": 0.08,
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.521)"
+   },
+   {
+    "toma": "t33",
+    "in": 20.48,
+    "out": 26.18,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "En esta Navidad queremos celebrar que Jesús nació, que está en nuestros corazones.",
+    "por_que": "plano medio: contexto",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.521)"
+   },
+   {
+    "toma": "t33",
+    "in": 26.18,
+    "out": 30.28,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Por eso este domingo quiero invitarte a nuestros dos servicios",
+    "por_que": "punch-in: la invitación",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.521)"
+   },
+   {
+    "toma": "t33",
+    "in": 30.28,
+    "out": 35.53,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "a las 9 de la mañana y a las 11 de la mañana a que tengas un tiempo con Él.",
+    "por_que": "los horarios",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.521)"
+   },
+   {
+    "toma": "t33",
+    "in": 35.53,
+    "out": 37.54,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "No te pierdas de las alabanzas.",
+    "por_que": "las alabanzas",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.521)"
+   },
+   {
+    "toma": "t33",
+    "in": 37.54,
+    "out": 42.62,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Recuerda que tenemos un espacio para los niños, para los bebés y para toda la familia.",
+    "por_que": "plano medio: contexto",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.521)"
+   },
+   {
+    "toma": "t33",
+    "in": 42.62,
+    "out": 43.6,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Te esperamos.",
+    "por_que": "empuje lento hasta el final: el cierre",
+    "empuje": 0.1,
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.521)"
+   }
+  ],
+  "correcciones": [
+   [
+    "capítulo 121",
+    "capítulo 1:21"
+   ]
+  ],
+  "personas": [
+   "Melissa"
+  ],
+  "consentimiento": {
+   "Melissa": "pendiente"
+  },
+  "cta": "Domingos 9:00 y 11:00 · JER Iglesia",
+  "duracion": 38.9,
+  "avisos": [
+   "t33 00:00:35: nadie en cuadro mueve los labios (¿voz fuera de cámara?)",
+   "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "9x16",
+ "subtitulos": true,
+ "kit": "navidad",
+ "tokens": "series/navidad-2026/tokens.json",
+ "duracion": 42.54,
+ "palabras": [
+  {
+   "w": "Hace",
+   "s": 0.12,
+   "e": 0.76
+  },
+  {
+   "w": "más",
+   "s": 0.76,
+   "e": 1.02
+  },
+  {
+   "w": "de",
+   "s": 1.02,
+   "e": 1.18
+  },
+  {
+   "w": "2000",
+   "s": 1.18,
+   "e": 1.42
+  },
+  {
+   "w": "años",
+   "s": 1.42,
+   "e": 1.8
+  },
+  {
+   "w": "en",
+   "s": 1.8,
+   "e": 2.0
+  },
+  {
+   "w": "un",
+   "s": 2.0,
+   "e": 2.1
+  },
+  {
+   "w": "humilde",
+   "s": 2.1,
+   "e": 2.46
+  },
+  {
+   "w": "pesebre",
+   "s": 2.46,
+   "e": 2.96
+  },
+  {
+   "w": "nació",
+   "s": 2.96,
+   "e": 3.42
+  },
+  {
+   "w": "la",
+   "s": 3.42,
+   "e": 3.62
+  },
+  {
+   "w": "esperanza",
+   "s": 3.62,
+   "e": 4.3
+  },
+  {
+   "w": "del",
+   "s": 4.3,
+   "e": 4.62
+  },
+  {
+   "w": "mundo.",
+   "s": 4.62,
+   "e": 4.88
+  },
+  {
+   "w": "En",
+   "s": 5.16,
+   "e": 5.62
+  },
+  {
+   "w": "el",
+   "s": 5.62,
+   "e": 5.76
+  },
+  {
+   "w": "libro",
+   "s": 5.76,
+   "e": 6.0
+  },
+  {
+   "w": "de",
+   "s": 6.0,
+   "e": 6.12
+  },
+  {
+   "w": "Mateo",
+   "s": 6.12,
+   "e": 6.74
+  },
+  {
+   "w": "capítulo",
+   "s": 6.74,
+   "e": 7.3
+  },
+  {
+   "w": "1:21",
+   "s": 7.3,
+   "e": 8.0
+  },
+  {
+   "w": "dice",
+   "s": 8.0,
+   "e": 8.48
+  },
+  {
+   "w": "y",
+   "s": 8.48,
+   "e": 9.2
+  },
+  {
+   "w": "dará",
+   "s": 9.2,
+   "e": 9.66
+  },
+  {
+   "w": "a",
+   "s": 9.66,
+   "e": 9.72
+  },
+  {
+   "w": "luz",
+   "s": 9.72,
+   "e": 9.96
+  },
+  {
+   "w": "un",
+   "s": 9.96,
+   "e": 10.18
+  },
+  {
+   "w": "hijo",
+   "s": 10.18,
+   "e": 10.5
+  },
+  {
+   "w": "y",
+   "s": 10.5,
+   "e": 10.72
+  },
+  {
+   "w": "llamará",
+   "s": 10.72,
+   "e": 11.1
+  },
+  {
+   "w": "su",
+   "s": 11.1,
+   "e": 11.36
+  },
+  {
+   "w": "nombre",
+   "s": 11.36,
+   "e": 11.66
+  },
+  {
+   "w": "Jesús",
+   "s": 11.66,
+   "e": 12.0
+  },
+  {
+   "w": "porque",
+   "s": 12.0,
+   "e": 12.78
+  },
+  {
+   "w": "él",
+   "s": 12.78,
+   "e": 13.26
+  },
+  {
+   "w": "salvará",
+   "s": 13.26,
+   "e": 14.32
+  },
+  {
+   "w": "a",
+   "s": 14.32,
+   "e": 14.48
+  },
+  {
+   "w": "su",
+   "s": 14.48,
+   "e": 14.62
+  },
+  {
+   "w": "pueblo",
+   "s": 14.62,
+   "e": 14.96
+  },
+  {
+   "w": "de",
+   "s": 14.96,
+   "e": 15.22
+  },
+  {
+   "w": "sus",
+   "s": 15.22,
+   "e": 15.36
+  },
+  {
+   "w": "pecados.",
+   "s": 15.36,
+   "e": 15.82
+  },
+  {
+   "w": "En",
+   "s": 15.82,
+   "e": 16.76
+  },
+  {
+   "w": "esta",
+   "s": 16.76,
+   "e": 17.06
+  },
+  {
+   "w": "Navidad",
+   "s": 17.06,
+   "e": 17.56
+  },
+  {
+   "w": "queremos",
+   "s": 17.56,
+   "e": 17.8
+  },
+  {
+   "w": "celebrar",
+   "s": 17.8,
+   "e": 18.54
+  },
+  {
+   "w": "que",
+   "s": 18.54,
+   "e": 18.68
+  },
+  {
+   "w": "Jesús",
+   "s": 18.68,
+   "e": 18.9
+  },
+  {
+   "w": "nació,",
+   "s": 18.9,
+   "e": 19.56
+  },
+  {
+   "w": "que",
+   "s": 19.7,
+   "e": 20.22
+  },
+  {
+   "w": "está",
+   "s": 20.22,
+   "e": 20.44
+  },
+  {
+   "w": "en",
+   "s": 20.44,
+   "e": 20.62
+  },
+  {
+   "w": "nuestros",
+   "s": 20.62,
+   "e": 20.8
+  },
+  {
+   "w": "corazones.",
+   "s": 20.8,
+   "e": 21.5
+  },
+  {
+   "w": "Por",
+   "s": 21.54,
+   "e": 21.78
+  },
+  {
+   "w": "eso",
+   "s": 21.78,
+   "e": 22.0
+  },
+  {
+   "w": "este",
+   "s": 22.0,
+   "e": 22.46
+  },
+  {
+   "w": "domingo",
+   "s": 22.46,
+   "e": 23.0
+  },
+  {
+   "w": "quiero",
+   "s": 23.0,
+   "e": 23.34
+  },
+  {
+   "w": "invitarte",
+   "s": 23.34,
+   "e": 24.26
+  },
+  {
+   "w": "a",
+   "s": 24.26,
+   "e": 24.58
+  },
+  {
+   "w": "nuestros",
+   "s": 24.58,
+   "e": 24.84
+  },
+  {
+   "w": "dos",
+   "s": 24.84,
+   "e": 25.26
+  },
+  {
+   "w": "servicios",
+   "s": 25.26,
+   "e": 25.62
+  },
+  {
+   "w": "a",
+   "s": 25.62,
+   "e": 26.38
+  },
+  {
+   "w": "las",
+   "s": 26.38,
+   "e": 26.56
+  },
+  {
+   "w": "9",
+   "s": 26.56,
+   "e": 26.9
+  },
+  {
+   "w": "de",
+   "s": 26.9,
+   "e": 27.06
+  },
+  {
+   "w": "la",
+   "s": 27.06,
+   "e": 27.14
+  },
+  {
+   "w": "mañana",
+   "s": 27.14,
+   "e": 27.5
+  },
+  {
+   "w": "y",
+   "s": 27.5,
+   "e": 27.74
+  },
+  {
+   "w": "a",
+   "s": 27.74,
+   "e": 27.82
+  },
+  {
+   "w": "las",
+   "s": 27.82,
+   "e": 27.94
+  },
+  {
+   "w": "11",
+   "s": 27.94,
+   "e": 28.24
+  },
+  {
+   "w": "de",
+   "s": 28.24,
+   "e": 28.42
+  },
+  {
+   "w": "la",
+   "s": 28.42,
+   "e": 28.48
+  },
+  {
+   "w": "mañana",
+   "s": 28.48,
+   "e": 28.86
+  },
+  {
+   "w": "a",
+   "s": 28.86,
+   "e": 29.1
+  },
+  {
+   "w": "que",
+   "s": 29.1,
+   "e": 29.24
+  },
+  {
+   "w": "tengas",
+   "s": 29.24,
+   "e": 29.6
+  },
+  {
+   "w": "un",
+   "s": 29.6,
+   "e": 29.7
+  },
+  {
+   "w": "tiempo",
+   "s": 29.7,
+   "e": 30.04
+  },
+  {
+   "w": "con",
+   "s": 30.04,
+   "e": 30.5
+  },
+  {
+   "w": "Él.",
+   "s": 30.5,
+   "e": 30.82
+  },
+  {
+   "w": "No",
+   "s": 30.92,
+   "e": 31.42
+  },
+  {
+   "w": "te",
+   "s": 31.42,
+   "e": 31.54
+  },
+  {
+   "w": "pierdas",
+   "s": 31.54,
+   "e": 31.9
+  },
+  {
+   "w": "de",
+   "s": 31.9,
+   "e": 32.0
+  },
+  {
+   "w": "las",
+   "s": 32.0,
+   "e": 32.1
+  },
+  {
+   "w": "alabanzas.",
+   "s": 32.1,
+   "e": 32.88
+  },
+  {
+   "w": "Recuerda",
+   "s": 32.88,
+   "e": 33.36
+  },
+  {
+   "w": "que",
+   "s": 33.36,
+   "e": 33.46
+  },
+  {
+   "w": "tenemos",
+   "s": 33.46,
+   "e": 33.72
+  },
+  {
+   "w": "un",
+   "s": 33.72,
+   "e": 34.0
+  },
+  {
+   "w": "espacio",
+   "s": 34.0,
+   "e": 34.42
+  },
+  {
+   "w": "para",
+   "s": 34.42,
+   "e": 34.78
+  },
+  {
+   "w": "los",
+   "s": 34.78,
+   "e": 34.94
+  },
+  {
+   "w": "niños,",
+   "s": 34.94,
+   "e": 35.26
+  },
+  {
+   "w": "para",
+   "s": 35.44,
+   "e": 35.96
+  },
+  {
+   "w": "los",
+   "s": 35.96,
+   "e": 36.2
+  },
+  {
+   "w": "bebés",
+   "s": 36.2,
+   "e": 36.66
+  },
+  {
+   "w": "y",
+   "s": 36.66,
+   "e": 36.86
+  },
+  {
+   "w": "para",
+   "s": 36.86,
+   "e": 37.06
+  },
+  {
+   "w": "toda",
+   "s": 37.06,
+   "e": 37.36
+  },
+  {
+   "w": "la",
+   "s": 37.36,
+   "e": 37.54
+  },
+  {
+   "w": "familia.",
+   "s": 37.54,
+   "e": 37.84
+  },
+  {
+   "w": "Te",
+   "s": 38.08,
+   "e": 38.22
+  },
+  {
+   "w": "esperamos.",
+   "s": 38.22,
+   "e": 38.7
+  }
+ ],
+ "sonido": {
+  "cama": "musica/navidad-calida",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:48:29"
+}

@@ -1,0 +1,130 @@
+{
+  "feed": {
+    "png": "artes/mas-cerca-2026/2026-12-23-mas-cerca-story-10-cierre/v1/feed_1080x1350.png",
+    "size": [
+      1080,
+      1350
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Más",
+        "px": 162,
+        "x": 79.90625,
+        "y": 425.125,
+        "w": 920.1875,
+        "h": 142.546875
+      },
+      {
+        "slot": "titulo2",
+        "texto": "Cerca",
+        "px": 199.8,
+        "x": 71.921875,
+        "y": 567.671875,
+        "w": 928.171875,
+        "h": 163.828125
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Porque crecer juntos y en familia siempre será mejor",
+        "px": 38.88,
+        "x": 79.90625,
+        "y": 763.890625,
+        "w": 535.53125,
+        "h": 101.0625
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/general/corazon-tejido/v1/cutout.png",
+        "z": 3,
+        "x": 634.375,
+        "y": 329.6026306152344,
+        "w": 394.4375,
+        "h": 366.7947082519531
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "titulo",
+        "objeto": "general/corazon-tejido/v1",
+        "pct": 34
+      },
+      {
+        "slot": "titulo2",
+        "objeto": "general/corazon-tejido/v1",
+        "pct": 10
+      }
+    ],
+    "zonaSegura": []
+  },
+  "story": {
+    "png": "artes/mas-cerca-2026/2026-12-23-mas-cerca-story-10-cierre/v1/story_1080x1920.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "Más",
+        "px": 172.8,
+        "x": 79.90625,
+        "y": 653.15625,
+        "w": 920.1875,
+        "h": 152.046875
+      },
+      {
+        "slot": "titulo2",
+        "texto": "Cerca",
+        "px": 205.2,
+        "x": 71.703125,
+        "y": 805.203125,
+        "w": 928.390625,
+        "h": 168.265625
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Porque crecer juntos y en familia siempre será mejor",
+        "px": 38.88,
+        "x": 79.90625,
+        "y": 1005.859375,
+        "w": 535.53125,
+        "h": 101.0625
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/general/corazon-tejido/v1/cutout.png",
+        "z": 3,
+        "x": 622.0517578125,
+        "y": 573.1412963867188,
+        "w": 419.083984375,
+        "h": 389.7174072265625
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "titulo",
+        "objeto": "general/corazon-tejido/v1",
+        "pct": 35
+      },
+      {
+        "slot": "titulo2",
+        "objeto": "general/corazon-tejido/v1",
+        "pct": 15
+      }
+    ],
+    "zonaSegura": []
+  }
+}

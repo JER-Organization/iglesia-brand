@@ -1,0 +1,29 @@
+{
+  "plantilla": "escena",
+  "formatos": "story",
+  "tono": "oscuro",
+  "filtro": "vineta calido",
+  "titulo": "¡No es",
+  "titulo2": "spam!",
+  "subtitulo2": "Si recibes un mensaje nuestro · Queremos estar más cerca de ti",
+  "fondo": "asset:texturas/terciopelo-bordo@1",
+  "objetos": [
+    {
+      "src": "asset:navidad/sobre-lacre@1",
+      "x": 52,
+      "y": 50,
+      "w": 76,
+      "rot": -8,
+      "capa": "frente"
+    }
+  ],
+  "css": {
+    "--justify": "flex-start",
+    "--head-top": "calc(var(--u) * 4)",
+    "--title-size": "calc(var(--u) * 12)",
+    "--title2-size": "calc(var(--u) * 24)",
+    "--sub-size": "calc(var(--u) * 4.2)",
+    "--sub-w": "22ch",
+    "--foot-size": "calc(var(--u) * 3)"
+  }
+}

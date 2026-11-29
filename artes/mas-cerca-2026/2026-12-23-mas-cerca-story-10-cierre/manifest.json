@@ -1,0 +1,64 @@
+{
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-27 06:22",
+      "nota": "v1: MÁS CERCA en crema sobre terciopelo, corazón entre las dos palabras",
+      "formatos": [
+        "feed",
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/mas-cerca-2026/2026-12-23-mas-cerca-story-10-cierre/v1/feed.png",
+        "story": "artes/mas-cerca-2026/2026-12-23-mas-cerca-story-10-cierre/v1/story.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-27 06:23",
+      "nota": "v2: corazón detrás de las letras (tapaba el vértice de la A), más grande y más claro para separarlo del terciopelo",
+      "formatos": [
+        "feed",
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/mas-cerca-2026/2026-12-23-mas-cerca-story-10-cierre/v2/feed.png",
+        "story": "artes/mas-cerca-2026/2026-12-23-mas-cerca-story-10-cierre/v2/story.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 3,
+      "fecha": "2026-11-27 06:23",
+      "nota": "v3: corazón más luminoso para que no se empaste con el terciopelo",
+      "formatos": [
+        "feed",
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/mas-cerca-2026/2026-12-23-mas-cerca-story-10-cierre/v3/feed.png",
+        "story": "artes/mas-cerca-2026/2026-12-23-mas-cerca-story-10-cierre/v3/story.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK"
+      },
+      "drive": {}
+    }
+  ],
+  "vigente": 3,
+  "id": "2026-12-23-mas-cerca-story-10-cierre",
+  "campana": "mas-cerca-2026"
+}

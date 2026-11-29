@@ -1,0 +1,482 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "mas-cerca-2026",
+ "short": {
+  "id": "2026-12-05-mas-cerca-detras-de-camaras",
+  "titulo": "Detrás de cámaras: Más Cerca",
+  "tipo": "reel",
+  "campana": "mas-cerca-2026",
+  "kit": "estandar",
+  "musica": "musica/alegre-divertido",
+  "gancho": "Grabando Más Cerca…",
+  "enfasis": [
+   "bloopers",
+   "nombre"
+  ],
+  "segmentos": [
+   {
+    "toma": "t12",
+    "in": 0.18,
+    "out": 3.1,
+    "encuadre": "centro",
+    "texto": "Me olvidé de mi nombre. ¿Cómo me llamo?",
+    "habla": 0
+   },
+   {
+    "toma": "t14",
+    "in": 10.87,
+    "out": 18.5,
+    "encuadre": 0.5,
+    "texto": "Te me he traburado. Detrás de cada persona. Graba los bloopers después para reírnos.",
+    "habla": 0
+   },
+   {
+    "toma": "t16",
+    "in": 17.28,
+    "out": 20.92,
+    "encuadre": 0.5,
+    "texto": "Esa me tocaba a mí. No, era a mí. Usted es la última.",
+    "habla": "?"
+   },
+   {
+    "toma": "t01",
+    "in": 37.77,
+    "out": 48.92,
+    "encuadre": "auto",
+    "texto": "Ah, ya, siguen que hasta yo me confundo Y eso que lo estoy viendo aquí Ya, ya sabemos cuánto me voy a tirar Sí, un teleprompter",
+    "habla": 0
+   },
+   {
+    "toma": "t32",
+    "in": 96.27,
+    "out": 101.28,
+    "encuadre": 0.5,
+    "texto": "Creo que estaba mirando abajo Vamos otra vez Tres, dos, uno Nos vemos pronto Y",
+    "habla": 0
+   }
+  ],
+  "sonidos": [
+   {
+    "t": 2.4,
+    "id": "sfx/disco-raya"
+   },
+   {
+    "t": 9.9,
+    "id": "sfx/boing"
+   }
+  ],
+  "personas": [
+   "Roxana",
+   "Rosita",
+   "Melissa"
+  ],
+  "consentimiento": {
+   "Roxana": "pendiente",
+   "Rosita": "pendiente",
+   "Melissa": "pendiente"
+  },
+  "cta": "Pronto te contamos · Más Cerca",
+  "duracion": 30.4,
+  "avisos": [
+   "t01 00:00:37: nadie en cuadro mueve los labios (¿voz fuera de cámara?)",
+   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  }
+ },
+ "formato": "9x16",
+ "subtitulos": true,
+ "kit": "estandar",
+ "tokens": "series/mas-cerca-2026/tokens.json",
+ "duracion": 33.55,
+ "palabras": [
+  {
+   "w": "Me",
+   "s": 0.12,
+   "e": 0.54
+  },
+  {
+   "w": "olvidé",
+   "s": 0.54,
+   "e": 0.96
+  },
+  {
+   "w": "de",
+   "s": 0.96,
+   "e": 1.06
+  },
+  {
+   "w": "mi",
+   "s": 1.06,
+   "e": 1.18
+  },
+  {
+   "w": "nombre.",
+   "s": 1.18,
+   "e": 1.46
+  },
+  {
+   "w": "¿Cómo",
+   "s": 1.86,
+   "e": 2.26
+  },
+  {
+   "w": "me",
+   "s": 2.26,
+   "e": 2.34
+  },
+  {
+   "w": "llamo?",
+   "s": 2.34,
+   "e": 2.56
+  },
+  {
+   "w": "Te",
+   "s": 3.04,
+   "e": 3.56
+  },
+  {
+   "w": "me",
+   "s": 3.56,
+   "e": 3.7
+  },
+  {
+   "w": "he",
+   "s": 3.7,
+   "e": 3.82
+  },
+  {
+   "w": "traburado.",
+   "s": 3.82,
+   "e": 4.34
+  },
+  {
+   "w": "Detrás",
+   "s": 4.84,
+   "e": 5.36
+  },
+  {
+   "w": "de",
+   "s": 5.36,
+   "e": 5.56
+  },
+  {
+   "w": "cada",
+   "s": 5.56,
+   "e": 5.58
+  },
+  {
+   "w": "persona.",
+   "s": 5.58,
+   "e": 5.66
+  },
+  {
+   "w": "Graba",
+   "s": 8.33,
+   "e": 8.85
+  },
+  {
+   "w": "los",
+   "s": 8.85,
+   "e": 8.95
+  },
+  {
+   "w": "bloopers",
+   "s": 8.95,
+   "e": 9.35
+  },
+  {
+   "w": "después",
+   "s": 9.35,
+   "e": 9.63
+  },
+  {
+   "w": "para",
+   "s": 9.63,
+   "e": 9.83
+  },
+  {
+   "w": "reírnos.",
+   "s": 9.83,
+   "e": 10.45
+  },
+  {
+   "w": "Esa",
+   "s": 10.67,
+   "e": 11.15
+  },
+  {
+   "w": "me",
+   "s": 11.15,
+   "e": 11.31
+  },
+  {
+   "w": "tocaba",
+   "s": 11.31,
+   "e": 11.77
+  },
+  {
+   "w": "a",
+   "s": 11.77,
+   "e": 11.85
+  },
+  {
+   "w": "mí.",
+   "s": 11.85,
+   "e": 11.99
+  },
+  {
+   "w": "No,",
+   "s": 12.01,
+   "e": 12.29
+  },
+  {
+   "w": "era",
+   "s": 12.29,
+   "e": 12.61
+  },
+  {
+   "w": "a",
+   "s": 12.61,
+   "e": 12.69
+  },
+  {
+   "w": "mí.",
+   "s": 12.69,
+   "e": 12.87
+  },
+  {
+   "w": "Usted",
+   "s": 13.01,
+   "e": 13.43
+  },
+  {
+   "w": "es",
+   "s": 13.43,
+   "e": 13.53
+  },
+  {
+   "w": "la",
+   "s": 13.53,
+   "e": 13.55
+  },
+  {
+   "w": "última.",
+   "s": 13.55,
+   "e": 14.07
+  },
+  {
+   "w": "Ah,",
+   "s": 14.19,
+   "e": 14.62
+  },
+  {
+   "w": "ya,",
+   "s": 14.76,
+   "e": 15.62
+  },
+  {
+   "w": "siguen",
+   "s": 15.96,
+   "e": 16.42
+  },
+  {
+   "w": "que",
+   "s": 16.42,
+   "e": 16.52
+  },
+  {
+   "w": "hasta",
+   "s": 16.52,
+   "e": 16.62
+  },
+  {
+   "w": "yo",
+   "s": 16.62,
+   "e": 16.76
+  },
+  {
+   "w": "me",
+   "s": 16.76,
+   "e": 16.86
+  },
+  {
+   "w": "confundo",
+   "s": 16.86,
+   "e": 17.26
+  },
+  {
+   "w": "Y",
+   "s": 17.26,
+   "e": 17.38
+  },
+  {
+   "w": "eso",
+   "s": 17.38,
+   "e": 17.52
+  },
+  {
+   "w": "que",
+   "s": 17.52,
+   "e": 17.64
+  },
+  {
+   "w": "lo",
+   "s": 17.64,
+   "e": 17.72
+  },
+  {
+   "w": "estoy",
+   "s": 17.72,
+   "e": 17.92
+  },
+  {
+   "w": "viendo",
+   "s": 17.92,
+   "e": 18.1
+  },
+  {
+   "w": "aquí",
+   "s": 18.1,
+   "e": 18.32
+  },
+  {
+   "w": "Ya,",
+   "s": 18.84,
+   "e": 19.12
+  },
+  {
+   "w": "ya",
+   "s": 19.14,
+   "e": 19.2
+  },
+  {
+   "w": "sabemos",
+   "s": 19.2,
+   "e": 19.42
+  },
+  {
+   "w": "cuánto",
+   "s": 19.42,
+   "e": 19.74
+  },
+  {
+   "w": "me",
+   "s": 19.74,
+   "e": 19.82
+  },
+  {
+   "w": "voy",
+   "s": 19.82,
+   "e": 19.86
+  },
+  {
+   "w": "a",
+   "s": 19.86,
+   "e": 19.98
+  },
+  {
+   "w": "tirar",
+   "s": 20.34,
+   "e": 20.46
+  },
+  {
+   "w": "Sí,",
+   "s": 21.52,
+   "e": 21.8
+  },
+  {
+   "w": "un",
+   "s": 24.25,
+   "e": 24.37
+  },
+  {
+   "w": "teleprompter",
+   "s": 24.37,
+   "e": 25.05
+  },
+  {
+   "w": "Creo",
+   "s": 25.34,
+   "e": 25.53
+  },
+  {
+   "w": "que",
+   "s": 25.53,
+   "e": 25.65
+  },
+  {
+   "w": "estaba",
+   "s": 25.65,
+   "e": 25.79
+  },
+  {
+   "w": "mirando",
+   "s": 25.79,
+   "e": 26.11
+  },
+  {
+   "w": "abajo",
+   "s": 26.11,
+   "e": 26.33
+  },
+  {
+   "w": "Vamos",
+   "s": 26.33,
+   "e": 26.85
+  },
+  {
+   "w": "otra",
+   "s": 26.85,
+   "e": 27.19
+  },
+  {
+   "w": "vez",
+   "s": 27.19,
+   "e": 27.43
+  },
+  {
+   "w": "Tres,",
+   "s": 27.43,
+   "e": 27.91
+  },
+  {
+   "w": "dos,",
+   "s": 27.93,
+   "e": 28.21
+  },
+  {
+   "w": "uno",
+   "s": 28.25,
+   "e": 28.47
+  },
+  {
+   "w": "Nos",
+   "s": 28.47,
+   "e": 29.31
+  },
+  {
+   "w": "vemos",
+   "s": 29.31,
+   "e": 29.57
+  },
+  {
+   "w": "pronto",
+   "s": 29.57,
+   "e": 29.89
+  },
+  {
+   "w": "Y",
+   "s": 29.89,
+   "e": 30.33
+  }
+ ],
+ "sonido": {
+  "cama": "musica/alegre-divertido",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:45:43"
+}

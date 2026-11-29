@@ -1,0 +1,567 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "mas-cerca-2026",
+ "short": {
+  "id": "2026-12-17-mas-cerca-07-una-llamada",
+  "titulo": "Una llamada puede hacer la diferencia",
+  "tipo": "reel",
+  "campana": "mas-cerca-2026",
+  "gancho": "Estar presentes también es amar",
+  "segmentos": [
+   {
+    "toma": "t29",
+    "in": 3.95,
+    "out": 5.34,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Soy Roxana.",
+    "por_que": "conjunto: presenta a quienes hablan",
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t29",
+    "in": 5.34,
+    "out": 7.0,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Hola, soy Rosita.",
+    "por_que": "plano de quien habla (persona 0) · plano cerrado fijo: la idea o el dato",
+    "quien": 0,
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.427)"
+   },
+   {
+    "toma": "t29",
+    "in": 9.24,
+    "out": 15.65,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "algo que hemos aprendido es que a veces una llamada,",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 0,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t29",
+    "in": 15.65,
+    "out": 19.68,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "un mensaje, una simple pregunta, ¿cómo estás?, hace la gran diferencia.",
+    "por_que": "plano de quien habla (persona 0) · punch-in: una pregunta hace la diferencia",
+    "quien": 0,
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.427)"
+   },
+   {
+    "toma": "t29",
+    "in": 19.68,
+    "out": 26.53,
+    "plano": "conjunto",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Y justamente como iglesia queremos construir que estar pendiente de cada uno de ustedes",
+    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 0,
+    "_encuadre": "conjunto de 2"
+   },
+   {
+    "toma": "t29",
+    "in": 26.53,
+    "out": 31.3,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "y que cada persona se sienta acompañada y que no camina sola.",
+    "por_que": "plano de quien habla (persona 0) · empuje: que nadie camine solo",
+    "empuje": 0.06,
+    "quien": 0,
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.427)"
+   },
+   {
+    "toma": "t29",
+    "in": 31.85,
+    "out": 36.8,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Por eso ser parte de una iglesia es también ser parte de una comunidad que se cuida.",
+    "por_que": "plano de quien habla (persona 1) — corte a quien toma la palabra · conjunto entre planos individuales (respira, ubica a quién escucha)",
+    "habla": 1,
+    "quien": 1,
+    "_encuadre": "cerrado de la persona 1 (x=0.594)"
+   },
+   {
+    "toma": "t29",
+    "in": 36.95,
+    "out": 39.95,
+    "plano": "conjunto",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Por eso queremos estar más cerca de ti.",
+    "por_que": "conjunto al cierre: la frase es de todas",
+    "empuje": 0.06,
+    "habla": 1,
+    "_encuadre": "conjunto de 2"
+   }
+  ],
+  "enfasis": [
+   "cerca",
+   "contigo",
+   "acompañe",
+   "importante",
+   "WhatsApp"
+  ],
+  "personas": [
+   "Roxana",
+   "Rosita"
+  ],
+  "consentimiento": {
+   "Roxana": "pendiente",
+   "Rosita": "pendiente"
+  },
+  "cta": "Una iglesia más cerca de ti · JER Iglesia",
+  "correcciones": [
+   [
+    "GER",
+    "JER"
+   ],
+   [
+    "Jerez",
+    "JER"
+   ],
+   [
+    "algo que hemos",
+    "Algo que hemos"
+   ]
+  ],
+  "rotulos": [
+   {
+    "t": 0.0,
+    "dur": 3.4,
+    "nombre": "Roxana y Rosita",
+    "cargo": "Equipo Más Cerca"
+   }
+  ],
+  "duracion": 33.1,
+  "avisos": [
+   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "9x16",
+ "subtitulos": true,
+ "kit": "estandar",
+ "tokens": "series/mas-cerca-2026/tokens.json",
+ "duracion": 36.26,
+ "palabras": [
+  {
+   "w": "Soy",
+   "s": 0.1,
+   "e": 0.78
+  },
+  {
+   "w": "Roxana.",
+   "s": 0.78,
+   "e": 1.3
+  },
+  {
+   "w": "Hola,",
+   "s": 1.48,
+   "e": 2.16
+  },
+  {
+   "w": "soy",
+   "s": 2.22,
+   "e": 2.48
+  },
+  {
+   "w": "Rosita.",
+   "s": 2.48,
+   "e": 2.92
+  },
+  {
+   "w": "Algo",
+   "s": 3.14,
+   "e": 4.1
+  },
+  {
+   "w": "que",
+   "s": 4.1,
+   "e": 5.4
+  },
+  {
+   "w": "hemos",
+   "s": 5.4,
+   "e": 6.5
+  },
+  {
+   "w": "aprendido",
+   "s": 6.5,
+   "e": 7.46
+  },
+  {
+   "w": "es",
+   "s": 7.46,
+   "e": 7.86
+  },
+  {
+   "w": "que",
+   "s": 7.86,
+   "e": 8.02
+  },
+  {
+   "w": "a",
+   "s": 8.02,
+   "e": 8.16
+  },
+  {
+   "w": "veces",
+   "s": 8.16,
+   "e": 8.46
+  },
+  {
+   "w": "una",
+   "s": 8.46,
+   "e": 8.86
+  },
+  {
+   "w": "llamada,",
+   "s": 8.86,
+   "e": 9.46
+  },
+  {
+   "w": "un",
+   "s": 9.46,
+   "e": 9.64
+  },
+  {
+   "w": "mensaje,",
+   "s": 9.64,
+   "e": 10.16
+  },
+  {
+   "w": "una",
+   "s": 10.22,
+   "e": 10.46
+  },
+  {
+   "w": "simple",
+   "s": 10.46,
+   "e": 10.8
+  },
+  {
+   "w": "pregunta,",
+   "s": 10.8,
+   "e": 11.3
+  },
+  {
+   "w": "¿cómo",
+   "s": 11.52,
+   "e": 11.8
+  },
+  {
+   "w": "estás?,",
+   "s": 11.8,
+   "e": 12.26
+  },
+  {
+   "w": "hace",
+   "s": 12.26,
+   "e": 12.62
+  },
+  {
+   "w": "la",
+   "s": 12.62,
+   "e": 12.82
+  },
+  {
+   "w": "gran",
+   "s": 12.82,
+   "e": 12.98
+  },
+  {
+   "w": "diferencia.",
+   "s": 12.98,
+   "e": 13.38
+  },
+  {
+   "w": "Y",
+   "s": 13.6,
+   "e": 14.22
+  },
+  {
+   "w": "justamente",
+   "s": 14.22,
+   "e": 14.54
+  },
+  {
+   "w": "como",
+   "s": 14.54,
+   "e": 15.02
+  },
+  {
+   "w": "iglesia",
+   "s": 15.02,
+   "e": 15.36
+  },
+  {
+   "w": "queremos",
+   "s": 15.36,
+   "e": 15.72
+  },
+  {
+   "w": "construir",
+   "s": 15.72,
+   "e": 16.78
+  },
+  {
+   "w": "que",
+   "s": 16.78,
+   "e": 17.54
+  },
+  {
+   "w": "estar",
+   "s": 17.54,
+   "e": 18.2
+  },
+  {
+   "w": "pendiente",
+   "s": 18.2,
+   "e": 18.72
+  },
+  {
+   "w": "de",
+   "s": 18.72,
+   "e": 18.9
+  },
+  {
+   "w": "cada",
+   "s": 18.9,
+   "e": 19.08
+  },
+  {
+   "w": "uno",
+   "s": 19.08,
+   "e": 19.36
+  },
+  {
+   "w": "de",
+   "s": 19.36,
+   "e": 19.56
+  },
+  {
+   "w": "ustedes",
+   "s": 19.56,
+   "e": 20.34
+  },
+  {
+   "w": "y",
+   "s": 20.34,
+   "e": 21.08
+  },
+  {
+   "w": "que",
+   "s": 21.08,
+   "e": 21.38
+  },
+  {
+   "w": "cada",
+   "s": 21.38,
+   "e": 21.64
+  },
+  {
+   "w": "persona",
+   "s": 21.64,
+   "e": 22.06
+  },
+  {
+   "w": "se",
+   "s": 22.06,
+   "e": 22.3
+  },
+  {
+   "w": "sienta",
+   "s": 22.3,
+   "e": 22.8
+  },
+  {
+   "w": "acompañada",
+   "s": 22.8,
+   "e": 23.68
+  },
+  {
+   "w": "y",
+   "s": 23.68,
+   "e": 23.92
+  },
+  {
+   "w": "que",
+   "s": 23.92,
+   "e": 24.04
+  },
+  {
+   "w": "no",
+   "s": 24.04,
+   "e": 24.2
+  },
+  {
+   "w": "camina",
+   "s": 24.2,
+   "e": 24.62
+  },
+  {
+   "w": "sola.",
+   "s": 24.62,
+   "e": 24.88
+  },
+  {
+   "w": "Por",
+   "s": 25.23,
+   "e": 25.71
+  },
+  {
+   "w": "eso",
+   "s": 25.71,
+   "e": 25.99
+  },
+  {
+   "w": "ser",
+   "s": 25.99,
+   "e": 26.17
+  },
+  {
+   "w": "parte",
+   "s": 26.17,
+   "e": 26.53
+  },
+  {
+   "w": "de",
+   "s": 26.53,
+   "e": 26.63
+  },
+  {
+   "w": "una",
+   "s": 26.63,
+   "e": 26.73
+  },
+  {
+   "w": "iglesia",
+   "s": 26.73,
+   "e": 27.09
+  },
+  {
+   "w": "es",
+   "s": 27.09,
+   "e": 27.51
+  },
+  {
+   "w": "también",
+   "s": 27.51,
+   "e": 27.79
+  },
+  {
+   "w": "ser",
+   "s": 27.79,
+   "e": 28.07
+  },
+  {
+   "w": "parte",
+   "s": 28.07,
+   "e": 28.41
+  },
+  {
+   "w": "de",
+   "s": 28.41,
+   "e": 28.59
+  },
+  {
+   "w": "una",
+   "s": 28.59,
+   "e": 28.69
+  },
+  {
+   "w": "comunidad",
+   "s": 28.69,
+   "e": 29.09
+  },
+  {
+   "w": "que",
+   "s": 29.09,
+   "e": 29.43
+  },
+  {
+   "w": "se",
+   "s": 29.43,
+   "e": 29.51
+  },
+  {
+   "w": "cuida.",
+   "s": 29.51,
+   "e": 29.95
+  },
+  {
+   "w": "Por",
+   "s": 30.16,
+   "e": 30.76
+  },
+  {
+   "w": "eso",
+   "s": 30.76,
+   "e": 31.14
+  },
+  {
+   "w": "queremos",
+   "s": 31.14,
+   "e": 31.42
+  },
+  {
+   "w": "estar",
+   "s": 31.42,
+   "e": 31.88
+  },
+  {
+   "w": "más",
+   "s": 31.88,
+   "e": 32.16
+  },
+  {
+   "w": "cerca",
+   "s": 32.16,
+   "e": 32.48
+  },
+  {
+   "w": "de",
+   "s": 32.48,
+   "e": 32.78
+  },
+  {
+   "w": "ti.",
+   "s": 32.78,
+   "e": 32.98
+  }
+ ],
+ "sonido": {
+  "cama": "musica/celebracion-acustica",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:40:49"
+}

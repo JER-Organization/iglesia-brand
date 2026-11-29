@@ -1,0 +1,61 @@
+{
+  "story": {
+    "png": "artes/mas-cerca-2026/2026-12-16-mas-cerca-story-07-reflexion/v1/story_1080x1920.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "No caminas",
+        "px": 81,
+        "x": 79.90625,
+        "y": 555.90625,
+        "w": 920.1875,
+        "h": 71.265625
+      },
+      {
+        "slot": "titulo2",
+        "texto": "solo",
+        "px": 226.8,
+        "x": 70.84375,
+        "y": 627.171875,
+        "w": 929.25,
+        "h": 185.96875
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "A veces, lo que necesitamos para seguir avanzando es saber q",
+        "px": 38.88,
+        "x": 79.90625,
+        "y": 845.53125,
+        "w": 490.90625,
+        "h": 202.125
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/general/corazon-tejido/v1/cutout.png",
+        "z": 3,
+        "x": 631.3132934570312,
+        "y": 715.2646484375,
+        "w": 443.74847412109375,
+        "h": 412.658203125
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "titulo2",
+        "objeto": "general/corazon-tejido/v1",
+        "pct": 7
+      }
+    ],
+    "zonaSegura": []
+  }
+}

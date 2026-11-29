@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"></head><body>
+<template>
+  <style>
+    #rot { position: absolute; inset: 0; pointer-events: none; }
+    #rot .r { position: absolute; left: 142px; bottom: 142px; opacity: 0; visibility: hidden;
+              transform: skewX(calc(-1 * var(--t-angulo, 9deg))); }
+    #rot .n { display: inline-block; background: var(--c-claro, #f4ead8); color: var(--c-sobre-claro, #1c1414);
+              font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 800; font-style: italic;
+              font-stretch: 125%; text-transform: uppercase; letter-spacing: .02em; font-size: 46px;
+              line-height: 1; padding: .22em .45em .2em; border-left: .22em solid var(--c-acento, #8c1e1f); }
+    #rot .c { display: block; width: fit-content; margin-top: .3em; background: var(--c-fondo, #16233f);
+              color: var(--c-sobre-fondo, #fff); font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 600;
+              font-size: 24px; letter-spacing: .06em; text-transform: uppercase;
+              padding: .35em .8em; }
+  </style>
+  <div id="rot" data-composition-id="rotulos" data-width="1920" data-height="1080" data-duration="48.85">
+    <div class="r" id="r0"><div class="n">1 · Celular en silencio</div></div>
+    <div class="r" id="r1"><div class="n">2 · Sigue a los acomodadores</div></div>
+    <div class="r" id="r2"><div class="n">3 · Niños con sus papás</div></div>
+    <div class="r" id="r3"><div class="n">4 · Vestimenta modesta</div></div>
+    <div class="r" id="r4"><div class="n">5 · Sin comida ni bebida</div></div>
+    <div class="r" id="r5"><div class="n">6 · Baños: antes y después</div></div>
+  </div>
+  <script>
+    const R = [{"t": 10.0, "dur": 4.35}, {"t": 14.55, "dur": 4.6}, {"t": 19.35, "dur": 8.45}, {"t": 28.0, "dur": 4.85}, {"t": 33.05, "dur": 3.66}, {"t": 36.91, "dur": 5.2}];
+    const tl = gsap.timeline({ paused: true });
+    R.forEach((r, k) => {
+      const el = "#r" + k;
+      tl.set(el, { visibility: "visible" }, r.t)
+        .fromTo(el, { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, r.t)
+        .fromTo(el + " .c", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, r.t + 0.18)
+        .to(el, { opacity: 0, x: -30, duration: 0.3, ease: "power2.in" }, r.t + r.dur - 0.3)
+        .set(el, { visibility: "hidden" }, r.t + r.dur);
+    });
+    tl.set({}, {}, 48.85);
+    window.__timelines["rotulos"] = tl;
+  </script>
+</template></body></html>

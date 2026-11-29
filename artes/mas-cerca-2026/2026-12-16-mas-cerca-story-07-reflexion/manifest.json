@@ -1,0 +1,55 @@
+{
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-11-27 06:20",
+      "nota": "v1: corazón apoyado en SOLO sobre lino",
+      "formatos": [
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "story": "artes/mas-cerca-2026/2026-12-16-mas-cerca-story-07-reflexion/v1/story.png"
+      },
+      "qa": {
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 2,
+      "fecha": "2026-11-27 06:21",
+      "nota": "v2: bloque centrado; el corazón se arrima a la O sin taparla (bordó sobre vino se empastaba)",
+      "formatos": [
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "story": "artes/mas-cerca-2026/2026-12-16-mas-cerca-story-07-reflexion/v2/story.png"
+      },
+      "qa": {
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 3,
+      "fecha": "2026-11-27 06:21",
+      "nota": "v3: bloque más abajo, SOLO algo menor, corazón con aire al borde derecho",
+      "formatos": [
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "story": "artes/mas-cerca-2026/2026-12-16-mas-cerca-story-07-reflexion/v3/story.png"
+      },
+      "qa": {
+        "story": "OK"
+      },
+      "drive": {}
+    }
+  ],
+  "vigente": 3,
+  "id": "2026-12-16-mas-cerca-story-07-reflexion",
+  "campana": "mas-cerca-2026"
+}

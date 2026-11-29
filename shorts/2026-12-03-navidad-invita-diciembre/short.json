@@ -1,0 +1,446 @@
+{
+ "fuente": "2026-11-25-contenido",
+ "campana": "navidad-2026",
+ "short": {
+  "id": "2026-12-03-navidad-invita-diciembre",
+  "titulo": "Diciembre: trae a tu familia",
+  "tipo": "reel",
+  "campana": "navidad-2026",
+  "gancho": "Diciembre es para acercarnos",
+  "enfasis": [
+   "Navidad",
+   "Jesús",
+   "familia"
+  ],
+  "segmentos": [
+   {
+    "toma": "t37",
+    "in": 2.0,
+    "out": 6.0,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Diciembre es el momento perfecto para acercarnos más a Dios",
+    "por_que": "plano medio: contexto",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.531)"
+   },
+   {
+    "toma": "t37",
+    "in": 6.0,
+    "out": 10.36,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "e invitar a que las personas conozcan el verdadero propósito de la Navidad.",
+    "por_que": "punch-in: el propósito de la Navidad",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.531)"
+   },
+   {
+    "toma": "t37",
+    "in": 10.36,
+    "out": 13.32,
+    "plano": "medio",
+    "camara": "deriva",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Así que trae a todos tus amigos, trae a toda tu familia",
+    "por_que": "plano medio: contexto",
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.531)"
+   },
+   {
+    "toma": "t37",
+    "in": 13.32,
+    "out": 18.6,
+    "plano": "medio",
+    "camara": "empuje",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "para que conozcan el mensaje de amor que tiene Jesús para cada uno de ustedes.",
+    "por_que": "empuje: el mensaje de amor de Jesús",
+    "empuje": 0.08,
+    "habla": 0,
+    "_encuadre": "medio de la persona 0 (x=0.531)"
+   },
+   {
+    "toma": "t37",
+    "in": 18.6,
+    "out": 24.2,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "texto": "Este domingo de diciembre a las 9 de la mañana y a las 11 de la mañana.",
+    "por_que": "punch-in: el dato (domingo, 9 y 11)",
+    "habla": 0,
+    "_encuadre": "cerrado de la persona 0 (x=0.531)"
+   }
+  ],
+  "personas": [
+   "Melissa"
+  ],
+  "consentimiento": {
+   "Melissa": "pendiente"
+  },
+  "cta": "Domingos 9:00 y 11:00 · JER Iglesia",
+  "duracion": 22.2,
+  "avisos": [
+   "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+  ],
+  "cierre": {
+   "objetos": []
+  },
+  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+ },
+ "formato": "9x16",
+ "subtitulos": true,
+ "kit": "navidad",
+ "tokens": "series/navidad-2026/tokens.json",
+ "duracion": 25.8,
+ "palabras": [
+  {
+   "w": "Diciembre",
+   "s": 0.12,
+   "e": 0.6
+  },
+  {
+   "w": "es",
+   "s": 0.6,
+   "e": 0.84
+  },
+  {
+   "w": "el",
+   "s": 0.84,
+   "e": 0.98
+  },
+  {
+   "w": "momento",
+   "s": 0.98,
+   "e": 1.26
+  },
+  {
+   "w": "perfecto",
+   "s": 1.26,
+   "e": 2.46
+  },
+  {
+   "w": "para",
+   "s": 2.46,
+   "e": 2.76
+  },
+  {
+   "w": "acercarnos",
+   "s": 2.76,
+   "e": 3.34
+  },
+  {
+   "w": "más",
+   "s": 3.34,
+   "e": 3.64
+  },
+  {
+   "w": "a",
+   "s": 3.64,
+   "e": 3.8
+  },
+  {
+   "w": "Dios",
+   "s": 3.8,
+   "e": 4.0
+  },
+  {
+   "w": "e",
+   "s": 4.0,
+   "e": 4.22
+  },
+  {
+   "w": "invitar",
+   "s": 4.22,
+   "e": 4.64
+  },
+  {
+   "w": "a",
+   "s": 4.64,
+   "e": 4.8
+  },
+  {
+   "w": "que",
+   "s": 4.8,
+   "e": 4.96
+  },
+  {
+   "w": "las",
+   "s": 4.96,
+   "e": 5.1
+  },
+  {
+   "w": "personas",
+   "s": 5.1,
+   "e": 5.44
+  },
+  {
+   "w": "conozcan",
+   "s": 5.44,
+   "e": 6.12
+  },
+  {
+   "w": "el",
+   "s": 6.12,
+   "e": 6.34
+  },
+  {
+   "w": "verdadero",
+   "s": 6.34,
+   "e": 6.92
+  },
+  {
+   "w": "propósito",
+   "s": 6.92,
+   "e": 7.68
+  },
+  {
+   "w": "de",
+   "s": 7.68,
+   "e": 7.78
+  },
+  {
+   "w": "la",
+   "s": 7.78,
+   "e": 7.86
+  },
+  {
+   "w": "Navidad.",
+   "s": 7.86,
+   "e": 8.28
+  },
+  {
+   "w": "Así",
+   "s": 8.46,
+   "e": 8.94
+  },
+  {
+   "w": "que",
+   "s": 8.94,
+   "e": 9.18
+  },
+  {
+   "w": "trae",
+   "s": 9.18,
+   "e": 9.46
+  },
+  {
+   "w": "a",
+   "s": 9.46,
+   "e": 9.54
+  },
+  {
+   "w": "todos",
+   "s": 9.54,
+   "e": 9.7
+  },
+  {
+   "w": "tus",
+   "s": 9.7,
+   "e": 9.86
+  },
+  {
+   "w": "amigos,",
+   "s": 9.86,
+   "e": 10.16
+  },
+  {
+   "w": "trae",
+   "s": 10.38,
+   "e": 10.58
+  },
+  {
+   "w": "a",
+   "s": 10.58,
+   "e": 10.68
+  },
+  {
+   "w": "toda",
+   "s": 10.68,
+   "e": 10.82
+  },
+  {
+   "w": "tu",
+   "s": 10.82,
+   "e": 10.98
+  },
+  {
+   "w": "familia",
+   "s": 10.98,
+   "e": 11.32
+  },
+  {
+   "w": "para",
+   "s": 11.32,
+   "e": 12.02
+  },
+  {
+   "w": "que",
+   "s": 12.02,
+   "e": 12.24
+  },
+  {
+   "w": "conozcan",
+   "s": 12.24,
+   "e": 12.98
+  },
+  {
+   "w": "el",
+   "s": 12.98,
+   "e": 13.22
+  },
+  {
+   "w": "mensaje",
+   "s": 13.22,
+   "e": 13.94
+  },
+  {
+   "w": "de",
+   "s": 13.94,
+   "e": 14.16
+  },
+  {
+   "w": "amor",
+   "s": 14.16,
+   "e": 14.54
+  },
+  {
+   "w": "que",
+   "s": 14.54,
+   "e": 14.74
+  },
+  {
+   "w": "tiene",
+   "s": 14.74,
+   "e": 15.02
+  },
+  {
+   "w": "Jesús",
+   "s": 15.02,
+   "e": 15.28
+  },
+  {
+   "w": "para",
+   "s": 15.28,
+   "e": 15.6
+  },
+  {
+   "w": "cada",
+   "s": 15.6,
+   "e": 15.74
+  },
+  {
+   "w": "uno",
+   "s": 15.74,
+   "e": 16.06
+  },
+  {
+   "w": "de",
+   "s": 16.06,
+   "e": 16.14
+  },
+  {
+   "w": "ustedes.",
+   "s": 16.14,
+   "e": 16.44
+  },
+  {
+   "w": "Este",
+   "s": 16.76,
+   "e": 17.24
+  },
+  {
+   "w": "domingo",
+   "s": 17.24,
+   "e": 17.94
+  },
+  {
+   "w": "de",
+   "s": 17.94,
+   "e": 18.58
+  },
+  {
+   "w": "diciembre",
+   "s": 18.58,
+   "e": 19.24
+  },
+  {
+   "w": "a",
+   "s": 19.24,
+   "e": 19.56
+  },
+  {
+   "w": "las",
+   "s": 19.56,
+   "e": 19.72
+  },
+  {
+   "w": "9",
+   "s": 19.72,
+   "e": 19.94
+  },
+  {
+   "w": "de",
+   "s": 19.94,
+   "e": 20.1
+  },
+  {
+   "w": "la",
+   "s": 20.1,
+   "e": 20.12
+  },
+  {
+   "w": "mañana",
+   "s": 20.12,
+   "e": 20.46
+  },
+  {
+   "w": "y",
+   "s": 20.46,
+   "e": 20.96
+  },
+  {
+   "w": "a",
+   "s": 20.96,
+   "e": 21.1
+  },
+  {
+   "w": "las",
+   "s": 21.1,
+   "e": 21.22
+  },
+  {
+   "w": "11",
+   "s": 21.22,
+   "e": 21.44
+  },
+  {
+   "w": "de",
+   "s": 21.44,
+   "e": 21.62
+  },
+  {
+   "w": "la",
+   "s": 21.62,
+   "e": 21.66
+  },
+  {
+   "w": "mañana.",
+   "s": 21.66,
+   "e": 21.98
+  }
+ ],
+ "sonido": {
+  "cama": "musica/navidad-calida",
+  "ambiente": null
+ },
+ "armado": "2026-11-27T08:47:09"
+}

@@ -1,0 +1,64 @@
+{
+  "story": {
+    "png": "artes/mas-cerca-2026/2026-12-09-mas-cerca-story-06-actualicemos/v1/story_1080x1920.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "titulo",
+        "texto": "¿Cambiaste",
+        "px": 118.8,
+        "x": 79.90625,
+        "y": 404.703125,
+        "w": 920.1875,
+        "h": 104.53125
+      },
+      {
+        "slot": "titulo2",
+        "texto": "de número?",
+        "px": 140.4,
+        "x": 74.296875,
+        "y": 509.234375,
+        "w": 925.796875,
+        "h": 230.25
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Actualicemos tus datos · Queremos seguir conectados contigo",
+        "px": 43.2,
+        "x": 79.90625,
+        "y": 771.875,
+        "w": 495.78125,
+        "h": 168.46875
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/general/llave-antigua/v1/cutout.png",
+        "z": 1,
+        "x": 764.536376953125,
+        "y": 234.86203002929688,
+        "w": 285.30224609375,
+        "h": 298.2759704589844
+      },
+      {
+        "i": 1,
+        "src": "/assets/general/casita-madera/v1/cutout.png",
+        "z": 3,
+        "x": 453.6015625,
+        "y": 1140.2734375,
+        "w": 604.796875,
+        "h": 637.828125
+      }
+    ],
+    "tapado": [],
+    "zonaSegura": []
+  }
+}
