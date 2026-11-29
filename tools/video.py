@@ -1239,7 +1239,7 @@ def armar(slug: str, sid: str, formato: str | None, kit_nombre: str | None, musi
             solape = 0.0
         t0 = max(0.0, t - solape)
         clips.append({"id": f"s{k:02d}", "src": f"assets/clips/s{k:02d}.mp4", "start": round(t0, 3),
-                      "dur": round(dur, 3), "media_start": round(pa, 3), "audio": toma["audio"],
+                      "dur": round(dur, 3), "media_start": round(pa, 3), "audio": toma["audio"], "toma_in": a,
                       "transicion": "entrada" if k == 1 else seg.get("transicion", trans["tipo"]),
                       "solape": solape, "punch": seg.get("punch"),
                       "camara": seg.get("camara") or sh.get("camara"), "empuje": seg.get("empuje")})
@@ -1308,7 +1308,12 @@ def armar(slug: str, sid: str, formato: str | None, kit_nombre: str | None, musi
         audio["firma"] = {"src": copiar_sonido(s_fi, adir), "vol": float(s_fi[1].get("volumen") or 0.5)}
     for k, x in enumerate(sh.get("sonidos", []), 1):
         if s_x := sonido(x.get("id")):
-            audio["sueltos"].append({"src": copiar_sonido(s_x, adir), "t": float(x["t"]), "n": k,
+            if "seg" in x:     # anclado a la toma: {"seg": n (1…), "en": segundo de la toma} → sobrevive a recortes
+                c = clips[int(x["seg"]) - 1]
+                t_x = round(c["start"] + float(x["en"]) - c["toma_in"], 3)
+            else:
+                t_x = float(x["t"])
+            audio["sueltos"].append({"src": copiar_sonido(s_x, adir), "t": t_x, "n": k,
                                      "vol": float(x.get("vol") or s_x[1].get("volumen") or 0.35)})
 
     # Fondo y objetos del cierre: la versión vigente de la librería, copiada al proyecto.
@@ -1356,7 +1361,7 @@ def armar(slug: str, sid: str, formato: str | None, kit_nombre: str | None, musi
              "estilo": estilo, "grande": sh.get("enfasis_grande", []) if estilo == "revelado" else [],
              "campana": tok.get("campana", "jer"), "cierre": cierre_d, "subs": subs,
              "cara_y": float(sh.get("cara_y", 0.36)),
-             "rotulos": sh.get("rotulos", [])}
+             "rotulos": sh.get("rotulos", []), "dir": p}
     (p / "compositions/subtitulos.html").unlink(missing_ok=True)
     if subs:
         (p / "compositions/subtitulos.html").write_text(
@@ -1519,6 +1524,32 @@ def html_index(D: dict, audio: dict, cierre: float) -> str:
 """
 
 
+LUZ_CLARA = 160    # YAVG (16–235) de la franja de subtítulos desde la que el fondo «come» el texto blanco
+
+
+def planos_claros(D: dict, bottom: int, size: int) -> set:
+    """Segmentos cuyo fondo detrás de los subtítulos es claro (camisa blanca, pared iluminada): ahí el texto
+    blanco con sombra suave no se lee, y esos grupos llevan un contorno oscuro más firme (clase «claro»)."""
+    W, H = D["W"], D["H"]
+    y0, alto = max(0, round(H - bottom - size * 2.4)), round(size * 2.6)
+    out = set()
+    for k, c in enumerate(D["clips"], 1):
+        f = D["dir"] / c["src"]
+        r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-vf",
+                            f"fps=2,crop={round(W * 0.7)}:{alto}:{round(W * 0.15)}:{y0},signalstats,"
+                            "metadata=print:key=lavfi.signalstats.YAVG:file=-", "-f", "null", "-"],
+                           capture_output=True, text=True, check=False)
+        v = sorted(float(x.split("=")[1]) for x in r.stdout.splitlines() if "YAVG=" in x)
+        if v and v[int(len(v) * 0.75)] >= LUZ_CLARA:
+            out.add(k)
+            log(f"subtítulos: fondo claro en s{k:02d} (luz {v[int(len(v) * 0.75)]:.0f}) → contorno firme")
+    return out
+
+
+SOMBRA_CLARO = ("0 0 2px rgb(0 0 0 / .85), 0 1px 3px rgb(0 0 0 / .75), 0 2px 10px rgb(0 0 0 / .6), "
+                "0 0 30px rgb(0 0 0 / .45)")
+
+
 def html_subtitulos(pal: list[dict], D: dict) -> str:
     """Subtítulos estándar de JER: 2–4 palabras, Archivo 800, la palabra dicha se enciende en el acento."""
     W, H = D["W"], D["H"]
@@ -1529,10 +1560,12 @@ def html_subtitulos(pal: list[dict], D: dict) -> str:
         bottom = 300
     size = 74 if portrait else 64
     grupos = agrupar(pal)
+    claros = planos_claros(D, bottom, size)
     divs = []
     for gi, g in enumerate(grupos):
         spans = " ".join(f'<span class="w" id="g{gi}w{wi}">{esc(w["w"])}</span>' for wi, w in enumerate(g))
-        divs.append(f'        <div class="g" id="g{gi}">{spans}</div>')
+        cl = " claro" if g[0].get("seg") in claros else ""
+        divs.append(f'        <div class="g{cl}" id="g{gi}">{spans}</div>')
     js = json.dumps([[{"s": w["s"], "e": w["e"], "x": re.sub(r"\W", "", w["w"].lower()) in D["enfasis"]}
                       for w in g] for g in grupos])
     return f"""<!DOCTYPE html>
@@ -1544,6 +1577,7 @@ def html_subtitulos(pal: list[dict], D: dict) -> str:
                font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 800; font-size: {size}px; line-height: 1.08;
                letter-spacing: -0.01em; color: #fff; opacity: 0; visibility: hidden; text-wrap: balance;
                text-shadow: 0 2px 0 rgb(0 0 0 / .35), 0 0 24px rgb(0 0 0 / .55), 0 0 4px rgb(0 0 0 / .6); }}
+    #subs .g.claro {{ text-shadow: {SOMBRA_CLARO}; }}
     #subs .w {{ display: inline-block; transform-origin: 50% 80%; margin: 0 0.07em; }}
   </style>
   <div id="subs" data-composition-id="subtitulos" data-width="{W}" data-height="{H}" data-duration="{D['fin_video']}">
@@ -1660,6 +1694,7 @@ def html_subtitulos_revelado(pal: list[dict], D: dict) -> str:
     base_g = round(min(W, H) * 0.16)
     marca = marcar_grande(pal, D.get("grande") or [])
     grupos = agrupar_revelado(pal, marca)
+    claros = planos_claros(D, bottom, size)
     divs, G = [], []
     for gi, (g, big) in enumerate(grupos):
         if big:
@@ -1678,12 +1713,14 @@ def html_subtitulos_revelado(pal: list[dict], D: dict) -> str:
             # Dos líneas: la primera queda donde van los subtítulos y la segunda baja (si creciera hacia arriba,
             # en un plano abierto con las caras bajas tapa la barbilla). Nunca bajo el 20 % inferior (botones).
             baja = f";bottom:{max(round(H * 0.2), bottom - round(fs * 0.95))}px" if corte else ""
-            divs.append(f'        <div class="g big" id="g{gi}" style="font-size:{fs}px{baja}">{spans}</div>')
+            cl = " claro" if g[0].get("seg") in claros else ""
+            divs.append(f'        <div class="g big{cl}" id="g{gi}" style="font-size:{fs}px{baja}">{spans}</div>')
             G.append({"big": True, "w": [{"s": w["s"], "e": w["e"], "n": len(x)} for w, x in zip(g, ws)]})
         else:
             spans = " ".join(f'<span class="w{" x" if _nw(w["w"]) in D["enfasis"] else ""}" id="g{gi}w{wi}">{esc(w["w"])}</span>'
                              for wi, w in enumerate(g))
-            divs.append(f'        <div class="g" id="g{gi}">{spans}</div>')
+            cl = " claro" if g[0].get("seg") in claros else ""
+            divs.append(f'        <div class="g{cl}" id="g{gi}">{spans}</div>')
             G.append({"big": False, "w": [{"s": w["s"], "e": w["e"]} for w in g]})
     return f"""<!DOCTYPE html>
 <html><head><meta charset="UTF-8"></head><body>
@@ -1696,6 +1733,7 @@ def html_subtitulos_revelado(pal: list[dict], D: dict) -> str:
                text-shadow: 0 1px 2px rgb(0 0 0 / .38), 0 2px 18px rgb(0 0 0 / .40); }}
     #subs .g.big {{ font-weight: 800; line-height: 0.95; letter-spacing: -0.045em; white-space: nowrap;
                    text-shadow: 0 2px 4px rgb(0 0 0 / .22), 0 4px 30px rgb(0 0 0 / .28); }}
+    #subs .g.claro {{ text-shadow: {SOMBRA_CLARO}; }}
     #subs .w {{ display: inline-block; opacity: 0; }}
     #subs .big .w {{ opacity: 1; }}
     #subs .l {{ display: inline-block; opacity: 0; }}
@@ -1871,7 +1909,8 @@ def html_gancho(D: dict) -> str:
 <template>
   <style>
     #gancho {{ position: absolute; inset: 0; pointer-events: none; }}
-    #gancho .t {{ position: absolute; left: 0; right: 0; top: {top}px; padding: 0 {round(W * 0.08)}px; text-align: center; }}
+    #gancho .t {{ position: absolute; left: 0; right: 0; top: {top}px; padding: 0 {round(W * 0.08)}px; text-align: center;
+                 text-wrap: balance; }}
     #gancho .t span {{ display: inline; font-family: var(--f-display, "Archivo"), serif; font-weight: 700;
                       font-size: {76 if portrait else 72}px; line-height: 1.12; color: var(--c-sobre-claro, #1c1414);
                       background: var(--c-claro, #f4ead8); padding: .08em .28em; box-decoration-break: clone;

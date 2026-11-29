@@ -78,7 +78,7 @@ hasta que la diferencia de `YAVG`, `YHIGH`, `SATAVG`, `UAVG`, `VAVG` sea ≤ 3.
 
 ## Sonido (de `sonidos/`, lo administra `/jer-sonido`)
 
-Cama: `--musica` > `musica` del short (`null` = sin) > la del kit **si el short eligió kit** > `video.cama` de la campaña > la del kit. `musica_vol` · `ambiente` · `firma` · `sonidos: [{t, id, vol}]`. Buscar con
+Cama: `--musica` > `musica` del short (`null` = sin) > la del kit **si el short eligió kit** > `video.cama` de la campaña > la del kit. `musica_vol` · `ambiente` · `firma` · `sonidos: [{seg, en, id, vol}]` (anclado: `en` = segundo de la toma del segmento `seg`, 1…; así el efecto cae en la palabra aunque cambien los cortes. `{t}` absoluto solo para efectos del cierre o sin voz). Buscar con
 `tools/sonido.sh buscar --uso <uso>`; lo que no existe se pide a `/jer-sonido`.
 
 ## Referencias aprendidas
@@ -86,3 +86,5 @@ Cama: `--musica` > `musica` del short (`null` = sin) > la del kit **si el short 
 | Referencia | Qué dejó | Ficha |
 |---|---|---|
 | Editora de JER — anuncio de elecciones (nov. 2026) | look `mate`, subtítulos `revelado`, `enfasis_grande`, ventana, kit `conversacion` | [ficha](referencias/2026-11-elecciones-editora/ficha.md) |
+
+- **Contraste de subtítulos (motor):** si la franja detrás de los subtítulos es clara (camisa blanca, pared iluminada; `LUZ_CLARA` = YAVG 160), esos grupos llevan contorno oscuro firme. El gancho reparte sus líneas parejas (`text-wrap: balance`). [JER: comedia, nov. 2026]

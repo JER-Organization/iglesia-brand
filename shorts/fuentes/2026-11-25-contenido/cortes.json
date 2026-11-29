@@ -2186,43 +2186,80 @@
       "segmentos": [
         {
           "toma": "t45",
-          "in": 1.54,
-          "out": 15.07,
-          "encuadre": "centro",
-          "texto": "Meli, Meli, Meli, Meli, Meli, quiero preguntarte algo. Sí, dime. ¿Tú crees que me puedes dar una consejería? Es un ratito nomás. Sí, claro, con gusto. Esta consejería va a durar una hora.",
-          "habla": 0
+          "in": 1.6,
+          "out": 10.45,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "sketch 1: «un ratito nomás»"
+        },
+        {
+          "toma": "t45",
+          "in": 11.75,
+          "out": 15.1,
+          "plano": "cerrado",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "remate: «va a durar una hora» (punch-in; se corta la pausa)"
         },
         {
           "toma": "t46",
-          "in": 1.22,
-          "out": 11.61,
-          "encuadre": "centro",
+          "in": 1.25,
+          "out": 6.75,
+          "plano": "medio",
+          "camara": "fijo",
           "transicion": "barrido",
-          "texto": "Rosita, ¿cómo estás? Oiga, me atrasé por la lluvia. Hola, qué bueno que viniste. Ay, para qué bien si se terminó el servicio.",
-          "habla": 0
+          "ajustar": false,
+          "por_que": "sketch 2: llega tarde por la lluvia"
+        },
+        {
+          "toma": "t46",
+          "in": 8.2,
+          "out": 11.4,
+          "plano": "cerrado",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "remate: «si se terminó el servicio»"
         },
         {
           "toma": "t49",
           "in": 1.5,
-          "out": 11.22,
-          "encuadre": "centro",
+          "out": 6.3,
+          "plano": "medio",
+          "camara": "fijo",
           "transicion": "barrido",
-          "texto": "¡Ay, qué bonito, mijo, saltando en el altar! Uy, sí, qué linda. Pero yo quisiera que lo bajes porque ahora mismo me llama la atención Melissa, la hija del pastor.",
-          "habla": 0
+          "ajustar": false,
+          "por_que": "sketch 3: el niño saltando en el altar"
+        },
+        {
+          "toma": "t49",
+          "in": 6.3,
+          "out": 11.1,
+          "plano": "cerrado",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "remate: «la hija del pastor»"
         }
       ],
       "sonidos": [
         {
-          "t": 12.6,
+          "seg": 2,
+          "en": 14.75,
           "id": "sfx/disco-raya"
         },
         {
-          "t": 22.0,
+          "seg": 4,
+          "en": 11.1,
           "id": "sfx/risas",
           "vol": 0.25
         },
         {
-          "t": 31.0,
+          "seg": 6,
+          "en": 9.96,
           "id": "sfx/boing"
         }
       ],
@@ -2237,15 +2274,19 @@
         "elenco": "pendiente"
       },
       "cta": "Mi casa, mi familia · JER Iglesia",
-      "duracion": 33.6,
+      "duracion": 30.5,
       "avisos": [
         "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
         "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
         "«elenco»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
       ],
       "cierre": {
-        "objetos": []
-      }
+        "objetos": [],
+        "dato": false
+      },
+      "por_que": "Tres situaciones que todo el que va a la iglesia reconoce, cada una con su remate; ritmo de sketch.",
+      "notas_edicion": "Mejor toma de cada sketch (t45, t46, t49). La pausa muerta antes de cada remate (1,5–1,8 s) se corta a ~0,5 s con punch-in a cerrado: el corte ES el chiste. Barrido solo entre sketches; dentro, corte seco. Efectos anclados a la palabra del remate.",
+      "subtitulos": true
     }
   ]
 }

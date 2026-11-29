@@ -19,43 +19,86 @@
   "segmentos": [
    {
     "toma": "t45",
-    "in": 1.54,
-    "out": 15.07,
-    "encuadre": "centro",
-    "texto": "Meli, Meli, Meli, Meli, Meli, quiero preguntarte algo. Sí, dime. ¿Tú crees que me puedes dar una consejería? Es un ratito nomás. Sí, claro, con gusto. Esta consejería va a durar una hora.",
-    "habla": 0
+    "in": 1.6,
+    "out": 10.45,
+    "plano": "medio",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "sketch 1: «un ratito nomás»",
+    "_encuadre": "medio de la persona 0 (x=0.424)"
+   },
+   {
+    "toma": "t45",
+    "in": 11.75,
+    "out": 15.1,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "remate: «va a durar una hora» (punch-in; se corta la pausa)",
+    "_encuadre": "cerrado de la persona 0 (x=0.424)"
    },
    {
     "toma": "t46",
-    "in": 1.22,
-    "out": 11.61,
-    "encuadre": "centro",
+    "in": 1.25,
+    "out": 6.75,
+    "plano": "medio",
+    "camara": "fijo",
     "transicion": "barrido",
-    "texto": "Rosita, ¿cómo estás? Oiga, me atrasé por la lluvia. Hola, qué bueno que viniste. Ay, para qué bien si se terminó el servicio.",
-    "habla": 0
+    "ajustar": false,
+    "por_que": "sketch 2: llega tarde por la lluvia",
+    "_encuadre": "medio de la persona 0 (x=0.511)"
+   },
+   {
+    "toma": "t46",
+    "in": 8.2,
+    "out": 11.4,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "remate: «si se terminó el servicio»",
+    "_encuadre": "cerrado de la persona 0 (x=0.511)"
    },
    {
     "toma": "t49",
     "in": 1.5,
-    "out": 11.22,
-    "encuadre": "centro",
+    "out": 6.3,
+    "plano": "medio",
+    "camara": "fijo",
     "transicion": "barrido",
-    "texto": "¡Ay, qué bonito, mijo, saltando en el altar! Uy, sí, qué linda. Pero yo quisiera que lo bajes porque ahora mismo me llama la atención Melissa, la hija del pastor.",
-    "habla": 0
+    "ajustar": false,
+    "por_que": "sketch 3: el niño saltando en el altar",
+    "_encuadre": "medio de la persona 0 (x=0.643)"
+   },
+   {
+    "toma": "t49",
+    "in": 6.3,
+    "out": 11.1,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "remate: «la hija del pastor»",
+    "_encuadre": "cerrado de la persona 0 (x=0.643)"
    }
   ],
   "sonidos": [
    {
-    "t": 12.6,
+    "seg": 2,
+    "en": 14.75,
     "id": "sfx/disco-raya"
    },
    {
-    "t": 22.0,
+    "seg": 4,
+    "en": 11.1,
     "id": "sfx/risas",
     "vol": 0.25
    },
    {
-    "t": 31.0,
+    "seg": 6,
+    "en": 9.96,
     "id": "sfx/boing"
    }
   ],
@@ -70,456 +113,548 @@
    "elenco": "pendiente"
   },
   "cta": "Mi casa, mi familia · JER Iglesia",
-  "duracion": 33.6,
+  "duracion": 30.5,
   "avisos": [
    "«Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
    "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
    "«elenco»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
   ],
   "cierre": {
-   "objetos": []
-  }
+   "objetos": [],
+   "dato": false
+  },
+  "por_que": "Tres situaciones que todo el que va a la iglesia reconoce, cada una con su remate; ritmo de sketch.",
+  "notas_edicion": "Mejor toma de cada sketch (t45, t46, t49). La pausa muerta antes de cada remate (1,5–1,8 s) se corta a ~0,5 s con punch-in a cerrado: el corte ES el chiste. Barrido solo entre sketches; dentro, corte seco. Efectos anclados a la palabra del remate.",
+  "subtitulos": true
  },
  "formato": "9x16",
  "subtitulos": true,
+ "subtitulos_estilo": "jer",
+ "look": "jer",
  "kit": "estandar",
  "tokens": "series/navidad-2026/tokens.json",
- "duracion": 37.24,
+ "duracion": 34.7,
  "palabras": [
   {
    "w": "Meli,",
-   "s": 0.12,
-   "e": 0.56
+   "s": 0.06,
+   "e": 0.5,
+   "seg": 1
   },
   {
    "w": "Meli,",
-   "s": 0.56,
-   "e": 0.78
+   "s": 0.5,
+   "e": 0.72,
+   "seg": 1
   },
   {
    "w": "Meli,",
-   "s": 0.8,
-   "e": 1.0
+   "s": 0.74,
+   "e": 0.94,
+   "seg": 1
   },
   {
    "w": "Meli,",
-   "s": 1.0,
-   "e": 1.22
+   "s": 0.94,
+   "e": 1.16,
+   "seg": 1
   },
   {
    "w": "Meli,",
-   "s": 1.22,
-   "e": 1.44
+   "s": 1.16,
+   "e": 1.38,
+   "seg": 1
   },
   {
    "w": "quiero",
-   "s": 1.46,
-   "e": 1.64
+   "s": 1.4,
+   "e": 1.58,
+   "seg": 1
   },
   {
    "w": "preguntarte",
-   "s": 1.64,
-   "e": 2.68
+   "s": 1.58,
+   "e": 2.62,
+   "seg": 1
   },
   {
    "w": "algo.",
-   "s": 2.68,
-   "e": 2.96
+   "s": 2.62,
+   "e": 2.9,
+   "seg": 1
   },
   {
    "w": "Sí,",
-   "s": 3.28,
-   "e": 3.42
+   "s": 3.22,
+   "e": 3.36,
+   "seg": 1
   },
   {
    "w": "dime.",
-   "s": 3.48,
-   "e": 3.7
+   "s": 3.42,
+   "e": 3.64,
+   "seg": 1
   },
   {
    "w": "¿Tú",
-   "s": 4.58,
-   "e": 5.02
+   "s": 4.52,
+   "e": 4.96,
+   "seg": 1
   },
   {
    "w": "crees",
-   "s": 5.02,
-   "e": 5.16
+   "s": 4.96,
+   "e": 5.1,
+   "seg": 1
   },
   {
    "w": "que",
-   "s": 5.16,
-   "e": 5.24
+   "s": 5.1,
+   "e": 5.18,
+   "seg": 1
   },
   {
    "w": "me",
-   "s": 5.24,
-   "e": 5.3
+   "s": 5.18,
+   "e": 5.24,
+   "seg": 1
   },
   {
    "w": "puedes",
-   "s": 5.3,
-   "e": 5.48
+   "s": 5.24,
+   "e": 5.42,
+   "seg": 1
   },
   {
    "w": "dar",
-   "s": 5.48,
-   "e": 5.58
+   "s": 5.42,
+   "e": 5.52,
+   "seg": 1
   },
   {
    "w": "una",
-   "s": 5.58,
-   "e": 5.7
+   "s": 5.52,
+   "e": 5.64,
+   "seg": 1
   },
   {
    "w": "consejería?",
-   "s": 5.7,
-   "e": 6.22
+   "s": 5.64,
+   "e": 6.16,
+   "seg": 1
   },
   {
    "w": "Es",
-   "s": 6.22,
-   "e": 6.3
+   "s": 6.16,
+   "e": 6.24,
+   "seg": 1
   },
   {
    "w": "un",
-   "s": 6.3,
-   "e": 6.32
+   "s": 6.24,
+   "e": 6.26,
+   "seg": 1
   },
   {
    "w": "ratito",
-   "s": 6.32,
-   "e": 6.7
+   "s": 6.26,
+   "e": 6.64,
+   "seg": 1
   },
   {
    "w": "nomás.",
-   "s": 6.7,
-   "e": 7.02
+   "s": 6.64,
+   "e": 6.96,
+   "seg": 1
   },
   {
    "w": "Sí,",
-   "s": 7.36,
-   "e": 7.8
+   "s": 7.3,
+   "e": 7.74,
+   "seg": 1
   },
   {
    "w": "claro,",
-   "s": 7.84,
-   "e": 8.08
+   "s": 7.78,
+   "e": 8.02,
+   "seg": 1
   },
   {
    "w": "con",
-   "s": 8.28,
-   "e": 8.42
+   "s": 8.22,
+   "e": 8.36,
+   "seg": 1
   },
   {
    "w": "gusto.",
-   "s": 8.42,
-   "e": 8.72
+   "s": 8.36,
+   "e": 8.66,
+   "seg": 1
   },
   {
    "w": "Esta",
-   "s": 10.38,
-   "e": 10.82
+   "s": 9.02,
+   "e": 9.46,
+   "seg": 2
   },
   {
    "w": "consejería",
-   "s": 10.82,
-   "e": 11.54
+   "s": 9.46,
+   "e": 10.18,
+   "seg": 2
   },
   {
    "w": "va",
-   "s": 11.54,
-   "e": 11.68
+   "s": 10.18,
+   "e": 10.32,
+   "seg": 2
   },
   {
    "w": "a",
-   "s": 11.68,
-   "e": 11.74
+   "s": 10.32,
+   "e": 10.38,
+   "seg": 2
   },
   {
    "w": "durar",
-   "s": 11.74,
-   "e": 12.02
+   "s": 10.38,
+   "e": 10.66,
+   "seg": 2
   },
   {
    "w": "una",
-   "s": 12.02,
-   "e": 12.5
+   "s": 10.66,
+   "e": 11.14,
+   "seg": 2
   },
   {
    "w": "hora.",
-   "s": 12.5,
-   "e": 13.12
+   "s": 11.14,
+   "e": 11.76,
+   "seg": 2
   },
   {
    "w": "Rosita,",
-   "s": 13.65,
-   "e": 14.59
+   "s": 12.29,
+   "e": 13.23,
+   "seg": 3
   },
   {
    "w": "¿cómo",
-   "s": 14.61,
-   "e": 14.83
+   "s": 13.25,
+   "e": 13.47,
+   "seg": 3
   },
   {
    "w": "estás?",
-   "s": 14.83,
-   "e": 15.13
+   "s": 13.47,
+   "e": 13.77,
+   "seg": 3
   },
   {
    "w": "Oiga,",
-   "s": 15.35,
-   "e": 15.55
+   "s": 13.99,
+   "e": 14.19,
+   "seg": 3
   },
   {
    "w": "me",
-   "s": 15.55,
-   "e": 15.69
+   "s": 14.19,
+   "e": 14.33,
+   "seg": 3
   },
   {
    "w": "atrasé",
-   "s": 15.69,
-   "e": 15.99
+   "s": 14.33,
+   "e": 14.63,
+   "seg": 3
   },
   {
    "w": "por",
-   "s": 15.99,
-   "e": 16.15
+   "s": 14.63,
+   "e": 14.79,
+   "seg": 3
   },
   {
    "w": "la",
-   "s": 16.15,
-   "e": 16.27
+   "s": 14.79,
+   "e": 14.91,
+   "seg": 3
   },
   {
    "w": "lluvia.",
-   "s": 16.27,
-   "e": 16.87
+   "s": 14.91,
+   "e": 15.51,
+   "seg": 3
   },
   {
    "w": "Hola,",
-   "s": 17.27,
-   "e": 17.69
+   "s": 15.91,
+   "e": 16.33,
+   "seg": 3
   },
   {
    "w": "qué",
-   "s": 17.75,
-   "e": 17.89
+   "s": 16.39,
+   "e": 16.53,
+   "seg": 3
   },
   {
    "w": "bueno",
-   "s": 17.89,
-   "e": 18.13
+   "s": 16.53,
+   "e": 16.77,
+   "seg": 3
   },
   {
    "w": "que",
-   "s": 18.13,
-   "e": 18.29
+   "s": 16.77,
+   "e": 16.93,
+   "seg": 3
   },
   {
    "w": "viniste.",
-   "s": 18.29,
-   "e": 18.89
+   "s": 16.93,
+   "e": 17.53,
+   "seg": 3
   },
   {
    "w": "Ay,",
-   "s": 20.65,
-   "e": 21.07
+   "s": 17.84,
+   "e": 18.26,
+   "seg": 4
   },
   {
    "w": "para",
-   "s": 21.21,
-   "e": 21.77
+   "s": 18.4,
+   "e": 18.96,
+   "seg": 4
   },
   {
    "w": "qué",
-   "s": 21.77,
-   "e": 21.93
+   "s": 18.96,
+   "e": 19.12,
+   "seg": 4
   },
   {
    "w": "bien",
-   "s": 21.93,
-   "e": 22.25
+   "s": 19.12,
+   "e": 19.44,
+   "seg": 4
   },
   {
    "w": "si",
-   "s": 22.25,
-   "e": 22.43
+   "s": 19.44,
+   "e": 19.62,
+   "seg": 4
   },
   {
    "w": "se",
-   "s": 22.43,
-   "e": 22.55
+   "s": 19.62,
+   "e": 19.74,
+   "seg": 4
   },
   {
    "w": "terminó",
-   "s": 22.55,
-   "e": 22.99
+   "s": 19.74,
+   "e": 20.18,
+   "seg": 4
   },
   {
    "w": "el",
-   "s": 22.99,
-   "e": 23.07
+   "s": 20.18,
+   "e": 20.26,
+   "seg": 4
   },
   {
    "w": "servicio.",
-   "s": 23.07,
-   "e": 23.37
+   "s": 20.26,
+   "e": 20.56,
+   "seg": 4
   },
   {
    "w": "¡Ay,",
-   "s": 24.04,
-   "e": 24.44
+   "s": 21.02,
+   "e": 21.42,
+   "seg": 5
   },
   {
    "w": "qué",
-   "s": 24.44,
-   "e": 24.52
+   "s": 21.42,
+   "e": 21.5,
+   "seg": 5
   },
   {
    "w": "bonito,",
-   "s": 24.52,
-   "e": 24.86
+   "s": 21.5,
+   "e": 21.84,
+   "seg": 5
   },
   {
    "w": "mijo,",
-   "s": 25.04,
-   "e": 25.46
+   "s": 22.02,
+   "e": 22.44,
+   "seg": 5
   },
   {
    "w": "saltando",
-   "s": 25.48,
-   "e": 25.92
+   "s": 22.46,
+   "e": 22.9,
+   "seg": 5
   },
   {
    "w": "en",
-   "s": 25.92,
-   "e": 25.98
+   "s": 22.9,
+   "e": 22.96,
+   "seg": 5
   },
   {
    "w": "el",
-   "s": 25.98,
-   "e": 26.08
+   "s": 22.96,
+   "e": 23.06,
+   "seg": 5
   },
   {
    "w": "altar!",
-   "s": 26.08,
-   "e": 26.36
+   "s": 23.06,
+   "e": 23.34,
+   "seg": 5
   },
   {
    "w": "Uy,",
-   "s": 26.94,
-   "e": 27.34
+   "s": 23.92,
+   "e": 24.32,
+   "seg": 5
   },
   {
    "w": "sí,",
-   "s": 27.34,
-   "e": 27.52
+   "s": 24.32,
+   "e": 24.5,
+   "seg": 5
   },
   {
    "w": "qué",
-   "s": 27.58,
-   "e": 27.72
+   "s": 24.56,
+   "e": 24.7,
+   "seg": 5
   },
   {
    "w": "linda.",
-   "s": 27.72,
-   "e": 28.5
+   "s": 24.7,
+   "e": 25.48,
+   "seg": 5
   },
   {
    "w": "Pero",
-   "s": 28.86,
-   "e": 29.26
+   "s": 25.84,
+   "e": 26.24,
+   "seg": 6
   },
   {
    "w": "yo",
-   "s": 29.26,
-   "e": 29.46
+   "s": 26.24,
+   "e": 26.44,
+   "seg": 6
   },
   {
    "w": "quisiera",
-   "s": 29.46,
-   "e": 29.8
+   "s": 26.44,
+   "e": 26.78,
+   "seg": 6
   },
   {
    "w": "que",
-   "s": 29.8,
-   "e": 29.92
+   "s": 26.78,
+   "e": 26.9,
+   "seg": 6
   },
   {
    "w": "lo",
-   "s": 29.92,
-   "e": 30.04
+   "s": 26.9,
+   "e": 27.02,
+   "seg": 6
   },
   {
    "w": "bajes",
-   "s": 30.04,
-   "e": 30.4
+   "s": 27.02,
+   "e": 27.38,
+   "seg": 6
   },
   {
    "w": "porque",
-   "s": 30.4,
-   "e": 30.58
+   "s": 27.38,
+   "e": 27.56,
+   "seg": 6
   },
   {
    "w": "ahora",
-   "s": 30.58,
-   "e": 30.74
+   "s": 27.56,
+   "e": 27.72,
+   "seg": 6
   },
   {
    "w": "mismo",
-   "s": 30.74,
-   "e": 30.98
+   "s": 27.72,
+   "e": 27.96,
+   "seg": 6
   },
   {
    "w": "me",
-   "s": 30.98,
-   "e": 31.14
+   "s": 27.96,
+   "e": 28.12,
+   "seg": 6
   },
   {
    "w": "llama",
-   "s": 31.14,
-   "e": 31.32
+   "s": 28.12,
+   "e": 28.3,
+   "seg": 6
   },
   {
    "w": "la",
-   "s": 31.32,
-   "e": 31.5
+   "s": 28.3,
+   "e": 28.48,
+   "seg": 6
   },
   {
    "w": "atención",
-   "s": 31.5,
-   "e": 31.92
+   "s": 28.48,
+   "e": 28.9,
+   "seg": 6
   },
   {
    "w": "Melissa,",
-   "s": 31.92,
-   "e": 32.38
+   "s": 28.9,
+   "e": 29.36,
+   "seg": 6
   },
   {
    "w": "la",
-   "s": 32.66,
-   "e": 32.78
+   "s": 29.64,
+   "e": 29.76,
+   "seg": 6
   },
   {
    "w": "hija",
-   "s": 32.78,
-   "e": 33.0
+   "s": 29.76,
+   "e": 29.98,
+   "seg": 6
   },
   {
    "w": "del",
-   "s": 33.0,
-   "e": 33.08
+   "s": 29.98,
+   "e": 30.06,
+   "seg": 6
   },
   {
    "w": "pastor.",
-   "s": 33.08,
-   "e": 33.52
+   "s": 30.06,
+   "e": 30.5,
+   "seg": 6
   }
  ],
  "sonido": {
   "cama": "musica/alegre-divertido",
   "ambiente": null
  },
- "armado": "2026-11-27T08:53:38"
+ "armado": "2026-11-28T22:08:25"
 }

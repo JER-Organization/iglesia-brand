@@ -291,15 +291,18 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 - ⚠ t40 00:00:04: segmento de menos de 0,8 s
 - ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
-## 2026-12-04-comedia-cosas-de-iglesia — Cosas que pasan en la iglesia (34 s)
+## 2026-12-04-comedia-cosas-de-iglesia — Cosas que pasan en la iglesia (30 s)
 
 **Gancho:** Cosas que pasan en la iglesia  
-**Por qué:** —  
+**Por qué:** Tres situaciones que todo el que va a la iglesia reconoce, cada una con su remate; ritmo de sketch.  
 **Portada:** —
 
-1. `t45` 00:00:01.54 → 00:00:15.07 (13.5 s): «Meli, Meli, Meli, Meli, Meli, quiero preguntarte algo. Sí, dime. ¿Tú crees que me puedes dar una consejería? Es un ratito nomás. Sí, claro, con gusto. Esta consejería va a durar una hora.»
-2. `t46` 00:00:01.22 → 00:00:11.61 (10.4 s): «Rosita, ¿cómo estás? Oiga, me atrasé por la lluvia. Hola, qué bueno que viniste. Ay, para qué bien si se terminó el servicio.»
-3. `t49` 00:00:01.50 → 00:00:11.22 (9.7 s): «¡Ay, qué bonito, mijo, saltando en el altar! Uy, sí, qué linda. Pero yo quisiera que lo bajes porque ahora mismo me llama la atención Melissa, la hija del pastor.»
+1. `t45` 00:00:01.60 → 00:00:10.45 (8.8 s): «(sin voz)»
+2. `t45` 00:00:11.75 → 00:00:15.10 (3.3 s): «(sin voz)»
+3. `t46` 00:00:01.25 → 00:00:06.75 (5.5 s): «(sin voz)»
+4. `t46` 00:00:08.20 → 00:00:11.40 (3.2 s): «(sin voz)»
+5. `t49` 00:00:01.50 → 00:00:06.30 (4.8 s): «(sin voz)»
+6. `t49` 00:00:06.30 → 00:00:11.10 (4.8 s): «(sin voz)»
 
 - ⚠ «Melissa»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 - ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)

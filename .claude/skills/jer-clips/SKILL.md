@@ -144,7 +144,8 @@ lo ficha y lo cataloga para la próxima vez). Nunca se genera un recurso suelto 
       ],                                              // t y dur en tiempo de la pieza
       "rotulos": [ { "t": 0.6, "dur": 3.5, "nombre": "Roxana", "cargo": "Equipo Más Cerca" } ],
       "musica": "musica/esperanza-piano",           // null = sin cama · omitido = la del kit
-      "sonidos": [ { "t": 0.2, "id": "sfx/subida-luz" } ],
+      "sonidos": [ { "seg": 3, "en": 14.7, "id": "sfx/disco-raya" } ],   // anclado: segundo de la TOMA del segmento 3
+                                                                       // (sobrevive a recortes); { "t": 0.2 } = absoluto
       "correcciones": [ ["el es mas que", "él es más que"] ],
       "portada": { "toma": "t01", "t": 1229.0, "titulo": "Dios no espera una casa perfecta" },
       "personas": ["predicador", "publico"],         // predicador, pastor, alabanza, publico, ninos, <nombre>…
