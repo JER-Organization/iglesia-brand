@@ -209,58 +209,46 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 ## 2026-12-18-navidad-es-jesus — Navidad es Jesús (39 s)
 
 **Gancho:** Navidad es Jesús  
-**Por qué:** —  
+**Por qué:** Nació la esperanza → Mateo 1:21: él salvará a su pueblo → celebramos que Jesús nació → ven el domingo (9:00 y 11:00) → hay lugar para toda la familia.  
 **Portada:** —
 
-1. `t33` 00:00:04.66 → 00:00:09.68 (5.0 s): «Hace más de 2000 años en un humilde pesebre nació la esperanza del mundo.»
-2. `t33` 00:00:09.68 → 00:00:13.14 (3.5 s): «En el libro de Mateo capítulo 121 dice»
-3. `t33` 00:00:13.14 → 00:00:20.48 (7.3 s): «y dará a luz un hijo y llamará su nombre Jesús porque él salvará a su pueblo de sus pecados.»
-4. `t33` 00:00:20.48 → 00:00:26.18 (5.7 s): «En esta Navidad queremos celebrar que Jesús nació, que está en nuestros corazones.»
-5. `t33` 00:00:26.18 → 00:00:30.28 (4.1 s): «Por eso este domingo quiero invitarte a nuestros dos servicios»
-6. `t33` 00:00:30.28 → 00:00:35.53 (5.2 s): «a las 9 de la mañana y a las 11 de la mañana a que tengas un tiempo con Él.»
-7. `t33` 00:00:35.53 → 00:00:37.54 (2.0 s): «No te pierdas de las alabanzas.»
-8. `t33` 00:00:37.54 → 00:00:42.62 (5.1 s): «Recuerda que tenemos un espacio para los niños, para los bebés y para toda la familia.»
-9. `t33` 00:00:42.62 → 00:00:43.60 (1.0 s): «Te esperamos.»
+1. `t33` 00:00:05.15 → 00:00:09.84 (4.7 s): «(sin voz)»
+2. `t33` 00:00:09.84 → 00:00:20.85 (11.0 s): «(sin voz)»
+3. `t33` 00:00:20.85 → 00:00:26.38 (5.5 s): «(sin voz)»
+4. `t33` 00:00:26.38 → 00:00:35.75 (9.4 s): «(sin voz)»
+5. `t33` 00:00:35.75 → 00:00:43.70 (8.0 s): «(sin voz)»
 
-- ⚠ t33 00:00:35: nadie en cuadro mueve los labios (¿voz fuera de cámara?)
 
-## 2026-12-28-ayuno-2027-expectativa — 21 días de ayuno 2027 (26 s)
+## 2026-12-28-ayuno-2027-expectativa — 21 días de ayuno 2027 (27 s)
 
 **Gancho:** 2027 comienza buscando a Dios  
-**Por qué:** —  
+**Por qué:** Un año nuevo empieza en la presencia de Dios → se acercan los 21 días de ayuno (para qué) → Mateo 6:33 → 2027 comienza buscando a Dios.  
 **Portada:** —
 
-1. `t35` 00:00:20.80 → 00:00:22.30 (1.5 s): «nuevo año está por comenzar»
-2. `t35` 00:00:22.30 → 00:00:25.10 (2.8 s): «y queremos empezarlo en la presencia de Dios»
-3. `t35` 00:00:39.20 → 00:00:43.25 (4.0 s): «acercan nuestros 21 días de ayuno, un tiempo para fortalecer nuestra fe,»
-4. `t35` 00:00:43.25 → 00:00:47.45 (4.2 s): «poner cada propósito en sus manos y buscar su dirección.»
-5. `t35` 00:00:51.65 → 00:00:54.85 (3.2 s): «La Biblia nos dice en Mateo 6 .33,»
-6. `t35` 00:00:54.85 → 00:01:00.85 (6.0 s): «busca primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.»
-7. `t35` 00:01:15.45 → 00:01:17.55 (2.1 s): «2027 comienza buscando a Dios»
-8. `t35` 00:01:17.55 → 00:01:19.70 (2.2 s): «Haz que este año sea un año diferente»
+1. `t35` 00:00:20.85 → 00:00:25.30 (4.4 s): «(sin voz)»
+2. `t35` 00:00:38.85 → 00:00:43.65 (4.8 s): «(sin voz)»
+3. `t35` 00:00:43.65 → 00:00:47.65 (4.0 s): «(sin voz)»
+4. `t35` 00:00:52.30 → 00:01:01.15 (8.9 s): «(sin voz)»
+5. `t35` 00:01:15.35 → 00:01:19.75 (4.4 s): «(sin voz)»
 
-- ⚠ t35 00:00:20: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)
-- ⚠ t35 00:00:22: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)
 
-## 2026-12-05-normas-del-templo — Cuidemos nuestra casa: normas del templo (49 s)
+## 2026-12-05-normas-del-templo — Cuidemos nuestra casa: normas del templo (51 s)
 
-**Gancho:** —  
-**Por qué:** —  
+**Gancho:** Cuidemos nuestra casa  
+**Por qué:** Dios es un Dios de orden → seis puntos para una buena experiencia (uno por plano, alternando medio/cerrado, con su rótulo) → gracias por cuidar nuestra casa → mi casa, mi familia.  
 **Portada:** —
 
-1. `t40` 00:00:04.90 → 00:00:05.40 (0.5 s): «La»
-2. `t40` 00:00:06.90 → 00:00:09.53 (2.6 s): «Biblia nos enseña que Dios es un Dios de orden»
-3. `t40` 00:00:09.53 → 00:00:16.40 (6.9 s): «y por eso hoy quiero compartirte ciertos puntos que nos ayudarán a mantener una buena experiencia dentro del templo.»
-4. `t40` 00:00:17.45 → 00:00:21.98 (4.5 s): «Recuerda apagar tu celular o ponerlo en silencio.»
-5. `t40` 00:00:21.98 → 00:00:26.80 (4.8 s): «También tenemos los acomodadores y recuerda seguir sus instrucciones.»
-6. `t40` 00:00:27.30 → 00:00:35.95 (8.7 s): «Los papitos que vienen con niños deben de mantenerlos junto a ellos, para así evitar correr en el auditorio y tampoco subir al altar.»
-7. `t40` 00:00:36.25 → 00:00:41.30 (5.0 s): «La vestimenta debe ser respetuosa y modesta para venir al templo.»
-8. `t40` 00:00:41.60 → 00:00:45.46 (3.9 s): «Las comidas y bebidas no están permitidas dentro del auditorio.»
-9. `t40` 00:00:45.46 → 00:00:50.90 (5.4 s): «Y los baños estarán disponibles antes y después de cada servicio.»
-10. `t40` 00:01:01.75 → 00:01:04.90 (3.2 s): «Gracias por cuidar nuestra casa.»
-11. `t40` 00:01:05.00 → 00:01:08.35 (3.3 s): «Recuerda, GER es mi casa, mi familia.»
+1. `t40` 00:00:06.90 → 00:00:16.45 (9.5 s): «(sin voz)»
+2. `t40` 00:00:17.65 → 00:00:22.15 (4.5 s): «(sin voz)»
+3. `t40` 00:00:22.15 → 00:00:27.60 (5.5 s): «(sin voz)»
+4. `t40` 00:00:27.75 → 00:00:36.30 (8.5 s): «(sin voz)»
+5. `t40` 00:00:36.30 → 00:00:41.50 (5.2 s): «(sin voz)»
+6. `t40` 00:00:41.50 → 00:00:45.75 (4.2 s): «(sin voz)»
+7. `t40` 00:00:45.75 → 00:00:51.30 (5.5 s): «(sin voz)»
+8. `t40` 00:01:00.85 → 00:01:05.05 (4.2 s): «(sin voz)»
+9. `t40` 00:01:05.05 → 00:01:08.35 (3.3 s): «(sin voz)»
 
-- ⚠ t40 00:00:04: segmento de menos de 0,8 s
+- ⚠ t40 00:01:00: palabra estirada «por» 61.9–63.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
 
 ## 2026-12-04-comedia-cosas-de-iglesia — Cosas que pasan en la iglesia (30 s)
 

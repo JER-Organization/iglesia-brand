@@ -21,6 +21,8 @@
     tools/video.sh render <short> [--borrador]
         Render HyperFrames → acabado JER (look del short o del kit + grano) y sonido a −14 LUFS → renders/<short>.mp4
         (+ renders/<short>.srt, para subir aparte a YouTube o Facebook)
+    tools/video.sh realinear <slug> <toma> <desde> <hasta>
+        Whisper desalineado en un tramo (aviso «palabra estirada»): lo re-transcribe por partes y corrige la toma
     tools/video.sh entrega <short>
         Rehace renders/<short>-drive.mp4 (≤ 6,8 MB, lo que sube a Drive; render ya la deja)
     tools/video.sh revisar <short>
@@ -48,6 +50,7 @@ import shutil
 import statistics
 import subprocess
 import sys
+import tempfile
 import wave
 from pathlib import Path
 
@@ -2401,6 +2404,55 @@ def portada(sid: str) -> None:
 
 # ---------------------------------------------------------------------------------------- CLI
 
+def realinear(slug: str, tid: str, a: float, b: float, modelo: str = "large-v3") -> None:
+    """Re-transcribe [a, b] de una toma por partes (cortando en los silencios, sin VAD) y reemplaza esas palabras
+    en transcripcion.json. Para cuando Whisper, en la pasada completa, estira una palabra sobre una traba o se
+    desfasa (aviso «palabra estirada» de `cortes`)."""
+    from faster_whisper import WhisperModel
+    d = fuente_dir(slug)
+    toma = next(t for t in json.loads((d / "fuente.json").read_text())["tomas"] if t["id"] == tid)
+    an = json.loads((d / "tomas" / tid / "analisis.json").read_text())
+    cortes_s = [round((x[0] + x[1]) / 2, 2) for x in an.get("silencios", []) if a < (x[0] + x[1]) / 2 < b]
+    bordes = [a, *cortes_s, b]
+    tramos, ini = [], bordes[0]                 # tramos de 3–15 s: cada uno corta en un silencio
+    for x in bordes[1:]:
+        if x - ini >= 3 or x == b:
+            tramos.append((ini, x))
+            ini = x
+    try:
+        m = WhisperModel(modelo, device="cuda", compute_type="float16")
+    except Exception:  # noqa: BLE001
+        m = WhisperModel(modelo, device="cpu", compute_type="int8")
+    nuevas = []
+    with tempfile.TemporaryDirectory() as tmp:
+        for i, (t0, t1) in enumerate(tramos):
+            wav = Path(tmp) / f"{i}.wav"
+            run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t0:.3f}", "-t", f"{t1 - t0:.3f}", "-i", toma["archivo"],
+                 "-ac", "1", "-ar", "16000", str(wav)])
+            segs, _ = m.transcribe(str(wav), language="es", word_timestamps=True, beam_size=5,
+                                   condition_on_previous_text=False)
+            for sg in segs:
+                for w in sg.words or []:
+                    nuevas.append({"w": w.word.strip(), "s": round(t0 + w.start, 3), "e": round(t0 + w.end, 3),
+                                   "p": round(w.probability, 2)})
+    f = d / "tomas" / tid / "transcripcion.json"
+    tr = json.loads(f.read_text())
+    resto = []
+    for sg in tr["segmentos"]:
+        ws = [w for w in sg["palabras"] if not (a <= w["s"] < b)]
+        if ws:
+            resto.append({**sg, "palabras": ws, "texto": " ".join(w["w"] for w in ws), "s": ws[0]["s"], "e": ws[-1]["e"]})
+    if nuevas:
+        resto.append({"s": nuevas[0]["s"], "e": nuevas[-1]["e"], "texto": " ".join(w["w"] for w in nuevas),
+                      "palabras": nuevas, "no_voz": 0.0, "realineado": f"{a:.2f}–{b:.2f} en {len(tramos)} tramos"})
+    tr["segmentos"] = sorted(resto, key=lambda x: x["s"])
+    f.write_text(json.dumps(tr, ensure_ascii=False))
+    largas = [w for w in nuevas if w["e"] - w["s"] > 1.5]
+    log(f"{tid} {a:.1f}–{b:.1f}: {len(nuevas)} palabras en {len(tramos)} tramos"
+        + (f" · ⚠ aún estiradas: {', '.join(w['w'] for w in largas)}" if largas else ""))
+    log("texto: " + " ".join(w["w"] for w in nuevas)[:400])
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -2431,6 +2483,11 @@ def main() -> int:
     v.add_argument("short")
     po = sub.add_parser("portada")
     po.add_argument("short")
+    rl = sub.add_parser("realinear", help="re-transcribe un tramo desalineado de una toma (por partes, sin VAD)")
+    rl.add_argument("slug")
+    rl.add_argument("toma")
+    rl.add_argument("desde", type=float)
+    rl.add_argument("hasta", type=float)
     en = sub.add_parser("entrega", help="rehace la copia ≤ 7 MB para Drive de un render existente")
     en.add_argument("short")
     rf = sub.add_parser("referencia", help="mide un video de referencia → shorts/_kit/referencias/<slug>/")
@@ -2453,6 +2510,9 @@ def main() -> int:
         revisar(x.short)
     elif x.cmd == "portada":
         portada(x.short)
+    elif x.cmd == "realinear":
+        _cuda_reexec()
+        realinear(x.slug, x.toma, x.desde, x.hasta)
     elif x.cmd == "entrega":
         copia_drive(ROOT / "shorts" / x.short / "renders" / f"{x.short}.mp4")
     elif x.cmd == "referencia":

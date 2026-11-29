@@ -1613,122 +1613,84 @@
       "titulo": "Navidad es Jesús",
       "tipo": "reel",
       "campana": "navidad-2026",
+      "kit": "conversacion",
+      "musica": "musica/navidad-calida",
+      "subtitulos": true,
       "gancho": "Navidad es Jesús",
-      "enfasis": [
-        "Jesús",
-        "esperanza",
-        "Navidad"
+      "enfasis": [],
+      "enfasis_grande": [
+        "esperanza del mundo",
+        "Jesús nació"
       ],
       "segmentos": [
         {
           "toma": "t33",
-          "in": 4.66,
-          "out": 9.68,
-          "plano": "cerrado",
+          "in": 5.15,
+          "out": 9.84,
+          "plano": "medio",
+          "quien": 0,
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Hace más de 2000 años en un humilde pesebre nació la esperanza del mundo.",
-          "por_que": "punch-in: el gancho (nació la esperanza)",
-          "habla": 0
+          "por_que": "abre: hace 2000 años nació la esperanza del mundo (se salta «Video genérico de Navidad»)"
         },
         {
           "toma": "t33",
-          "in": 9.68,
-          "out": 13.14,
-          "plano": "medio",
-          "camara": "deriva",
+          "in": 9.84,
+          "out": 20.85,
+          "plano": "cerrado",
+          "quien": 0,
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "En el libro de Mateo capítulo 121 dice",
-          "por_que": "plano medio: contexto",
-          "habla": 0
+          "por_que": "Mateo 1:21 leído entero, más cerca; la ventana con el versículo lo sostiene"
         },
         {
           "toma": "t33",
-          "in": 13.14,
-          "out": 20.48,
+          "in": 20.85,
+          "out": 26.38,
           "plano": "medio",
+          "quien": 0,
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "celebramos que Jesús nació: vuelve al medio al cambiar de idea"
+        },
+        {
+          "toma": "t33",
+          "in": 26.38,
+          "out": 35.75,
+          "plano": "cerrado",
+          "quien": 0,
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "la invitación y el dato (dos servicios, 9:00 y 11:00), cerca"
+        },
+        {
+          "toma": "t33",
+          "in": 35.75,
+          "out": 43.7,
+          "plano": "medio",
+          "quien": 0,
           "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "y dará a luz un hijo y llamará su nombre Jesús porque él salvará a su pueblo de sus pecados.",
-          "por_que": "empuje: la lectura de Mateo 1:21",
-          "empuje": 0.08,
-          "habla": 0
-        },
+          "por_que": "alabanzas, espacio para niños y bebés, «te esperamos»: empuje lento al cierre",
+          "empuje": 0.05
+        }
+      ],
+      "insertos": [
         {
-          "toma": "t33",
-          "in": 20.48,
-          "out": 26.18,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "En esta Navidad queremos celebrar que Jesús nació, que está en nuestros corazones.",
-          "por_que": "plano medio: contexto",
-          "habla": 0
-        },
-        {
-          "toma": "t33",
-          "in": 26.18,
-          "out": 30.28,
-          "plano": "cerrado",
-          "camara": "fijo",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Por eso este domingo quiero invitarte a nuestros dos servicios",
-          "por_que": "punch-in: la invitación",
-          "habla": 0
-        },
-        {
-          "toma": "t33",
-          "in": 30.28,
-          "out": 35.53,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "a las 9 de la mañana y a las 11 de la mañana a que tengas un tiempo con Él.",
-          "por_que": "los horarios",
-          "habla": 0
-        },
-        {
-          "toma": "t33",
-          "in": 35.53,
-          "out": 37.54,
-          "plano": "cerrado",
-          "camara": "fijo",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "No te pierdas de las alabanzas.",
-          "por_que": "las alabanzas",
-          "habla": 0
-        },
-        {
-          "toma": "t33",
-          "in": 37.54,
-          "out": 42.62,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Recuerda que tenemos un espacio para los niños, para los bebés y para toda la familia.",
-          "por_que": "plano medio: contexto",
-          "habla": 0
-        },
-        {
-          "toma": "t33",
-          "in": 42.62,
-          "out": 43.6,
-          "plano": "medio",
-          "camara": "empuje",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Te esperamos.",
-          "por_que": "empuje lento hasta el final: el cierre",
-          "empuje": 0.1,
-          "habla": 0
+          "tipo": "ventana",
+          "t": 6.0,
+          "dur": 9.6,
+          "titulo": "Mateo 1:21",
+          "referencia": "Mateo 1:21 (RVR1960)",
+          "texto": "Y dará a luz un hijo, y llamarás su nombre JESÚS, porque él salvará a su pueblo de sus pecados.",
+          "resaltado": "él salvará a su pueblo",
+          "pos": "arriba",
+          "entrada": "suave"
         }
       ],
       "correcciones": [
@@ -1744,143 +1706,107 @@
         "Melissa": "si"
       },
       "cta": "Domingos 9:00 y 11:00 · JER Iglesia",
-      "duracion": 38.9,
-      "avisos": [
-        "t33 00:00:35: nadie en cuadro mueve los labios (¿voz fuera de cámara?)"
-      ],
       "cierre": {
-        "objetos": []
+        "objetos": [],
+        "dato": true
       },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+      "por_que": "Nació la esperanza → Mateo 1:21: él salvará a su pueblo → celebramos que Jesús nació → ven el domingo (9:00 y 11:00) → hay lugar para toda la familia.",
+      "notas_edicion": "Una sola toma (t33, Melissa sola, vertical rotada); no hay otra toma con este texto. Cortes solo en fin de oración para cambiar de plano: medio → cerrado (lectura) → medio → cerrado (invitación y horarios) → medio con empuje al cierre. El aviso «t33 00:00:35 nadie mueve los labios» es falso: revisado cuadro a cuadro, Melissa dice «No te pierdas de las alabanzas» sonriendo (la sonrisa baja el puntaje de labios); se conserva. Bordes medidos sobre el audio: Whisper en t33 va ~0,3–0,45 s adelantado.",
+      "duracion": 38.5,
+      "avisos": []
     },
     {
       "id": "2026-12-28-ayuno-2027-expectativa",
       "titulo": "21 días de ayuno 2027",
       "tipo": "reel",
       "campana": "ayuno-2027",
-      "kit": "calma",
-      "musica": "musica/motivacion-cinematica",
-      "musica_vol": 0.1,
+      "kit": "conversacion",
+      "subtitulos": true,
       "gancho": "2027 comienza buscando a Dios",
-      "enfasis": [
-        "Dios",
-        "ayuno",
-        "2027",
-        "presencia"
+      "enfasis": [],
+      "enfasis_grande": [
+        "21 días de ayuno",
+        "un año diferente"
       ],
       "segmentos": [
         {
           "toma": "t35",
-          "in": 20.8,
-          "out": 22.3,
+          "in": 20.85,
+          "out": 25.3,
           "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "nuevo año está por comenzar",
-          "por_que": "la 2.ª toma (la 1.ª tiene 3 s de pausa)",
-          "habla": 0
-        },
-        {
-          "toma": "t35",
-          "in": 22.3,
-          "out": 25.1,
-          "plano": "medio",
-          "camara": "empuje",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "y queremos empezarlo en la presencia de Dios",
-          "por_que": "empuje: en la presencia de Dios",
-          "empuje": 0.08,
-          "habla": 0
-        },
-        {
-          "toma": "t35",
-          "in": 39.2,
-          "out": 43.25,
-          "plano": "cerrado",
+          "quien": 0,
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "acercan nuestros 21 días de ayuno, un tiempo para fortalecer nuestra fe,",
-          "por_que": "punch-in: 21 días de ayuno",
-          "habla": 0
+          "por_que": "2.º intento de la apertura: el 1.º (12,2–19,2) tiene una pausa de 3 s dentro de «empezarlo en…»"
         },
         {
           "toma": "t35",
-          "in": 43.25,
-          "out": 47.45,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "poner cada propósito en sus manos y buscar su dirección.",
-          "por_que": "plano medio: contexto",
-          "habla": 0
-        },
-        {
-          "toma": "t35",
-          "in": 51.65,
-          "out": 54.85,
+          "in": 38.85,
+          "out": 43.65,
           "plano": "cerrado",
+          "quien": 0,
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "La Biblia nos dice en Mateo 6 .33,",
-          "por_que": "Mateo 6:33",
-          "habla": 0
+          "por_que": "3.er intento (el limpio): «Se acercan nuestros 21 días de ayuno…» — el dato, cerca; el 2.º intento (27,6) dice «y grabación» y se traba"
         },
         {
           "toma": "t35",
-          "in": 54.85,
-          "out": 60.85,
+          "in": 43.65,
+          "out": 47.65,
           "plano": "medio",
-          "camara": "empuje",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "busca primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.",
-          "por_que": "empuje: el versículo, profundo",
-          "empuje": 0.08,
-          "habla": 0
-        },
-        {
-          "toma": "t35",
-          "in": 75.45,
-          "out": 77.55,
-          "plano": "cerrado",
+          "quien": 0,
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "2027 comienza buscando a Dios",
-          "por_que": "la toma buena del lema",
-          "habla": 0
+          "por_que": "…poner cada propósito en sus manos y buscar su dirección (misma toma, cambio de plano en la pausa)"
         },
         {
           "toma": "t35",
-          "in": 77.55,
-          "out": 79.7,
+          "in": 52.3,
+          "out": 61.15,
+          "plano": "cerrado",
+          "quien": 0,
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "Mateo 6:33 de un tirón (no hay pausa entre «6:33» y «busca»: no se corta); cerrado para dejar fuera el celular del que lee"
+        },
+        {
+          "toma": "t35",
+          "in": 75.35,
+          "out": 79.75,
           "plano": "medio",
+          "quien": 0,
           "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Haz que este año sea un año diferente",
-          "por_que": "empuje lento hasta el final: el cierre",
-          "empuje": 0.1,
-          "habla": 0
+          "por_que": "2.º intento del lema (el 1.º, 69,8, sigue con «Prepárate» y se interrumpe): lema + «un año diferente», empuje al cierre",
+          "empuje": 0.05
+        }
+      ],
+      "insertos": [
+        {
+          "tipo": "ventana",
+          "t": 14.6,
+          "dur": 7.8,
+          "titulo": "Mateo 6:33",
+          "referencia": "Mateo 6:33 (RVR1960)",
+          "texto": "Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.",
+          "resaltado": "buscad primeramente el reino de Dios",
+          "pos": "arriba",
+          "entrada": "suave"
         }
       ],
       "correcciones": [
         [
-          "6 .33",
-          "6:33"
+          "6, 33,",
+          "6:33,"
         ],
         [
           "nuevo año está",
           "Un nuevo año está"
-        ],
-        [
-          "acercan nuestros",
-          "Se acercan nuestros"
         ]
       ],
       "personas": [
@@ -1890,192 +1816,155 @@
         "Melissa": "si"
       },
       "cta": "21 días de ayuno · JER Iglesia",
-      "duracion": 26.0,
-      "avisos": [
-        "t35 00:00:20: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)",
-        "t35 00:00:22: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)"
-      ],
       "cierre": {
-        "objetos": []
+        "objetos": [],
+        "dato": true
       },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas.",
-      "tokens": "mas-cerca-2026"
+      "por_que": "Un año nuevo empieza en la presencia de Dios → se acercan los 21 días de ayuno (para qué) → Mateo 6:33 → 2027 comienza buscando a Dios.",
+      "notas_edicion": "t35 tiene 2–3 intentos por frase; se toma el limpio de cada una (ver por_que de cada segmento). t34 es otro guion de expectativa de ayuno (más largo, «para más información…»): queda de respaldo, no se mezcla (otra ropa/encuadre no verificado). Kit conversación y no calma: es una invitación a cámara en interior, no una oración; calma pondría fundidos entre frases de la misma toma (parece error) y subtítulos jer en vez de revelado. Sin `musica` ni `tokens`: cama del kit (esperanza-piano) y cierre de marca (la campaña ayuno-2027 no tiene tokens; los de mas-cerca no corresponden). Correcciones «Un»/«Se»: la transcripción actual pone esas palabras al final del intento anterior; si se re-transcribe y ya aparecen, quitar esas dos correcciones. Bordes medidos sobre el audio: Whisper en t35 va ~0,3–0,6 s adelantado.",
+      "duracion": 26.5,
+      "avisos": []
     },
     {
       "id": "2026-12-05-normas-del-templo",
       "titulo": "Cuidemos nuestra casa: normas del templo",
       "tipo": "video",
       "campana": "jer-2026-12",
-      "tokens": "navidad-2026",
-      "kit": "calma",
-      "musica": "musica/esperanza-piano",
-      "musica_vol": 0.07,
+      "kit": "conversacion",
       "subtitulos": false,
+      "gancho": "Cuidemos nuestra casa",
+      "enfasis": [],
       "segmentos": [
         {
           "toma": "t40",
-          "in": 4.9,
-          "out": 5.4,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "La",
-          "por_que": "«La…»: se corta la pausa de 1,5 s",
-          "habla": 0
-        },
-        {
-          "toma": "t40",
           "in": 6.9,
-          "out": 9.53,
-          "plano": "cerrado",
+          "out": 16.45,
+          "plano": "medio",
+          "quien": 0,
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Biblia nos enseña que Dios es un Dios de orden",
-          "por_que": "punch-in: Dios de orden",
-          "habla": 0
+          "por_que": "presentación: Dios es un Dios de orden → estos puntos (sin la claqueta ni el «La» suelto: la cámara se reencuadra en la pausa)"
         },
         {
           "toma": "t40",
-          "in": 9.53,
-          "out": 16.4,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "y por eso hoy quiero compartirte ciertos puntos que nos ayudarán a mantener una buena experiencia dentro del templo.",
-          "por_que": "plano medio: contexto",
-          "habla": 0
-        },
-        {
-          "toma": "t40",
-          "in": 17.45,
-          "out": 21.98,
+          "in": 17.65,
+          "out": 22.15,
           "plano": "cerrado",
+          "quien": 0,
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Recuerda apagar tu celular o ponerlo en silencio.",
-          "por_que": "norma 1",
-          "habla": 0
+          "por_que": "norma 1: celular en silencio (se quita la pausa de 1,3 s)"
         },
         {
           "toma": "t40",
-          "in": 21.98,
-          "out": 26.8,
+          "in": 22.15,
+          "out": 27.6,
           "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "También tenemos los acomodadores y recuerda seguir sus instrucciones.",
-          "por_que": "norma 2",
-          "habla": 0
-        },
-        {
-          "toma": "t40",
-          "in": 27.3,
-          "out": 35.95,
-          "plano": "medio",
-          "camara": "empuje",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Los papitos que vienen con niños deben de mantenerlos junto a ellos, para así evitar correr en el auditorio y tampoco subir al altar.",
-          "por_que": "norma 3 (niños): la más larga, empuje",
-          "empuje": 0.06,
-          "habla": 0
-        },
-        {
-          "toma": "t40",
-          "in": 36.25,
-          "out": 41.3,
-          "plano": "cerrado",
+          "quien": 0,
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "La vestimenta debe ser respetuosa y modesta para venir al templo.",
-          "por_que": "norma 4",
-          "habla": 0
+          "por_que": "norma 2: acomodadores"
         },
         {
           "toma": "t40",
-          "in": 41.6,
-          "out": 45.46,
-          "plano": "medio",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Las comidas y bebidas no están permitidas dentro del auditorio.",
-          "por_que": "norma 5",
-          "habla": 0
-        },
-        {
-          "toma": "t40",
-          "in": 45.46,
-          "out": 50.9,
+          "in": 27.75,
+          "out": 36.3,
           "plano": "cerrado",
+          "quien": 0,
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Y los baños estarán disponibles antes y después de cada servicio.",
-          "por_que": "norma 6",
-          "habla": 0
+          "por_que": "norma 3: niños con sus papás"
         },
         {
           "toma": "t40",
-          "in": 61.75,
-          "out": 64.9,
+          "in": 36.3,
+          "out": 41.5,
           "plano": "medio",
-          "camara": "deriva",
+          "quien": 0,
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Gracias por cuidar nuestra casa.",
-          "por_que": "agradecimiento",
-          "habla": 0
+          "por_que": "norma 4: vestimenta"
         },
         {
           "toma": "t40",
-          "in": 65.0,
+          "in": 41.5,
+          "out": 45.75,
+          "plano": "cerrado",
+          "quien": 0,
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "norma 5: sin comida ni bebida"
+        },
+        {
+          "toma": "t40",
+          "in": 45.75,
+          "out": 51.3,
+          "plano": "medio",
+          "quien": 0,
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "norma 6: baños antes y después"
+        },
+        {
+          "toma": "t40",
+          "in": 60.85,
+          "out": 65.05,
+          "plano": "cerrado",
+          "quien": 0,
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "«Gracias… por cuidar nuestra casa» (se salta «No, lo que dijimos estaba bien»)"
+        },
+        {
+          "toma": "t40",
+          "in": 65.05,
           "out": 68.35,
           "plano": "medio",
+          "quien": 0,
           "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Recuerda, GER es mi casa, mi familia.",
-          "por_que": "«Mi casa, mi familia»: empuje al cierre",
-          "empuje": 0.08,
-          "habla": 0
+          "por_que": "lema: JER, mi casa, mi familia — empuje al cierre",
+          "empuje": 0.05
         }
       ],
       "rotulos": [
         {
-          "t": 10.0,
-          "dur": 4.35,
+          "t": 9.7,
+          "dur": 4.3,
           "nombre": "1 · Celular en silencio"
         },
         {
-          "t": 14.55,
-          "dur": 4.6,
+          "t": 14.25,
+          "dur": 5.2,
           "nombre": "2 · Sigue a los acomodadores"
         },
         {
-          "t": 19.35,
-          "dur": 8.45,
+          "t": 19.65,
+          "dur": 8.35,
           "nombre": "3 · Niños con sus papás"
         },
         {
-          "t": 28.0,
+          "t": 28.35,
           "dur": 4.85,
           "nombre": "4 · Vestimenta modesta"
         },
         {
-          "t": 33.05,
-          "dur": 3.66,
+          "t": 33.7,
+          "dur": 3.75,
           "nombre": "5 · Sin comida ni bebida"
         },
         {
-          "t": 36.91,
-          "dur": 5.2,
+          "t": 37.7,
+          "dur": 5.3,
           "nombre": "6 · Baños: antes y después"
         }
       ],
@@ -2083,10 +1972,6 @@
         [
           "GER",
           "JER"
-        ],
-        [
-          "Norma Sere",
-          "normas de JER"
         ]
       ],
       "personas": [
@@ -2096,14 +1981,16 @@
         "Melissa": "si"
       },
       "cta": "Mi casa, mi familia · JER Iglesia",
-      "duracion": 48.8,
-      "avisos": [
-        "t40 00:00:04: segmento de menos de 0,8 s"
-      ],
       "cierre": {
-        "objetos": []
+        "objetos": [],
+        "dato": false
       },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+      "por_que": "Dios es un Dios de orden → seis puntos para una buena experiencia (uno por plano, alternando medio/cerrado, con su rótulo) → gracias por cuidar nuestra casa → mi casa, mi familia.",
+      "notas_edicion": "t40 es la toma limpia de corrido; t39 (mismo texto) se traba y repite cada punto: queda de respaldo. Una norma por plano, cambio medio↔cerrado en cada pausa. Se quita el segmento «La» de 0,5 s (aviso < 0,8 s): el «La» se dice 1,7 s antes de «Biblia» y la cámara se reencuadra en esa pausa; se abre en «Biblia nos enseña…». Kit conversación (anuncio a cámara en interior; corte seco, look mate, cama esperanza-piano) en vez de calma (fundidos entre frases de la misma toma). Sin `tokens: navidad-2026`: es un video de normas que se reusará en la pantalla todo el año, cierre de marca. Rótulos recalculados al nuevo corte (t absoluto, entran con la primera palabra de cada norma). Bordes medidos sobre el audio: Whisper en t40 va ~0,3–0,5 s adelantado.",
+      "duracion": 50.5,
+      "avisos": [
+        "t40 00:01:00: palabra estirada «por» 61.9–63.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)"
+      ]
     },
     {
       "id": "2026-12-04-comedia-cosas-de-iglesia",

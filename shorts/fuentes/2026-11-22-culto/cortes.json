@@ -7,57 +7,78 @@
       "id": "2026-11-25-tu-pasado",
       "titulo": "Tu pasado no gobierna tu futuro",
       "tipo": "reel",
+      "campana": "navidad-2026",
       "kit": "estandar",
-      "gancho": "Tu pasado no gobierna tu futuro",
-      "por_que": "La frase más reenviable de la prédica: idea completa en 28 s, con la lista de errores que cualquiera reconoce y el remate repetido.",
-      "enfasis": [
-        "pasado",
-        "futuro",
-        "pasó"
-      ],
-      "sonidos": [
-        {
-          "t": 0.0,
-          "id": "sfx/subida-luz",
-          "vol": 0.25
-        }
-      ],
+      "gancho": "Tu pasado no te gobierna",
+      "por_que": "Idea (tu pasado explica pero no gobierna) → la lista de errores que todos reconocen → «eso ya pasó» → remate con 2 Corintios 5:17: nueva criatura.",
       "segmentos": [
         {
           "toma": "t01",
-          "in": 840.46,
-          "out": 848.2,
-          "encuadre": "auto",
-          "zoom": 1.25,
-          "texto": "tu pasado puede explicar algunas cosas de tu vida pero no tiene que gobernar tu futuro"
+          "in": 840.26,
+          "out": 848.6,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "Idea completa: tu pasado puede explicar algunas cosas, pero no tiene que gobernar tu futuro. Corta antes de la repetición (848.95)"
         },
         {
           "toma": "t01",
           "in": 854.74,
-          "out": 866.15,
-          "encuadre": "auto",
-          "zoom": 1.25,
-          "texto": "Sí, que te fue mal, tomaste malas decisiones, cometiste errores, volviste a cometer errores, pero eso ya pasó.",
-          "reubicar": [
-            "Sí,"
-          ]
+          "out": 858.5,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "«Sí, que te fue mal, tomaste malas decisiones»: la lista empieza; out en la pausa de 1,9 s"
         },
         {
           "toma": "t01",
-          "in": 869.13,
-          "out": 875.01,
-          "encuadre": "auto",
-          "zoom": 1.25,
-          "transicion": "zoom",
-          "texto": "Tu pasado no tiene entonces que gobernar tu futuro.",
-          "reubicar": [
-            "Tu"
-          ]
+          "in": 859.92,
+          "out": 866.3,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "«cometiste errores, volviste a cometer errores, pero eso ya pasó. Tu…»: se quita la pausa larga; el punch-in del kit esconde el salto; incluye el «Tu» que abre la frase siguiente"
+        },
+        {
+          "toma": "t01",
+          "in": 869.12,
+          "out": 874.88,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "«…pasado no tiene entonces que gobernar tu futuro»: se quitan 3 s de silencio entre «Tu» y «pasado»"
+        },
+        {
+          "toma": "t01",
+          "in": 921.98,
+          "out": 926.6,
+          "plano": "medio",
+          "camara": "empuje",
+          "transicion": "barrido",
+          "ajustar": false,
+          "por_que": "Remate bíblico: «De modo que si alguno está en Cristo, nueva criatura es» (segundo intento, sin «dice la Biblia» ni «dígalo»). Otro plano de la transmisión (fondo azul, más cerca)",
+          "empuje": 0.05
         }
+      ],
+      "subtitulos": true,
+      "subtitulos_estilo": "jer",
+      "enfasis": [
+        "pasado",
+        "futuro",
+        "pasó",
+        "nueva"
+      ],
+      "enfasis_grande": [
+        "eso ya pasó",
+        "nueva criatura"
       ],
       "portada": {
         "toma": "t01",
-        "t": 869.5,
+        "t": 870.5,
         "titulo": "Tu pasado no gobierna tu futuro"
       },
       "personas": [
@@ -66,52 +87,101 @@
       "consentimiento": {
         "predicador": "si"
       },
-      "duracion": 25.0,
+      "notas_edicion": "Toma única t01 (transmisión 640×360). Segmentos 1–4 en el plano del púlpito (predicador al centro-izquierda, pantalla azul a la derecha), sin cortes de la transmisión; el 5 está en otro plano (cerca, fondo azul) tras el plano general de 897–910. Solo medio: la fuente no aguanta cerrado. Se descarta la repetición «tu pasado puede explicar…» (848.95–853.6) y el arranque «la Biblia nos enseña que el nombre de Jabes…» (depende del contexto).",
+      "duracion": 28.9,
       "avisos": [
-        "t01 00:14:14: entrada en silencio: 1.3 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)",
-        "t01 00:14:14: entrada movida +1.22 s (revisar que sea la frase pensada)",
-        "t01 00:14:29: entrada en silencio: 3.4 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)",
-        "t01 00:14:29: entrada movida +3.31 s (revisar que sea la frase pensada)"
+        "t01 00:14:19: palabra estirada «volviste» 861.2–862.9 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)"
+      ],
+      "correcciones": [
+        [
+          "javes",
+          "Jabes"
+        ]
       ]
     },
     {
       "id": "2026-11-26-el-manana-no-existe",
       "titulo": "El mañana no existe",
       "tipo": "reel",
+      "campana": "navidad-2026",
       "kit": "estandar",
-      "gancho": "El mañana no existe, existe el hoy",
-      "por_que": "Humor que la gente reconoce («quizás vuelva a llover… o mucho sol») y un remate fuerte contra la procrastinación. Planos medios del predicador en todo el tramo.",
-      "enfasis": [
-        "decidir",
-        "mañana",
-        "hoy"
-      ],
+      "gancho": "El mañana no existe",
+      "por_que": "Premisa (la vida se trata de decisiones) → tres excusas que la gente reconoce y que hacen reír (alcohol, trabajo, «quizás llueva o mucho sol») → el diagnóstico (lo dejan todo para mañana) → remate seco: existe el hoy.",
       "segmentos": [
         {
           "toma": "t01",
-          "in": 989.25,
-          "out": 997.63,
-          "encuadre": "auto",
-          "texto": "oh si pastor yo estoy pensando sabe que hace 20 años en decidir dejar el alcohol y todavía no lo puedo dejar"
+          "in": 973.2,
+          "out": 979.07,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "Premisa que se entiende sola: «La vida se trata, señores, de decisiones; tú tienes que decidir». Corta antes de «toca a alguien» (indicación)"
         },
         {
           "toma": "t01",
-          "in": 1002.47,
-          "out": 1015.68,
-          "encuadre": "auto",
-          "texto": "decidir si trabajo o no trabajo a veces decido ir a la iglesia pero digo quizás vuelva a llover o mucho sol"
-        },
-        {
-          "toma": "t01",
-          "in": 1027.75,
-          "out": 1042.2,
-          "encuadre": "auto",
+          "in": 989.74,
+          "out": 997.6,
+          "plano": "medio",
+          "camara": "fijo",
           "transicion": "barrido",
-          "texto": "Hay personas que literalmente han fracasado porque todo lo han procrastinado, porque todo lo han dejado para mañana y el mañana no existe. Dígale a la persona, ayúdeme a predicar, el mañana no existe, existe el hoy.",
-          "reubicar": [
-            "Hay"
-          ]
+          "ajustar": false,
+          "por_que": "Excusa 1 en voz del oyente: «Sí, pastor… hace 20 años en decidir dejar el alcohol y todavía no lo puedo dejar». Se salta «toca a alguien, hay que decidir, ¿qué hay que hacer?». La transmisión disuelve del púlpito al plano azul en 990.97–991.93 (dentro del segmento)"
+        },
+        {
+          "toma": "t01",
+          "in": 1000.94,
+          "out": 1005.3,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "Excusa 2: «Tengo más de 15 años decidir si trabajo o no trabajo»; se quita la pausa de 3,6 s antes"
+        },
+        {
+          "toma": "t01",
+          "in": 1008.5,
+          "out": 1016.0,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "Excusa 3, la del humor: «A veces decido ir a la iglesia, pero digo: quizás vuelva a llover… o mucho sol». Cambio de luz del escenario en 1009.6–1011.3 (no es corte)"
+        },
+        {
+          "toma": "t01",
+          "in": 1027.84,
+          "out": 1037.6,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "barrido",
+          "ajustar": false,
+          "por_que": "Diagnóstico: «Hay personas que literalmente han fracasado… porque todo lo han dejado para mañana, y el mañana no existe». Se descarta la 4.ª excusa (estudios, 1018–1026) para no alargar"
+        },
+        {
+          "toma": "t01",
+          "in": 1040.48,
+          "out": 1041.65,
+          "plano": "medio",
+          "camara": "empuje",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "Remate: «existe el hoy» (se quita «Dígale a la persona, ayúdeme a predicar, el mañana no existe»); corte en el valle entre «existe» y «existe»",
+          "empuje": 0.05
         }
+      ],
+      "subtitulos": true,
+      "subtitulos_estilo": "jer",
+      "enfasis": [
+        "decisiones",
+        "alcohol",
+        "sol",
+        "mañana",
+        "hoy"
+      ],
+      "enfasis_grande": [
+        "el mañana no existe",
+        "existe el hoy"
       ],
       "portada": {
         "toma": "t01",
@@ -124,43 +194,71 @@
       "consentimiento": {
         "predicador": "si"
       },
-      "duracion": 36.0,
+      "correcciones": [
+        [
+          "oh si pastor",
+          "Sí, pastor"
+        ]
+      ],
+      "notas_edicion": "Toma única t01. Seg 1 en el plano del púlpito; desde 991 todo en el plano medio con fondo azul (predicador centrado). Sin planos generales del público en el tramo. Solo medio (fuente 360p). Barrido al entrar a las excusas y al diagnóstico.",
+      "duracion": 36.5,
       "avisos": [
-        "t01 00:17:07: entrada en silencio: 2.0 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)",
-        "t01 00:17:07: entrada movida +1.91 s (revisar que sea la frase pensada)"
+        "t01 00:16:13: palabra estirada «aquí» 970.3–973.4 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)"
       ]
     },
     {
       "id": "2026-11-28-ensanchar-territorio",
       "titulo": "Dios desea ensanchar tu territorio",
       "tipo": "reel",
+      "campana": "navidad-2026",
       "kit": "calma",
       "gancho": "No importa de dónde vienes",
-      "por_que": "La declaración final, lenta y con promesa: cierra la serie de la semana con el título de la prédica. Abre con el plano general del salón (público de espaldas, la pantalla con el título).",
+      "por_que": "El título de la prédica dicho sobre el salón lleno → la promesa sin condiciones (no importa el barrio, el apellido, la familia; Él es más que suficiente) → la declaración final: su presencia te acompañará, bendecirá tu salida y tu entrada.",
+      "segmentos": [
+        {
+          "toma": "t01",
+          "in": 2541.05,
+          "out": 2549.4,
+          "plano": "conjunto",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "Apertura en el plano general (público de espaldas, la pantalla con «La oración que cambia nuestro territorio»): «Dios desea ensanchar tu territorio; Él desea bendecir tu vida». La transmisión disuelve al plano medio en 2547.5–2548.3: se deja su propio fundido"
+        },
+        {
+          "toma": "t01",
+          "in": 2549.4,
+          "out": 2572.3,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "Continuo, sin saltos: «Mucho, muy grandemente, más allá de lo que tú soñaste… no importa el barrio, el lugar, tu apellido, la familia de donde tú provengas: Él es más que suficiente para bendecir tu vida»"
+        },
+        {
+          "toma": "t01",
+          "in": 2575.72,
+          "out": 2591.52,
+          "plano": "medio",
+          "camara": "empuje",
+          "transicion": "fundido",
+          "ajustar": false,
+          "por_que": "Declaración final: «El día de hoy yo declaro que la presencia de Dios te acompañará todos los días de tu vida, y te bendecirá; bendecirá tu salida, bendecirá tu entrada». Termina antes de «desde ahora y hasta siempre», pegado a «denle un aplauso»",
+          "empuje": 0.05
+        }
+      ],
+      "subtitulos": true,
+      "subtitulos_estilo": "jer",
       "enfasis": [
         "territorio",
         "barrio",
         "apellido",
-        "suficiente"
+        "suficiente",
+        "acompañará"
       ],
-      "musica": "musica/oracion-pad",
-      "segmentos": [
-        {
-          "toma": "t01",
-          "in": 2538.4,
-          "out": 2548.36,
-          "encuadre": "centro",
-          "texto": "bendecir Dios desea ensanchar tu territorio Él desea bendecir tu vida",
-          "ajustar": false
-        },
-        {
-          "toma": "t01",
-          "in": 2548.76,
-          "out": 2571.6,
-          "encuadre": "auto",
-          "zoom": 1.15,
-          "texto": "Mucho, muy grandemente Más allá de lo que tú soñaste o experimentaste no importa el barrio el lugar tu apellido la familia de donde tu provengas el es mas que suficiente para bendecir tu vida"
-        }
+      "enfasis_grande": [
+        "más que suficiente",
+        "bendecirá tu entrada"
       ],
       "portada": {
         "toma": "t01",
@@ -173,19 +271,44 @@
       ],
       "consentimiento": {
         "predicador": "si",
-        "publico": "si"
+        "publico": "de_espaldas"
       },
-      "duracion": 32.8,
-      "avisos": [],
       "correcciones": [
         [
           "el es mas que",
-          "él es más que"
+          "Él es más que"
         ],
         [
           "donde tu provengas",
           "donde tú provengas"
+        ],
+        [
+          "el dia de hoy",
+          "el día de hoy"
+        ],
+        [
+          "acompañara",
+          "acompañará"
+        ],
+        [
+          "dias",
+          "días"
+        ],
+        [
+          "bendecira",
+          "bendecirá"
         ]
+      ],
+      "notas_edicion": "Toma única t01. Seg 1 en plano general (el predicador es pequeño en el escenario; conjunto, no buscar rostro) con el fundido propio de la transmisión al plano medio azul; seg 2 y 3 en ese plano medio (predicador centrado, fondo azul liso) hasta 2597. Segmentos largos y continuos: kit calma, sin punch-in; un solo fundido antes de la declaración. Cama del kit (se quita «musica/oracion-pad» de la dirección vieja).",
+      "duracion": 47.1,
+      "avisos": [
+        "t01 00:42:21: palabra estirada «desea» 2540.1–2542.0 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)",
+        "t01 00:42:21: palabra estirada «ensanchar» 2542.0–2544.1 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)",
+        "t01 00:42:21: palabra estirada «mucho,» 2548.3–2550.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)",
+        "t01 00:42:29: palabra estirada «mucho,» 2548.3–2550.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)",
+        "t01 00:42:29: palabra estirada «experimentaste.» 2554.1–2555.7 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)",
+        "t01 00:42:29: palabra estirada «para» 2568.2–2570.4 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)",
+        "t01 00:42:55: palabra estirada «desde» 2591.2–2593.0 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)"
       ]
     }
   ]

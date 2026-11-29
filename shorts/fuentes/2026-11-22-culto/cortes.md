@@ -2,40 +2,49 @@
 
 Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o pedir cambios aquí; luego `tools/video.sh armar`.
 
-## 2026-11-25-tu-pasado — Tu pasado no gobierna tu futuro (25 s)
+## 2026-11-25-tu-pasado — Tu pasado no gobierna tu futuro (29 s)
 
-**Gancho:** Tu pasado no gobierna tu futuro  
-**Por qué:** La frase más reenviable de la prédica: idea completa en 28 s, con la lista de errores que cualquiera reconoce y el remate repetido.  
+**Gancho:** Tu pasado no te gobierna  
+**Por qué:** Idea (tu pasado explica pero no gobierna) → la lista de errores que todos reconocen → «eso ya pasó» → remate con 2 Corintios 5:17: nueva criatura.  
 **Portada:** Tu pasado no gobierna tu futuro
 
-1. `t01` 00:14:00.46 → 00:14:08.20 (7.7 s): «tu pasado puede explicar algunas cosas de tu vida pero no tiene que gobernar tu futuro»
-2. `t01` 00:14:14.74 → 00:14:26.15 (11.4 s): «Sí, que te fue mal, tomaste malas decisiones, cometiste errores, volviste a cometer errores, pero eso ya pasó.»
-3. `t01` 00:14:29.13 → 00:14:35.01 (5.9 s): «Tu pasado no tiene entonces que gobernar tu futuro.»
+1. `t01` 00:14:00.26 → 00:14:08.60 (8.3 s): «(sin voz)»
+2. `t01` 00:14:14.74 → 00:14:18.50 (3.8 s): «(sin voz)»
+3. `t01` 00:14:19.92 → 00:14:26.30 (6.4 s): «(sin voz)»
+4. `t01` 00:14:29.12 → 00:14:34.88 (5.8 s): «(sin voz)»
+5. `t01` 00:15:21.98 → 00:15:26.60 (4.6 s): «(sin voz)»
 
-- ⚠ t01 00:14:14: entrada en silencio: 1.3 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)
-- ⚠ t01 00:14:14: entrada movida +1.22 s (revisar que sea la frase pensada)
-- ⚠ t01 00:14:29: entrada en silencio: 3.4 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)
-- ⚠ t01 00:14:29: entrada movida +3.31 s (revisar que sea la frase pensada)
+- ⚠ t01 00:14:19: palabra estirada «volviste» 861.2–862.9 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
 
-## 2026-11-26-el-manana-no-existe — El mañana no existe (36 s)
+## 2026-11-26-el-manana-no-existe — El mañana no existe (37 s)
 
-**Gancho:** El mañana no existe, existe el hoy  
-**Por qué:** Humor que la gente reconoce («quizás vuelva a llover… o mucho sol») y un remate fuerte contra la procrastinación. Planos medios del predicador en todo el tramo.  
+**Gancho:** El mañana no existe  
+**Por qué:** Premisa (la vida se trata de decisiones) → tres excusas que la gente reconoce y que hacen reír (alcohol, trabajo, «quizás llueva o mucho sol») → el diagnóstico (lo dejan todo para mañana) → remate seco: existe el hoy.  
 **Portada:** El mañana no existe
 
-1. `t01` 00:16:29.25 → 00:16:37.63 (8.4 s): «oh si pastor yo estoy pensando sabe que hace 20 años en decidir dejar el alcohol y todavía no lo puedo dejar»
-2. `t01` 00:16:42.47 → 00:16:55.68 (13.2 s): «decidir si trabajo o no trabajo a veces decido ir a la iglesia pero digo quizás vuelva a llover o mucho sol»
-3. `t01` 00:17:07.75 → 00:17:22.20 (14.5 s): «Hay personas que literalmente han fracasado porque todo lo han procrastinado, porque todo lo han dejado para mañana y el mañana no existe. Dígale a la persona, ayúdeme a predicar, el mañana no existe, existe el hoy.»
+1. `t01` 00:16:13.20 → 00:16:19.07 (5.9 s): «(sin voz)»
+2. `t01` 00:16:29.74 → 00:16:37.60 (7.9 s): «(sin voz)»
+3. `t01` 00:16:40.94 → 00:16:45.30 (4.4 s): «(sin voz)»
+4. `t01` 00:16:48.50 → 00:16:56.00 (7.5 s): «(sin voz)»
+5. `t01` 00:17:07.84 → 00:17:17.60 (9.8 s): «(sin voz)»
+6. `t01` 00:17:20.48 → 00:17:21.65 (1.2 s): «(sin voz)»
 
-- ⚠ t01 00:17:07: entrada en silencio: 2.0 s mudos; movida a la voz (si falta la primera palabra en los subtítulos, va en «correcciones»)
-- ⚠ t01 00:17:07: entrada movida +1.91 s (revisar que sea la frase pensada)
+- ⚠ t01 00:16:13: palabra estirada «aquí» 970.3–973.4 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
 
-## 2026-11-28-ensanchar-territorio — Dios desea ensanchar tu territorio (33 s)
+## 2026-11-28-ensanchar-territorio — Dios desea ensanchar tu territorio (47 s)
 
 **Gancho:** No importa de dónde vienes  
-**Por qué:** La declaración final, lenta y con promesa: cierra la serie de la semana con el título de la prédica. Abre con el plano general del salón (público de espaldas, la pantalla con el título).  
+**Por qué:** El título de la prédica dicho sobre el salón lleno → la promesa sin condiciones (no importa el barrio, el apellido, la familia; Él es más que suficiente) → la declaración final: su presencia te acompañará, bendecirá tu salida y tu entrada.  
 **Portada:** Dios desea ensanchar tu territorio
 
-1. `t01` 00:42:18.40 → 00:42:28.36 (10.0 s): «bendecir Dios desea ensanchar tu territorio Él desea bendecir tu vida»
-2. `t01` 00:42:28.76 → 00:42:51.60 (22.8 s): «Mucho, muy grandemente Más allá de lo que tú soñaste o experimentaste no importa el barrio el lugar tu apellido la familia de donde tu provengas el es mas que suficiente para bendecir tu vida»
+1. `t01` 00:42:21.05 → 00:42:29.40 (8.3 s): «(sin voz)»
+2. `t01` 00:42:29.40 → 00:42:52.30 (22.9 s): «(sin voz)»
+3. `t01` 00:42:55.72 → 00:43:11.52 (15.8 s): «(sin voz)»
 
+- ⚠ t01 00:42:21: palabra estirada «desea» 2540.1–2542.0 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
+- ⚠ t01 00:42:21: palabra estirada «ensanchar» 2542.0–2544.1 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
+- ⚠ t01 00:42:21: palabra estirada «mucho,» 2548.3–2550.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
+- ⚠ t01 00:42:29: palabra estirada «mucho,» 2548.3–2550.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
+- ⚠ t01 00:42:29: palabra estirada «experimentaste.» 2554.1–2555.7 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
+- ⚠ t01 00:42:29: palabra estirada «para» 2568.2–2570.4 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
+- ⚠ t01 00:42:55: palabra estirada «desde» 2591.2–2593.0 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)
