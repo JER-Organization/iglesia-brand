@@ -1,0 +1,9 @@
+{
+  "$nota": "Quién aparece en una claqueta: predicadores, pastores, invitados, ministerios. Lo edita /jer-directo. Un nombre, un cargo y cómo se escribe EXACTO (tildes, apellidos) lo confirma la persona o el equipo. «ejemplo»: true = dato de maqueta: el kit final se niega a armarse con él. «activo»: false = ya no sale en el kit (no se borra).",
+  "personas": [
+    { "slug": "ejemplo-pastor", "nombre": "Nombre Apellido", "cargo": "Pastor principal", "ejemplo": true, "activo": true },
+    { "slug": "ejemplo-pastora", "nombre": "Nombre Apellido", "cargo": "Pastora", "ejemplo": true, "activo": true },
+    { "slug": "ejemplo-invitado", "nombre": "Nombre Segundo Apellido Apellido", "cargo": "Predicador invitado · Iglesia de origen", "ejemplo": true, "activo": true },
+    { "slug": "ejemplo-alabanza", "nombre": "Nombre Apellido", "cargo": "Ministerio de alabanza", "ejemplo": true, "activo": true }
+  ]
+}

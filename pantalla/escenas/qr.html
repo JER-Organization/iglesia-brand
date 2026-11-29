@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- QR: la pantalla invita a HACER algo con el teléfono (pedir oración, tarjeta de conexión, inscribirse,
+     dar). Título corto, una frase, el QR grande a la derecha (≥ 30u: se escanea desde la mitad del salón)
+     y el enlace corto escrito debajo para quien no escanea. El código lo genera el build desde `qr` (URL):
+     no hace falta internet en el culto. Dejarlo en pantalla al menos 40 s. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>JER · qr</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../motor/escena.css">
+<style>
+  .safe { display: grid; grid-template-columns: 1fr auto; column-gap: calc(var(--u) * 8); align-items: center; padding-left: calc(var(--u) * 4); }
+  .sup { color: var(--c-acento); margin-bottom: calc(var(--u) * 2.5); }
+  .titulo { font-size: calc(var(--u) * 15); color: var(--c-sobre-fondo); }
+  .sub { max-width: 90%; margin-top: calc(var(--u) * 3); color: var(--c-sobre-fondo); }
+  .codigo { display: grid; justify-items: center; gap: calc(var(--u) * 2.4); margin-right: calc(var(--u) * 2); }
+  .codigo img { width: calc(var(--u) * 36); aspect-ratio: 1; background: #fff; padding: calc(var(--u) * 1.2); border-radius: var(--r-sm); }
+  .enlace { color: var(--c-sobre-fondo); font-size: calc(var(--u) * 3.2); text-transform: none; letter-spacing: .04em; }
+  .jer { position: absolute; left: calc(var(--u) * 4); bottom: 0; width: calc(var(--u) * 11); color: var(--c-sobre-fondo); opacity: .85; }
+</style>
+</head>
+<body>
+<div class="canvas grano" data-composition-id="escena" data-width="1920" data-height="1080">
+  <div class="capa atras"></div>
+  <div class="safe">
+    <div>
+      <p class="etiqueta sup" data-slot="etiqueta"></p>
+      <h1 class="display titulo" data-slot="titulo"></h1>
+      <p class="lectura sub" data-slot="subtitulo"></p>
+    </div>
+    <div class="codigo"><img alt=""><p class="etiqueta enlace" data-slot="enlace"></p></div>
+    <div class="jer"></div>
+  </div>
+  <div class="capa frente"></div>
+  <div class="vineta"></div>
+</div>
+<script src="../motor/vendor/gsap-3.15.1.min.js"></script>
+<script src="../motor/escena.js"></script>
+<script>
+Escena.iniciar({
+  entrada: 4, ciclo: 24,
+  armar(d, E) {
+    if (!Array.isArray(d.texto.titulo)) E.envolver(".titulo");
+    const img = document.querySelector(".codigo img");
+    if (d.qr_img) img.src = d.qr_img; else img.style.visibility = "hidden";
+  },
+  animar(tl, E) {
+    E.entrarFondo(tl, 0);
+    E.entrarObjetos(tl, 0.3);
+    E.aparecer(tl, ".sup", 0.6, { y: 1 });
+    E.lineas(tl, ".titulo", 0.8, { dur: 1.2 });
+    E.aparecer(tl, ".sub", 1.8);
+    tl.fromTo(".codigo", { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 1, ease: "back.out(1.4)" }, 1.6);
+    E.logo(tl, 3);
+  },
+});
+</script>
+</body>
+</html>

@@ -17,6 +17,7 @@ Carpetas en Drive (IDs en plan/drive.json):
     JER/Fotos/<evento>/<evento>_<slug>_v<N>_<original|foto|recorte>   (PRIVADA: personas reales, nunca por enlace)
     JER/Videos/<campaña>/<short>-drive.mp4                        (PRIVADA: personas reales; shorts/<id>/drive.json)
     JER/Sonidos/<tipo>/<slug>_v<N>.<mp3|wav>                    (compartida por enlace, como los assets)
+    JER/Directo/<kit>/<kit>_v<N>_<archivo>                      (gráficas de transmisión, /jer-directo; por enlace)
 
 La SUBIDA la hace Claude con el conector Google Drive (create_file con referencia «sha256:<hex>:<ruta>»).
 La BAJADA no usa el conector (devolvería base64 a la conversación): usa el enlace público con curl.
@@ -33,9 +34,10 @@ ROOT = Path(__file__).resolve().parent.parent
 A = ROOT / "assets"
 CACHE = ROOT / "plan" / "drive.json"
 MIME = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".mp3": "audio/mpeg", ".wav": "audio/wav",
-        ".mp4": "video/mp4"}
+        ".mp4": "video/mp4", ".mov": "video/quicktime", ".webm": "video/webm"}
 FIRMAS = (b"\x89PNG", b"\xff\xd8", b"ID3", b"\xff\xfb", b"\xff\xf3", b"RIFF")   # png, jpg, mp3, wav
-ES_MP4 = b"ftyp"                                   # mp4: «ftyp» en los bytes 4–8
+ES_MP4 = b"ftyp"                                   # mp4 y mov: «ftyp» en los bytes 4–8
+FIRMAS += (b"\x1a\x45\xdf\xa3",)                     # webm (EBML)
 DL = "https://drive.usercontent.google.com/download?id={id}&export=download&confirm=t"
 
 
@@ -102,6 +104,14 @@ def _binarios():
         ids = json.loads(dj.read_text()) if dj.exists() else {}
         yield {"tipo": "video", "json": dj, "v": 1, "clave": "mp4", "ruta": f, "id": ids.get("mp4"),
                "privado": True, "nombre": f.name, "carpeta": f"JER/Videos/{camp}"}
+    for m in sorted((ROOT / "directo").glob("kits/*/manifest.json")):   # transmisión (/jer-directo)
+        man = json.loads(m.read_text())
+        kit = m.parent.name
+        for v in man.get("versiones", []):
+            for nombre, rel in v.get("archivos", {}).items():
+                yield {"tipo": "directo", "json": m, "v": v["v"], "clave": nombre, "ruta": ROOT / rel,
+                       "id": v.get("drive", {}).get(nombre), "nombre": f"{kit}_v{v['v']}_{nombre}",
+                       "carpeta": f"JER/Directo/{kit}"}
     for m in sorted((ROOT / "artes").glob("*/*/manifest.json")):
         man = json.loads(m.read_text())
         camp, ident = m.parent.parent.name, m.parent.name
@@ -163,7 +173,7 @@ def cmd_registrar(ruta: str, fid: str) -> int:
             return 0
         data = json.loads(b["json"].read_text())
         v = next(x for x in data["versiones"] if x["v"] == b["v"])
-        if b["tipo"] in ("asset", "foto", "sonido"):
+        if b["tipo"] in ("asset", "foto", "sonido", "directo"):
             v.setdefault("drive", {})[b["clave"]] = fid
         else:
             v.setdefault("drive", {})[b["clave"]] = f"https://drive.google.com/file/d/{fid}/view"

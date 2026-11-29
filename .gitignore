@@ -59,3 +59,13 @@ shorts/_kit/referencias/*/hojas/
 
 # Claude Code: permisos locales de cada máquina
 .claude/settings.local.json
+
+# Transmisión (/jer-directo): build/ y maqueta/ se regeneran; los PNG/MOV/WebM de cada versión van a Drive
+# «JER/Directo/<kit>» (tools/drive.sh); en git quedan kit.json, manifest.json (con los IDs) y los datos
+directo/kits/*/build/
+directo/kits/*/maqueta/
+directo/kits/*/v*/*.png
+directo/kits/*/v*/*.jpg
+directo/kits/*/v*/*.mov
+directo/kits/*/v*/*.webm
+directo/kits/*/v*/*.mp4

@@ -1,0 +1,21 @@
+{
+  "$nota": "Kit de transmisión de la marca madre JER (todo el año, fuera de campaña). Banda a −9°, Archivo negra itálica expandida, ámbar como único acento, sin objetos. Lo edita /jer-directo.",
+  "kit": "jer",
+  "titulo": "Transmisión · JER (marca madre)",
+  "tokens": "brand/tokens.json",
+  "estilo": "jer",
+  "full": { "particulas": 12 },
+  "piezas": [
+    { "id": "claqueta", "pieza": "claqueta", "persona": "*" },
+    { "id": "tema", "pieza": "tema", "texto": { "etiqueta": "Prédica", "titulo": "[EJEMPLO] Tu pasado no gobierna tu futuro", "predicador": "ejemplo-pastor" } },
+    { "id": "cita", "pieza": "cita", "texto": { "texto": "[EJEMPLO] Si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron.", "ref": "2 Corintios 5:17" } },
+    { "id": "redes", "pieza": "redes", "texto": { "etiqueta": "Síguenos" } },
+    { "id": "oracion", "pieza": "oracion", "texto": {} },
+    { "id": "mosca", "pieza": "mosca" },
+    { "id": "inicio", "pieza": "inicio", "texto": { "script": "Bienvenidos a casa", "cuenta": 5 } },
+    { "id": "pausa", "pieza": "pausa", "texto": {} },
+    { "id": "ofrenda", "pieza": "ofrenda", "texto": {} },
+    { "id": "fin", "pieza": "fin", "texto": { "script": "Mi casa, mi familia" } },
+    { "id": "miniatura", "pieza": "miniatura", "texto": { "etiqueta": "Prédica", "titulo": ["[EJEMPLO] Tu pasado", "no gobierna", "tu futuro"], "predicador": "ejemplo-pastor" } }
+  ]
+}

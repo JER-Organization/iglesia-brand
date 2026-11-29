@@ -1,0 +1,29 @@
+{
+  "$nota": "Kit de transmisión de la campaña «Una Navidad más» (6–27 dic). Estilo de la campaña: terciopelo bordó, filete crema, Playfair en nombres y títulos, la estrella de Belén colgando del borde. Lo edita /jer-directo.",
+  "kit": "navidad-2026",
+  "titulo": "Transmisión · Una Navidad más",
+  "tokens": "series/navidad-2026/tokens.json",
+  "estilo": "navidad",
+  "textura": "asset:texturas/terciopelo-bordo",
+  "adorno": { "src": "asset:navidad/estrella-belen-papel", "w": 8.5, "top": -0.38 },
+  "full": {
+    "velo": 0.42,
+    "objetos": [
+      { "src": "asset:navidad/estrella-belen-papel", "x": 72, "y": 24, "w": 14, "rot": 4, "capa": "atras", "mov": "cuelga" },
+      { "src": "asset:navidad/vela-encendida", "x": 86, "y": 80, "w": 15, "capa": "frente", "mov": "base" }
+    ]
+  },
+  "piezas": [
+    { "id": "claqueta", "pieza": "claqueta", "persona": "*" },
+    { "id": "tema", "pieza": "tema", "texto": { "etiqueta": "Una Navidad más", "titulo": "[EJEMPLO] El regalo que no se compra", "predicador": "ejemplo-pastor" } },
+    { "id": "cita", "pieza": "cita", "texto": { "texto": "[EJEMPLO] Os ha nacido hoy, en la ciudad de David, un Salvador, que es Cristo el Señor.", "ref": "Lucas 2:11" } },
+    { "id": "redes", "pieza": "redes", "texto": { "etiqueta": "Síguenos" } },
+    { "id": "oracion", "pieza": "oracion", "texto": {} },
+    { "id": "mosca", "pieza": "mosca" },
+    { "id": "inicio", "pieza": "inicio", "texto": { "script": "bienvenidos a casa", "cuenta": 5 } },
+    { "id": "pausa", "pieza": "pausa", "texto": { "script": "no te vayas" } },
+    { "id": "ofrenda", "pieza": "ofrenda", "texto": {} },
+    { "id": "fin", "pieza": "fin", "texto": { "script": "mi casa, mi familia" } },
+    { "id": "miniatura", "pieza": "miniatura", "texto": { "etiqueta": "Una Navidad más", "titulo": ["[EJEMPLO] El regalo", "que no se compra"], "predicador": "ejemplo-pastor" } }
+  ]
+}

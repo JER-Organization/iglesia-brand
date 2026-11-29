@@ -1,0 +1,17 @@
+{
+  "$nota": "Datos fijos de la iglesia que salen en la transmisión. Todo lo que no esté confirmado va como [POR CONFIRMAR: …]: en la maqueta se ve con recuadro punteado y el kit final no se arma hasta llenarlo. «qr_url»: el enlace al que lleva el QR (el build genera el código).",
+  "nombre": "JER Iglesia",
+  "lema": "Mi casa, mi familia",
+  "redes": [
+    { "red": "instagram", "usuario": "[POR CONFIRMAR: @usuario]" },
+    { "red": "facebook", "usuario": "[POR CONFIRMAR: página]" },
+    { "red": "youtube", "usuario": "[POR CONFIRMAR: @canal]" }
+  ],
+  "whatsapp": { "numero": "[POR CONFIRMAR: WhatsApp de oración]", "qr_url": null },
+  "culto": { "proximo": "[POR CONFIRMAR: día y hora del culto]" },
+  "ofrenda": {
+    "lineas": ["[POR CONFIRMAR: banco y tipo de cuenta]", "[POR CONFIRMAR: número de cuenta]", "[POR CONFIRMAR: titular / RUC]"],
+    "qr_url": null,
+    "qr_dato": "Escanea para dar"
+  }
+}

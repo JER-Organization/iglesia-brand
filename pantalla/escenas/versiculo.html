@@ -1,6 +1,8 @@
 <!doctype html>
 <!-- VERSÍCULO: lectura. Texto de lectura ≥ 6u, palabra por palabra al ritmo de quien lee en voz alta
-     (no más rápido), la cita al final. Movimiento del ciclo a la mitad: es un momento de atención. -->
+     (no más rápido), la cita al final. Movimiento del ciclo a la mitad: es un momento de atención.
+     Hasta 24 palabras por pantalla: el build parte un pasaje largo en fragmentos (slot «paso» = «1/3»).
+     *palabra* = énfasis (color acento): la frase clave que el predicador va a repetir. Con pocas palabras, más grande. -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -11,6 +13,9 @@
   .safe { display: flex; flex-direction: column; justify-content: center; padding-left: calc(var(--u) * 4); }
   .cita { max-width: 62%; color: var(--c-sobre-fondo); font-size: calc(var(--u) * 7); line-height: 1.16; text-wrap: balance; }
   .ref { display: flex; align-items: center; gap: calc(var(--u) * 2); margin-top: calc(var(--u) * 5); color: var(--c-acento); font-size: calc(var(--u) * 3.4); }
+  .cita.corta { font-size: calc(var(--u) * 8.6); max-width: 70%; }
+  .clave { color: var(--c-acento); font-style: italic; }
+  .paso { margin-left: auto; padding-left: calc(var(--u) * 2); opacity: .6; }
   .ref::before { content: ""; display: block; width: calc(var(--u) * 8); height: 2px; background: currentColor; }
 </style>
 </head>
@@ -19,7 +24,7 @@
   <div class="capa atras"></div>
   <div class="safe">
     <p class="lectura cita" data-slot="cita"></p>
-    <p class="etiqueta ref" data-slot="ref"></p>
+    <p class="etiqueta ref"><span data-slot="ref"></span><span class="paso" data-slot="paso"></span></p>
   </div>
   <div class="capa frente"></div>
   <div class="vineta"></div>
@@ -30,7 +35,24 @@
 let palabras = [];
 Escena.iniciar({
   ciclo: 30,
-  armar(d, E) { palabras = E.palabras(".cita"); },
+  armar(d, E) {
+    const el = document.querySelector(".cita");
+    let enfasis = false;
+    palabras = [];
+    const ws = el.textContent.split(/\s+/).filter(Boolean);
+    if (ws.length <= 14) el.classList.add("corta");
+    el.textContent = "";
+    for (const w of ws) {                     // *frase clave* → .clave (puede abarcar varias palabras)
+      const abre = w.startsWith("*"), cierra = w.endsWith("*") && (w.length > 1 || enfasis);
+      if (abre) enfasis = true;
+      const s = document.createElement("span");
+      s.className = "palabra" + (enfasis ? " clave" : "");
+      s.textContent = w.replace(/^\*|\*$/g, "");
+      el.append(s, document.createTextNode(" "));
+      palabras.push(s);
+      if (cierra) enfasis = false;
+    }
+  },
   animar(tl, E) {
     E.entrarFondo(tl, 0);
     E.entrarObjetos(tl, 0.3);

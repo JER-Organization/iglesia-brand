@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- PUNTOS DE LA PRÉDICA: un punto por pantalla (el build parte la lista `puntos` del deck). El número grande
+     ancla dónde va el mensaje; el punto es una frase corta en display; «apoyo» es UNA línea (≤ 12 palabras);
+     el versículo va en su propia diapositiva `versiculo`, no apretado aquí. Reemplaza la diapositiva de
+     «título + subtítulo + versículo + recuadro» que no se lee desde atrás. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>JER · puntos</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../motor/escena.css">
+<style>
+  .safe { display: grid; grid-template-columns: auto 1fr; column-gap: calc(var(--u) * 6); align-items: center; padding-left: calc(var(--u) * 4); }
+  .num { font-family: var(--f-display); font-weight: 900; font-size: calc(var(--u) * 38); line-height: .8; color: var(--c-acento);
+         opacity: .9; font-variant-numeric: tabular-nums; }
+  body[data-campana="jer"] .num { font-style: italic; font-stretch: 125%; }
+  .col { max-width: calc(var(--u) * 110); }
+  .sup { color: var(--c-sobre-fondo); opacity: .75; margin-bottom: calc(var(--u) * 3); }
+  .punto { font-size: calc(var(--u) * 10); color: var(--c-sobre-fondo); text-transform: uppercase; }
+  .apoyo { margin-top: calc(var(--u) * 4); max-width: 92%; color: var(--c-sobre-fondo); opacity: .92; }
+  .ref { margin-top: calc(var(--u) * 3.5); color: var(--c-acento); font-size: calc(var(--u) * 3.4); }
+  .jer { position: absolute; right: 0; top: 0; width: calc(var(--u) * 11); color: var(--c-sobre-fondo); opacity: .85; }
+</style>
+</head>
+<body>
+<div class="canvas grano" data-composition-id="escena" data-width="1920" data-height="1080">
+  <div class="capa atras"></div>
+  <div class="safe">
+    <p class="num" data-slot="numero"></p>
+    <div class="col">
+      <p class="etiqueta sup" data-slot="etiqueta"></p>
+      <h1 class="display punto" data-slot="punto"></h1>
+      <p class="lectura apoyo" data-slot="apoyo"></p>
+      <p class="etiqueta ref" data-slot="ref"></p>
+    </div>
+    <div class="jer"></div>
+  </div>
+  <div class="capa frente"></div>
+  <div class="vineta"></div>
+</div>
+<script src="../motor/vendor/gsap-3.15.1.min.js"></script>
+<script src="../motor/escena.js"></script>
+<script>
+Escena.iniciar({
+  entrada: 4, ciclo: 28,
+  armar(d, E) { if (!Array.isArray(d.texto.punto)) E.envolver(".punto"); },
+  animar(tl, E) {
+    E.entrarFondo(tl, 0);
+    E.entrarObjetos(tl, 0.3);
+    tl.fromTo(".num", { opacity: 0, scale: 0.85, y: 4 * E.u }, { opacity: 0.9, scale: 1, y: 0, duration: 1.4, ease: "power3.out" }, 0.4);
+    E.aparecer(tl, ".sup", 0.8, { y: 1 });
+    E.lineas(tl, ".punto", 1.0, { dur: 1.2 });
+    E.aparecer(tl, ".apoyo", 2.2);
+    E.aparecer(tl, ".ref", 2.8, { y: 0 });
+    E.logo(tl, 3.0);
+  },
+});
+</script>
+</body>
+</html>

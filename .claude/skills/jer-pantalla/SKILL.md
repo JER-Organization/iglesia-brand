@@ -41,6 +41,7 @@ iglesia-brand/
 | **Texto de redes en pantalla** | Una etiqueta de 3u se lee en el teléfono pero no desde la última fila | Lectura ≥ 5u (1/20 del alto) y títulos de 12–24u. Etiquetas de 3u o más, y solo para datos cortos. Ballet solo en tamaños grandes (≥ 9u) |
 | **Movimiento de reel** | Cortes rápidos y rebotes en plena oración distraen, y los destellos pueden afectar a personas fotosensibles | El ciclo es lento (24–30 s). `movimiento: 0.5` en oración y lectura. Nada parpadea más de 3 veces por segundo |
 | **Loop que salta** | Cada 24 s el fondo da un «tirón» visible | El ciclo es función de una fase `p` con frecuencias ENTERAS (`aplicarCiclo`). No meter tweens sueltos en el ciclo. `snap` mide la costura |
+| **El pasaje entero en una diapositiva** | Visto en el culto del 22 nov: título + subtítulo + 1 Cr 4:10 completo + un recuadro con Génesis = ~90 palabras a 2–3u en una pared LED. Nadie lo lee desde atrás | Una idea por pantalla: `puntos` para el bosquejo, `versiculo` (se parte solo en ≤ 24 palabras) para la lectura, y la frase clave entre `*asteriscos*`. El pasaje completo lo lee el predicador; la pantalla acompaña |
 | **Inventar texto** | Un versículo con otra versión, una hora falsa | El texto sale del plan (`plan/<campaña>.csv`) o del pedido. Lo no confirmado va con `[EJEMPLO]` o `[POR CONFIRMAR]` en `notas` y se avisa. La versión de la Biblia se confirma con el equipo |
 | **`tl.seek()` hacia Playwright** | `page.evaluate("…tl.seek(t)")` devuelve la línea de tiempo y Playwright se cuelga al serializarla (sin error, sin timeout) | Siempre `page.evaluate("t => { __escena.tl.seek(t, false); }", t)` (`seek()` en `pantalla.py`) |
 | **Rutas absolutas** | En la laptop se abre como archivo (`file://`): un `/lib/…` o una máscara CSS a otro archivo no carga | Rutas relativas en escenas y deck. El logo va como data URI (`--logo-jer`, lo pone el build). El deck es `build/deck.js`, no un JSON que haya que pedir con `fetch` |
@@ -123,6 +124,8 @@ sus objetos, y aquí solo se le pone el movimiento y la sala oscura.
   `blur`, `sombra`) más `mov`: `cuelga` (se mece desde el hilo) · `base` (quieto, solo paralaje) · `flota`
   (sube y baja) · `ninguno`. Si no se da, sale de la ficha (`anclaje`). `prof` 0–1: cuánto paralaje.
   `luz`: resplandor que titila (vela, farol), en % del objeto, con radio `r`.
+- `puntos` (escena `puntos`): lista de `{ "punto", "apoyo", "ref" }` o de textos → una diapositiva por punto.
+- `qr` (escena `qr`): la URL; el build genera el código.
 - `velo` 0–1 oscurece la textura. `movimiento` 0–1 escala todo el ciclo (0,5 en oración). `entrada` y
   `ciclo` sobrescriben los de la escena.
 
@@ -133,7 +136,9 @@ sus objetos, y aquí solo se le pone el movimiento y la sala oscura.
 | `reposo` | Antes del culto, entre momentos (tecla R) | `lema` | Fondo, objetos, logo, el lema se escribe |
 | `bienvenida` | Apertura | `titulo` `script` `pie` | Título desde máscara, caligráfica que se escribe |
 | `titulo` | Serie o campaña | `etiqueta` `titulo[]` `script` `fecha` | Líneas escalonadas, objeto que cuelga baja y se asienta |
-| `versiculo` | Lectura | `cita` `ref` | Palabra por palabra, al ritmo de quien lee en voz alta; la entrada dura lo que dura la lectura |
+| `versiculo` | Lectura | `cita` `ref` (`paso` lo pone el build) | Palabra por palabra, al ritmo de quien lee en voz alta; la entrada dura lo que dura la lectura. Hasta 24 palabras por pantalla: un pasaje más largo se parte solo en fragmentos (`1/3`) cortando en la puntuación; `cita` como lista = fragmentos a mano. `*frase clave*` va en color acento. ≤ 14 palabras → letra más grande |
+| `puntos` | Puntos de la prédica | `etiqueta` + lista `puntos` (`punto`, `apoyo`, `ref`) | Un punto por pantalla (el build hace `<id>-1…n`): número grande, el punto en display, UNA línea de apoyo. El versículo va aparte en `versiculo` |
+| `qr` | Que el salón HAGA algo con el teléfono (oración, conexión, inscripción, ofrenda) | `etiqueta` `titulo` `subtitulo` `enlace` + `qr` (URL, en la diapositiva) | El QR (36u, se escanea desde la mitad del salón) lo genera el build: sin internet en el culto. Dejarlo ≥ 40 s |
 | `anuncio` | Campaña, evento | `etiqueta` `titulo` `subtitulo` `fecha` | Título, frase, dato en una pastilla sólida |
 
 **Escena nueva** (cuenta regresiva, puntos de la prédica, letras de canciones, ofrenda): copiar la más

@@ -150,8 +150,22 @@ La pantalla gigante del salón es un formato propio, no un post agrandado. Se pr
   al escenario a contraluz y quema la cámara.
 - **Lectura desde la última fila.** Texto de lectura ≥ 5u (1/20 del alto), títulos de 12–24u, etiquetas
   de 3u o más solo para datos cortos. Ballet solo en grande (≥ 9u). Todo dentro del margen de 7,4 %.
+- **Una idea por pantalla** (v1.1, 2026-11-29). Un punto de la prédica por diapositiva; un versículo en
+  fragmentos de hasta 24 palabras, con la frase clave resaltada. Nunca título + versículo + recuadro juntos.
 - **Movimiento con propósito.** Una entrada de 3–5 s y luego un ciclo lento (24–30 s) que se repite sin
   salto: el terciopelo deriva, lo que cuelga se mece, la vela titila, suben partículas de luz. En
   oración y lectura, la mitad de movimiento. Nada parpadea más de 3 veces por segundo.
 - **Nunca el escritorio.** Si no hay nada que leer, está el reposo (logo + lema). Negro solo a propósito.
 - **Misma línea gráfica.** Tokens de la campaña, objetos de la librería con su física, grano y viñeta.
+
+## 13. Transmisión en vivo (v1, 2026-11-29)
+
+Lo que ve quien sigue el culto por YouTube o Facebook. Se produce con `/jer-directo` (`directo/`).
+
+- **Es un teléfono, no una sala.** Las gráficas van encima de la cámara: claqueta en el tercio inferior
+  izquierdo, dentro del margen, texto ≥ 2,1u; el nombre en la tipografía de títulos de la capa activa, el
+  cargo en Archivo (datos).
+- **Una gráfica a la vez** sobre la cámara, más la mosca (logo arriba a la derecha).
+- **La campaña viste la transmisión:** marca madre = banda a −9° en noche con barra ámbar; Navidad =
+  terciopelo bordó, filete crema, corte a 9° y un objeto táctil que cuelga del borde.
+- **Nombres exactos.** Un nombre o cargo sin confirmar no sale al aire.

@@ -1,0 +1,23 @@
+{
+  "culto": "2026-11-22-rehecho",
+  "titulo": "Prueba: la diapositiva del 22 de noviembre rehecha con las escenas nuevas (puntos, versículo partido, QR)",
+  "tokens": "brand/tokens.json",
+  "reposo": "reposo",
+  "notas": "Demo. El texto sale de la diapositiva que se proyectó en el culto del 22 nov (punto 1 + 1 Crónicas 4:10 RVR1960, como estaba en pantalla). Antes: 4 bloques y ~90 palabras en una sola diapositiva. Ahora: 1 idea por pantalla. El QR es [EJEMPLO].",
+  "slides": [
+    { "id": "reposo", "escena": "reposo", "texto": { "lema": "Mi casa, mi familia" }, "particulas": 24 },
+    { "id": "punto", "escena": "puntos", "notas": "Un punto por pantalla; el operador avanza con →.",
+      "texto": { "etiqueta": "El mensaje de hoy" }, "particulas": 16,
+      "puntos": [
+        { "punto": "«¡Oh, si me dieras bendición!»", "apoyo": "La bendición de Dios debe estar presente en todo lo que hacemos." },
+        { "punto": "Dios estaba con José", "apoyo": "En casa ajena y en la cárcel, su presencia seguía con él.", "ref": "Génesis 39:2-3" }
+      ] },
+    { "id": "jabes", "escena": "versiculo", "notas": "Pasaje de 40 palabras: el build lo parte en 2 pantallas. La frase clave va entre *asteriscos*.",
+      "texto": { "cita": "E invocó Jabes al Dios de Israel, diciendo: *¡Oh, si me dieras bendición,* y ensancharas mi territorio, y si tu mano estuviera conmigo, y me libraras de mal, para que no me dañe! Y le otorgó Dios lo que pidió.",
+                 "ref": "1 Crónicas 4:10 · RVR1960" },
+      "velo": 0.5, "movimiento": 0.5, "particulas": 12 },
+    { "id": "oracion-qr", "escena": "qr", "notas": "[EJEMPLO] URL de prueba: poner el formulario real de oración o conexión.",
+      "texto": { "etiqueta": "¿Podemos orar por ti?", "titulo": "Escríbenos", "subtitulo": "Escanea y déjanos tu pedido. Un pastor te va a escribir esta semana.", "enlace": "[EJEMPLO] enlace corto" },
+      "qr": "https://example.org/oracion", "particulas": 14 }
+  ]
+}

@@ -52,6 +52,9 @@ FONDO_OSCURO = "asset:texturas/terciopelo-bordo"
 ESCENA_POR_PIEZA = {"lanzamiento": "titulo", "predica": "titulo"}
 ESCENA_DEFECTO = "anuncio"
 POR_CONFIRMAR = re.compile(r"\[POR CONFIRMAR", re.IGNORECASE)
+# Versículos en la pantalla grande (BRAND §12): hasta 24 palabras por pantalla. Un pasaje más largo se parte
+# en fragmentos que el operador avanza con el clicker; la referencia lleva «1/3».
+VERSICULO_MAX = 24
 
 
 def culto_dir(culto: str) -> Path:
@@ -215,6 +218,65 @@ def plan(campana: str | None, culto_fecha: str, slug: str | None, forzar: bool) 
     return 0
 
 
+def partir_cita(cita: str, maximo: int = VERSICULO_MAX) -> list[str]:
+    """Parte un pasaje en fragmentos de ≤ `maximo` palabras, parejos, cortando en la puntuación (. ; : , ! ?)."""
+    import math
+    palabras = cita.split()
+    if len(palabras) <= maximo:
+        return [cita]
+    objetivo = math.ceil(len(palabras) / math.ceil(len(palabras) / maximo))
+    clausulas, act = [], []
+    for w in palabras:
+        act.append(w)
+        if re.search(r"[.;:,!?»\u201d]$", w):
+            clausulas.append(act)
+            act = []
+    if act:
+        clausulas.append(act)
+    piezas = []                                       # una cláusula más larga que el máximo se corta por palabras
+    for c in clausulas:
+        while len(c) > maximo:
+            piezas.append(c[:objetivo])
+            c = c[objetivo:]
+        if c:
+            piezas.append(c)
+    out, cur = [], []
+    for c in piezas:
+        if cur and (len(cur) + len(c) > maximo or len(cur) >= objetivo):
+            out.append(cur)
+            cur = []
+        cur = cur + c
+    if cur:
+        out.append(cur)
+    return [" ".join(x) for x in out]
+
+
+def expandir(s: dict) -> list[dict]:
+    """Una diapositiva → varias: un versículo largo en fragmentos; una lista de `puntos` en un punto por pantalla."""
+    t = s.get("texto", {})
+    if s.get("escena") == "versiculo" and t.get("cita"):
+        partes = t["cita"] if isinstance(t["cita"], list) else partir_cita(t["cita"])
+        if len(partes) > 1:
+            return [{**s, "id": s["id"] if i == 0 else f"{s['id']}-{i + 1}",
+                     "texto": {**t, "cita": c, "paso": f"{i + 1}/{len(partes)}"},
+                     "notas": (s.get("notas", "") + f" Fragmento {i + 1}/{len(partes)}.").strip()}
+                    for i, c in enumerate(partes)]
+        return [{**s, "texto": {**t, "cita": partes[0]}}]
+    if s.get("escena") == "puntos" and s.get("puntos"):
+        out = []
+        for i, p in enumerate(s["puntos"]):
+            p = p if isinstance(p, dict) else {"punto": p}
+            out.append({**{k: v for k, v in s.items() if k != "puntos"}, "id": f"{s['id']}-{i + 1}",
+                        "texto": {**t, "numero": str(i + 1), **p}})
+        return out
+    return [s]
+
+
+def qr_svg(url: str) -> str:
+    import segno
+    return segno.make(url, error="m").svg_data_uri(dark="#121417", light="#ffffff", border=1, scale=10)
+
+
 def build(culto: str) -> dict:
     d = culto_dir(culto)
     deck = json.loads((d / "deck.json").read_text())
@@ -232,6 +294,10 @@ def build(culto: str) -> dict:
     fuera = [s["id"] for s in deck["slides"] if s.get("pendiente")]
     deck["slides"] = [aplicar_desde_arte(s) if s.get("desde_arte") else s
                       for s in deck["slides"] if not s.get("pendiente")]
+    deck["slides"] = [x for s in deck["slides"] for x in expandir(s)]
+    for s in deck["slides"]:
+        if s.get("qr"):                               # escena qr: el código se genera aquí (sin internet en el culto)
+            s["qr_img"] = qr_svg(s["qr"])
     for f in fuera:
         print(f"[pantalla] {f}: pendiente (texto sin confirmar) → no entra al deck")
     for s in deck["slides"]:
