@@ -110,15 +110,16 @@
   "por_que": "Un año nuevo empieza en la presencia de Dios → se acercan los 21 días de ayuno (para qué) → Mateo 6:33 → 2027 comienza buscando a Dios.",
   "notas_edicion": "t35 tiene 2–3 intentos por frase; se toma el limpio de cada una (ver por_que de cada segmento). t34 es otro guion de expectativa de ayuno (más largo, «para más información…»): queda de respaldo, no se mezcla (otra ropa/encuadre no verificado). Kit conversación y no calma: es una invitación a cámara en interior, no una oración; calma pondría fundidos entre frases de la misma toma (parece error) y subtítulos jer en vez de revelado. Sin `musica` ni `tokens`: cama del kit (esperanza-piano) y cierre de marca (la campaña ayuno-2027 no tiene tokens; los de mas-cerca no corresponden). Correcciones «Un»/«Se»: la transcripción actual pone esas palabras al final del intento anterior; si se re-transcribe y ya aparecen, quitar esas dos correcciones. Bordes medidos sobre el audio: Whisper en t35 va ~0,3–0,6 s adelantado.",
   "duracion": 26.5,
-  "avisos": []
+  "avisos": [],
+  "tokens": "navidad-2026"
  },
  "formato": "9x16",
  "subtitulos": true,
  "subtitulos_estilo": "revelado",
  "look": "mate",
  "kit": "conversacion",
- "tokens": "brand/tokens.json",
- "duracion": 29.72,
+ "tokens": "series/navidad-2026/tokens.json",
+ "duracion": 30.72,
  "palabras": [
   {
    "w": "Un",
@@ -563,5 +564,5 @@
   "cama": "musica/esperanza-piano",
   "ambiente": null
  },
- "armado": "2026-11-28T23:30:02"
+ "armado": "2026-11-28T23:44:06"
 }

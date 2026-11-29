@@ -1198,6 +1198,9 @@ def armar(slug: str, sid: str, formato: str | None, kit_nombre: str | None, musi
     subs = con_subtitulos(sh, sin_subtitulos)
     campana = sh.get("campana") or c.get("campana")
     tokp, tok = tokens_de(sh.get("tokens") or campana)
+    if tokp == ROOT / "brand/tokens.json":
+        log(f"⚠ cierre con la paleta BASE de la marca (azul): «{sh.get('tokens') or campana}» no tiene capa en series/. "
+            "Si la pieza sale en una temporada (p. ej. diciembre = navidad-2026), poner \"tokens\": \"<campaña>\" en cortes.json")
     kit = kit_de(kit_nombre or sh.get("kit"), campana, tok)
     look = sh.get("look") or kit.get("look") or "jer"
     if look not in LOOKS:

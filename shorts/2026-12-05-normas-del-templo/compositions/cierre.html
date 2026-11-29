@@ -4,7 +4,7 @@
   <style>
     @font-face { font-family: "Geist Mono"; src: url("assets/fonts/GeistMono.woff2"); font-weight: 100 900; font-display: block; }
     #cierre { position: absolute; inset: 0; opacity: 0; overflow: hidden; }
-    #c-fondo { position: absolute; inset: 0; background: var(--c-fondo, #4a1420); }
+    #c-fondo { position: absolute; inset: 0; background: var(--c-fondo, #4a1420) url(assets/cierre/fondo.jpg) center / cover no-repeat; }
     #c-vineta { position: absolute; inset: 0; background: radial-gradient(80% 62% at 50% 45%, transparent 35%, rgb(0 0 0 / .5)); }
     #cierre .ob { position: absolute; transform: translateX(-50%); filter: drop-shadow(0 9px 15px rgb(0 0 0 / .45)); }
     #c-centro { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); display: flex;
@@ -20,7 +20,7 @@
               letter-spacing: .08em; text-transform: uppercase; color: var(--c-sobre-fondo, #f3e8dc); opacity: .85; max-width: 82%;
               text-wrap: balance; }
   </style>
-  <div id="cierre" data-composition-id="cierre" data-width="1920" data-height="1080" data-duration="3.000">
+  <div id="cierre" data-composition-id="cierre" data-width="1920" data-height="1080" data-duration="4.000">
     <div id="c-fondo"></div>
 
     <div id="c-vineta"></div>
@@ -31,7 +31,7 @@
     </div>
   </div>
   <script>
-    const O = [], T = 3.000, H = 1080;
+    const O = [], T = 4.000, H = 1080;
     const tl = gsap.timeline({ paused: true });
     // 1. Fondo. 2. JER solo, al centro del bloque. 3. El logo sube a su sitio y entra el lema; el resaltado crece
     // de izquierda a derecha. 4. El dato.

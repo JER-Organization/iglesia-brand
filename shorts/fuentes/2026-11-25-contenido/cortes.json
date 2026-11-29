@@ -1749,7 +1749,8 @@
       "por_que": "Un año nuevo empieza en la presencia de Dios → se acercan los 21 días de ayuno (para qué) → Mateo 6:33 → 2027 comienza buscando a Dios.",
       "notas_edicion": "t35 tiene 2–3 intentos por frase; se toma el limpio de cada una (ver por_que de cada segmento). t34 es otro guion de expectativa de ayuno (más largo, «para más información…»): queda de respaldo, no se mezcla (otra ropa/encuadre no verificado). Kit conversación y no calma: es una invitación a cámara en interior, no una oración; calma pondría fundidos entre frases de la misma toma (parece error) y subtítulos jer en vez de revelado. Sin `musica` ni `tokens`: cama del kit (esperanza-piano) y cierre de marca (la campaña ayuno-2027 no tiene tokens; los de mas-cerca no corresponden). Correcciones «Un»/«Se»: la transcripción actual pone esas palabras al final del intento anterior; si se re-transcribe y ya aparecen, quitar esas dos correcciones. Bordes medidos sobre el audio: Whisper en t35 va ~0,3–0,6 s adelantado.",
       "duracion": 26.5,
-      "avisos": []
+      "avisos": [],
+      "tokens": "navidad-2026"
     },
     {
       "id": "2026-12-05-normas-del-templo",
@@ -1840,14 +1841,14 @@
         },
         {
           "toma": "t40",
-          "in": 60.85,
+          "in": 62.35,
           "out": 65.05,
           "plano": "cerrado",
           "quien": 0,
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "por_que": "«Gracias… por cuidar nuestra casa» (se salta «No, lo que dijimos estaba bien»)"
+          "por_que": "«Gracias… por cuidar nuestra casa» (se salta «No, lo que dijimos estaba bien») · empieza en «Gracias»: antes murmura «Ajá, una, dos» (61,1–62,0)"
         },
         {
           "toma": "t40",
@@ -1916,7 +1917,8 @@
       "duracion": 50.5,
       "avisos": [
         "t40 00:01:00: palabra estirada «por» 61.9–63.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)"
-      ]
+      ],
+      "tokens": "navidad-2026"
     },
     {
       "id": "2026-12-04-comedia-cosas-de-iglesia",

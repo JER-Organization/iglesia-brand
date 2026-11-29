@@ -97,14 +97,14 @@
    },
    {
     "toma": "t40",
-    "in": 60.85,
+    "in": 62.35,
     "out": 65.05,
     "plano": "cerrado",
     "quien": 0,
     "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "por_que": "«Gracias… por cuidar nuestra casa» (se salta «No, lo que dijimos estaba bien»)",
+    "por_que": "«Gracias… por cuidar nuestra casa» (se salta «No, lo que dijimos estaba bien») · empieza en «Gracias»: antes murmura «Ajá, una, dos» (61,1–62,0)",
     "_encuadre": "cerrado de la persona 0 (x=0.536)"
    },
    {
@@ -175,15 +175,16 @@
   "duracion": 50.5,
   "avisos": [
    "t40 00:01:00: palabra estirada «por» 61.9–63.5 s: Whisper desalineado en este tramo (re-transcribir el tramo y corregir transcripcion.json)"
-  ]
+  ],
+  "tokens": "navidad-2026"
  },
  "formato": "16x9",
  "subtitulos": false,
  "subtitulos_estilo": "revelado",
  "look": "mate",
  "kit": "conversacion",
- "tokens": "brand/tokens.json",
- "duracion": 53.86,
+ "tokens": "series/navidad-2026/tokens.json",
+ "duracion": 53.36,
  "palabras": [
   {
    "w": "La",
@@ -829,74 +830,74 @@
   },
   {
    "w": "Gracias",
-   "s": 43.05,
-   "e": 44.07,
+   "s": 43.18,
+   "e": 43.96,
    "seg": 8
   },
   {
    "w": "por",
-   "s": 44.07,
-   "e": 45.71,
+   "s": 43.96,
+   "e": 44.24,
    "seg": 8
   },
   {
    "w": "cuidar",
-   "s": 45.71,
-   "e": 46.23,
+   "s": 44.24,
+   "e": 44.78,
    "seg": 8
   },
   {
    "w": "nuestra",
-   "s": 46.23,
-   "e": 46.53,
+   "s": 44.78,
+   "e": 45.04,
    "seg": 8
   },
   {
    "w": "casa.",
-   "s": 46.53,
-   "e": 46.95,
+   "s": 45.04,
+   "e": 45.42,
    "seg": 8
   },
   {
    "w": "Recuerda,",
-   "s": 47.35,
-   "e": 48.11,
+   "s": 45.85,
+   "e": 46.61,
    "seg": 9
   },
   {
    "w": "JER",
-   "s": 48.11,
-   "e": 48.67,
+   "s": 46.61,
+   "e": 47.17,
    "seg": 9
   },
   {
    "w": "es",
-   "s": 48.67,
-   "e": 48.91,
+   "s": 47.17,
+   "e": 47.41,
    "seg": 9
   },
   {
    "w": "mi",
-   "s": 48.91,
-   "e": 49.15,
+   "s": 47.41,
+   "e": 47.65,
    "seg": 9
   },
   {
    "w": "casa,",
-   "s": 49.15,
-   "e": 49.53,
+   "s": 47.65,
+   "e": 48.03,
    "seg": 9
   },
   {
    "w": "mi",
-   "s": 49.71,
-   "e": 49.91,
+   "s": 48.21,
+   "e": 48.41,
    "seg": 9
   },
   {
    "w": "familia.",
-   "s": 49.91,
-   "e": 50.33,
+   "s": 48.41,
+   "e": 48.83,
    "seg": 9
   }
  ],
@@ -904,5 +905,5 @@
   "cama": "musica/esperanza-piano",
   "ambiente": null
  },
- "armado": "2026-11-28T23:15:06"
+ "armado": "2026-11-28T23:42:00"
 }
