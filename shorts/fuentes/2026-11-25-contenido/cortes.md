@@ -56,19 +56,21 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 - ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 - ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
-## 2026-12-03-mas-cerca-03-no-eres-un-numero — No eres un número más (16 s)
+## 2026-12-03-mas-cerca-03-no-eres-un-numero — No eres un número más (19 s)
 
-**Gancho:** Eres parte de esta familia  
-**Por qué:** —  
+**Gancho:** No eres un número más  
+**Por qué:** La escena que todos conocen (venir, saludar e irse) → detrás hay una historia → por eso alguien te va a acompañar → tú importas.  
 **Portada:** —
 
-1. `t18` 00:00:22.50 → 00:00:27.54 (5.0 s): «detrás de cada persona hay una historia, una familia, sueños y también procesos»
-2. `t18` 00:00:27.54 → 00:00:29.00 (1.5 s): «Por eso estamos trabajando»
-3. `t18` 00:00:37.95 → 00:00:43.60 (5.6 s): «para que cada persona pueda tener a alguien que la acompañe en su caminar con Dios.»
-4. `t18` 00:00:43.75 → 00:00:47.40 (3.6 s): «Y queremos que sepas que tú eres importante para nosotros.»
+1. `t16` 00:00:04.30 → 00:00:08.10 (3.8 s): «(sin voz)»
+2. `t18` 00:00:21.68 → 00:00:27.54 (5.9 s): «(sin voz)»
+3. `t18` 00:00:27.54 → 00:00:31.42 (3.9 s): «(sin voz)»
+4. `t18` 00:00:41.14 → 00:00:43.60 (2.5 s): «(sin voz)»
+5. `t18` 00:00:43.85 → 00:00:47.24 (3.4 s): «(sin voz)»
 
 - ⚠ «Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 - ⚠ «Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
+- ⚠ «persona-centro»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)
 
 ## 2026-12-08-mas-cerca-02-ojo-whatsapp — ¡Ojo con tu WhatsApp! (15 s)
 

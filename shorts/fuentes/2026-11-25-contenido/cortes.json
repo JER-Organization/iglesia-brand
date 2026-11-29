@@ -361,99 +361,95 @@
       "titulo": "No eres un número más",
       "tipo": "reel",
       "campana": "mas-cerca-2026",
-      "gancho": "Eres parte de esta familia",
+      "gancho": "No eres un número más",
       "segmentos": [
         {
-          "toma": "t18",
-          "in": 22.5,
-          "out": 27.54,
-          "plano": "conjunto",
-          "camara": "deriva",
+          "toma": "t16",
+          "in": 4.3,
+          "out": 8.1,
+          "plano": "cerrado",
+          "quien": 2,
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "detrás de cada persona hay una historia, una familia, sueños y también procesos",
-          "por_que": "conjunto: presenta a quienes hablan",
-          "habla": 0
+          "por_que": "Roxana abre con la escena conocida; toma t16: la de t18 titubea"
+        },
+        {
+          "toma": "t18",
+          "in": 21.68,
+          "out": 27.54,
+          "plano": "medio",
+          "quien": 0,
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "Rosita: detrás de cada persona hay una historia"
         },
         {
           "toma": "t18",
           "in": 27.54,
-          "out": 29.0,
-          "plano": "medio",
-          "camara": "empuje",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Por eso estamos trabajando",
-          "por_que": "plano de quien habla (persona 2) · «Por eso estamos trabajando» de la toma fluida",
-          "empuje": 0.06,
+          "out": 31.42,
+          "plano": "cerrado",
           "quien": 2,
-          "habla": 2
-        },
-        {
-          "toma": "t18",
-          "in": 37.95,
-          "out": 43.6,
-          "plano": "conjunto",
-          "camara": "deriva",
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "para que cada persona pueda tener a alguien que la acompañe en su caminar con Dios.",
-          "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-          "habla": 2
+          "por_que": "Roxana: por eso estamos trabajando… (primer intento, limpio hasta «pueda tener»)"
         },
         {
           "toma": "t18",
-          "in": 43.75,
-          "out": 47.4,
-          "plano": "conjunto",
+          "in": 41.14,
+          "out": 43.6,
+          "plano": "medio",
+          "quien": 2,
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "…a alguien que la acompañe (segundo intento); el cambio cerrado→medio esconde la unión"
+        },
+        {
+          "toma": "t18",
+          "in": 43.85,
+          "out": 47.24,
+          "plano": "medio",
+          "quien": 1,
           "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Y queremos que sepas que tú eres importante para nosotros.",
-          "por_que": "conjunto al cierre: la frase es de todas",
-          "empuje": 0.06,
-          "habla": 1
+          "por_que": "la del centro cierra: tú eres importante",
+          "empuje": 0.05
         }
       ],
-      "enfasis": [
-        "cerca",
-        "contigo",
-        "acompañe",
-        "importante",
-        "WhatsApp"
-      ],
+      "enfasis": [],
       "personas": [
         "Roxana",
-        "Rosita"
+        "Rosita",
+        "persona-centro"
       ],
       "consentimiento": {
         "Roxana": "pendiente",
-        "Rosita": "pendiente"
+        "Rosita": "pendiente",
+        "persona-centro": "pendiente"
       },
       "cta": "Una iglesia más cerca de ti · JER Iglesia",
-      "correcciones": [
-        [
-          "GER",
-          "JER"
-        ],
-        [
-          "Jerez",
-          "JER"
-        ],
-        [
-          "detrás de cada",
-          "Detrás de cada"
-        ]
+      "cierre": {
+        "objetos": [],
+        "dato": true
+      },
+      "notas_edicion": "Mejor toma por frase (t16 para la apertura, t18 para el resto); la frase de Roxana se une entre dos intentos con cambio de plano. Corte a quien habla; tres voces, una idea.",
+      "kit": "conversacion",
+      "subtitulos": true,
+      "enfasis_grande": [
+        "una historia",
+        "tú eres importante"
       ],
-      "duracion": 15.8,
+      "por_que": "La escena que todos conocen (venir, saludar e irse) → detrás hay una historia → por eso alguien te va a acompañar → tú importas.",
+      "duracion": 19.4,
       "avisos": [
         "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-      ],
-      "cierre": {
-        "objetos": []
-      },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+        "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
+        "«persona-centro»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
+      ]
     },
     {
       "id": "2026-12-08-mas-cerca-02-ojo-whatsapp",

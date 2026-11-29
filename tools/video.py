@@ -1083,7 +1083,7 @@ def agrupar(pal: list[dict], maxp: int = 4) -> list[list[dict]]:
     grupos, g = [], []
     for i, w in enumerate(pal):
         g.append(w)
-        fin = re.search(r"[.,;:!?¿¡…]$", w["w"])
+        fin = re.search(r"[.,;:!?¿¡…]$", w["w"]) or (i + 1 < len(pal) and pal[i + 1].get("seg") != w.get("seg"))
         pausa = i + 1 < len(pal) and pal[i + 1]["s"] - w["e"] >= 0.25
         if len(g) >= maxp or fin or pausa or i + 1 == len(pal):
             resto = _arrastre(g) if not (fin or i + 1 == len(pal)) else []
@@ -1109,6 +1109,10 @@ def minusculas_de_whisper(pal: list[dict]) -> None:
     Si la palabra anterior no cierra oración y la palabra es común (no un nombre), va en minúscula."""
     for prev, w in zip(pal, pal[1:]):
         t = w["w"]
+        if t[:1].isupper() and prev.get("seg") != w.get("seg"):   # en un corte empieza otra oración: punto a la anterior
+            if not re.search(r"[.,;:!?…]$", prev["w"]):
+                prev["w"] += "."
+            continue
         if t[:1].isupper() and not re.search(r"[.!?…]$", prev["w"]) and t.lower().strip(".,;:!?…") in MINUSCULA_SI_SIGUE:
             w["w"] = t[0].lower() + t[1:]
 
@@ -1139,7 +1143,7 @@ def corregir(pal: list[dict], correcciones: list[list[str]]) -> None:
                 nuevas, t = [], s0
                 for x, peso in zip(b, pesos):
                     d = (e0 - s0) * peso / sum(pesos)
-                    nuevas.append({"w": x, "s": round(t, 3), "e": round(t + d, 3)})
+                    nuevas.append({"w": x, "s": round(t, 3), "e": round(t + d, 3), "seg": tramo[0].get("seg")})
                     t += d
                 if punt and not re.search(r"[.,;:!?…]$", nuevas[-1]["w"]):
                     nuevas[-1]["w"] += punt.group(0)
@@ -1242,7 +1246,7 @@ def armar(slug: str, sid: str, formato: str | None, kit_nombre: str | None, musi
             # Whisper corre los bordes: entra toda palabra que se pise con el tramo (recortada a él).
             if w["e"] > a + 0.08 and w["s"] < b - 0.08:
                 ws, we = max(w["s"], a), min(w["e"], b)
-                pal_seg.append({"w": w["w"], "s": round(t0 + ws - a, 3), "e": round(t0 + we - a, 3)})
+                pal_seg.append({"w": w["w"], "s": round(t0 + ws - a, 3), "e": round(t0 + we - a, 3), "seg": k})
         if (huerf := seg.get("reubicar")) and pal_seg:
             # Palabras que Whisper ubicó en el silencio de antes (`ajustar`): comparten el tiempo de la primera.
             nuevas = [*huerf, pal_seg[0]["w"]]
@@ -1251,7 +1255,7 @@ def armar(slug: str, sid: str, formato: str | None, kit_nombre: str | None, musi
             tt, rep = s0, []
             for x, peso in zip(nuevas, pesos):
                 dd = (e0 - s0) * peso / sum(pesos)
-                rep.append({"w": x, "s": round(tt, 3), "e": round(tt + dd, 3)})
+                rep.append({"w": x, "s": round(tt, 3), "e": round(tt + dd, 3), "seg": k})
                 tt += dd
             pal_seg[:1] = rep
         # La salida medida en el audio pasa del final de Whisper y alcanza la palabra que él pegó detrás
@@ -1613,7 +1617,8 @@ def agrupar_revelado(pal: list[dict], marca: list[int | None], maxp: int = 7) ->
         gm = m
         g.append(w)
         if m is None:
-            fin = re.search(r"[.,;:!?…]$", w["w"])
+            # Un renglón nunca cruza un corte de plano (otra frase, a veces otra persona), haya o no puntuación.
+            fin = re.search(r"[.,;:!?…]$", w["w"]) or (i + 1 < len(pal) and pal[i + 1].get("seg") != w.get("seg"))
             pausa = i + 1 < len(pal) and pal[i + 1]["s"] - w["e"] >= 0.3
             if len(g) >= maxp or fin or pausa or len(" ".join(x["w"] for x in g)) >= 34:
                 resto = [] if fin else _arrastre(g)
