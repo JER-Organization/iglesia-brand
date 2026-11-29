@@ -943,7 +943,7 @@ def diferencias(rows: list[dict], hoja: dict) -> dict:
         for c in COLS:
             if c in EQUIPO or c in PLANIFICA or c == "id" or c not in h:
                 continue
-            hv, cv = norm(h[c]), norm(r[c])
+            hv, cv = norm(h[c]), norm(valor_hoja(r, c))
             if hv != cv:
                 ignorados.append(f"{ident}.{ETIQUETA[c]}: hoja «{hv[:70]}» / CSV «{cv[:70]}» — columna de Claude: no se aplica")
         est_final = nuevo.get("estado", r["estado"])
@@ -1017,7 +1017,15 @@ def col_letra(i: int) -> str:
 
 
 def valor_hoja(r: dict, c: str) -> str:
-    return r.get(c, "")
+    """Valor de una columna en la hoja. «Arte (enlace)» de un short/video = el MP4 en Drive (shorts/<id>/drive.json),
+    para que el equipo lo baje desde la misma fila; la portada, si la hay, va después."""
+    v = r.get(c, "")
+    if c == "url_arte" and r.get("pieza") in ("short", "video"):
+        dj = ROOT / "shorts" / r["id"] / "drive.json"
+        mp4 = json.loads(dj.read_text()).get("mp4") if dj.exists() else None
+        if mp4:
+            v = f"video: https://drive.google.com/file/d/{mp4}/view" + (f" · {v}" if v else "")
+    return v
 
 
 def cmd_hoja(a) -> int:
