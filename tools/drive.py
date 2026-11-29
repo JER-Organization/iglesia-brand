@@ -13,7 +13,7 @@ Carpetas en Drive (IDs en plan/drive.json):
     JER/Assets/<tema>/<slug>_v<N>_<cutout|original>.<ext>     (compartida: cualquiera con el enlace, lector)
     JER/Artes/<campaña>/<id>/<id>_v<N>_<formato>.png          (la campaña compartida igual)
     JER/Fotos/<evento>/<evento>_<slug>_v<N>_<original|foto|recorte>   (PRIVADA: personas reales, nunca por enlace)
-    JER/Videos/<campaña>/<short>.mp4                              (PRIVADA: personas reales; shorts/<id>/drive.json)
+    JER/Videos/<campaña>/<short>-drive.mp4                        (PRIVADA: personas reales; shorts/<id>/drive.json)
     JER/Sonidos/<tipo>/<slug>_v<N>.<mp3|wav>                    (compartida por enlace, como los assets)
 
 La SUBIDA la hace Claude con el conector Google Drive (create_file con referencia «sha256:<hex>:<ruta>»).
@@ -81,7 +81,7 @@ def binarios():
                    "carpeta": f"JER/Sonidos/{tipo}"}
     for sj in sorted((ROOT / "shorts").glob("*/short.json")):      # reels renderizados (/jer-short): PRIVADOS
         sid = sj.parent.name
-        f = sj.parent / "renders" / f"{sid}.mp4"
+        f = sj.parent / "renders" / f"{sid}-drive.mp4"     # copia ≤ 7 MB (video.sh render/entrega)
         if not f.exists() and not (sj.parent / "drive.json").exists():
             continue
         info = json.loads(sj.read_text())

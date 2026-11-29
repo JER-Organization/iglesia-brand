@@ -103,7 +103,9 @@ pruebas, **siempre** una copia: nunca `marcar`/`sincronizar --aplicar` de ensayo
 
 ## Reels y shorts (`pieza=short`)
 
-Paquete = `shorts/<id>/renders/<id>.mp4` (1080×1920, −14 LUFS, de `/jer-short`) + la portada vigente de
+Paquete = `shorts/<id>/renders/<id>.mp4` (1080×1920, −14 LUFS, de `/jer-short`; en Drive va la copia
+`<id>-drive.mp4` ≤ 6,8 MB, porque el conector sube hasta 10 MB en base64 (≈ 7 MB de archivo); al rehacer un short, la copia vieja de Drive
+se manda a la papelera antes de subir la nueva: un solo MP4 por short en «JER/Videos/<campaña>») + la portada vigente de
 `/jer-arte` + caption + alt. `revisar` lee `shorts/fuentes/<fuente>/cortes.json` → `personas` y
 `consentimiento` de ese short (objeto `{persona: si|no|pendiente|de_espaldas}`; la persona que falta cuenta
 como `pendiente`): cada persona tiene que ser predicador/pastor/alabanza o tener `si`/`de_espaldas`; si no

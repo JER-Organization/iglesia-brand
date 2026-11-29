@@ -21,6 +21,8 @@
     tools/video.sh render <short> [--borrador]
         Render HyperFrames → acabado JER (look del short o del kit + grano) y sonido a −14 LUFS → renders/<short>.mp4
         (+ renders/<short>.srt, para subir aparte a YouTube o Facebook)
+    tools/video.sh entrega <short>
+        Rehace renders/<short>-drive.mp4 (≤ 6,8 MB, lo que sube a Drive; render ya la deja)
     tools/video.sh revisar <short>
         Lámina de revisión (un cuadro cada 1,5 s) + QA: duración, volumen, picos, subtítulos en zona segura
     tools/video.sh portada <short>
@@ -2032,8 +2034,38 @@ def render(sid: str, borrador: bool) -> Path:
     log(f"→ {final.relative_to(ROOT)} · {m['duracion']} s · {m['ancho']}×{m['alto']} · "
         f"{final.stat().st_size / 1e6:.1f} MB")
     if not borrador:
+        copia_drive(final)
         marcar_plan(sid, p)
     return final
+
+
+DRIVE_MB = 6.8          # el conector de Drive sube hasta 10 MB en base64 (≈ 7 MB de archivo)
+DRIVE_KBPS_1080 = 2500  # por debajo de esto, 1080 se ve peor que 720 bien codificado
+
+
+def copia_drive(final: Path) -> Path:
+    """Copia de entrega para Drive (≤ DRIVE_MB): dos pasadas a la tasa que cabe; si la tasa no alcanza para el
+    tamaño nativo, baja el lado corto a 720 (la fuente son proxies de 720p: no se pierde detalle real)."""
+    m = probe(final)
+    dst = final.with_name(f"{final.stem}-drive.mp4")
+    kbps = int(DRIVE_MB * 8000 / m["duracion"]) - 160
+    vf = []
+    if kbps < DRIVE_KBPS_1080 and min(m["ancho"], m["alto"]) > 720:
+        vf = ["-vf", "scale=720:-2:flags=lanczos" if m["ancho"] < m["alto"] else "scale=-2:720:flags=lanczos"]
+    log_pass = final.with_name(f".{final.stem}-2pass")
+    comun = ["-c:v", "libx264", "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps * 1.5)}k", "-bufsize", f"{kbps * 2}k",
+             "-preset", "slow", "-profile:v", "high", "-pix_fmt", "yuv420p", "-passlogfile", str(log_pass)]
+    run(["ffmpeg", "-v", "error", "-y", "-i", str(final), *vf, *comun, "-pass", "1", "-an", "-f", "null", "-"])
+    run(["ffmpeg", "-v", "error", "-y", "-i", str(final), *vf, *comun, "-pass", "2",
+         "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(dst)])
+    for f in final.parent.glob(f"{log_pass.name}*"):
+        f.unlink()
+    md = probe(dst)
+    mb = dst.stat().st_size / 1e6
+    log(f"→ copia para Drive {dst.name} · {md['ancho']}×{md['alto']} · {kbps} kb/s · {mb:.1f} MB")
+    if mb > 7:
+        log(f"⚠ la copia para Drive pesa {mb:.1f} MB (> 7): no se podrá subir desde Claude")
+    return dst
 
 
 def marcar_plan(sid: str, p: Path) -> None:
@@ -2340,6 +2372,8 @@ def main() -> int:
     v.add_argument("short")
     po = sub.add_parser("portada")
     po.add_argument("short")
+    en = sub.add_parser("entrega", help="rehace la copia ≤ 7 MB para Drive de un render existente")
+    en.add_argument("short")
     rf = sub.add_parser("referencia", help="mide un video de referencia → shorts/_kit/referencias/<slug>/")
     rf.add_argument("archivo")
     rf.add_argument("--slug", required=True)
@@ -2360,6 +2394,8 @@ def main() -> int:
         revisar(x.short)
     elif x.cmd == "portada":
         portada(x.short)
+    elif x.cmd == "entrega":
+        copia_drive(ROOT / "shorts" / x.short / "renders" / f"{x.short}.mp4")
     elif x.cmd == "referencia":
         referencia(x.archivo, x.slug, x.contra, x.texto)
     return 0

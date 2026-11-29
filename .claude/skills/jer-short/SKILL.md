@@ -12,6 +12,7 @@ cortes.json (dirigido por /jer-clips)
    └─► tools/video.sh armar ──► shorts/<id>/  proyecto HyperFrames: index.html + compositions/ + assets/
           recortes encuadrados y con color · kit · subtítulos · gancho · rótulos · insertos · cierre · sonido
    └─► tools/video.sh render ──► HyperFrames ──► look + grano · −14 LUFS ──► renders/<id>.mp4 + .srt
+          + renders/<id>-drive.mp4 (≤ 6,8 MB: lo que sube a Drive «JER/Videos/<campaña>»; `entrega` la rehace)
    └─► tools/video.sh revisar ──► revision/hoja.jpg + QA técnica     └─► portada ──► /jer-arte ──► /jer-publicar
 ```
 
