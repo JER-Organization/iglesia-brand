@@ -535,39 +535,23 @@
         {
           "toma": "t20",
           "in": 3.58,
-          "out": 5.19,
-          "plano": "conjunto",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Hola, soy Roxana.",
-          "por_que": "conjunto: presenta a quienes hablan",
-          "habla": 1
-        },
-        {
-          "toma": "t20",
-          "in": 5.19,
           "out": 6.56,
-          "plano": "cerrado",
+          "plano": "conjunto",
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Hola, soy Rosita.",
-          "por_que": "plano de quien habla (persona 0) · plano cerrado fijo: la idea o el dato",
-          "quien": 0,
-          "habla": 0
+          "por_que": "se presentan: Roxana y Rosita"
         },
         {
           "toma": "t20",
-          "in": 6.62,
+          "in": 6.56,
           "out": 10.72,
-          "plano": "conjunto",
-          "camara": "deriva",
+          "plano": "medio",
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Queremos estar en contacto contigo porque la pregunta sería,",
-          "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-          "habla": 0
+          "por_que": "Rosita: queremos estar en contacto contigo",
+          "quien": 0
         },
         {
           "toma": "t20",
@@ -577,44 +561,45 @@
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "¿tienes el mismo número de celular de hace dos años?",
-          "por_que": "plano de quien habla (persona 0) · punch-in: la pregunta del gancho",
-          "quien": 0,
-          "habla": 0
+          "por_que": "la pregunta: ¿el mismo número de hace dos años?",
+          "quien": 0
         },
         {
           "toma": "t20",
-          "in": 34.75,
-          "out": 37.0,
-          "plano": "conjunto",
-          "camara": "deriva",
+          "in": 26.9,
+          "out": 29.95,
+          "plano": "medio",
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "por lo tanto queremos actualizar tus datos.",
-          "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-          "habla": 0
+          "por_que": "porque a veces cambiamos… (intento limpio)",
+          "quien": 0
         },
         {
           "toma": "t20",
-          "in": 37.1,
-          "out": 39.5,
-          "plano": "conjunto",
+          "in": 32.55,
+          "out": 36.9,
+          "plano": "cerrado",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "…el número, la dirección: actualizar tus datos (unión escondida por el cambio de plano)",
+          "quien": 0
+        },
+        {
+          "toma": "t20",
+          "in": 37.05,
+          "out": 39.43,
+          "plano": "medio",
           "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Por eso queremos estar más cerca de ti.",
-          "por_que": "conjunto al cierre: la frase es de todas",
-          "empuje": 0.06,
-          "habla": 1
+          "por_que": "Roxana cierra: más cerca de ti",
+          "quien": 1,
+          "empuje": 0.05
         }
       ],
-      "enfasis": [
-        "cerca",
-        "contigo",
-        "acompañe",
-        "importante",
-        "WhatsApp"
-      ],
+      "enfasis": [],
       "personas": [
         "Roxana",
         "Rosita"
@@ -642,12 +627,20 @@
           "cargo": "Equipo Más Cerca"
         }
       ],
-      "duracion": 15.3,
+      "duracion": 20.5,
       "avisos": [],
       "cierre": {
-        "objetos": []
+        "objetos": [],
+        "dato": true
       },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+      "notas_edicion": "t20. Se presentan las dos en conjunto; Rosita pregunta (medio → cerrado en la pregunta). Su explicación se traba: se une el intento de 26,95 s («porque a veces cambiamos») con el de 32,6 s («el número de celular, de dirección…») con cambio de plano. Roxana cierra.",
+      "kit": "conversacion",
+      "enfasis_grande": [
+        "mismo número",
+        "más cerca de ti"
+      ],
+      "por_que": "Pregunta directa (¿el mismo número de hace dos años?) → por qué importa → actualizar datos → para estar cerca.",
+      "subtitulos": true
     },
     {
       "id": "2026-12-12-mas-cerca-06-quien-te-escribe",

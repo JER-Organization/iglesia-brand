@@ -179,3 +179,5 @@ lo ficha y lo cataloga para la próxima vez). Nunca se genera un recurso suelto 
 - Paleta y oficio: `/jer-edicion` → `shorts/_kit/CATALOG.md`, `references/oficio.md`.
 - Siguiente paso: `/jer-short`. Consentimiento: `/jer-foto`. Calendario: `/jer-plan`. Sonido: `/jer-sonido`.
 - La transcripción usa el mismo modelo que `/eva-transcripcion` (Whisper large-v3 local, nada sale de la máquina).
+
+| Palabra estirada (aviso de `cortes`) | Whisper alineó mal un tramo con trabas: una palabra dura segundos y las demás quedan comprimidas; subtítulos y bordes salen mal | Re-transcribir solo ese tramo, por partes (entre silencios, sin VAD), y corregir `tomas/<t>/transcripcion.json` (marcar el segmento con `"realineado"`); después elegir el intento limpio |

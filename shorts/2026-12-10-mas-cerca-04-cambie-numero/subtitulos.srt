@@ -11,29 +11,41 @@ soy Roxana. Hola,
 soy Rosita.
 
 4
-00:00:03,060 --> 00:00:06,280
-Queremos estar en contacto contigo porque la
+00:00:03,120 --> 00:00:06,180
+Queremos estar en contacto contigo porque
 
 5
-00:00:06,280 --> 00:00:06,940
-pregunta sería,
+00:00:06,180 --> 00:00:07,000
+la pregunta sería,
 
 6
-00:00:07,220 --> 00:00:09,640
-¿tienes el mismo número de celular de
+00:00:07,280 --> 00:00:09,360
+¿tienes el mismo número de celular
 
 7
-00:00:09,640 --> 00:00:10,420
-hace dos años?
+00:00:09,360 --> 00:00:10,480
+de hace dos años?
 
 8
-00:00:10,630 --> 00:00:12,670
-por lo tanto queremos actualizar tus datos.
+00:00:10,720 --> 00:00:13,650
+Porque a veces cambiamos
 
 9
-00:00:12,970 --> 00:00:14,990
-Por eso queremos estar más cerca de
+00:00:13,750 --> 00:00:14,710
+el número de celular,
 
 10
-00:00:14,990 --> 00:00:15,190
-ti.
+00:00:14,710 --> 00:00:15,870
+de dirección,
+
+11
+00:00:15,970 --> 00:00:17,950
+por lo tanto queremos actualizar tus datos.
+
+12
+00:00:18,230 --> 00:00:20,110
+Por eso queremos estar más cerca
+
+13
+00:00:20,110 --> 00:00:20,450
+de ti.

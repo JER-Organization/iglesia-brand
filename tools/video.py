@@ -530,6 +530,12 @@ def ajustar(seg: dict, pal: list[dict], dur: float, src: Path | None = None) -> 
     """
     av = []
     a, b = float(seg["in"]), float(seg["out"])
+    # Whisper a veces «estira» una palabra sobre una traba o una pausa (8 s para «cambiamos»): los subtítulos y los
+    # bordes de ese tramo no son fiables. Se re-transcribe el tramo por partes y se corrige transcripcion.json.
+    for w in pal or []:
+        if w["e"] > a and w["s"] < b and w["e"] - w["s"] > 1.5:
+            av.append(f"palabra estirada «{w['w']}» {w['s']:.1f}–{w['e']:.1f} s: Whisper desalineado en este tramo "
+                      "(re-transcribir el tramo y corregir transcripcion.json)")
     if pal and seg.get("ajustar", True):
         dentro = [w for w in pal if w["e"] > a + 0.05 and w["s"] < b - 0.05]
         if dentro:

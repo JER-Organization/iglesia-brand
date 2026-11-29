@@ -76,18 +76,18 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 4. `t13` 00:00:16.04 → 00:00:17.70 (1.7 s): «(sin voz)»
 
 
-## 2026-12-10-mas-cerca-04-cambie-numero — ¿Y si cambié de número? (15 s)
+## 2026-12-10-mas-cerca-04-cambie-numero — ¿Y si cambié de número? (20 s)
 
 **Gancho:** ¿Sigues con el mismo número?  
-**Por qué:** —  
+**Por qué:** Pregunta directa (¿el mismo número de hace dos años?) → por qué importa → actualizar datos → para estar cerca.  
 **Portada:** —
 
-1. `t20` 00:00:03.58 → 00:00:05.19 (1.6 s): «Hola, soy Roxana.»
-2. `t20` 00:00:05.19 → 00:00:06.56 (1.4 s): «Hola, soy Rosita.»
-3. `t20` 00:00:06.62 → 00:00:10.72 (4.1 s): «Queremos estar en contacto contigo porque la pregunta sería,»
-4. `t20` 00:00:10.72 → 00:00:14.25 (3.5 s): «¿tienes el mismo número de celular de hace dos años?»
-5. `t20` 00:00:34.75 → 00:00:37.00 (2.2 s): «por lo tanto queremos actualizar tus datos.»
-6. `t20` 00:00:37.10 → 00:00:39.50 (2.4 s): «Por eso queremos estar más cerca de ti.»
+1. `t20` 00:00:03.58 → 00:00:06.56 (3.0 s): «(sin voz)»
+2. `t20` 00:00:06.56 → 00:00:10.72 (4.2 s): «(sin voz)»
+3. `t20` 00:00:10.72 → 00:00:14.25 (3.5 s): «(sin voz)»
+4. `t20` 00:00:26.90 → 00:00:29.95 (3.1 s): «(sin voz)»
+5. `t20` 00:00:32.55 → 00:00:36.90 (4.4 s): «(sin voz)»
+6. `t20` 00:00:37.05 → 00:00:39.43 (2.4 s): «(sin voz)»
 
 
 ## 2026-12-12-mas-cerca-06-quien-te-escribe — ¿Quién te va a escribir? (18 s)
