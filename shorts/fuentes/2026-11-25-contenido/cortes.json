@@ -647,67 +647,54 @@
       "titulo": "¿Quién te va a escribir?",
       "tipo": "reel",
       "campana": "mas-cerca-2026",
-      "gancho": "Equipo Más Cerca",
+      "gancho": "¿Quién te va a escribir?",
       "segmentos": [
         {
           "toma": "t24",
-          "in": 6.3,
+          "in": 5.6,
           "out": 10.12,
           "plano": "conjunto",
-          "camara": "deriva",
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "vamos a presentarnos oficialmente porque nos vas a ver bastante por aquí.",
-          "por_que": "conjunto: presenta a quienes hablan",
-          "habla": 1
+          "por_que": "Roxana: nos vamos a presentar oficialmente (se ven las dos)"
         },
         {
           "toma": "t24",
           "in": 10.12,
-          "out": 12.85,
+          "out": 12.95,
           "plano": "cerrado",
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Y también nos vas a encontrar en tu WhatsApp.",
-          "por_que": "plano de quien habla (persona 0) · punch-in: WhatsApp",
-          "quien": 0,
-          "habla": 0
+          "por_que": "Rosita: también en tu WhatsApp",
+          "quien": 0
         },
         {
           "toma": "t24",
-          "in": 13.11,
+          "in": 12.95,
           "out": 20.41,
           "plano": "medio",
-          "camara": "deriva",
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Vamos a estar contactando a las personas en nuestra iglesia para conocerlas, actualizar datos y mantenernos conectados.",
-          "por_que": "plano de quien habla (persona 1) — corte a quien toma la palabra · conjunto entre planos individuales (respira, ubica a quién escucha)",
-          "habla": 1,
+          "por_que": "Roxana: para qué vamos a contactarte",
           "quien": 1
         },
         {
           "toma": "t24",
           "in": 20.41,
-          "out": 24.25,
-          "plano": "conjunto",
+          "out": 24.03,
+          "plano": "medio",
           "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Así que ya sabes, si recibes un mensaje, somos nosotras.",
-          "por_que": "conjunto al cierre: la frase es de todas",
-          "empuje": 0.06,
-          "habla": 0
+          "por_que": "Rosita remata: si recibes un mensaje, somos nosotras",
+          "quien": 0,
+          "empuje": 0.05
         }
       ],
-      "enfasis": [
-        "cerca",
-        "contigo",
-        "acompañe",
-        "importante",
-        "WhatsApp"
-      ],
+      "enfasis": [],
       "personas": [
         "Roxana",
         "Rosita"
@@ -735,12 +722,20 @@
           "cargo": "Equipo Más Cerca"
         }
       ],
-      "duracion": 17.7,
+      "duracion": 18.4,
       "avisos": [],
       "cierre": {
-        "objetos": []
+        "objetos": [],
+        "dato": true
       },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+      "notas_edicion": "t24 hasta «somos nosotras» (el intento de cierre posterior se traba). Roxana abre y explica; Rosita dice lo del WhatsApp y remata.",
+      "kit": "conversacion",
+      "enfasis_grande": [
+        "en tu WhatsApp",
+        "somos nosotras"
+      ],
+      "por_que": "Presentación oficial del equipo: nos vas a ver aquí y en tu WhatsApp; para qué; si te llega un mensaje, somos nosotras.",
+      "subtitulos": true
     },
     {
       "id": "2026-12-15-mas-cerca-05-crecer-acompanado",
@@ -751,82 +746,68 @@
       "segmentos": [
         {
           "toma": "t19",
-          "in": 3.3,
+          "in": 2.95,
           "out": 4.6,
           "plano": "conjunto",
-          "camara": "deriva",
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Te quiero hacer una pregunta,",
-          "por_que": "conjunto: presenta a quienes hablan",
-          "habla": 1
+          "por_que": "Melissa abre: te quiero hacer una pregunta (las tres)"
         },
         {
           "toma": "t19",
           "in": 4.6,
           "out": 10.3,
+          "plano": "cerrado",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "la pregunta: ¿dudas de tu fe y nadie con quién hablarlo?",
+          "quien": 1
+        },
+        {
+          "toma": "t19",
+          "in": 10.3,
+          "out": 18.72,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "no se trata de hacerlo solo: los líderes te acompañan",
+          "quien": 1
+        },
+        {
+          "toma": "t19",
+          "in": 34.2,
+          "out": 36.6,
+          "plano": "cerrado",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "Roxana: no tenemos que hacerlo solos (segundo intento)",
+          "quien": 2
+        },
+        {
+          "toma": "t19",
+          "in": 36.6,
+          "out": 38.9,
           "plano": "medio",
           "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "¿alguna vez has sentido que tienes preguntas sobre tu fe y que necesitas conversarlo con alguien?",
-          "por_que": "plano de quien habla (persona 1) · empuje: la pregunta sensible",
-          "empuje": 0.06,
-          "quien": 1,
-          "habla": 1
-        },
-        {
-          "toma": "t19",
-          "in": 10.4,
-          "out": 13.29,
-          "plano": "conjunto",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Bueno, y es que no se trata de hacerlo solo,",
-          "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-          "habla": 1
-        },
-        {
-          "toma": "t19",
-          "in": 13.29,
-          "out": 18.85,
-          "plano": "medio",
-          "camara": "empuje",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "por eso queremos que los líderes estén más cerca de ti acompañándote en este caminar espiritual",
-          "por_que": "plano de quien habla (persona 1) · empuje lento: lo íntimo o lo profundo",
-          "empuje": 0.06,
-          "quien": 1,
-          "habla": 1
-        },
-        {
-          "toma": "t19",
-          "in": 34.25,
-          "out": 39.1,
-          "plano": "conjunto",
-          "camara": "empuje",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "No tenemos que hacerlo solos, por eso queremos estar más cerca de ti.",
-          "por_que": "conjunto al cierre: la frase es de todas",
-          "empuje": 0.06,
-          "habla": "?"
+          "por_que": "Rosita cierra: más cerca de ti",
+          "quien": 0,
+          "empuje": 0.05
         }
       ],
-      "enfasis": [
-        "cerca",
-        "contigo",
-        "acompañe",
-        "importante",
-        "WhatsApp"
-      ],
+      "enfasis": [],
       "personas": [
+        "Melissa",
         "Roxana",
         "Rosita"
       ],
       "consentimiento": {
+        "Melissa": "si",
         "Roxana": "si",
         "Rosita": "si"
       },
@@ -841,56 +822,48 @@
           "JER"
         ]
       ],
-      "duracion": 20.3,
+      "duracion": 20.5,
       "avisos": [],
       "cierre": {
-        "objetos": []
+        "objetos": [],
+        "dato": true
       },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+      "notas_edicion": "t19. Melissa (centro) pregunta y explica; el cierre sale del segundo intento (34 s): Roxana «no tenemos que hacerlo solos», Rosita «por eso queremos estar más cerca de ti».",
+      "kit": "conversacion",
+      "enfasis_grande": [
+        "caminar espiritual",
+        "más cerca de ti"
+      ],
+      "por_que": "Pregunta que interpela (¿dudas de fe?) → no se camina solo → los líderes te acompañan → más cerca de ti.",
+      "subtitulos": true
     },
     {
       "id": "2026-12-17-mas-cerca-07-una-llamada",
       "titulo": "Una llamada puede hacer la diferencia",
       "tipo": "reel",
       "campana": "mas-cerca-2026",
-      "gancho": "Estar presentes también es amar",
+      "gancho": "Una llamada hace la diferencia",
       "segmentos": [
         {
           "toma": "t29",
           "in": 3.95,
-          "out": 5.34,
-          "plano": "conjunto",
-          "camara": "deriva",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "Soy Roxana.",
-          "por_que": "conjunto: presenta a quienes hablan",
-          "habla": 1
-        },
-        {
-          "toma": "t29",
-          "in": 5.34,
           "out": 7.0,
-          "plano": "cerrado",
+          "plano": "conjunto",
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Hola, soy Rosita.",
-          "por_que": "plano de quien habla (persona 0) · plano cerrado fijo: la idea o el dato",
-          "quien": 0,
-          "habla": 0
+          "por_que": "se presentan las dos"
         },
         {
           "toma": "t29",
-          "in": 9.24,
+          "in": 9.25,
           "out": 15.65,
-          "plano": "conjunto",
-          "camara": "deriva",
+          "plano": "medio",
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "algo que hemos aprendido es que a veces una llamada,",
-          "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-          "habla": 0
+          "por_que": "Rosita: lo que hemos aprendido",
+          "quien": 0
         },
         {
           "toma": "t29",
@@ -900,71 +873,56 @@
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "un mensaje, una simple pregunta, ¿cómo estás?, hace la gran diferencia.",
-          "por_que": "plano de quien habla (persona 0) · punch-in: una pregunta hace la diferencia",
-          "quien": 0,
-          "habla": 0
+          "por_que": "un mensaje, un ¿cómo estás?: hace la gran diferencia",
+          "quien": 0
         },
         {
           "toma": "t29",
           "in": 19.68,
           "out": 26.53,
-          "plano": "conjunto",
-          "camara": "deriva",
+          "plano": "medio",
+          "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Y justamente como iglesia queremos construir que estar pendiente de cada uno de ustedes",
-          "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-          "habla": 0
+          "por_que": "como iglesia, pendientes de cada uno",
+          "quien": 0
         },
         {
           "toma": "t29",
           "in": 26.53,
           "out": 31.3,
-          "plano": "medio",
-          "camara": "empuje",
-          "transicion": "corte",
-          "ajustar": false,
-          "texto": "y que cada persona se sienta acompañada y que no camina sola.",
-          "por_que": "plano de quien habla (persona 0) · empuje: que nadie camine solo",
-          "empuje": 0.06,
-          "quien": 0,
-          "habla": 0
-        },
-        {
-          "toma": "t29",
-          "in": 31.85,
-          "out": 36.8,
           "plano": "cerrado",
           "camara": "fijo",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Por eso ser parte de una iglesia es también ser parte de una comunidad que se cuida.",
-          "por_que": "plano de quien habla (persona 1) — corte a quien toma la palabra · conjunto entre planos individuales (respira, ubica a quién escucha)",
-          "habla": 1,
+          "por_que": "que nadie camine solo",
+          "quien": 0
+        },
+        {
+          "toma": "t29",
+          "in": 31.85,
+          "out": 36.85,
+          "plano": "medio",
+          "camara": "fijo",
+          "transicion": "corte",
+          "ajustar": false,
+          "por_que": "Roxana: una comunidad que se cuida",
           "quien": 1
         },
         {
           "toma": "t29",
-          "in": 36.95,
-          "out": 39.95,
-          "plano": "conjunto",
+          "in": 41.9,
+          "out": 45.01,
+          "plano": "medio",
           "camara": "empuje",
           "transicion": "corte",
           "ajustar": false,
-          "texto": "Por eso queremos estar más cerca de ti.",
-          "por_que": "conjunto al cierre: la frase es de todas",
-          "empuje": 0.06,
-          "habla": 1
+          "por_que": "Roxana cierra: más cerca de ti (segundo intento)",
+          "quien": 1,
+          "empuje": 0.05
         }
       ],
-      "enfasis": [
-        "cerca",
-        "contigo",
-        "acompañe",
-        "importante",
-        "WhatsApp"
-      ],
+      "enfasis": [],
       "personas": [
         "Roxana",
         "Rosita"
@@ -996,12 +954,22 @@
           "cargo": "Equipo Más Cerca"
         }
       ],
-      "duracion": 33.1,
-      "avisos": [],
+      "duracion": 33.2,
+      "avisos": [
+        "t29 00:00:41: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)"
+      ],
       "cierre": {
-        "objetos": []
+        "objetos": [],
+        "dato": true
       },
-      "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+      "notas_edicion": "t29 sin el «Algunas veces, no,» del arranque. Rosita lleva la idea (medio → cerrado en las imágenes concretas y en «no camina sola»); Roxana la cierra; «más cerca de ti» del segundo intento (más limpio).",
+      "kit": "conversacion",
+      "enfasis_grande": [
+        "gran diferencia",
+        "no camina sola"
+      ],
+      "por_que": "Lo aprendido (una llamada, un mensaje, un ¿cómo estás?) → queremos estar pendientes de cada uno → comunidad que se cuida → más cerca.",
+      "subtitulos": true
     },
     {
       "id": "2026-12-19-mas-cerca-08-no-solo-datos",
@@ -1566,7 +1534,9 @@
       },
       "cta": "Pronto te contamos · Más Cerca",
       "duracion": 27.6,
-      "avisos": [],
+      "avisos": [
+        "t14 00:00:10: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)"
+      ],
       "cierre": {
         "objetos": [],
         "dato": false
@@ -1921,7 +1891,10 @@
       },
       "cta": "21 días de ayuno · JER Iglesia",
       "duracion": 26.0,
-      "avisos": [],
+      "avisos": [
+        "t35 00:00:20: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)",
+        "t35 00:00:22: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)"
+      ],
       "cierre": {
         "objetos": []
       },

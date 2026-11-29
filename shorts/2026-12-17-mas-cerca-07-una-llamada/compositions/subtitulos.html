@@ -3,57 +3,61 @@
 <template>
   <style>
     #subs { position: absolute; inset: 0; pointer-events: none; }
-    #subs .g { position: absolute; left: 0; right: 0; bottom: 540px; padding: 0 97px; text-align: center;
-               font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 800; font-size: 74px; line-height: 1.08;
-               letter-spacing: -0.01em; color: #fff; opacity: 0; visibility: hidden; text-wrap: balance;
-               text-shadow: 0 2px 0 rgb(0 0 0 / .35), 0 0 24px rgb(0 0 0 / .55), 0 0 4px rgb(0 0 0 / .6); }
-    #subs .w { display: inline-block; transform-origin: 50% 80%; margin: 0 0.07em; }
+    #subs .g { position: absolute; left: 0; right: 0; bottom: 540px; padding: 0 140px; text-align: center;
+               font-family: var(--f-text, "Archivo"), sans-serif; font-weight: 600; font-size: 62px; line-height: 1.12;
+               letter-spacing: -0.02em; color: #fff; visibility: hidden; text-wrap: balance;
+               text-shadow: 0 0 2px rgb(0 0 0 / .55), 0 1px 3px rgb(0 0 0 / .45), 0 2px 18px rgb(0 0 0 / .40); }
+    #subs .g.big { font-weight: 800; line-height: 0.95; letter-spacing: -0.045em; white-space: nowrap;
+                   text-shadow: 0 2px 4px rgb(0 0 0 / .22), 0 4px 30px rgb(0 0 0 / .28); }
+    #subs .g.claro { text-shadow: 0 0 2px rgb(0 0 0 / .85), 0 1px 3px rgb(0 0 0 / .75), 0 2px 10px rgb(0 0 0 / .6), 0 0 30px rgb(0 0 0 / .45); }
+    #subs .w { display: inline-block; opacity: 0; }
+    #subs .big .w { opacity: 1; }
+    #subs .l { display: inline-block; opacity: 0; }
+    #subs .w.x { color: var(--c-acento, #e2a33c); }
   </style>
-  <div id="subs" data-composition-id="subtitulos" data-width="1080" data-height="1920" data-duration="33.06">
-        <div class="g" id="g0"><span class="w" id="g0w0">Soy</span> <span class="w" id="g0w1">Roxana.</span> <span class="w" id="g0w2">Hola,</span></div>
-        <div class="g" id="g1"><span class="w" id="g1w0">soy</span> <span class="w" id="g1w1">Rosita.</span></div>
-        <div class="g" id="g2"><span class="w" id="g2w0">Algo</span> <span class="w" id="g2w1">que</span> <span class="w" id="g2w2">hemos</span> <span class="w" id="g2w3">aprendido</span></div>
-        <div class="g" id="g3"><span class="w" id="g3w0">es</span> <span class="w" id="g3w1">que</span> <span class="w" id="g3w2">a</span> <span class="w" id="g3w3">veces</span></div>
-        <div class="g" id="g4"><span class="w" id="g4w0">una</span> <span class="w" id="g4w1">llamada,</span></div>
-        <div class="g" id="g5"><span class="w" id="g5w0">un</span> <span class="w" id="g5w1">mensaje,</span></div>
-        <div class="g" id="g6"><span class="w" id="g6w0">una</span> <span class="w" id="g6w1">simple</span> <span class="w" id="g6w2">pregunta,</span></div>
-        <div class="g" id="g7"><span class="w" id="g7w0">¿cómo</span> <span class="w" id="g7w1">estás?,</span></div>
-        <div class="g" id="g8"><span class="w" id="g8w0">hace</span> <span class="w" id="g8w1">la</span> <span class="w" id="g8w2">gran</span> <span class="w" id="g8w3">diferencia.</span></div>
-        <div class="g" id="g9"><span class="w" id="g9w0">Y</span> <span class="w" id="g9w1">justamente</span> <span class="w" id="g9w2">como</span> <span class="w" id="g9w3">iglesia</span></div>
-        <div class="g" id="g10"><span class="w" id="g10w0">queremos</span> <span class="w" id="g10w1">construir</span> <span class="w" id="g10w2">que</span> <span class="w" id="g10w3">estar</span></div>
-        <div class="g" id="g11"><span class="w" id="g11w0">pendiente</span> <span class="w" id="g11w1">de</span> <span class="w" id="g11w2">cada</span> <span class="w" id="g11w3">uno</span></div>
-        <div class="g" id="g12"><span class="w" id="g12w0">de</span> <span class="w" id="g12w1">ustedes</span> <span class="w" id="g12w2">y</span> <span class="w" id="g12w3">que</span></div>
-        <div class="g" id="g13"><span class="w" id="g13w0">cada</span> <span class="w" id="g13w1">persona</span> <span class="w" id="g13w2">se</span> <span class="w" id="g13w3">sienta</span></div>
-        <div class="g" id="g14"><span class="w" id="g14w0">acompañada</span> <span class="w" id="g14w1">y</span> <span class="w" id="g14w2">que</span> <span class="w" id="g14w3">no</span></div>
-        <div class="g" id="g15"><span class="w" id="g15w0">camina</span> <span class="w" id="g15w1">sola.</span></div>
-        <div class="g" id="g16"><span class="w" id="g16w0">Por</span> <span class="w" id="g16w1">eso</span> <span class="w" id="g16w2">ser</span> <span class="w" id="g16w3">parte</span></div>
-        <div class="g" id="g17"><span class="w" id="g17w0">de</span> <span class="w" id="g17w1">una</span> <span class="w" id="g17w2">iglesia</span> <span class="w" id="g17w3">es</span></div>
-        <div class="g" id="g18"><span class="w" id="g18w0">también</span> <span class="w" id="g18w1">ser</span> <span class="w" id="g18w2">parte</span> <span class="w" id="g18w3">de</span></div>
-        <div class="g" id="g19"><span class="w" id="g19w0">una</span> <span class="w" id="g19w1">comunidad</span> <span class="w" id="g19w2">que</span> <span class="w" id="g19w3">se</span></div>
-        <div class="g" id="g20"><span class="w" id="g20w0">cuida.</span></div>
-        <div class="g" id="g21"><span class="w" id="g21w0">Por</span> <span class="w" id="g21w1">eso</span> <span class="w" id="g21w2">queremos</span> <span class="w" id="g21w3">estar</span></div>
-        <div class="g" id="g22"><span class="w" id="g22w0">más</span> <span class="w" id="g22w1">cerca</span> <span class="w" id="g22w2">de</span> <span class="w" id="g22w3">ti.</span></div>
+  <div id="subs" data-composition-id="subtitulos" data-width="1080" data-height="1920" data-duration="33.95">
+        <div class="g claro" id="g0"><span class="w" id="g0w0">Soy</span> <span class="w" id="g0w1">Roxana.</span></div>
+        <div class="g claro" id="g1"><span class="w" id="g1w0">Hola,</span></div>
+        <div class="g claro" id="g2"><span class="w" id="g2w0">soy</span> <span class="w" id="g2w1">Rosita.</span></div>
+        <div class="g claro" id="g3"><span class="w" id="g3w0">Algo</span> <span class="w" id="g3w1">que</span> <span class="w" id="g3w2">hemos</span> <span class="w" id="g3w3">aprendido</span> <span class="w" id="g3w4">es</span></div>
+        <div class="g claro" id="g4"><span class="w" id="g4w0">que</span> <span class="w" id="g4w1">a</span> <span class="w" id="g4w2">veces</span> <span class="w" id="g4w3">una</span> <span class="w" id="g4w4">llamada,</span></div>
+        <div class="g claro" id="g5"><span class="w" id="g5w0">un</span> <span class="w" id="g5w1">mensaje,</span></div>
+        <div class="g claro" id="g6"><span class="w" id="g6w0">una</span> <span class="w" id="g6w1">simple</span> <span class="w" id="g6w2">pregunta,</span></div>
+        <div class="g claro" id="g7"><span class="w" id="g7w0">¿cómo</span> <span class="w" id="g7w1">estás?,</span></div>
+        <div class="g claro" id="g8"><span class="w" id="g8w0">hace</span></div>
+        <div class="g big claro" id="g9" style="font-size:100px;bottom:445px"><span class="w" id="g9w0"><span class="l">L</span><span class="l">A</span></span> <span class="w" id="g9w1"><span class="l">G</span><span class="l">R</span><span class="l">A</span><span class="l">N</span></span><br><span class="w" id="g9w2"><span class="l">D</span><span class="l">I</span><span class="l">F</span><span class="l">E</span><span class="l">R</span><span class="l">E</span><span class="l">N</span><span class="l">C</span><span class="l">I</span><span class="l">A</span></span></div>
+        <div class="g claro" id="g10"><span class="w" id="g10w0">Y</span> <span class="w" id="g10w1">justamente</span> <span class="w" id="g10w2">como</span> <span class="w" id="g10w3">iglesia</span> <span class="w" id="g10w4">queremos</span></div>
+        <div class="g claro" id="g11"><span class="w" id="g11w0">construir</span> <span class="w" id="g11w1">que</span> <span class="w" id="g11w2">estar</span> <span class="w" id="g11w3">pendiente</span></div>
+        <div class="g claro" id="g12"><span class="w" id="g12w0">de</span> <span class="w" id="g12w1">cada</span> <span class="w" id="g12w2">uno</span> <span class="w" id="g12w3">de</span> <span class="w" id="g12w4">ustedes</span></div>
+        <div class="g claro" id="g13"><span class="w" id="g13w0">y</span> <span class="w" id="g13w1">que</span> <span class="w" id="g13w2">cada</span> <span class="w" id="g13w3">persona</span> <span class="w" id="g13w4">se</span> <span class="w" id="g13w5">sienta</span> <span class="w" id="g13w6">acompañada</span></div>
+        <div class="g claro" id="g14"><span class="w" id="g14w0">y</span> <span class="w" id="g14w1">que</span></div>
+        <div class="g big claro" id="g15" style="font-size:111px;bottom:435px"><span class="w" id="g15w0"><span class="l">N</span><span class="l">O</span></span> <span class="w" id="g15w1"><span class="l">C</span><span class="l">A</span><span class="l">M</span><span class="l">I</span><span class="l">N</span><span class="l">A</span></span><br><span class="w" id="g15w2"><span class="l">S</span><span class="l">O</span><span class="l">L</span><span class="l">A</span></span></div>
+        <div class="g claro" id="g16"><span class="w" id="g16w0">Por</span> <span class="w" id="g16w1">eso</span> <span class="w" id="g16w2">ser</span> <span class="w" id="g16w3">parte</span> <span class="w" id="g16w4">de</span> <span class="w" id="g16w5">una</span> <span class="w" id="g16w6">iglesia</span></div>
+        <div class="g claro" id="g17"><span class="w" id="g17w0">es</span> <span class="w" id="g17w1">también</span> <span class="w" id="g17w2">ser</span> <span class="w" id="g17w3">parte</span> <span class="w" id="g17w4">de</span> <span class="w" id="g17w5">una</span> <span class="w" id="g17w6">comunidad</span></div>
+        <div class="g claro" id="g18"><span class="w" id="g18w0">que</span> <span class="w" id="g18w1">se</span> <span class="w" id="g18w2">cuida.</span></div>
+        <div class="g claro" id="g19"><span class="w" id="g19w0">Por</span> <span class="w" id="g19w1">eso</span> <span class="w" id="g19w2">queremos</span> <span class="w" id="g19w3">estar</span> <span class="w" id="g19w4">más</span> <span class="w" id="g19w5">cerca</span></div>
+        <div class="g claro" id="g20"><span class="w" id="g20w0">de</span> <span class="w" id="g20w1">ti.</span></div>
   </div>
   <script>
-    const G = [[{"s": 0.1, "e": 0.78, "x": false}, {"s": 0.78, "e": 1.3, "x": false}, {"s": 1.48, "e": 2.16, "x": false}], [{"s": 2.22, "e": 2.48, "x": false}, {"s": 2.48, "e": 2.92, "x": false}], [{"s": 3.14, "e": 4.1, "x": false}, {"s": 4.1, "e": 5.4, "x": false}, {"s": 5.4, "e": 6.5, "x": false}, {"s": 6.5, "e": 7.46, "x": false}], [{"s": 7.46, "e": 7.86, "x": false}, {"s": 7.86, "e": 8.02, "x": false}, {"s": 8.02, "e": 8.16, "x": false}, {"s": 8.16, "e": 8.46, "x": false}], [{"s": 8.46, "e": 8.86, "x": false}, {"s": 8.86, "e": 9.46, "x": false}], [{"s": 9.46, "e": 9.64, "x": false}, {"s": 9.64, "e": 10.16, "x": false}], [{"s": 10.22, "e": 10.46, "x": false}, {"s": 10.46, "e": 10.8, "x": false}, {"s": 10.8, "e": 11.3, "x": false}], [{"s": 11.52, "e": 11.8, "x": false}, {"s": 11.8, "e": 12.26, "x": false}], [{"s": 12.26, "e": 12.62, "x": false}, {"s": 12.62, "e": 12.82, "x": false}, {"s": 12.82, "e": 12.98, "x": false}, {"s": 12.98, "e": 13.38, "x": false}], [{"s": 13.6, "e": 14.22, "x": false}, {"s": 14.22, "e": 14.54, "x": false}, {"s": 14.54, "e": 15.02, "x": false}, {"s": 15.02, "e": 15.36, "x": false}], [{"s": 15.36, "e": 15.72, "x": false}, {"s": 15.72, "e": 16.78, "x": false}, {"s": 16.78, "e": 17.54, "x": false}, {"s": 17.54, "e": 18.2, "x": false}], [{"s": 18.2, "e": 18.72, "x": false}, {"s": 18.72, "e": 18.9, "x": false}, {"s": 18.9, "e": 19.08, "x": false}, {"s": 19.08, "e": 19.36, "x": false}], [{"s": 19.36, "e": 19.56, "x": false}, {"s": 19.56, "e": 20.34, "x": false}, {"s": 20.34, "e": 21.08, "x": false}, {"s": 21.08, "e": 21.38, "x": false}], [{"s": 21.38, "e": 21.64, "x": false}, {"s": 21.64, "e": 22.06, "x": false}, {"s": 22.06, "e": 22.3, "x": false}, {"s": 22.3, "e": 22.8, "x": false}], [{"s": 22.8, "e": 23.68, "x": false}, {"s": 23.68, "e": 23.92, "x": false}, {"s": 23.92, "e": 24.04, "x": false}, {"s": 24.04, "e": 24.2, "x": false}], [{"s": 24.2, "e": 24.62, "x": false}, {"s": 24.62, "e": 24.88, "x": false}], [{"s": 25.23, "e": 25.71, "x": false}, {"s": 25.71, "e": 25.99, "x": false}, {"s": 25.99, "e": 26.17, "x": false}, {"s": 26.17, "e": 26.53, "x": false}], [{"s": 26.53, "e": 26.63, "x": false}, {"s": 26.63, "e": 26.73, "x": false}, {"s": 26.73, "e": 27.09, "x": false}, {"s": 27.09, "e": 27.51, "x": false}], [{"s": 27.51, "e": 27.79, "x": false}, {"s": 27.79, "e": 28.07, "x": false}, {"s": 28.07, "e": 28.41, "x": false}, {"s": 28.41, "e": 28.59, "x": false}], [{"s": 28.59, "e": 28.69, "x": false}, {"s": 28.69, "e": 29.09, "x": false}, {"s": 29.09, "e": 29.43, "x": false}, {"s": 29.43, "e": 29.51, "x": false}], [{"s": 29.51, "e": 29.95, "x": false}], [{"s": 30.16, "e": 30.76, "x": false}, {"s": 30.76, "e": 31.14, "x": false}, {"s": 31.14, "e": 31.42, "x": false}, {"s": 31.42, "e": 31.88, "x": false}], [{"s": 31.88, "e": 32.16, "x": false}, {"s": 32.16, "e": 32.48, "x": true}, {"s": 32.48, "e": 32.78, "x": false}, {"s": 32.78, "e": 32.98, "x": false}]];
+    const G = [{"big": false, "w": [{"s": 0.1, "e": 0.78}, {"s": 0.78, "e": 1.3}]}, {"big": false, "w": [{"s": 1.48, "e": 2.16}]}, {"big": false, "w": [{"s": 2.22, "e": 2.48}, {"s": 2.48, "e": 2.92}]}, {"big": false, "w": [{"s": 3.13, "e": 4.09}, {"s": 4.09, "e": 5.39}, {"s": 5.39, "e": 6.49}, {"s": 6.49, "e": 7.45}, {"s": 7.45, "e": 7.85}]}, {"big": false, "w": [{"s": 7.85, "e": 8.01}, {"s": 8.01, "e": 8.15}, {"s": 8.15, "e": 8.45}, {"s": 8.45, "e": 8.85}, {"s": 8.85, "e": 9.45}]}, {"big": false, "w": [{"s": 9.45, "e": 9.63}, {"s": 9.63, "e": 10.15}]}, {"big": false, "w": [{"s": 10.21, "e": 10.45}, {"s": 10.45, "e": 10.79}, {"s": 10.79, "e": 11.29}]}, {"big": false, "w": [{"s": 11.51, "e": 11.79}, {"s": 11.79, "e": 12.25}]}, {"big": false, "w": [{"s": 12.25, "e": 12.61}]}, {"big": true, "w": [{"s": 12.61, "e": 12.81, "n": 2}, {"s": 12.81, "e": 12.97, "n": 4}, {"s": 12.97, "e": 13.37, "n": 10}]}, {"big": false, "w": [{"s": 13.59, "e": 14.21}, {"s": 14.21, "e": 14.53}, {"s": 14.53, "e": 15.01}, {"s": 15.01, "e": 15.35}, {"s": 15.35, "e": 15.71}]}, {"big": false, "w": [{"s": 15.71, "e": 16.77}, {"s": 16.77, "e": 17.53}, {"s": 17.53, "e": 18.19}, {"s": 18.19, "e": 18.71}]}, {"big": false, "w": [{"s": 18.71, "e": 18.89}, {"s": 18.89, "e": 19.07}, {"s": 19.07, "e": 19.35}, {"s": 19.35, "e": 19.55}, {"s": 19.55, "e": 20.33}]}, {"big": false, "w": [{"s": 20.33, "e": 21.07}, {"s": 21.07, "e": 21.37}, {"s": 21.37, "e": 21.63}, {"s": 21.63, "e": 22.05}, {"s": 22.05, "e": 22.29}, {"s": 22.29, "e": 22.79}, {"s": 22.79, "e": 23.67}]}, {"big": false, "w": [{"s": 23.67, "e": 23.91}, {"s": 23.91, "e": 24.03}]}, {"big": true, "w": [{"s": 24.03, "e": 24.19, "n": 2}, {"s": 24.19, "e": 24.61, "n": 6}, {"s": 24.61, "e": 24.87, "n": 4}]}, {"big": false, "w": [{"s": 25.22, "e": 25.7}, {"s": 25.7, "e": 25.98}, {"s": 25.98, "e": 26.16}, {"s": 26.16, "e": 26.52}, {"s": 26.52, "e": 26.62}, {"s": 26.62, "e": 26.72}, {"s": 26.72, "e": 27.08}]}, {"big": false, "w": [{"s": 27.08, "e": 27.5}, {"s": 27.5, "e": 27.78}, {"s": 27.78, "e": 28.06}, {"s": 28.06, "e": 28.4}, {"s": 28.4, "e": 28.58}, {"s": 28.58, "e": 28.68}, {"s": 28.68, "e": 29.08}]}, {"big": false, "w": [{"s": 29.08, "e": 29.42}, {"s": 29.42, "e": 29.5}, {"s": 29.5, "e": 29.94}]}, {"big": false, "w": [{"s": 30.21, "e": 30.81}, {"s": 30.81, "e": 31.23}, {"s": 31.23, "e": 31.53}, {"s": 31.53, "e": 32.03}, {"s": 32.03, "e": 32.37}, {"s": 32.37, "e": 32.75}]}, {"big": false, "w": [{"s": 32.75, "e": 33.03}, {"s": 33.03, "e": 33.21}]}];
     const tl = gsap.timeline({ paused: true });
-    const acento = getComputedStyle(document.documentElement).getPropertyValue("--c-acento").trim() || "#e2a33c";
     G.forEach((g, gi) => {
-      const el = "#g" + gi, a = Math.max(0.12, g[0].s - 0.06);
-      const sig = G[gi + 1] ? Math.max(0.12, G[gi + 1][0].s - 0.06) - 0.02 : g[g.length - 1].e + 0.5;
-      const b = Math.max(a + 0.3, Math.min(g[g.length - 1].e + 0.45, sig));
-      tl.set(el, { visibility: "visible" }, a).fromTo(el, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, a);
-      g.forEach((w, wi) => {
+      const el = "#g" + gi, w0 = g.w[0], wN = g.w[g.w.length - 1];
+      const a = Math.max(0.05, w0.s - 0.08);
+      const sig = G[gi + 1] ? Math.max(0.05, G[gi + 1].w[0].s - 0.08) - 0.02 : wN.e + 0.6;
+      const b = Math.max(a + 0.35, Math.min(wN.e + (g.big ? 0.9 : 0.6), sig));
+      tl.set(el, { visibility: "visible", opacity: 1 }, a);
+      g.w.forEach((w, wi) => {
         const id = "#g" + gi + "w" + wi;
-        if (w.x) tl.set(id, { color: acento }, a);
-        // Una sola palabra encendida a la vez: se apaga cuando empieza la siguiente (Whisper estira los finales).
-        const fin = g[wi + 1] ? g[wi + 1].s : Math.min(b, w.e + 0.25);
-        tl.fromTo(id, { scale: 1 }, { scale: 1.06, duration: 0.08, ease: "power2.out" }, w.s)
-          .to(id, { scale: 1, duration: 0.14, ease: "power2.inOut" }, w.s + 0.08)
-          .set(id, { color: acento }, w.s);
-        if (!w.x) tl.set(id, { color: "#fff" }, Math.max(w.s + 0.05, fin));
+        if (g.big) {
+          // Letra por letra a lo largo de la palabra dicha (máx. 70 ms por letra).
+          const cada = Math.min(0.07, Math.max(0.2, w.e - w.s) / Math.max(1, w.n));
+          tl.fromTo(id + " .l", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.16, ease: "power2.out", stagger: cada }, w.s - 0.04);
+        } else {
+          tl.fromTo(id, { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, w.s - 0.04);
+        }
       });
-      tl.to(el, { opacity: 0, duration: 0.1, ease: "power2.in" }, b - 0.1).set(el, { opacity: 0, visibility: "hidden" }, b);
+      tl.to(el, { opacity: 0, duration: 0.14, ease: "power1.in" }, b - 0.14).set(el, { visibility: "hidden" }, b);
     });
     window.__timelines["subtitulos"] = tl;
   </script>

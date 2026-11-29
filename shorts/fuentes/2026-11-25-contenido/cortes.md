@@ -92,44 +92,44 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 
 ## 2026-12-12-mas-cerca-06-quien-te-escribe — ¿Quién te va a escribir? (18 s)
 
-**Gancho:** Equipo Más Cerca  
-**Por qué:** —  
+**Gancho:** ¿Quién te va a escribir?  
+**Por qué:** Presentación oficial del equipo: nos vas a ver aquí y en tu WhatsApp; para qué; si te llega un mensaje, somos nosotras.  
 **Portada:** —
 
-1. `t24` 00:00:06.30 → 00:00:10.12 (3.8 s): «vamos a presentarnos oficialmente porque nos vas a ver bastante por aquí.»
-2. `t24` 00:00:10.12 → 00:00:12.85 (2.7 s): «Y también nos vas a encontrar en tu WhatsApp.»
-3. `t24` 00:00:13.11 → 00:00:20.41 (7.3 s): «Vamos a estar contactando a las personas en nuestra iglesia para conocerlas, actualizar datos y mantenernos conectados.»
-4. `t24` 00:00:20.41 → 00:00:24.25 (3.8 s): «Así que ya sabes, si recibes un mensaje, somos nosotras.»
+1. `t24` 00:00:05.60 → 00:00:10.12 (4.5 s): «(sin voz)»
+2. `t24` 00:00:10.12 → 00:00:12.95 (2.8 s): «(sin voz)»
+3. `t24` 00:00:12.95 → 00:00:20.41 (7.5 s): «(sin voz)»
+4. `t24` 00:00:20.41 → 00:00:24.03 (3.6 s): «(sin voz)»
 
 
 ## 2026-12-15-mas-cerca-05-crecer-acompanado — Crecer también es caminar acompañado (20 s)
 
 **Gancho:** Crecemos mejor juntos  
-**Por qué:** —  
+**Por qué:** Pregunta que interpela (¿dudas de fe?) → no se camina solo → los líderes te acompañan → más cerca de ti.  
 **Portada:** —
 
-1. `t19` 00:00:03.30 → 00:00:04.60 (1.3 s): «Te quiero hacer una pregunta,»
-2. `t19` 00:00:04.60 → 00:00:10.30 (5.7 s): «¿alguna vez has sentido que tienes preguntas sobre tu fe y que necesitas conversarlo con alguien?»
-3. `t19` 00:00:10.40 → 00:00:13.29 (2.9 s): «Bueno, y es que no se trata de hacerlo solo,»
-4. `t19` 00:00:13.29 → 00:00:18.85 (5.6 s): «por eso queremos que los líderes estén más cerca de ti acompañándote en este caminar espiritual»
-5. `t19` 00:00:34.25 → 00:00:39.10 (4.9 s): «No tenemos que hacerlo solos, por eso queremos estar más cerca de ti.»
+1. `t19` 00:00:02.95 → 00:00:04.60 (1.6 s): «(sin voz)»
+2. `t19` 00:00:04.60 → 00:00:10.30 (5.7 s): «(sin voz)»
+3. `t19` 00:00:10.30 → 00:00:18.72 (8.4 s): «(sin voz)»
+4. `t19` 00:00:34.20 → 00:00:36.60 (2.4 s): «(sin voz)»
+5. `t19` 00:00:36.60 → 00:00:38.90 (2.3 s): «(sin voz)»
 
 
 ## 2026-12-17-mas-cerca-07-una-llamada — Una llamada puede hacer la diferencia (33 s)
 
-**Gancho:** Estar presentes también es amar  
-**Por qué:** —  
+**Gancho:** Una llamada hace la diferencia  
+**Por qué:** Lo aprendido (una llamada, un mensaje, un ¿cómo estás?) → queremos estar pendientes de cada uno → comunidad que se cuida → más cerca.  
 **Portada:** —
 
-1. `t29` 00:00:03.95 → 00:00:05.34 (1.4 s): «Soy Roxana.»
-2. `t29` 00:00:05.34 → 00:00:07.00 (1.7 s): «Hola, soy Rosita.»
-3. `t29` 00:00:09.24 → 00:00:15.65 (6.4 s): «algo que hemos aprendido es que a veces una llamada,»
-4. `t29` 00:00:15.65 → 00:00:19.68 (4.0 s): «un mensaje, una simple pregunta, ¿cómo estás?, hace la gran diferencia.»
-5. `t29` 00:00:19.68 → 00:00:26.53 (6.9 s): «Y justamente como iglesia queremos construir que estar pendiente de cada uno de ustedes»
-6. `t29` 00:00:26.53 → 00:00:31.30 (4.8 s): «y que cada persona se sienta acompañada y que no camina sola.»
-7. `t29` 00:00:31.85 → 00:00:36.80 (4.9 s): «Por eso ser parte de una iglesia es también ser parte de una comunidad que se cuida.»
-8. `t29` 00:00:36.95 → 00:00:39.95 (3.0 s): «Por eso queremos estar más cerca de ti.»
+1. `t29` 00:00:03.95 → 00:00:07.00 (3.0 s): «(sin voz)»
+2. `t29` 00:00:09.25 → 00:00:15.65 (6.4 s): «(sin voz)»
+3. `t29` 00:00:15.65 → 00:00:19.68 (4.0 s): «(sin voz)»
+4. `t29` 00:00:19.68 → 00:00:26.53 (6.9 s): «(sin voz)»
+5. `t29` 00:00:26.53 → 00:00:31.30 (4.8 s): «(sin voz)»
+6. `t29` 00:00:31.85 → 00:00:36.85 (5.0 s): «(sin voz)»
+7. `t29` 00:00:41.90 → 00:00:45.01 (3.1 s): «(sin voz)»
 
+- ⚠ t29 00:00:41: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)
 
 ## 2026-12-19-mas-cerca-08-no-solo-datos — Esto no es solamente actualizar datos (19 s)
 
@@ -193,6 +193,7 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 6. `t01` 00:00:47.70 → 00:00:48.90 (1.2 s): «(sin voz)»
 7. `t32` 00:01:36.20 → 00:01:43.62 (7.4 s): «(sin voz)»
 
+- ⚠ t14 00:00:10: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)
 
 ## 2026-12-03-navidad-invita-diciembre — Diciembre: trae a tu familia (22 s)
 
@@ -238,6 +239,8 @@ Tiempos ajustados a la palabra por `tools/video.sh cortes`. Elegir, descartar o 
 7. `t35` 00:01:15.45 → 00:01:17.55 (2.1 s): «2027 comienza buscando a Dios»
 8. `t35` 00:01:17.55 → 00:01:19.70 (2.2 s): «Haz que este año sea un año diferente»
 
+- ⚠ t35 00:00:20: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)
+- ⚠ t35 00:00:22: el tramo toca un segmento «dudoso» de Whisper (repetición o baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)
 
 ## 2026-12-05-normas-del-templo — Cuidemos nuestra casa: normas del templo (49 s)
 

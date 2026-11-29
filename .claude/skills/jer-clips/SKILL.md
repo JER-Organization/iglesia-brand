@@ -180,4 +180,5 @@ lo ficha y lo cataloga para la próxima vez). Nunca se genera un recurso suelto 
 - Siguiente paso: `/jer-short`. Consentimiento: `/jer-foto`. Calendario: `/jer-plan`. Sonido: `/jer-sonido`.
 - La transcripción usa el mismo modelo que `/eva-transcripcion` (Whisper large-v3 local, nada sale de la máquina).
 
+| Tramo «dudoso» (aviso de `cortes`) | Whisper marca una frase idéntica a la anterior como posible alucinación; en tomas de grabación suele ser un segundo intento real | Escucharlo; si es real, sirve: `armar` subtitula todo tramo elegido (incluidos los dudosos) |
 | Palabra estirada (aviso de `cortes`) | Whisper alineó mal un tramo con trabas: una palabra dura segundos y las demás quedan comprimidas; subtítulos y bordes salen mal | Re-transcribir solo ese tramo, por partes (entre silencios, sin VAD), y corregir `tomas/<t>/transcripcion.json` (marcar el segmento con `"realineado"`); después elegir el intento limpio |

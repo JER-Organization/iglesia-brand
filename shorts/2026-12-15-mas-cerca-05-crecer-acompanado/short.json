@@ -10,89 +10,75 @@
   "segmentos": [
    {
     "toma": "t19",
-    "in": 3.3,
+    "in": 2.95,
     "out": 4.6,
     "plano": "conjunto",
-    "camara": "deriva",
+    "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "Te quiero hacer una pregunta,",
-    "por_que": "conjunto: presenta a quienes hablan",
-    "habla": 1,
-    "_encuadre": "conjunto de 2"
+    "por_que": "Melissa abre: te quiero hacer una pregunta (las tres)",
+    "_encuadre": "conjunto de 2 · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t19",
     "in": 4.6,
     "out": 10.3,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "la pregunta: ¿dudas de tu fe y nadie con quién hablarlo?",
+    "quien": 1,
+    "_encuadre": "cerrado de la persona 1 (x=0.497) · zoom limitado a 1.50 por la fuente de 720p"
+   },
+   {
+    "toma": "t19",
+    "in": 10.3,
+    "out": 18.72,
+    "plano": "medio",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "no se trata de hacerlo solo: los líderes te acompañan",
+    "quien": 1,
+    "_encuadre": "medio de la persona 1 (x=0.497) · zoom limitado a 1.50 por la fuente de 720p"
+   },
+   {
+    "toma": "t19",
+    "in": 34.2,
+    "out": 36.6,
+    "plano": "cerrado",
+    "camara": "fijo",
+    "transicion": "corte",
+    "ajustar": false,
+    "por_que": "Roxana: no tenemos que hacerlo solos (segundo intento)",
+    "quien": 2,
+    "_encuadre": "cerrado de la persona 2 (x=0.637) · zoom limitado a 1.50 por la fuente de 720p"
+   },
+   {
+    "toma": "t19",
+    "in": 36.6,
+    "out": 38.9,
     "plano": "medio",
     "camara": "empuje",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "¿alguna vez has sentido que tienes preguntas sobre tu fe y que necesitas conversarlo con alguien?",
-    "por_que": "plano de quien habla (persona 1) · empuje: la pregunta sensible",
-    "empuje": 0.06,
-    "quien": 1,
-    "habla": 1,
-    "_encuadre": "medio de la persona 1 (x=0.497)"
-   },
-   {
-    "toma": "t19",
-    "in": 10.4,
-    "out": 13.29,
-    "plano": "conjunto",
-    "camara": "deriva",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "Bueno, y es que no se trata de hacerlo solo,",
-    "por_que": "conjunto entre planos de la misma persona (respira, ubica a quien escucha) · conjunto entre planos individuales (respira, ubica a quién escucha)",
-    "habla": 1,
-    "_encuadre": "conjunto de 2"
-   },
-   {
-    "toma": "t19",
-    "in": 13.29,
-    "out": 18.85,
-    "plano": "medio",
-    "camara": "empuje",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "por eso queremos que los líderes estén más cerca de ti acompañándote en este caminar espiritual",
-    "por_que": "plano de quien habla (persona 1) · empuje lento: lo íntimo o lo profundo",
-    "empuje": 0.06,
-    "quien": 1,
-    "habla": 1,
-    "_encuadre": "medio de la persona 1 (x=0.497)"
-   },
-   {
-    "toma": "t19",
-    "in": 34.25,
-    "out": 39.1,
-    "plano": "conjunto",
-    "camara": "empuje",
-    "transicion": "corte",
-    "ajustar": false,
-    "texto": "No tenemos que hacerlo solos, por eso queremos estar más cerca de ti.",
-    "por_que": "conjunto al cierre: la frase es de todas",
-    "empuje": 0.06,
-    "habla": "?",
-    "_encuadre": "conjunto de 2"
+    "por_que": "Rosita cierra: más cerca de ti",
+    "quien": 0,
+    "empuje": 0.05,
+    "_encuadre": "medio de la persona 0 (x=0.346) · zoom limitado a 1.50 por la fuente de 720p"
    }
   ],
-  "enfasis": [
-   "cerca",
-   "contigo",
-   "acompañe",
-   "importante",
-   "WhatsApp"
-  ],
+  "enfasis": [],
   "personas": [
+   "Melissa",
    "Roxana",
    "Rosita"
   ],
   "consentimiento": {
-   "Roxana": "pendiente",
-   "Rosita": "pendiente"
+   "Melissa": "si",
+   "Roxana": "si",
+   "Rosita": "si"
   },
   "cta": "Una iglesia más cerca de ti · JER Iglesia",
   "correcciones": [
@@ -105,326 +91,399 @@
     "JER"
    ]
   ],
-  "duracion": 20.3,
-  "avisos": [
-   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-  ],
+  "duracion": 20.5,
+  "avisos": [],
   "cierre": {
-   "objetos": []
+   "objetos": [],
+   "dato": true
   },
-  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+  "notas_edicion": "t19. Melissa (centro) pregunta y explica; el cierre sale del segundo intento (34 s): Roxana «no tenemos que hacerlo solos», Rosita «por eso queremos estar más cerca de ti».",
+  "kit": "conversacion",
+  "enfasis_grande": [
+   "caminar espiritual",
+   "más cerca de ti"
+  ],
+  "por_que": "Pregunta que interpela (¿dudas de fe?) → no se camina solo → los líderes te acompañan → más cerca de ti.",
+  "subtitulos": true
  },
  "formato": "9x16",
  "subtitulos": true,
- "kit": "estandar",
+ "subtitulos_estilo": "revelado",
+ "look": "mate",
+ "kit": "conversacion",
  "tokens": "series/mas-cerca-2026/tokens.json",
- "duracion": 23.5,
+ "duracion": 24.5,
  "palabras": [
   {
    "w": "Te",
-   "s": 0.0,
-   "e": 0.3
+   "s": 0.09,
+   "e": 0.65,
+   "seg": 1
   },
   {
    "w": "quiero",
-   "s": 0.3,
-   "e": 0.5
+   "s": 0.65,
+   "e": 0.85,
+   "seg": 1
   },
   {
    "w": "hacer",
-   "s": 0.5,
-   "e": 0.66
+   "s": 0.85,
+   "e": 1.01,
+   "seg": 1
   },
   {
    "w": "una",
-   "s": 0.66,
-   "e": 0.84
+   "s": 1.01,
+   "e": 1.19,
+   "seg": 1
   },
   {
    "w": "pregunta,",
-   "s": 0.84,
-   "e": 1.16
+   "s": 1.19,
+   "e": 1.51,
+   "seg": 1
   },
   {
    "w": "¿alguna",
-   "s": 1.42,
-   "e": 1.88
+   "s": 1.77,
+   "e": 2.23,
+   "seg": 2
   },
   {
    "w": "vez",
-   "s": 1.88,
-   "e": 2.1
+   "s": 2.23,
+   "e": 2.45,
+   "seg": 2
   },
   {
    "w": "has",
-   "s": 2.1,
-   "e": 2.3
+   "s": 2.45,
+   "e": 2.65,
+   "seg": 2
   },
   {
    "w": "sentido",
-   "s": 2.3,
-   "e": 2.7
+   "s": 2.65,
+   "e": 3.05,
+   "seg": 2
   },
   {
    "w": "que",
-   "s": 2.7,
-   "e": 3.08
+   "s": 3.05,
+   "e": 3.43,
+   "seg": 2
   },
   {
    "w": "tienes",
-   "s": 3.08,
-   "e": 3.36
+   "s": 3.43,
+   "e": 3.71,
+   "seg": 2
   },
   {
    "w": "preguntas",
-   "s": 3.36,
-   "e": 3.78
+   "s": 3.71,
+   "e": 4.13,
+   "seg": 2
   },
   {
    "w": "sobre",
-   "s": 3.78,
-   "e": 4.26
+   "s": 4.13,
+   "e": 4.61,
+   "seg": 2
   },
   {
    "w": "tu",
-   "s": 4.26,
-   "e": 4.46
+   "s": 4.61,
+   "e": 4.81,
+   "seg": 2
   },
   {
    "w": "fe",
-   "s": 4.46,
-   "e": 4.64
+   "s": 4.81,
+   "e": 4.99,
+   "seg": 2
   },
   {
    "w": "y",
-   "s": 4.64,
-   "e": 4.86
+   "s": 4.99,
+   "e": 5.21,
+   "seg": 2
   },
   {
    "w": "que",
-   "s": 4.86,
-   "e": 4.96
+   "s": 5.21,
+   "e": 5.31,
+   "seg": 2
   },
   {
    "w": "necesitas",
-   "s": 4.96,
-   "e": 5.62
+   "s": 5.31,
+   "e": 5.97,
+   "seg": 2
   },
   {
    "w": "conversarlo",
-   "s": 5.62,
-   "e": 6.26
+   "s": 5.97,
+   "e": 6.61,
+   "seg": 2
   },
   {
    "w": "con",
-   "s": 6.26,
-   "e": 6.46
+   "s": 6.61,
+   "e": 6.81,
+   "seg": 2
   },
   {
    "w": "alguien?",
-   "s": 6.46,
-   "e": 6.76
+   "s": 6.81,
+   "e": 7.11,
+   "seg": 2
   },
   {
    "w": "Bueno,",
-   "s": 7.14,
-   "e": 7.48
+   "s": 7.59,
+   "e": 7.93,
+   "seg": 3
   },
   {
    "w": "y",
-   "s": 7.54,
-   "e": 7.68
+   "s": 7.99,
+   "e": 8.13,
+   "seg": 3
   },
   {
    "w": "es",
-   "s": 7.68,
-   "e": 7.78
+   "s": 8.13,
+   "e": 8.23,
+   "seg": 3
   },
   {
    "w": "que",
-   "s": 7.78,
-   "e": 7.9
+   "s": 8.23,
+   "e": 8.35,
+   "seg": 3
   },
   {
    "w": "no",
-   "s": 7.9,
-   "e": 8.16
+   "s": 8.35,
+   "e": 8.61,
+   "seg": 3
   },
   {
    "w": "se",
-   "s": 8.16,
-   "e": 8.32
+   "s": 8.61,
+   "e": 8.77,
+   "seg": 3
   },
   {
    "w": "trata",
-   "s": 8.32,
-   "e": 8.62
+   "s": 8.77,
+   "e": 9.07,
+   "seg": 3
   },
   {
    "w": "de",
-   "s": 8.62,
-   "e": 9.04
+   "s": 9.07,
+   "e": 9.49,
+   "seg": 3
   },
   {
    "w": "hacerlo",
-   "s": 9.04,
-   "e": 9.42
+   "s": 9.49,
+   "e": 9.87,
+   "seg": 3
   },
   {
    "w": "solo,",
-   "s": 9.42,
-   "e": 9.78
+   "s": 9.87,
+   "e": 10.23,
+   "seg": 3
   },
   {
    "w": "por",
-   "s": 10.0,
-   "e": 10.24
+   "s": 10.45,
+   "e": 10.69,
+   "seg": 3
   },
   {
    "w": "eso",
-   "s": 10.24,
-   "e": 10.44
+   "s": 10.69,
+   "e": 10.89,
+   "seg": 3
   },
   {
    "w": "queremos",
-   "s": 10.44,
-   "e": 10.66
+   "s": 10.89,
+   "e": 11.11,
+   "seg": 3
   },
   {
    "w": "que",
-   "s": 10.66,
-   "e": 10.94
+   "s": 11.11,
+   "e": 11.39,
+   "seg": 3
   },
   {
    "w": "los",
-   "s": 10.94,
-   "e": 11.06
+   "s": 11.39,
+   "e": 11.51,
+   "seg": 3
   },
   {
    "w": "líderes",
-   "s": 11.06,
-   "e": 11.66
+   "s": 11.51,
+   "e": 12.11,
+   "seg": 3
   },
   {
    "w": "estén",
-   "s": 11.66,
-   "e": 12.34
+   "s": 12.11,
+   "e": 12.79,
+   "seg": 3
   },
   {
    "w": "más",
-   "s": 12.34,
-   "e": 12.54
+   "s": 12.79,
+   "e": 12.99,
+   "seg": 3
   },
   {
    "w": "cerca",
-   "s": 12.54,
-   "e": 12.82
+   "s": 12.99,
+   "e": 13.27,
+   "seg": 3
   },
   {
    "w": "de",
-   "s": 12.82,
-   "e": 13.02
+   "s": 13.27,
+   "e": 13.47,
+   "seg": 3
   },
   {
    "w": "ti",
-   "s": 13.02,
-   "e": 13.22
+   "s": 13.47,
+   "e": 13.67,
+   "seg": 3
   },
   {
    "w": "acompañándote",
-   "s": 13.22,
-   "e": 14.22
+   "s": 13.67,
+   "e": 14.67,
+   "seg": 3
   },
   {
    "w": "en",
-   "s": 14.22,
-   "e": 14.36
+   "s": 14.67,
+   "e": 14.81,
+   "seg": 3
   },
   {
    "w": "este",
-   "s": 14.36,
-   "e": 14.52
+   "s": 14.81,
+   "e": 14.97,
+   "seg": 3
   },
   {
    "w": "caminar",
-   "s": 14.52,
-   "e": 14.9
+   "s": 14.97,
+   "e": 15.35,
+   "seg": 3
   },
   {
-   "w": "espiritual",
-   "s": 14.9,
-   "e": 15.36
+   "w": "espiritual.",
+   "s": 15.35,
+   "e": 15.77,
+   "seg": 3
   },
   {
    "w": "No",
-   "s": 15.53,
-   "e": 16.07
+   "s": 15.9,
+   "e": 16.44,
+   "seg": 4
   },
   {
    "w": "tenemos",
-   "s": 16.07,
-   "e": 16.61
+   "s": 16.44,
+   "e": 16.98,
+   "seg": 4
   },
   {
    "w": "que",
-   "s": 16.61,
-   "e": 17.05
+   "s": 16.98,
+   "e": 17.42,
+   "seg": 4
   },
   {
    "w": "hacerlo",
-   "s": 17.05,
-   "e": 17.31
+   "s": 17.42,
+   "e": 17.68,
+   "seg": 4
   },
   {
    "w": "solos,",
-   "s": 17.31,
-   "e": 17.93
+   "s": 17.68,
+   "e": 18.17,
+   "seg": 4
+  },
+  {
+   "w": "solos,",
+   "s": 18.17,
+   "e": 18.3,
+   "seg": 5
   },
   {
    "w": "por",
-   "s": 17.93,
-   "e": 18.47
+   "s": 18.3,
+   "e": 18.84,
+   "seg": 5
   },
   {
    "w": "eso",
-   "s": 18.47,
-   "e": 18.71
+   "s": 18.84,
+   "e": 19.08,
+   "seg": 5
   },
   {
    "w": "queremos",
-   "s": 18.71,
-   "e": 18.93
+   "s": 19.08,
+   "e": 19.3,
+   "seg": 5
   },
   {
    "w": "estar",
-   "s": 18.93,
-   "e": 19.33
+   "s": 19.3,
+   "e": 19.7,
+   "seg": 5
   },
   {
    "w": "más",
-   "s": 19.33,
-   "e": 19.57
+   "s": 19.7,
+   "e": 19.94,
+   "seg": 5
   },
   {
    "w": "cerca",
-   "s": 19.57,
-   "e": 19.85
+   "s": 19.94,
+   "e": 20.22,
+   "seg": 5
   },
   {
    "w": "de",
-   "s": 19.85,
-   "e": 20.05
+   "s": 20.22,
+   "e": 20.42,
+   "seg": 5
   },
   {
    "w": "ti.",
-   "s": 20.05,
-   "e": 20.21
+   "s": 20.42,
+   "e": 20.58,
+   "seg": 5
   }
  ],
  "sonido": {
-  "cama": "musica/celebracion-acustica",
+  "cama": "musica/esperanza-piano",
   "ambiente": null
  },
- "armado": "2026-11-27T08:39:38"
+ "armado": "2026-11-28T22:44:36"
 }

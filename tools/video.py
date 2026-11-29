@@ -454,9 +454,11 @@ def resumen(d: Path, fuente: dict) -> None:
 
 # ---------------------------------------------------------------------------------------- cortes
 
-def palabras_toma(d: Path, tid: str) -> list[dict]:
+def palabras_toma(d: Path, tid: str, todas: bool = False) -> list[dict]:
+    """Palabras de la toma sin los segmentos dudosos (posibles alucinaciones). `todas`: también los dudosos —para
+    armar un tramo que el director eligió a propósito (en tomas de grabación, una frase repetida es otro intento)."""
     tr = json.loads((d / "tomas" / tid / "transcripcion.json").read_text())
-    return [w for s in tr["segmentos"] if not s.get("dudoso") for w in s["palabras"]]
+    return [w for s in tr["segmentos"] if todas or not s.get("dudoso") for w in s["palabras"]]
 
 
 PASO_VOZ = 0.01                    # ventana del medidor de voz (10 ms)
@@ -484,7 +486,7 @@ def cola_final(d: Path, toma: dict, src: Path, a: float, b: float) -> float:
     """Salida del ÚLTIMO segmento: donde la voz se apaga de verdad (medida en el audio, no el final de Whisper, que
     corta la última sílaba) + COLA_FINAL, sin llegar a lo que se dice después en la toma. Sin esto el cierre
     entra encima de la última palabra y el final se siente apurado."""
-    ult = [w for w in palabras_toma(d, toma["id"]) if a < w["s"] < b]
+    ult = [w for w in palabras_toma(d, toma["id"], todas=True) if a < w["s"] < b]
     t_w = ult[-1]["e"] if ult else b
     tope = min(toma["duracion"], t_w + 2.0)
     r = borde_voz(src, t_w, tope)
@@ -607,8 +609,12 @@ def cortes(slug: str) -> None:
             tid = seg.get("toma", "t01")
             if tid not in tomas:
                 sys.exit(f"[video] {sh['id']}: la toma «{tid}» no existe en la fuente")
-            av += [f"{tid} {hms(seg['in'])[:8]}: {a}" for a in ajustar(seg, palabras_toma(d, tid), tomas[tid]["duracion"],
-                                                                     Path(tomas[tid]["archivo"]))]
+            av += [f"{tid} {hms(seg['in'])[:8]}: {a}" for a in ajustar(seg, palabras_toma(d, tid, todas=True),
+                                                                     tomas[tid]["duracion"], Path(tomas[tid]["archivo"]))]
+            tr_t = json.loads((d / "tomas" / tid / "transcripcion.json").read_text())
+            if any(x.get("dudoso") and x["e"] > seg["in"] and x["s"] < seg["out"] for x in tr_t["segmentos"]):
+                av.append(f"{tid} {hms(seg['in'])[:8]}: el tramo toca un segmento «dudoso» de Whisper (repetición o "
+                          "baja confianza): escuchar; si es un segundo intento real, sirve (se subtitula igual)")
             if fuente.get("tipo") == "tomas" and seg.get("texto"):
                 # ¿La voz es de alguien en cuadro? Si nadie mueve los labios, es voz fuera de cámara (indicaciones,
                 # risas, la persona que dirige): ese tramo no abre un video ni va como plano de quien habla.
@@ -1250,7 +1256,7 @@ def armar(slug: str, sid: str, formato: str | None, kit_nombre: str | None, musi
                       "solape": solape, "punch": seg.get("punch"),
                       "camara": seg.get("camara") or sh.get("camara"), "empuje": seg.get("empuje")})
         pal_seg = []
-        for w in palabras_toma(d, toma["id"]):
+        for w in palabras_toma(d, toma["id"], todas=True):
             # Whisper corre los bordes: entra toda palabra que se pise con el tramo (recortada a él).
             if w["e"] > a + 0.08 and w["s"] < b - 0.08:
                 ws, we = max(w["s"], a), min(w["e"], b)

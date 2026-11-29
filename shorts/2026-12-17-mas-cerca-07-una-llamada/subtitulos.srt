@@ -7,61 +7,65 @@ Soy Roxana. Hola,
 soy Rosita.
 
 3
-00:00:03,140 --> 00:00:08,160
-Algo que hemos aprendido es que a
+00:00:03,130 --> 00:00:07,850
+Algo que hemos aprendido es
 
 4
-00:00:08,160 --> 00:00:09,460
-veces una llamada,
+00:00:07,850 --> 00:00:09,450
+que a veces una llamada,
 
 5
-00:00:09,460 --> 00:00:10,160
+00:00:09,450 --> 00:00:10,150
 un mensaje,
 
 6
-00:00:10,220 --> 00:00:11,300
+00:00:10,210 --> 00:00:11,290
 una simple pregunta,
 
 7
-00:00:11,520 --> 00:00:12,260
+00:00:11,510 --> 00:00:12,250
 ¿cómo estás?,
 
 8
-00:00:12,260 --> 00:00:13,380
+00:00:12,250 --> 00:00:13,370
 hace la gran diferencia.
 
 9
-00:00:13,600 --> 00:00:17,540
-Y justamente como iglesia queremos construir que
+00:00:13,590 --> 00:00:16,770
+Y justamente como iglesia queremos construir
 
 10
-00:00:17,540 --> 00:00:20,340
-estar pendiente de cada uno de ustedes
+00:00:16,770 --> 00:00:19,350
+que estar pendiente de cada uno
 
 11
-00:00:20,340 --> 00:00:23,680
-y que cada persona se sienta acompañada
+00:00:19,350 --> 00:00:20,330
+de ustedes
 
 12
-00:00:23,680 --> 00:00:24,880
-y que no camina sola.
+00:00:20,330 --> 00:00:23,670
+y que cada persona se sienta acompañada
 
 13
-00:00:25,230 --> 00:00:27,090
-Por eso ser parte de una iglesia
+00:00:23,670 --> 00:00:24,870
+y que no camina sola.
 
 14
-00:00:27,090 --> 00:00:29,090
-es también ser parte de una comunidad
+00:00:25,220 --> 00:00:27,080
+Por eso ser parte de una iglesia
 
 15
-00:00:29,090 --> 00:00:29,950
-que se cuida.
+00:00:27,080 --> 00:00:29,080
+es también ser parte de una comunidad
 
 16
-00:00:30,160 --> 00:00:32,780
-Por eso queremos estar más cerca de
+00:00:29,080 --> 00:00:29,940
+que se cuida.
 
 17
-00:00:32,780 --> 00:00:32,980
-ti.
+00:00:30,210 --> 00:00:32,750
+Por eso queremos estar más cerca
+
+18
+00:00:32,750 --> 00:00:33,210
+de ti.

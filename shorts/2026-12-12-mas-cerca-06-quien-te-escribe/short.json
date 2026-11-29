@@ -6,78 +6,65 @@
   "titulo": "¿Quién te va a escribir?",
   "tipo": "reel",
   "campana": "mas-cerca-2026",
-  "gancho": "Equipo Más Cerca",
+  "gancho": "¿Quién te va a escribir?",
   "segmentos": [
    {
     "toma": "t24",
-    "in": 6.3,
+    "in": 5.6,
     "out": 10.12,
     "plano": "conjunto",
-    "camara": "deriva",
+    "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "vamos a presentarnos oficialmente porque nos vas a ver bastante por aquí.",
-    "por_que": "conjunto: presenta a quienes hablan",
-    "habla": 1,
-    "_encuadre": "conjunto de 2"
+    "por_que": "Roxana: nos vamos a presentar oficialmente (se ven las dos)",
+    "_encuadre": "conjunto de 2 · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t24",
     "in": 10.12,
-    "out": 12.85,
+    "out": 12.95,
     "plano": "cerrado",
     "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "Y también nos vas a encontrar en tu WhatsApp.",
-    "por_que": "plano de quien habla (persona 0) · punch-in: WhatsApp",
+    "por_que": "Rosita: también en tu WhatsApp",
     "quien": 0,
-    "habla": 0,
-    "_encuadre": "cerrado de la persona 0 (x=0.36)"
+    "_encuadre": "cerrado de la persona 0 (x=0.36) · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t24",
-    "in": 13.11,
+    "in": 12.95,
     "out": 20.41,
     "plano": "medio",
-    "camara": "deriva",
+    "camara": "fijo",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "Vamos a estar contactando a las personas en nuestra iglesia para conocerlas, actualizar datos y mantenernos conectados.",
-    "por_que": "plano de quien habla (persona 1) — corte a quien toma la palabra · conjunto entre planos individuales (respira, ubica a quién escucha)",
-    "habla": 1,
+    "por_que": "Roxana: para qué vamos a contactarte",
     "quien": 1,
-    "_encuadre": "medio de la persona 1 (x=0.552)"
+    "_encuadre": "medio de la persona 1 (x=0.552) · zoom limitado a 1.50 por la fuente de 720p"
    },
    {
     "toma": "t24",
     "in": 20.41,
-    "out": 24.25,
-    "plano": "conjunto",
+    "out": 24.03,
+    "plano": "medio",
     "camara": "empuje",
     "transicion": "corte",
     "ajustar": false,
-    "texto": "Así que ya sabes, si recibes un mensaje, somos nosotras.",
-    "por_que": "conjunto al cierre: la frase es de todas",
-    "empuje": 0.06,
-    "habla": 0,
-    "_encuadre": "conjunto de 2"
+    "por_que": "Rosita remata: si recibes un mensaje, somos nosotras",
+    "quien": 0,
+    "empuje": 0.05,
+    "_encuadre": "medio de la persona 0 (x=0.36) · zoom limitado a 1.50 por la fuente de 720p"
    }
   ],
-  "enfasis": [
-   "cerca",
-   "contigo",
-   "acompañe",
-   "importante",
-   "WhatsApp"
-  ],
+  "enfasis": [],
   "personas": [
    "Roxana",
    "Rosita"
   ],
   "consentimiento": {
-   "Roxana": "pendiente",
-   "Rosita": "pendiente"
+   "Roxana": "si",
+   "Rosita": "si"
   },
   "cta": "Una iglesia más cerca de ti · JER Iglesia",
   "correcciones": [
@@ -98,266 +85,327 @@
     "cargo": "Equipo Más Cerca"
    }
   ],
-  "duracion": 17.7,
-  "avisos": [
-   "«Roxana»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)",
-   "«Rosita»: consentimiento pendiente → se arma pero NO se publica (/jer-foto, regla 4)"
-  ],
+  "duracion": 18.4,
+  "avisos": [],
   "cierre": {
-   "objetos": []
+   "objetos": [],
+   "dato": true
   },
-  "notas_edicion": "Storyboard frase por frase: corte entre frases (bordes manuales, ajustar: false), plano por frase (base con deriva · punch-in fijo en la idea o el dato · empuje lento en lo íntimo y al cierre). Se cortan pausas largas, trabas y tomas repetidas."
+  "notas_edicion": "t24 hasta «somos nosotras» (el intento de cierre posterior se traba). Roxana abre y explica; Rosita dice lo del WhatsApp y remata.",
+  "kit": "conversacion",
+  "enfasis_grande": [
+   "en tu WhatsApp",
+   "somos nosotras"
+  ],
+  "por_que": "Presentación oficial del equipo: nos vas a ver aquí y en tu WhatsApp; para qué; si te llega un mensaje, somos nosotras.",
+  "subtitulos": true
  },
  "formato": "9x16",
  "subtitulos": true,
- "kit": "estandar",
+ "subtitulos_estilo": "revelado",
+ "look": "mate",
+ "kit": "conversacion",
  "tokens": "series/mas-cerca-2026/tokens.json",
- "duracion": 20.89,
+ "duracion": 22.38,
  "palabras": [
   {
+   "w": "Bueno,",
+   "s": 0.13,
+   "e": 0.71,
+   "seg": 1
+  },
+  {
    "w": "vamos",
-   "s": 0.09,
-   "e": 0.31
+   "s": 0.79,
+   "e": 1.01,
+   "seg": 1
   },
   {
    "w": "a",
-   "s": 0.31,
-   "e": 0.47
+   "s": 1.01,
+   "e": 1.17,
+   "seg": 1
   },
   {
    "w": "presentarnos",
-   "s": 0.47,
-   "e": 0.93
+   "s": 1.17,
+   "e": 1.63,
+   "seg": 1
   },
   {
    "w": "oficialmente",
-   "s": 0.93,
-   "e": 1.63
+   "s": 1.63,
+   "e": 2.33,
+   "seg": 1
   },
   {
    "w": "porque",
-   "s": 1.63,
-   "e": 2.03
+   "s": 2.33,
+   "e": 2.73,
+   "seg": 1
   },
   {
    "w": "nos",
-   "s": 2.03,
-   "e": 2.47
+   "s": 2.73,
+   "e": 3.17,
+   "seg": 1
   },
   {
    "w": "vas",
-   "s": 2.47,
-   "e": 2.61
+   "s": 3.17,
+   "e": 3.31,
+   "seg": 1
   },
   {
    "w": "a",
-   "s": 2.61,
-   "e": 2.71
+   "s": 3.31,
+   "e": 3.41,
+   "seg": 1
   },
   {
    "w": "ver",
-   "s": 2.71,
-   "e": 2.85
+   "s": 3.41,
+   "e": 3.55,
+   "seg": 1
   },
   {
    "w": "bastante",
-   "s": 2.85,
-   "e": 3.15
+   "s": 3.55,
+   "e": 3.85,
+   "seg": 1
   },
   {
    "w": "por",
-   "s": 3.15,
-   "e": 3.45
+   "s": 3.85,
+   "e": 4.15,
+   "seg": 1
   },
   {
    "w": "aquí.",
-   "s": 3.45,
-   "e": 3.71
+   "s": 4.15,
+   "e": 4.41,
+   "seg": 1
   },
   {
    "w": "Y",
-   "s": 3.93,
-   "e": 4.47
+   "s": 4.63,
+   "e": 5.17,
+   "seg": 2
   },
   {
    "w": "también",
-   "s": 4.47,
-   "e": 4.93
+   "s": 5.17,
+   "e": 5.63,
+   "seg": 2
   },
   {
    "w": "nos",
-   "s": 4.93,
-   "e": 5.15
+   "s": 5.63,
+   "e": 5.85,
+   "seg": 2
   },
   {
    "w": "vas",
-   "s": 5.15,
-   "e": 5.33
+   "s": 5.85,
+   "e": 6.03,
+   "seg": 2
   },
   {
    "w": "a",
-   "s": 5.33,
-   "e": 5.45
+   "s": 6.03,
+   "e": 6.15,
+   "seg": 2
   },
   {
    "w": "encontrar",
-   "s": 5.45,
-   "e": 5.69
+   "s": 6.15,
+   "e": 6.39,
+   "seg": 2
   },
   {
    "w": "en",
-   "s": 5.69,
-   "e": 5.97
+   "s": 6.39,
+   "e": 6.67,
+   "seg": 2
   },
   {
    "w": "tu",
-   "s": 5.97,
-   "e": 6.07
+   "s": 6.67,
+   "e": 6.77,
+   "seg": 2
   },
   {
    "w": "WhatsApp.",
-   "s": 6.07,
-   "e": 6.37
+   "s": 6.77,
+   "e": 7.07,
+   "seg": 2
   },
   {
    "w": "Vamos",
-   "s": 6.67,
-   "e": 7.25
+   "s": 7.63,
+   "e": 8.21,
+   "seg": 3
   },
   {
    "w": "a",
-   "s": 7.25,
-   "e": 7.43
+   "s": 8.21,
+   "e": 8.39,
+   "seg": 3
   },
   {
    "w": "estar",
-   "s": 7.43,
-   "e": 7.57
+   "s": 8.39,
+   "e": 8.53,
+   "seg": 3
   },
   {
    "w": "contactando",
-   "s": 7.57,
-   "e": 8.17
+   "s": 8.53,
+   "e": 9.13,
+   "seg": 3
   },
   {
    "w": "a",
-   "s": 8.17,
-   "e": 8.31
+   "s": 9.13,
+   "e": 9.27,
+   "seg": 3
   },
   {
    "w": "las",
-   "s": 8.31,
-   "e": 8.45
+   "s": 9.27,
+   "e": 9.41,
+   "seg": 3
   },
   {
    "w": "personas",
-   "s": 8.45,
-   "e": 8.83
+   "s": 9.41,
+   "e": 9.79,
+   "seg": 3
   },
   {
    "w": "en",
-   "s": 8.83,
-   "e": 9.01
+   "s": 9.79,
+   "e": 9.97,
+   "seg": 3
   },
   {
    "w": "nuestra",
-   "s": 9.01,
-   "e": 9.13
+   "s": 9.97,
+   "e": 10.09,
+   "seg": 3
   },
   {
    "w": "iglesia",
-   "s": 9.13,
-   "e": 9.51
+   "s": 10.09,
+   "e": 10.47,
+   "seg": 3
   },
   {
    "w": "para",
-   "s": 9.51,
-   "e": 10.25
+   "s": 10.47,
+   "e": 11.21,
+   "seg": 3
   },
   {
    "w": "conocerlas,",
-   "s": 10.25,
-   "e": 11.11
+   "s": 11.21,
+   "e": 12.07,
+   "seg": 3
   },
   {
    "w": "actualizar",
-   "s": 11.15,
-   "e": 11.75
+   "s": 12.11,
+   "e": 12.71,
+   "seg": 3
   },
   {
    "w": "datos",
-   "s": 11.75,
-   "e": 12.11
+   "s": 12.71,
+   "e": 13.07,
+   "seg": 3
   },
   {
    "w": "y",
-   "s": 12.11,
-   "e": 12.39
+   "s": 13.07,
+   "e": 13.35,
+   "seg": 3
   },
   {
    "w": "mantenernos",
-   "s": 12.39,
-   "e": 13.03
+   "s": 13.35,
+   "e": 13.99,
+   "seg": 3
   },
   {
    "w": "conectados.",
-   "s": 13.03,
-   "e": 13.69
+   "s": 13.99,
+   "e": 14.65,
+   "seg": 3
   },
   {
    "w": "Así",
-   "s": 14.01,
-   "e": 14.49
+   "s": 14.97,
+   "e": 15.45,
+   "seg": 4
   },
   {
    "w": "que",
-   "s": 14.49,
-   "e": 14.69
+   "s": 15.45,
+   "e": 15.65,
+   "seg": 4
   },
   {
    "w": "ya",
-   "s": 14.69,
-   "e": 14.81
+   "s": 15.65,
+   "e": 15.77,
+   "seg": 4
   },
   {
    "w": "sabes,",
-   "s": 14.81,
-   "e": 15.11
+   "s": 15.77,
+   "e": 16.07,
+   "seg": 4
   },
   {
    "w": "si",
-   "s": 15.19,
-   "e": 15.33
+   "s": 16.15,
+   "e": 16.29,
+   "seg": 4
   },
   {
    "w": "recibes",
-   "s": 15.33,
-   "e": 15.73
+   "s": 16.29,
+   "e": 16.69,
+   "seg": 4
   },
   {
    "w": "un",
-   "s": 15.73,
-   "e": 15.85
+   "s": 16.69,
+   "e": 16.81,
+   "seg": 4
   },
   {
    "w": "mensaje,",
-   "s": 15.85,
-   "e": 16.25
+   "s": 16.81,
+   "e": 17.21,
+   "seg": 4
   },
   {
    "w": "somos",
-   "s": 16.35,
-   "e": 16.69
+   "s": 17.31,
+   "e": 17.65,
+   "seg": 4
   },
   {
    "w": "nosotras.",
-   "s": 16.69,
-   "e": 17.47
+   "s": 17.65,
+   "e": 18.43,
+   "seg": 4
   }
  ],
  "sonido": {
-  "cama": "musica/celebracion-acustica",
+  "cama": "musica/esperanza-piano",
   "ambiente": null
  },
- "armado": "2026-11-27T08:38:36"
+ "armado": "2026-11-28T22:43:22"
 }
