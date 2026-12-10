@@ -1,0 +1,94 @@
+{
+  "plantilla": "escena",
+  "formatos": "feed,story",
+  "tono": "oscuro",
+  "filtro": "vineta calido",
+  "titulo": "9:00",
+  "titulo2": "11:00",
+  "script": "Te esperamos",
+  "subtitulo": "Dos cultos en la mañana para toda la familia",
+  "subtitulo2": "Av. Isidro Ayora y José Luis Tamayo",
+  "fecha": "Domingo 13 de diciembre",
+  "fondo": "asset:texturas/terciopelo-bordo@1",
+  "objetos": [
+    {
+      "src": "asset:navidad/estrella-belen-papel@1",
+      "x": 84,
+      "y": 12,
+      "w": 18,
+      "rot": 3,
+      "capa": "atras"
+    },
+    {
+      "src": "asset:navidad/farol-vela@1",
+      "x": 95,
+      "y": 80,
+      "w": 22,
+      "capa": "atras",
+      "blur": 0.2,
+      "ajuste": {
+        "saturacion": 0.9,
+        "brillo": 0.9
+      },
+      "brillo": 0.8
+    },
+    {
+      "src": "asset:navidad/vela-encendida@1",
+      "x": 81,
+      "y": 83,
+      "w": 29,
+      "capa": "frente",
+      "brillo": 1.2
+    }
+  ],
+  "css": {
+    "--justify": "flex-start",
+    "--head-top": "calc(var(--u) * 12)",
+    "--title-size": "calc(var(--u) * 22)",
+    "--title2-size": "calc(var(--u) * 22)",
+    "--script-size": "calc(var(--u) * 12)",
+    "--script-x": "10%",
+    "--script-top": "calc(var(--u) * 3.5)",
+    "--sub-size": "calc(var(--u) * 3.1)",
+    "--sub-w": "36ch",
+    "--foot-size": "calc(var(--u) * 2.9)",
+    "--foot-dir": "column",
+    "--foot-align": "flex-start"
+  },
+  "objetos_story": [
+    {
+      "src": "asset:navidad/estrella-belen-papel@1",
+      "x": 84,
+      "y": 9,
+      "w": 20,
+      "rot": 3,
+      "capa": "atras"
+    },
+    {
+      "src": "asset:navidad/farol-vela@1",
+      "x": 95,
+      "y": 79,
+      "w": 24,
+      "capa": "atras",
+      "blur": 0.2,
+      "ajuste": {
+        "saturacion": 0.9,
+        "brillo": 0.9
+      },
+      "brillo": 0.8
+    },
+    {
+      "src": "asset:navidad/vela-encendida@1",
+      "x": 81,
+      "y": 83,
+      "w": 33,
+      "capa": "frente",
+      "brillo": 1.2
+    }
+  ],
+  "css_story": {
+    "--head-top": "calc(var(--u) * 10)",
+    "--title-size": "calc(var(--u) * 24)",
+    "--title2-size": "calc(var(--u) * 24)"
+  }
+}

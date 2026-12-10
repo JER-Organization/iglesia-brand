@@ -1,0 +1,233 @@
+{
+  "feed": {
+    "png": "artes/navidad-2026/2026-12-13-cultos-dos-horarios/v1/feed_1080x1350.png",
+    "size": [
+      1080,
+      1350
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "etiqueta",
+        "texto": "Dos cultos",
+        "px": 23.76,
+        "x": 103.65625,
+        "y": 89.625,
+        "w": 216.734375,
+        "h": 26
+      },
+      {
+        "slot": "titulo",
+        "texto": "9:00",
+        "px": 237.6,
+        "x": 79.90625,
+        "y": 233.34375,
+        "w": 920.1875,
+        "h": 218.578125
+      },
+      {
+        "slot": "titulo2",
+        "texto": "11:00",
+        "px": 237.6,
+        "x": 70.40625,
+        "y": 451.921875,
+        "w": 929.6875,
+        "h": 194.8125
+      },
+      {
+        "slot": "script",
+        "texto": "y",
+        "px": 151.2,
+        "x": 355.953125,
+        "y": 581.9375,
+        "w": 644.140625,
+        "h": 166.3125
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Te invitamos a nuestros dos cultos de la mañana",
+        "px": 36.72,
+        "x": 79.90625,
+        "y": 780.640625,
+        "w": 547.796875,
+        "h": 95.46875
+      },
+      {
+        "slot": "fecha",
+        "texto": "Domingo 13 de diciembre",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 1080.140625,
+        "w": 638.671875,
+        "h": 37
+      },
+      {
+        "slot": "lugar",
+        "texto": "Av. Isidro Ayora y José Luis Tamayo",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 1125.0625,
+        "w": 909.46875,
+        "h": 37
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/estrella-belen-papel/v1/cutout.png",
+        "z": 1,
+        "x": 801.95361328125,
+        "y": 0.9865506887435913,
+        "w": 210.4677734375,
+        "h": 322.02691650390625
+      },
+      {
+        "i": 1,
+        "src": "/assets/navidad/farol-vela/v1/cutout.png",
+        "z": 1,
+        "x": 561.59375,
+        "y": 737.1171875,
+        "w": 259.1875,
+        "h": 523.765625
+      },
+      {
+        "i": 2,
+        "src": "/assets/navidad/vela-encendida/v1/cutout.png",
+        "z": 3,
+        "x": 701.9921875,
+        "y": 763.765625,
+        "w": 388.796875,
+        "h": 632.46875
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "lugar",
+        "objeto": "navidad/vela-encendida/v1",
+        "pct": 28
+      }
+    ],
+    "zonaSegura": []
+  },
+  "story": {
+    "png": "artes/navidad-2026/2026-12-13-cultos-dos-horarios/v1/story_1080x1920.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "status": "OK",
+    "overflow": [],
+    "tooSmall": [],
+    "errors": [],
+    "textos": [
+      {
+        "slot": "etiqueta",
+        "texto": "Dos cultos",
+        "px": 23.76,
+        "x": 103.65625,
+        "y": 349.625,
+        "w": 216.734375,
+        "h": 26
+      },
+      {
+        "slot": "titulo",
+        "texto": "9:00",
+        "px": 259.2,
+        "x": 79.90625,
+        "y": 558.140625,
+        "w": 920.1875,
+        "h": 238.453125
+      },
+      {
+        "slot": "titulo2",
+        "texto": "11:00",
+        "px": 259.2,
+        "x": 69.546875,
+        "y": 796.59375,
+        "w": 930.546875,
+        "h": 212.53125
+      },
+      {
+        "slot": "script",
+        "texto": "y",
+        "px": 151.2,
+        "x": 355.953125,
+        "y": 944.328125,
+        "w": 644.140625,
+        "h": 166.3125
+      },
+      {
+        "slot": "subtitulo",
+        "texto": "Te invitamos a nuestros dos cultos de la mañana",
+        "px": 36.72,
+        "x": 79.90625,
+        "y": 1143.03125,
+        "w": 547.796875,
+        "h": 95.46875
+      },
+      {
+        "slot": "fecha",
+        "texto": "Domingo 13 de diciembre",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 1290.140625,
+        "w": 638.671875,
+        "h": 37
+      },
+      {
+        "slot": "lugar",
+        "texto": "Av. Isidro Ayora y José Luis Tamayo",
+        "px": 34.56,
+        "x": 79.90625,
+        "y": 1335.0625,
+        "w": 909.46875,
+        "h": 37
+      }
+    ],
+    "objetos": [
+      {
+        "i": 0,
+        "src": "/assets/navidad/estrella-belen-papel/v1/cutout.png",
+        "z": 1,
+        "x": 790.2552490234375,
+        "y": -6.1176323890686035,
+        "w": 233.864501953125,
+        "h": 357.82904052734375
+      },
+      {
+        "i": 1,
+        "src": "/assets/navidad/farol-vela/v1/cutout.png",
+        "z": 1,
+        "x": 496.8046875,
+        "y": 1038.4609375,
+        "w": 302.390625,
+        "h": 611.078125
+      },
+      {
+        "i": 2,
+        "src": "/assets/navidad/vela-encendida/v1/cutout.png",
+        "z": 3,
+        "x": 658.796875,
+        "y": 1090.25,
+        "w": 453.59375,
+        "h": 737.875
+      }
+    ],
+    "tapado": [
+      {
+        "slot": "fecha",
+        "objeto": "navidad/vela-encendida/v1",
+        "pct": 8
+      },
+      {
+        "slot": "lugar",
+        "objeto": "navidad/vela-encendida/v1",
+        "pct": 33
+      }
+    ],
+    "zonaSegura": []
+  }
+}

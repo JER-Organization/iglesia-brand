@@ -1,0 +1,87 @@
+{
+  "versiones": [
+    {
+      "v": 1,
+      "fecha": "2026-12-07 21:06",
+      "nota": "v1: dos luces sobre terciopelo",
+      "formatos": [
+        "feed",
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-12-13-cultos-dos-horarios/v1/feed.png",
+        "story": "artes/navidad-2026/2026-12-13-cultos-dos-horarios/v1/story.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 2,
+      "fecha": "2026-12-07 21:07",
+      "nota": "v2: dirección en bloque propio, luces a la derecha, «Te esperamos» en Ballet",
+      "formatos": [
+        "feed",
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-12-13-cultos-dos-horarios/v2/feed.png",
+        "story": "artes/navidad-2026/2026-12-13-cultos-dos-horarios/v2/story.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 3,
+      "fecha": "2026-12-07 21:07",
+      "nota": "v3: «Te esperamos» separado de 11:00, dirección en una línea, story con aire",
+      "formatos": [
+        "feed",
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-12-13-cultos-dos-horarios/v3/feed.png",
+        "story": "artes/navidad-2026/2026-12-13-cultos-dos-horarios/v3/story.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK"
+      },
+      "drive": {}
+    },
+    {
+      "v": 4,
+      "fecha": "2026-12-07 21:07",
+      "nota": "v4: sin etiqueta (no se leía en el móvil), vela un poco a la derecha",
+      "formatos": [
+        "feed",
+        "story"
+      ],
+      "plantilla": "escena",
+      "archivos": {
+        "feed": "artes/navidad-2026/2026-12-13-cultos-dos-horarios/v4/feed.png",
+        "story": "artes/navidad-2026/2026-12-13-cultos-dos-horarios/v4/story.png"
+      },
+      "qa": {
+        "feed": "OK",
+        "story": "OK"
+      },
+      "drive": {
+        "feed": "https://drive.google.com/file/d/1g9S-u1T9fS_xp_mvtLL8jIndyCIn-7Ko/view",
+        "carpeta": "https://drive.google.com/drive/folders/1T_NpVWWRjVquE0aN2idi4x6p_LMegL0W",
+        "story": "https://drive.google.com/file/d/1GZgYdTyV-y-1ooE_KnJDN-aZY57q0Rrz/view"
+      }
+    }
+  ],
+  "vigente": 4,
+  "id": "2026-12-13-cultos-dos-horarios",
+  "campana": "navidad-2026"
+}
