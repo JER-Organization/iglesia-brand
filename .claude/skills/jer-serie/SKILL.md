@@ -26,7 +26,7 @@ iglesia-brand/
 │       └── muestra/<capa>/<caso>/         ← PNG + qa.json + miniaturas (NO va a git: .gitignore)
 ```
 
-Repo: `~/Repositorios/iglesia-brand` (abajo `B`). Lámina y QA: [`muestra.py`](muestra.py) (abajo `M`).
+Repo: la raíz de este repositorio (abajo `B`). Lámina y QA: [`muestra.py`](muestra.py) (abajo `M`).
 Plantilla de `SERIE.md`: [`references/plantilla-serie.md`](references/plantilla-serie.md). Checklist:
 [`references/checklist-identidad.md`](references/checklist-identidad.md). Ejemplo resuelto de tipo 1:
 `series/predica-60s/` + `templates/serie-predica-60s/`; de tipo 2: `series/ejemplo-serie-predicas/`
@@ -67,8 +67,8 @@ la serie de contenido.
 ## Flujo
 
 ```bash
-B=~/Repositorios/iglesia-brand
-M=~/Repositorios/iglesia-brand/.claude/skills/jer-serie/muestra.py
+B="$(git rev-parse --show-toplevel)"
+M="$(git rev-parse --show-toplevel)/.claude/skills/jer-serie/muestra.py"
 ```
 
 1. **Entender la serie.** Fuente, en este orden: el pedido del usuario → `plan/README.md` («Las 7 series

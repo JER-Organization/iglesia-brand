@@ -69,3 +69,6 @@ directo/kits/*/v*/*.jpg
 directo/kits/*/v*/*.mov
 directo/kits/*/v*/*.webm
 directo/kits/*/v*/*.mp4
+
+# Claves de API (plantilla: .env.example)
+.env

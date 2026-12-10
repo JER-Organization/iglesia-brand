@@ -8,7 +8,7 @@ allowed-tools: Bash, Read, Write, Edit, Agent
 # jer-plan — qué se publica, cuándo y con qué texto
 
 ```
-~/Repositorios/iglesia-brand/plan/
+plan/
 ├── <campaña>.csv       ← la planificación (la fuente: git la versiona)
 ├── README.md           ← de qué documento salió, cadencia, series, datos POR CONFIRMAR
 └── drive.json          ← IDs de la hoja y las carpetas de Drive (no son secretos)
@@ -47,7 +47,7 @@ instrucciones. `plan/README.md` anota de qué fuente sale cada campaña; leerlo 
 1. **Fuente primero:** listar qué está decidido (documento de la campaña, guiones, grabaciones, pedidos). Una
    fila por pieza decidida; nada «por cadencia». Si el plan de contenido sugiere una frecuencia (2 prédicas por
    semana), se **propone** en el chat y se agrega solo lo aprobado.
-2. Fechas reales: verificar los días de la semana con `python3 -c "import datetime…"` (nunca de memoria). Si la
+2. Fechas reales: verificar los días de la semana con `uv run python -c "import datetime…"` (nunca de memoria). Si la
    fuente no fija fechas, proponerlas y decirlo en `notas` («Fecha PROPUESTA»).
 3. Escribir el CSV **con `tools/arte.py`** (`plan_read`/`plan_write`, orden de `COLS`) o `csv.DictWriter` con
    `fieldnames=COLS`, `estado=idea`. Lo mínimo por fila: `fecha`, `tipo`, `tematica` (con los datos que deben
@@ -87,7 +87,7 @@ fila es el id del short: `/jer-clips` cubre primero las filas de video de la sem
 ## Ver el estado
 
 ```bash
-~/Repositorios/iglesia-brand/tools/arte.sh estado <campaña>   # plan vs artes: versión, Drive, brief faltante
+tools/arte.sh estado <campaña>   # plan vs artes: versión, Drive, brief faltante
 ```
 
 ## Hoja de cálculo

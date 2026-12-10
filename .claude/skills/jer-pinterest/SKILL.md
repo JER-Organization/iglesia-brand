@@ -7,11 +7,10 @@ allowed-tools: Bash, Read, Write, Edit, Agent
 
 # jer-pinterest — de un pin a una referencia gráfica lista para recrear
 
-Hermana de `/eva-pinterest` (que hace lo mismo con videos para EVA). Aquí son **imágenes fijas**
-para la línea gráfica de JER Iglesia.
+Aquí son **imágenes fijas** para la línea gráfica de JER Iglesia (los pines de video se guardan como su portada).
 
 ```
-~/Repositorios/iglesia-brand/refs/            # $JER_REFS_LIB para otra ruta
+refs/                                   # $JER_REFS_LIB para otra ruta
 ├── moodboard.jpg · moodboard.tsv            # GENERADOS: hoja numerada + índice n → referencia
 ├── CATALOG.md · catalog.jsonl               # GENERADOS desde los ref.json — no editar a mano
 └── <slug>--<pin_id>/
@@ -27,7 +26,7 @@ para la línea gráfica de JER Iglesia.
 
 | Trampa | Qué pasa | Qué hacer |
 |---|---|---|
-| **yt-dlp no baja imágenes** | Solo sirve para pines de video | Se usa `gallery-dl` (`uv tool install gallery-dl`, 1.32.21). Un pin de video se guarda como su portada y se marca `es_video`: el motion va por `/eva-pinterest` |
+| **yt-dlp no baja imágenes** | Solo sirve para pines de video | Se usa `gallery-dl` (`uv tool install gallery-dl`, 1.32.21). Un pin de video se guarda como su portada y se marca `es_video`: si hace falta el movimiento, se baja el video a `refs/motion/` (ver `/jer-pantalla`) |
 | **Copiar el look de otra iglesia** | Una librería de 40 pines bonitos produce una marca promedio de Pinterest | Cada traducción termina en **Adaptación a JER** y `afinidad_jer`. Una referencia aporta composición o técnica; nunca su paleta entera, su tipografía ni sus imágenes |
 | **3D y fotomontaje** | Los pósters de Navidad más vistos son renders 3D (pesebres dorados, arcos) que el equipo no puede repetir cada semana | `complejidad` ≥ 4 y en la receta decir qué parte se resuelve con una foto real con tratamiento |
 | **Fuente exacta** | Desde una imagen no se puede saber la fuente | Clasificación + la pareja más cercana de **Google Fonts** (el plan exige fuentes gratuitas para CapCut y Canva) |
@@ -39,7 +38,7 @@ para la línea gráfica de JER Iglesia.
 ## Fase 1 — descargar y medir (script)
 
 ```bash
-R=~/Repositorios/iglesia-brand/.claude/skills/jer-pinterest/run.sh
+R="$(git rev-parse --show-toplevel)/.claude/skills/jer-pinterest/run.sh"
 $R ingest https://www.pinterest.com/pin/123/                         # un pin
 $R ingest https://pin.it/xxxx https://www.pinterest.com/pin/456/      # varios
 $R ingest https://www.pinterest.com/<usuario>/<tablero>/              # tablero (o /<sección>/)

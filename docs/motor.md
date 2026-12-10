@@ -22,7 +22,7 @@ tools/render.sh templates/jer --data ... --tokens series/navidad-2026/tokens.jso
 Formatos: `feed` 1080×1350 · `square` 1080×1080 · `story` 1080×1920 (zona segura: 260 px arriba y
 360 px abajo) · `screen` 1920×1080 (pantallas del culto, YouTube).
 
-Para previsualizar en el navegador: `python3 -m http.server` en la raíz del repo y abrir
+Para previsualizar en el navegador: `uv run python -m http.server` en la raíz del repo y abrir
 `/templates/<plantilla>/template.html?f=story&debug=1`. Sin `data.json` los slots quedan vacíos.
 
 ## Contrato de una plantilla

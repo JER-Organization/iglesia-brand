@@ -33,7 +33,7 @@ case $vista in
 esac
 refargs=()
 if [ "${REF:-0}" = 1 ] && [ -n "$last" ]; then
-  cur=$(python3 -c "import json;print(json.load(open('$base/meta.json')).get('actual',$last))")
+  cur=$(uv run --quiet --no-project python -c "import json;print(json.load(open('$base/meta.json')).get('actual',$last))")
   refargs=(--ref "$(ls "$base/v$cur"/original.* | head -1)")
   PROMPT="Same object as the reference image, new variation: $PROMPT"
 fi
@@ -42,7 +42,7 @@ for try in 1 2; do
   [ $try = 2 ] && { rmdir "$dir" 2>/dev/null; echo "FAIL $slug" >&2; exit 1; }; sleep 6
 done
 if [ "$vista" != textura ] && [ "${CUT:-1}" = 1 ]; then tools/cutout.sh "$base/" >/dev/null 2>&1; fi
-python3 - "$base" "$slug" "$desc" "$vista" "$aspect" "$tags" "$n" "${ACTUAL:-0}" "${NOTA:-}" <<'PY'
+uv run --quiet --no-project python - "$base" "$slug" "$desc" "$vista" "$aspect" "$tags" "$n" "${ACTUAL:-0}" "${NOTA:-}" <<'PY'
 import json, sys, datetime
 from pathlib import Path
 base, slug, desc, vista, aspect, tags, n, actual, nota = sys.argv[1:]

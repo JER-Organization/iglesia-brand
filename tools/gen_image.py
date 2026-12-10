@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Genera un FONDO con Nano Banana Pro (Gemini). Nunca texto ni logo: eso lo pone la plantilla.
 
-Uso (la key la inyecta `secret run`, nunca se ve):
+Uso (la clave GEMINI_API_KEY sale de `.env` o del entorno; ver .env.example):
     tools/gen_image.sh "<prompt>" --out posts/<post>/assets/fondo.png [--aspect 4:5] [--size 2K]
                        [--ref ruta.jpg ...] [--model gemini-3-pro-image]
 
@@ -16,11 +16,13 @@ import argparse
 import base64
 import json
 import mimetypes
-import os
 import sys
 import urllib.error
 import urllib.request
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from jer_env import clave  # noqa: E402
 
 # Se agrega a todo prompt: el modelo tiende a meter letras, marcas de agua y marcos.
 GUARD = (
@@ -39,9 +41,7 @@ def main() -> int:
     ap.add_argument("--model", default="gemini-3-pro-image")
     a = ap.parse_args()
 
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        sys.exit("[gen] falta GEMINI_API_KEY: usar tools/gen_image.sh (secret run)")
+    key = clave("GEMINI_API_KEY", "generar imágenes con Gemini")
 
     parts: list[dict] = [{"text": a.prompt.strip() + GUARD}]
     for r in a.ref:

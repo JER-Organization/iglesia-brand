@@ -3,16 +3,18 @@
 
 Igual que assets/ para los objetos: cada sonido tiene versiones (v1, v2…, nunca se borra una), una FICHA con
 vocabulario controlado (tipo, ánimo, uso, temporada, energía, si va debajo de una voz) y un catálogo que
-usan /jer-short y /jer-pantalla para elegir. Se genera con ElevenLabs; la key llega por agent-secrets:
+usan /jer-short y /jer-pantalla para elegir. Se genera con ElevenLabs; ELEVENLABS_API_KEY sale de `.env` o del
+entorno (ver .env.example). Lo que llama a la API va marcado con (API).
 
-    S=tools/sonido.sh ; K="secret run -e ELEVENLABS_API_KEY=eva/elevenlabs/api-key --"
-    $K $S generar sonidos/lotes/<lote>.json [ids…]   # genera los que no existen (ids = solo esos)
-    $K $S generar sonidos/lotes/<lote>.json <id> --nueva   # versión nueva (vN+1) con el prompt del lote
+    S=tools/sonido.sh
+    $S generar sonidos/lotes/<lote>.json [ids…]      # (API) genera los que no existen (ids = solo esos)
+    $S generar sonidos/lotes/<lote>.json <id> --nueva   # (API) versión nueva (vN+1) con el prompt del lote
     $S vigente <tipo/slug> <N>                       # volver a una versión anterior
     $S catalogo                                      # CATALOG.md + catalog.jsonl + escuchar.html
     $S buscar [--tipo musica] [--uso intro] [--animo esperanza] [--temporada navidad]
     $S ruta <tipo/slug>                              # ruta del audio vigente (la usa tools/video.py)
-    $K $S creditos                                   # créditos de ElevenLabs usados / límite
+    $S voz "<texto>" --out shorts/<id>/voz.mp3 [--voz <voice_id>]   # (API) voz en off con la voz de JER (JER_VOZ_ID)
+    $S creditos                                      # (API) créditos de ElevenLabs usados / límite
 
 Tipos: musica (camas instrumentales, 60–120 s) · ambiente (loops de 20–30 s sin costura) · sfx (efectos
 cortos) · firma (logo sonoro de JER, 2–4 s). Niveles fijos al guardar, para que el volumen de un video sea
@@ -28,13 +30,15 @@ import array
 import datetime as dt
 import json
 import math
-import os
 import re
 import subprocess
 import sys
 import urllib.error
 import urllib.request
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from jer_env import clave  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 S = ROOT / "sonidos"
@@ -55,10 +59,7 @@ VOCAB = {
 # ───────────────────────────── utilidades ─────────────────────────────
 
 def _key() -> str:
-    k = os.environ.get("ELEVENLABS_API_KEY")
-    if not k:
-        sys.exit("[sonido] falta ELEVENLABS_API_KEY: correr con  secret run -e ELEVENLABS_API_KEY=eva/elevenlabs/api-key -- …")
-    return k
+    return clave("ELEVENLABS_API_KEY", "generar sonidos y voz con ElevenLabs")
 
 
 def _api(path: str, body: dict | None = None, timeout: int = 600) -> bytes:
@@ -394,6 +395,23 @@ def cmd_buscar(args: list[str]) -> None:
         print(f"sonido:{meta['id']:32} {v['dur']:6.1f} s  {f['nombre_es']}  [{', '.join(f.get('uso', []))}]")
 
 
+def cmd_voz(args: list[str]) -> None:
+    """Voz en off con la voz de JER (ElevenLabs, eleven_multilingual_v2). No entra a la librería: es de la pieza."""
+    import argparse
+    ap = argparse.ArgumentParser(prog="sonido.sh voz")
+    ap.add_argument("texto")
+    ap.add_argument("--out", type=Path, required=True)
+    ap.add_argument("--voz", help="voice_id de ElevenLabs (por defecto JER_VOZ_ID de .env)")
+    a = ap.parse_args(args)
+    voz = a.voz or clave("JER_VOZ_ID", "la voz de JER en ElevenLabs; la elige la iglesia")
+    mp3 = _api(f"/v1/text-to-speech/{voz}?output_format=mp3_44100_128",
+               {"text": a.texto, "model_id": "eleven_multilingual_v2"})
+    out = a.out if a.out.is_absolute() else ROOT / a.out
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(mp3)
+    print(f"[sonido] voz → {out.relative_to(ROOT)} ({len(a.texto)} caracteres)")
+
+
 def main() -> None:
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -404,7 +422,8 @@ def main() -> None:
         c, lim = _creditos()
         print(f"usados {c} de {lim} · quedan {lim - c}")
     else:
-        {"generar": cmd_generar, "vigente": cmd_vigente, "catalogo": cmd_catalogo, "buscar": cmd_buscar}.get(
+        {"generar": cmd_generar, "vigente": cmd_vigente, "catalogo": cmd_catalogo, "buscar": cmd_buscar,
+         "voz": cmd_voz}.get(
             cmd, lambda a: sys.exit(__doc__))(args)
 
 

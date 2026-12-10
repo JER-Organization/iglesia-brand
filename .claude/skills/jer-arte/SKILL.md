@@ -21,7 +21,7 @@ iglesia-brand/
 artes/<campaña>/mosaicos/<fecha-hora>.jpg
 ```
 
-Motor: `~/Repositorios/iglesia-brand/tools/arte.sh` (abajo, `A`). Reglas de marca: `brand/BRAND.md` y
+Motor: `tools/arte.sh` (abajo, `A`). Reglas de marca: `brand/BRAND.md` y
 `CLAUDE.md` del repo (orquestador); render, plantillas y QA en `docs/motor.md`. **Leer BRAND.md §3 y §11 antes del primer arte de la sesión.**
 
 ## Las trampas, primero
@@ -39,7 +39,7 @@ Motor: `~/Repositorios/iglesia-brand/tools/arte.sh` (abajo, `A`). Reglas de marc
 ## Flujo por arte
 
 ```bash
-A=~/Repositorios/iglesia-brand/tools/arte.sh
+A="$(git rev-parse --show-toplevel)/tools/arte.sh"
 ```
 
 1. **Fila y brief.** Leer la fila del plan y `artes/<campaña>/<id>/brief.md`. Sin brief → invocar
@@ -167,7 +167,7 @@ el flujo normal. Si es algo fuera de campaña, campaña `jer` (marca madre, `bra
 
 ## Drive (conector de Google Drive)
 
-La subida la hace Claude con el conector **Google Drive** (`mcp__claude_ai_Google_Drive__*`, con la cuenta de EVA, que es editora de `JER/`; la dueña es jermedios).
+La subida la hace Claude con el conector **Google Drive** (`mcp__claude_ai_Google_Drive__*`, con una cuenta editora de `JER/`; la dueña es jermedios).
 Los IDs de carpetas y de la hoja se guardan en `plan/drive.json` (no son secretos).
 
 ```

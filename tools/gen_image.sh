@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
-# La key de Gemini se inyecta desde el llavero; nunca pasa por la salida ni por un archivo.
-exec secret run -e GEMINI_API_KEY=iglesia/gemini/api-key -- python3 "$(dirname "$0")/gen_image.py" "$@"
+# La clave GEMINI_API_KEY sale de `.env` (raíz del repo) o del entorno: ver .env.example y tools/jer_env.py.
+exec uv run --quiet --no-project python "$(dirname "$0")/gen_image.py" "$@"

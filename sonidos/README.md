@@ -44,7 +44,7 @@ necesita en sonido:
 - **Camas en 30 s exactos** con final, para stories que no se cortan a la mitad.
 - **Pantalla del culto:** loops largos de 2–5 min (prelude, ofrenda, oración) que sirvan de fondo para
   `/jer-pantalla`. Hoy la pantalla no tiene audio, y el sonido del salón lo maneja el equipo de alabanza.
-- **Voz:** locución para anuncios con una voz propia de JER (`/eva-voz` con otra voz, nunca la de EVA). Es una
+- **Voz:** locución para anuncios con una voz propia de JER (`tools/sonido.sh voz`, con `JER_VOZ_ID` en `.env`). Es una
   decisión de marca que todavía no se ha tomado.
 
 ## Cómo se decide si un sonido sirve

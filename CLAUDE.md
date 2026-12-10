@@ -165,19 +165,22 @@ Lo que se comparte entre máquinas: el repo (texto), Drive (binarios) y la hoja 
 - Una pieza la trabaja una persona a la vez; las versiones nunca se borran; las decisiones (aprobar, cambios,
   publicado) van en la hoja, no en el chat.
 - **Permisos de Drive por rol:** la cuenta de medios (`jermedios`) es la dueña de `JER/`; Claude y sus conectores
-  entran con la cuenta de EVA, que es editora de `JER/` (lo que sube queda a nombre de EVA hasta transferirlo).
+  entran con una cuenta editora de `JER/` (lo que sube queda a nombre de esa cuenta hasta transferirlo).
   Cada persona entra a Drive con su propia cuenta, con acceso solo a su carpeta: fotografía → editor de
   `Fotos/Entrada`; cámaras → editor de `Grabaciones`; redes y quien planifica → editor de la hoja (columnas azules y ámbar) y lector de
   `Artes`/`Videos`/`Plan`. Una cuenta compartida no puede tener permisos distintos por persona.
 
 ## Máquina nueva y conexiones
 
-Ver «Trabajar desde otra máquina» en `README.md` (clone, `tools/drive.sh pull`, Playwright; las skills vienen
-con el repo). Además:
+«Instala este proyecto» = seguir «Instalar en una máquina nueva» de `README.md` (programas, conectores, binarios,
+claves). El repo no depende de nada fuera de él: ninguna skill externa, ningún gestor de secretos ni ruta fija.
 
-- **Conector Google Drive** (claude.ai): subir assets, fotos, artes y guías; mover y crear carpetas.
+- **Conector Google Drive** (claude.ai): subir assets, fotos, artes y guías; mover y crear carpetas. El conector solo
+  puede cambiar o compartir lo que él creó: lo demás (permisos de carpetas de jermedios) se hace en drive.google.com.
 - **Conector Google Sheets**: leer (`get_values`) y escribir (`update_values`) la hoja sin cambiarle el enlace.
-- **Clave de Gemini** en el llavero (`secret check iglesia/gemini/api-key`): generar assets (≈ US$ 0,13 c/u).
+- **Claves** en `.env` (raíz, fuera de git; plantilla `.env.example`) o en el entorno: `GEMINI_API_KEY` (assets,
+  ≈ US$ 0,13 c/u), `ELEVENLABS_API_KEY` y `JER_VOZ_ID` (sonidos y voz). Nunca se leen, muestran ni commitean.
+- **Rutas:** siempre relativas a la raíz del repo; el clon puede estar en cualquier carpeta.
 
 ## Estado
 

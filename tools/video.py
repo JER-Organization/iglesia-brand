@@ -60,7 +60,7 @@ from render import ROOT, asset_path, build_tokens_css, load_tokens
 SHORTS = ROOT / "shorts"
 FUENTES = SHORTS / "fuentes"
 KIT = SHORTS / "_kit"
-HF = "0.8.148"                     # versión fija de HyperFrames (la misma de los videos de EVA)
+HF = "0.8.148"                     # versión fija de HyperFrames (la baja npx; cambiarla = re-probar los kits)
 VIDEO_EXT = {".mp4", ".mov", ".m4v", ".mkv", ".webm", ".avi", ".mts"}
 FORMATOS = {"9x16": (1080, 1920), "4x5": (1080, 1350), "1x1": (1080, 1080), "16x9": (1920, 1080)}
 FPS = 30

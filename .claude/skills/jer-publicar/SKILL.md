@@ -21,7 +21,7 @@ iglesia-brand/
     └── hoja.csv                      ← exportación para la hoja central
 ```
 
-Motor: `~/Repositorios/iglesia-brand/tools/publicar.sh` (abajo, `P`). Esquema del plan:
+Motor: `tools/publicar.sh` (abajo, `P`). Esquema del plan:
 [`../jer-plan/references/esquema-plan.md`](../jer-plan/references/esquema-plan.md).
 Flujo: `/jer-plan` → `/jer-brief` → `/jer-arte` → **`/jer-publicar`**.
 
@@ -43,7 +43,7 @@ Flujo: `/jer-plan` → `/jer-brief` → `/jer-arte` → **`/jer-publicar`**.
 ## Comandos
 
 ```bash
-P=~/Repositorios/iglesia-brand/tools/publicar.sh
+P="$(git rev-parse --show-toplevel)/tools/publicar.sh"
 $P pendientes [<campaña>] [--hoy | --semana [AAAA-MM-DD] | --desde AAAA-MM-DD --hasta AAAA-MM-DD]
 $P revisar <campaña>/<id>                         # ✓/⚠/✗; sale 1 si hay algún ✗
 $P fijar <campaña>/<id> --caption "…" --alt "…"   # copy final: /jer-plan escribe el borrador, fijar lo cierra
@@ -173,5 +173,5 @@ filas, `sincronizar` y `hoja --contra` se detienen.
 - `marcar … publicado` dejaría de ser manual: la Graph API (Instagram Content Publishing, Pages) publica la imagen con caption y alt, y devuelve el `id` y el `permalink` reales para `url_post`.
 - `paquete` seguiría igual como respaldo; la guía pasaría a ser el plan de lo **programado** (hora real, no sugerida).
 - Publicar seguiría siendo una acción hacia afuera: confirmación explícita del usuario por cada lote, nunca en `sincronizar`.
-- Token de página en el llavero (`secret set jer/meta/page-token`) y `secret run`, nunca en el repo.
+- Token de página como `META_PAGE_TOKEN` en el `.env` de la raíz (fuera de git) o en el entorno, nunca en el repo.
 - WhatsApp Estado no tiene API pública: seguiría manual; pantalla también.

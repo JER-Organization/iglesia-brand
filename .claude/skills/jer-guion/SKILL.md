@@ -25,7 +25,7 @@ fila del plan · tendencia · pedido ──► /jer-guion ──► shorts/guion
 | Sonidos | `sonidos/CATALOG.md` — los de humor: `sfx/boing`, `disco-raya`, `redoble`, `ta-da`, `risas`, `reloj-tictac`, `golpe-madera`; cama `musica/alegre-divertido` |
 | Elenco | La memoria del repo y `cortes.json` anteriores (quién es quién, con consentimiento) |
 
-Repo: `~/Repositorios/iglesia-brand`. Es **dirección** (como `/jer-brief` y `/jer-clips`): elige de las librerías y
+Repo: la raíz de este repositorio (rutas relativas a ella). Es **dirección** (como `/jer-brief` y `/jer-clips`): elige de las librerías y
 pide lo que falta a la dueña; no genera audio, no monta ni renderiza.
 
 ## Las trampas, primero

@@ -31,7 +31,7 @@ referencia (video bien editado)
    └─► CATALOG.md (+ fila en «Referencias aprendidas») ──► /jer-clips la usa en la próxima pieza
 ```
 
-Repo: `~/Repositorios/iglesia-brand`. Motor: `tools/video.sh` (`tools/video.py`). Oficio:
+Repo: la raíz de este repositorio (rutas relativas a ella). Motor: `tools/video.sh` (`tools/video.py`). Oficio:
 [`references/oficio.md`](references/oficio.md).
 
 ## Las trampas, primero
@@ -69,7 +69,7 @@ Repo: `~/Repositorios/iglesia-brand`. Motor: `tools/video.sh` (`tools/video.py`)
 | El aprendizaje es… | Destino | Ejemplo |
 |---|---|---|
 | Un valor distinto de algo que ya existe | `kits.json` (kit nuevo o valor en uno) o los tokens de la campaña (`video`) | fundido de 0,8 s en lugar de 0,6 |
-| Algo que el motor no sabe hacer | `tools/video.py` (con `/hyperframes*` para la composición) + fila en `CATALOG.md` | subtítulos que se revelan, ventana macOS, look mate |
+| Algo que el motor no sabe hacer | `tools/video.py` (composición HyperFrames, ver Conexiones) + fila en `CATALOG.md` | subtítulos que se revelan, ventana macOS, look mate |
 | Un criterio (cuándo, cuánto, por qué) | `references/oficio.md`, sección que corresponda, con la fuente | «el versículo entra en la palabra que sostiene» |
 | Un recurso (música, objeto, textura) | La skill dueña: `/jer-sonido`, `/jer-asset` | una cama de piano como la de la referencia |
 | Algo que no sirve para JER | Solo la ficha («lo que NO se copia») | audio recortando |
@@ -82,7 +82,7 @@ Repo: `~/Repositorios/iglesia-brand`. Motor: `tools/video.sh` (`tools/video.py`)
   (`/jer-serie`).
 - **Componente:** una composición generada por `armar` (como `html_ventana`): parámetros en `cortes.json`, posición
   por zonas con nombre (no px a mano), seek-safe (todo en la línea de tiempo GSAP, sin `Math.random`/`Date.now`),
-  fuentes y colores de los tokens. Primero buscar en `/hyperframes-registry` si existe un bloque base. Si un
+  fuentes y colores de los tokens. Primero buscar en el registro de bloques de HyperFrames (`npx --yes hyperframes@0.8.148 catalog`) si existe uno base. Si un
   inserto libre (`src`) se repite en 2 piezas, se vuelve componente.
 
 ## `revisar`
@@ -97,4 +97,5 @@ fichas de `referencias/` (todo «hecho» o con su porqué) y `oficio.md` contra 
 - Oficio: [`references/oficio.md`](references/oficio.md).
 - Usan esto: `/jer-clips` (dirige con la paleta y el oficio) · `/jer-short` (ejecuta) · `/jer-serie` (fija el kit
   de una serie) · `/jer-pantalla` (motion de la sala: tiene sus propias reglas, BRAND §12).
-- HyperFrames: `/hyperframes`, `/hyperframes-animation`, `/hyperframes-registry`. Motion de terceros para EVA: `/eva-pinterest` (otra librería).
+- HyperFrames (motor de render, se baja solo con `npx`): la documentación de HyperFrames (hyperframes.heygen.com; `npx --yes hyperframes@0.8.148 --help`). Si el plugin de HyperFrames
+  para Claude está instalado, sus skills `/hyperframes*` ayudan, pero no hacen falta.

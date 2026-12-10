@@ -8,7 +8,7 @@ allowed-tools: Bash, Read, Write, Edit, Agent
 # jer-asset — la librería de objetos de JER
 
 ```
-~/Repositorios/iglesia-brand/assets/
+assets/
 ├── catalog.jsonl · CATALOG.md · catalogo.jpg     # GENERADOS por tools/asset_catalog.py
 ├── lotes/<AAAA-MM-DD>-<nombre>.tsv               # lotes generados (registro de qué se pidió)
 └── <tema>/<slug>/                                # tema: navidad · general · texturas · <campaña>
@@ -37,7 +37,7 @@ declara `sombra`, toma la de la ficha.
 ## Generar
 
 ```bash
-B=~/Repositorios/iglesia-brand
+B="$(git rev-parse --show-toplevel)"
 $B/tools/asset.sh navidad/<slug> "<objeto, en inglés>" [3:4|1:1|4:3|9:16] [frontal|cenital|textura] "tag1,tag2"
 NUEVA=1 NOTA="sin la rama de pino" $B/tools/asset.sh navidad/canasta-mimbre "<descripción completa nueva>"
 NUEVA=1 REF=1 ACTUAL=1 NOTA="más oscuro" $B/tools/asset.sh navidad/arbol-… "<desc>"   # parte de la versión actual

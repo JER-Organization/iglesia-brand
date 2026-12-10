@@ -11,24 +11,47 @@ Qué skill usar y para qué sirve cada carpeta: [`CLAUDE.md`](CLAUDE.md). Motor:
 | **Google Drive** (carpeta `JER/`) | Los binarios: `Assets/`, `Sonidos/`, `Artes/<campaña>/<id>/`, `Fotos/` (privada), `Videos/`, `Grabaciones/`, y en `Plan/` la hoja «JER · Plan de contenido» y las guías |
 | **`.claude/skills/`** (este repo) | Las 16 skills `jer-*`: plan, brief, arte, asset, foto, serie, publicar, pantalla, directo, tendencias, guion, clips, short, edicion, sonido, pinterest. Son skills de proyecto: Claude Code las carga solas cuando se trabaja en este repo |
 
-## Trabajar desde otra máquina
+## Instalar en una máquina nueva
+
+El repo es autosuficiente: skills, motores, plantillas, fuentes y reglas viven aquí. Funciona en macOS, Linux y
+Windows (en Windows, desde **Git Bash** o **WSL**: los motores son scripts `bash`). Basta con abrir Claude Code en
+la carpeta clonada y pedirle «instala este proyecto»: sigue esta lista.
+
+**1. Programas** (Claude los instala con el gestor del sistema: `brew`, `apt`, `winget`…):
+
+| Programa | Para qué | Comprobar |
+|---|---|---|
+| `git`, `curl`, `bash` | Todo | `git --version` |
+| `uv` (Python lo trae él) | Motores en Python; cada uno instala sus librerías solo, en un entorno aparte | `uv --version` |
+| `ffmpeg` / `ffprobe` | Video, sonido, pantalla | `ffmpeg -version` |
+| Node ≥ 22.12 (`npx`) | HyperFrames (render de video y pantalla, fijo en 0.8.148; lo baja `npx`) | `node --version` |
+| Chromium de Playwright | Render de artes HTML→PNG | `uvx playwright@1.54.0 install chromium` |
+| `gallery-dl` (opcional) | `/jer-pinterest` | `uv tool install gallery-dl` |
+
+GPU NVIDIA opcional: Whisper de `/jer-clips` va ~6× más rápido.
+
+**2. Claude Code con los conectores** de claude.ai **Google Drive** y **Google Sheets**, autorizados con una cuenta
+de Google que sea **editora de la carpeta `JER/`** (dueña: la cuenta de medios de la iglesia). Suben binarios y
+leen/escriben la hoja. Lo que sube una cuenta queda a su nombre en Drive.
+
+**3. Binarios:** `tools/drive.sh pull` baja assets, sonidos y artes por su enlace de lectura. Para eso
+`JER/Assets`, `JER/Sonidos` y `JER/Artes` tienen que estar compartidas como «cualquiera con el enlace: lector».
+Las fotos de personas (`JER/Fotos`) y los videos son privados: se copian desde Drive con una cuenta con acceso.
+
+**4. Claves (opcionales):** `cp .env.example .env` y llenar solo lo que se use. `.env` no va a git. Sin claves
+funciona todo menos generar objetos nuevos (`GEMINI_API_KEY`) y generar sonidos o voz (`ELEVENLABS_API_KEY`,
+`JER_VOZ_ID`). También sirven como variables de entorno del sistema.
 
 ```bash
-git clone git@github.com:JER-Organization/iglesia-brand.git ~/Repositorios/iglesia-brand
-cd ~/Repositorios/iglesia-brand
-tools/drive.sh pull                     # baja de Drive todos los recortes, texturas y artes que falten
-uvx playwright@1.54.0 install chromium  # navegador del render (una vez)
-
-# las skills jer-* vienen con el repo (.claude/skills/): no hay nada que instalar
+git clone https://github.com/JER-Organization/iglesia-brand.git
+cd iglesia-brand
+uvx playwright@1.54.0 install chromium
+tools/drive.sh pull          # binarios que falten
+tools/drive.sh estado        # comprobar
 ```
 
-- Requiere `uv`, `curl`, `ffmpeg`/`ffprobe`, `gallery-dl` (`uv tool install gallery-dl`, para `/jer-pinterest`), Node ≥ 22.12
-  (HyperFrames, para video y pantalla) y, en el llavero (`secret check …`): `iglesia/gemini/api-key` (assets) y
-  `eva/elevenlabs/api-key` (sonidos). GPU NVIDIA opcional (Whisper de `/jer-clips` ~6× más rápido).
-- Skills externas que usan las de video: `/hyperframes*` (de HyperFrames) y `/eva-voz` (repo `genai-resources`).
-- `tools/drive.sh pull` usa el enlace de lectura de las carpetas de Drive: «JER/Assets» y la carpeta de cada
-  campaña tienen que estar compartidas como «cualquiera con el enlace: lector».
-- En Claude Code (claude.ai), conectar **Google Drive** y **Google Sheets** con la cuenta dueña de `JER/`: suben binarios y leen/escriben la hoja.
+- Las 16 skills `jer-*` vienen con el repo (`.claude/skills/`): no dependen de ninguna skill externa. Si el plugin
+  de HyperFrames para Claude está instalado, sus skills `/hyperframes*` ayudan en video, pero no hacen falta.
 - Después de generar assets o artes, subirlos (ver «Binarios en Drive» en `docs/motor.md`) y commitear los IDs.
 
 ## Construcción

@@ -25,7 +25,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps, ImageStat
 
-DEFAULT_LIB = Path(os.environ.get("JER_REFS_LIB", "~/Repositorios/iglesia-brand/refs")).expanduser()
+DEFAULT_LIB = Path(os.environ.get("JER_REFS_LIB", Path(__file__).resolve().parents[3] / "refs")).expanduser()
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"}
 PREVIEW_MAX = 1280   # lado mayor del preview que lee Claude (el original queda intacto)
 GRID = 3             # zonas de luminancia: GRID × GRID
@@ -208,7 +208,7 @@ def fetch(dl_url: str, m: dict, lib: Path) -> tuple[Path | None, str]:
         return existing, "ya estaba"
     es_video = dl_url.startswith("ytdl:")
     if es_video:
-        # Pin de video: se guarda su portada como referencia fija; el motion va por /eva-pinterest.
+        # Pin de video: se guarda su portada como referencia fija; el video, si hace falta, va a refs/motion/ (ver /jer-pantalla).
         dl_url = ((m.get("images") or {}).get("orig") or {}).get("url") or ""
         if not dl_url:
             return None, "pin de video sin portada"

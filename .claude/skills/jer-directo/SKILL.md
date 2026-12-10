@@ -57,7 +57,7 @@ En vivo el overlay entra y **se queda** hasta que el operador lo quite (o `&sali
 ## Flujos
 
 ```bash
-D=~/Repositorios/iglesia-brand/tools/directo.sh
+D="$(git rev-parse --show-toplevel)/tools/directo.sh"
 ```
 
 **Maqueta (diseño, sin datos reales):** `$D render <kit> --maqueta --fondo <toma.jpg>` → `directo/kits/<kit>/maqueta/`

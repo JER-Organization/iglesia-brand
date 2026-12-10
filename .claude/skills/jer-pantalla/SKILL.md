@@ -7,7 +7,7 @@ allowed-tools: Bash, Read, Write, Edit, Agent, Skill
 
 # jer-pantalla — el culto en la pantalla grande
 
-Hereda el principio de `/eva-motion`: **el contenido decide QUÉ; las referencias y la marca, CÓMO; un motor
+Principio: **el contenido decide QUÉ; las referencias y la marca, CÓMO; un motor
 probado, el render**. Pero el destino no es un video de redes: es una **sala oscura**, en vivo, con un
 operador que avanza cuando el culto lo pide. Por eso el producto principal es un **deck vivo**, y el MP4
 es una exportación.
@@ -18,7 +18,7 @@ plan / pedido ──► cultos/<culto>/deck.json ──► build ──► panta
                                                                     └──► snap (QA) · video (MP4 loop)
 ```
 
-Repo: `~/Repositorios/iglesia-brand`. Motor: `tools/pantalla.sh` (abajo, `P`). Marca: `brand/BRAND.md`
+Repo: la raíz de este repositorio (rutas relativas a ella). Motor: `tools/pantalla.sh` (abajo, `P`). Marca: `brand/BRAND.md`
 §12 (pantalla) manda sobre esta skill.
 
 ```
@@ -53,7 +53,7 @@ iglesia-brand/
 ## Flujo: un culto
 
 ```bash
-P=~/Repositorios/iglesia-brand/tools/pantalla.sh
+P="$(git rev-parse --show-toplevel)/tools/pantalla.sh"
 ```
 
 Esta skill es el último eslabón de la cadena de JER: **`/jer-plan` → `/jer-brief` → `/jer-arte` →
@@ -184,10 +184,9 @@ Para un loop de alabanza sin texto: una diapositiva `reposo` sin `lema`, o una e
 ## Referencias
 
 La librería de imágenes `refs/` (`/jer-pinterest`) sirve para la composición de las escenas. Para el
-movimiento, las referencias de EVA (`motion-resources/`, de `/eva-pinterest`) tienen técnicas de texto y
-timing reutilizables, pero son de producto y UI. Si hace falta lenguaje de motion de iglesia (loops de
-alabanza, títulos de series animados), bajar videos con `/eva-pinterest` a `iglesia-brand/refs/motion/`
-y leer su **Receta** antes de escribir una escena nueva.
+movimiento (loops de alabanza, títulos de series animados), bajar el video de referencia a `refs/motion/`
+(`uvx yt-dlp <url> -o "refs/motion/%(id)s.%(ext)s"`; material de terceros, no se redistribuye) y medirlo con
+`tools/video.sh referencia` antes de escribir una escena nueva.
 
 ## Cerrar el ciclo
 

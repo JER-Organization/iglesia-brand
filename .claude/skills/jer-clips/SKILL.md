@@ -23,7 +23,7 @@ materia prima ──► tools/video.sh ingerir ──► shorts/fuentes/<slug>/ 
 | **`/jer-clips`** | Director: **qué** se cuenta y **cómo** en esta pieza | se **escribe**: `cortes.json` |
 | `/jer-short` | Montador: ejecuta, renderiza, revisa la técnica | recibe `cortes.json` y no decide estilo |
 
-Repo: `~/Repositorios/iglesia-brand` (rutas relativas a él). Motor: `tools/video.sh` (`tools/video.py`).
+Repo: la raíz de este repositorio (rutas relativas a ella). Motor: `tools/video.sh` (`tools/video.py`).
 **Desacoplada:** su única salida es `cortes.json`; uno escrito a mano («toma 2 del 0:04 al 0:11») sirve igual.
 Si la paleta no tiene lo que la pieza pide, no se inventa en el `cortes.json`: se pide a `/jer-edicion`.
 
@@ -114,7 +114,7 @@ lo ficha y lo cataloga para la próxima vez). Nunca se genera un recurso suelto 
 | Objeto o textura (cierre, fondo de un inserto) | `assets/CATALOG.md` | `/jer-asset` |
 | Foto de una persona (portada, inserto) | `fotos/CATALOG.md` (con consentimiento) | `/jer-foto` |
 | Portada o miniatura | — | `/jer-arte` (con el fotograma de `/jer-short portada`) |
-| Voz en off | — | `/eva-voz` con una voz de JER (nunca la de EVA) |
+| Voz en off | — | `tools/sonido.sh voz` con la voz de JER (`JER_VOZ_ID`; sin elegir → `[POR CONFIRMAR]`) |
 
 ## `cortes.json`
 
@@ -181,7 +181,7 @@ lo ficha y lo cataloga para la próxima vez). Nunca se genera un recurso suelto 
 
 - Paleta y oficio: `/jer-edicion` → `shorts/_kit/CATALOG.md`, `references/oficio.md`.
 - Siguiente paso: `/jer-short`. Consentimiento: `/jer-foto`. Calendario: `/jer-plan`. Sonido: `/jer-sonido`.
-- La transcripción usa el mismo modelo que `/eva-transcripcion` (Whisper large-v3 local, nada sale de la máquina).
+- La transcripción es local: Whisper large-v3 con `faster-whisper` dentro de `tools/video.sh` (nada sale de la máquina).
 
 | Cierre azul (aviso «paleta BASE» de `armar`) | La campaña de la pieza (`jer-AAAA-MM`, `ayuno-…`) no tiene capa de tokens en `series/`, y el cierre cae en la base de la marca | Poner `"tokens": "<campaña de la temporada>"` (en diciembre, `navidad-2026`): toda pieza que sale en una temporada lleva su paleta |
 | Tramo «dudoso» (aviso de `cortes`) | Whisper marca una frase idéntica a la anterior como posible alucinación; en tomas de grabación suele ser un segundo intento real | Escucharlo; si es real, sirve: `armar` subtitula todo tramo elegido (incluidos los dudosos) |

@@ -22,8 +22,9 @@ cortes.json (dirigido por /jer-clips)
 | `/jer-clips` | Director: **qué** se cuenta y **cómo** en esta pieza → `cortes.json` |
 | **`/jer-short`** | Montador: **ejecuta** `cortes.json`, renderiza y revisa la técnica. Si algo de estilo no funciona, lo devuelve al director |
 
-Repo: `~/Repositorios/iglesia-brand`. Motor: `tools/video.sh` (`tools/video.py`, docstring con todos los comandos).
-HyperFrames va **fijo en 0.8.148**; las skills `/hyperframes*` mandan sobre la composición, el lint y el render.
+Repo: la raíz de este repositorio (rutas relativas a ella). Motor: `tools/video.sh` (`tools/video.py`, docstring con todos los comandos).
+HyperFrames va **fijo en 0.8.148** (lo baja `npx`); el contrato de la composición, el lint y el render están en
+la documentación de HyperFrames (hyperframes.heygen.com; `npx --yes hyperframes@0.8.148 --help`).
 Vale igual para 9:16 y para 16:9: el formato sale del `tipo` (`video` → 16:9, el resto → 9:16) o de `--formato`.
 
 ## Las trampas, primero
@@ -115,6 +116,7 @@ hojas a medida que salen.
 - `/jer-clips` (el `cortes.json`) · `/jer-edicion` (paleta `shorts/_kit/CATALOG.md`, oficio, kits nuevos, componentes
   nuevos en el motor) · `/jer-sonido` (la librería) · `/jer-arte` (portada) · `/jer-foto` (consentimiento) ·
   `/jer-publicar` (registro y paquete).
-- HyperFrames: `/hyperframes` (contrato), `/hyperframes-core` (clips, `data-media-start`, volumen), `/hyperframes-cli`.
+- HyperFrames: la documentación de HyperFrames (hyperframes.heygen.com; `npx --yes hyperframes@0.8.148 --help`). Si el plugin de HyperFrames para Claude está instalado, `/hyperframes*`
+  ayuda, pero no hace falta.
 - Los looks (`LOOKS`), el color de origen (`COLOR`) y el volumen (`LUFS`) están en `tools/video.py`: cambiarlos es
   decisión de marca y pasa por `/jer-edicion`.

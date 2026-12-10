@@ -8,7 +8,7 @@ allowed-tools: Bash, Read, Write, Edit, Agent
 # jer-foto — las fotos reales de la comunidad
 
 ```
-~/Repositorios/iglesia-brand/fotos/
+fotos/
 ├── CATALOG.md · catalog.jsonl            # GENERADOS por `foto.sh catalogo` — solo TEXTO (sí van a git)
 ├── _entrada/<evento>/                    # NUNCA va a git (.gitignore): copia de trabajo de lo que mandó el equipo
 │   ├── 001.jpg 002.jpg …                 #   orientación corregida, sin EXIF (sin GPS), numeradas
@@ -24,7 +24,7 @@ En un `data.json` de `/jer-arte`: `"fondo": "foto:<evento>/<slug>"` (foto tratad
 `render.py` **se niega a renderizar** si `ficha.consentimiento != "si"` (salvo `JER_PRUEBA=1`, pruebas
 que no se publican) y pone la sombra: `apoyo` con `#recorte`, `ninguna` si no. `arte.py` fija `@N` en el snapshot.
 
-Motor: `~/Repositorios/iglesia-brand/tools/foto.sh` (abajo, `F`). Ficha: [`references/ficha-foto.md`](references/ficha-foto.md).
+Motor: `tools/foto.sh` (abajo, `F`). Ficha: [`references/ficha-foto.md`](references/ficha-foto.md).
 
 ## Las trampas, primero
 
@@ -46,7 +46,7 @@ Motor: `~/Repositorios/iglesia-brand/tools/foto.sh` (abajo, `F`). Ficha: [`refer
 ## Flujo (cuando llegan fotos de un culto o evento)
 
 ```bash
-F=~/Repositorios/iglesia-brand/tools/foto.sh
+F="$(git rev-parse --show-toplevel)/tools/foto.sh"
 E=2026-12-06-culto-lanzamiento          # AAAA-MM-DD-<slug> del culto/evento
 ```
 

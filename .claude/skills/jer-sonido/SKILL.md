@@ -16,10 +16,10 @@ pedido («algo divertido», «la cama de Navidad») ──► buscar en el catá
                     CATALOG.md · catalog.jsonl · escuchar.html ──► /jer-clips y kits (eligen) → /jer-short (monta) · /jer-pantalla
 ```
 
-Repo: `~/Repositorios/iglesia-brand`. Motor: `tools/sonido.sh` (`tools/sonido.py`). Qué necesitamos y por
+Repo: la raíz de este repositorio (rutas relativas a ella). Motor: `tools/sonido.sh` (`tools/sonido.py`). Qué necesitamos y por
 qué, la dirección sonora y lo que falta: **`sonidos/README.md`, que se lee primero.**
-Clave: `secret run -e ELEVENLABS_API_KEY=eva/elevenlabs/api-key -- …` (es la cuenta Creator de EVA; nunca
-ver ni escribir la key).
+Clave: `ELEVENLABS_API_KEY` en el `.env` de la raíz (plantilla `.env.example`) o en el entorno; nunca ver,
+escribir ni pegar su valor. Sin clave, todo funciona menos `generar`, `creditos` y `voz`.
 
 ## Las trampas, primero
 
@@ -36,21 +36,21 @@ ver ni escribir la key).
 
 ## Flujo
 
-`S=tools/sonido.sh` · `K="secret run -e ELEVENLABS_API_KEY=eva/elevenlabs/api-key --"`
+`S=tools/sonido.sh`
 
 1. **Buscar:** `$S buscar [--tipo musica|ambiente|sfx|firma] [--uso …] [--animo …] [--temporada …]`. Si
    existe, la respuesta es su id: `sonido:musica/pulso-moderno`.
 2. **Si no existe, escribir un lote** en `sonidos/lotes/<AAAA-MM-DD>-<tema>.json` con el formato de abajo
    (uno o muchos sonidos). Prompt en inglés y concreto: instrumentos, tempo, ánimo, para qué es, «leaving
    space for a spoken voice» en las camas, y lo que NO debe tener.
-3. **Generar:** `$K $S generar sonidos/lotes/<lote>.json [ids]`. Solo genera lo que falta. Antes, decir el
-   costo: efectos y ambientes ≈ 11 créditos/s; música ≈ 15 créditos/s (≈ 900/min). `$K $S creditos` muestra
+3. **Generar:** `$S generar sonidos/lotes/<lote>.json [ids]`. Solo genera lo que falta. Antes, decir el
+   costo: efectos y ambientes ≈ 11 créditos/s; música ≈ 15 créditos/s (≈ 900/min). `$S creditos` muestra
    lo que queda.
 4. **Leer la salida:** LUFS y pico, `costura` en los loops (≤ 3 dB), BPM en la música. Mirar `vN/onda.png`:
    un silencio largo en medio o un final cortado se ven ahí.
 5. **Entregar** `sonidos/escuchar.html` (se abre en el navegador; filtros por tipo, uso y ánimo) y pedir la
    calificación. Con la `calidad` puesta en la ficha (`meta.json`), correr `$S catalogo`.
-6. **Rehacer:** cambiar el prompt en el lote y `$K $S generar <lote> <tipo/slug> --nueva` → `vN+1` vigente.
+6. **Rehacer:** cambiar el prompt en el lote y `$S generar <lote> <tipo/slug> --nueva` → `vN+1` vigente.
 7. **Drive:** el audio no va a git. `tools/drive.sh pendientes` lista lo que falta subir a «JER/Sonidos/<tipo>/» (dentro de la raíz privada JER/; solo se comparte la subcarpeta)
    (conector de Google Drive) y `tools/drive.sh registrar <ruta> <fileId>` anota el ID. En otra máquina,
    `tools/drive.sh pull`.
@@ -103,5 +103,5 @@ Al final, `tools/video.sh render` lleva toda la mezcla a −14 LUFS.
 ## Referencias
 
 - `iglesia-brand/sonidos/README.md` (qué necesitamos y por qué) · `CATALOG.md` · `escuchar.html`.
-- `/jer-clips` (elige) · `/jer-edicion` (kits) · `/jer-short` (monta) · `/eva-voz` (el mismo proveedor; voz en off, pero nunca con la voz de EVA en JER).
+- `/jer-clips` (elige) · `/jer-edicion` (kits) · `/jer-short` (monta) · voz en off: `$S voz` con la voz de JER (`JER_VOZ_ID`).
 - API: ElevenLabs `/v1/sound-generation` (`eleven_text_to_sound_v2`, `loop`) y `/v1/music` (`force_instrumental`).
