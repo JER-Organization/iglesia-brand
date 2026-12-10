@@ -187,7 +187,7 @@ def cmd_pull(dry: bool) -> int:
     privadas = [b for b in todos if b.get("privado") and b["id"] and not b["ruta"].exists()]
     if privadas:
         print(f"[drive] {len(privadas)} fotos de personas son PRIVADAS (no tienen enlace público): bajar la carpeta "
-              f"«JER/Fotos» desde Drive con la cuenta de EVA y copiarla a fotos/ (misma estructura), o con el conector.")
+              f"«JER/Fotos» desde Drive con una cuenta con acceso (dueña: jermedios) y copiarla a fotos/ (misma estructura), o con el conector.")
     falta = [b for b in todos if b["id"] and not b["ruta"].exists() and not b.get("privado")]  # Drive = solo vigentes
     sin_id = [b for b in binarios() if not b["id"] and not b["ruta"].exists()]
     print(f"[drive] {len(falta)} por bajar" + (f" · {len(sin_id)} sin ID en Drive (no se pueden bajar)" if sin_id else ""))

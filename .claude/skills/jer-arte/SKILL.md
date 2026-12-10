@@ -167,7 +167,7 @@ el flujo normal. Si es algo fuera de campaña, campaña `jer` (marca madre, `bra
 
 ## Drive (conector de Google Drive)
 
-La subida la hace Claude con el conector **Google Drive** (`mcp__claude_ai_Google_Drive__*`, cuenta de EVA).
+La subida la hace Claude con el conector **Google Drive** (`mcp__claude_ai_Google_Drive__*`, con la cuenta de EVA, que es editora de `JER/`; la dueña es jermedios).
 Los IDs de carpetas y de la hoja se guardan en `plan/drive.json` (no son secretos).
 
 ```

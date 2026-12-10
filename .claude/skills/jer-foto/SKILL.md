@@ -103,7 +103,7 @@ JER/Fotos/                                ← PRIVADA. NUNCA share_file. Nunca �
 5. Verificar uno con `get_file_permissions`: **no** debe aparecer `anyoneWithLink`. Si aparece (la carpeta
    padre estaba compartida), quitarlo de inmediato y avisar.
 6. `$F estado` → `s/subir` en 0 para el evento. Otra máquina: `drive.sh pull` NO baja fotos (son privadas);
-   se bajan con el conector o desde Drive con la cuenta de EVA, misma estructura.
+   se bajan con el conector o desde Drive con una cuenta con acceso a `JER/Fotos` (dueña: jermedios), misma estructura.
 7. Las fotos de prueba (`origen: ia`) no se suben.
 
 ## Cómo se usa en `/jer-arte`

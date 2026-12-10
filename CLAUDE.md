@@ -164,7 +164,8 @@ Lo que se comparte entre máquinas: el repo (texto), Drive (binarios) y la hoja 
   `/jer-publicar hoja` de las campañas tocadas → commit solo de lo propio (`git status` antes) y `git push`.
 - Una pieza la trabaja una persona a la vez; las versiones nunca se borran; las decisiones (aprobar, cambios,
   publicado) van en la hoja, no en el chat.
-- **Permisos de Drive por rol:** la cuenta de medios es la dueña de `JER/` y la que usan Claude y sus conectores.
+- **Permisos de Drive por rol:** la cuenta de medios (`jermedios`) es la dueña de `JER/`; Claude y sus conectores
+  entran con la cuenta de EVA, que es editora de `JER/` (lo que sube queda a nombre de EVA hasta transferirlo).
   Cada persona entra a Drive con su propia cuenta, con acceso solo a su carpeta: fotografía → editor de
   `Fotos/Entrada`; cámaras → editor de `Grabaciones`; redes y quien planifica → editor de la hoja (columnas azules y ámbar) y lector de
   `Artes`/`Videos`/`Plan`. Una cuenta compartida no puede tener permisos distintos por persona.
